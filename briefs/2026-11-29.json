@@ -1,0 +1,501 @@
+{
+  "date": "2026-11-29",
+  "edition": "Weekend edition",
+  "generatedAt": "2026-11-29T12:18:20Z",
+  "headline": "Regulators closed United Fidelity Bank on Friday, the biggest US bank failure since 2024 ($5.9B assets, $1.83B FDIC cost, driven by commercial real estate), just as the Fed prepares to hike on Dec 9 (≈95–98% priced). The week's questions are whether more CRE credit cracks show up and whether Friday's ≈90K payrolls keep a January hike alive.",
+  "summary": [
+    "New since Saturday: the OCC closed Evansville, Indiana-based United Fidelity Bank Friday night and named the FDIC receiver. It had ≈$5.9B in assets, ≈$5.4B in deposits and 22 branches, including some in Illinois, and it is the largest failure since Republic First (Apr 2024) and the 7th of 2026. Its year-to-date net loss jumped from $2.8M to $249.6M on bad multifamily and CRE loans. First Citizens took $3.1B of loans at an ≈$2.6B discount and paid no deposit premium. Expect regional bank stocks (KRE, the regional-bank ETF) to trade lower Monday.",
+    "Week recap: S&P 500 +5.6% to 7,298, Dow +5.5% to 50,775 (best week since Oct 2022), Nasdaq +6.7% to 24,130 and Russell ≈+6.5%. The VIX fell ≈34% to 23.8. The S&P is still ≈−3.7% for November with Monday the last trading day of the month.",
+    "Rates: the curve bear-flattened over the week, with the 2Y ≈+6–9bp to ≈4.69–4.70% and the 10Y ≈+2bp to ≈4.92–4.93%, after core PCE printed 3.3% (forecast 3.2%). Dec 9 hike odds are ≈97% on FedWatch and ≈94–95% on Polymarket. The fed funds range would go to 4.00–4.25%. The Fed is in blackout, so data drives pricing this week.",
+    "Metals: gold bounced ≈+3% Friday to ≈$3,640–3,660 but is ≈−6% for November, a third straight monthly loss of >5%. Copper's Friday spike (LME >$12,600/t) still leaves it ≈15% below the Sep 10 record of $14,875/t. China's NBS PMI tonight (consensus 49.4, prior 49.3) is the next test.",
+    "Tonight: Globex reopens at 5 PM CT. OPEC+ is meeting today with Q1 output expected to stay flat, but the 2027 baselines are contested. Ueda speaks at 7:05 PM CT, with a BoJ Dec 18 hike ≈70–80% priced and USD/JPY ≈159.5. Then: ISM Manufacturing Tue (≈55.1), ADP Wed (≈80K), ISM Services Thu (≈54.7) and payrolls Fri (≈90K, UR 4.1%).",
+    "Consumer: Adobe says Black Friday online sales were $13.1B (+11.1% y/y) and Thanksgiving was $7.1B (+10.4%), both above forecast. Gasoline near $3.50/gal over the holiday (Bloomberg) helps headline inflation, but core PCE at 3.3% is what the Fed is reacting to."
+  ],
+  "markets_asof": "Fri Nov 27 close (half-day). Weekend: no trading; CME Globex reopens Sun 5:00 PM CT. Weekly changes vs Fri Nov 20 close.",
+  "markets": [
+    {
+      "label": "S&P 500",
+      "value": "7,298.34",
+      "change": "+1.61% d / +5.6% wk",
+      "dir": "up",
+      "note": "Best week since Apr 2025; ≈−3.7% MTD; Yahoo lists 7,297.49"
+    },
+    {
+      "label": "Dow",
+      "value": "50,774.94",
+      "change": "+1.18% d / ≈+5.5% wk",
+      "dir": "up",
+      "note": "Best week since Oct 2022"
+    },
+    {
+      "label": "Nasdaq Comp",
+      "value": "24,129.50",
+      "change": "+2.31% d / ≈+6.7% wk",
+      "dir": "up",
+      "note": "≈−5% MTD; still on pace for worst Nov since 2008"
+    },
+    {
+      "label": "Russell 2000",
+      "value": "≈2,750",
+      "change": "+1.71% d / ≈+6.5% wk",
+      "dir": "up",
+      "note": "Single source for close"
+    },
+    {
+      "label": "UST 2Y",
+      "value": "≈4.70%",
+      "change": "≈+7bp d / ≈+9bp wk",
+      "dir": "up",
+      "note": "Yahoo 4.71%, CNBC 4.699%"
+    },
+    {
+      "label": "UST 10Y",
+      "value": "≈4.93%",
+      "change": "≈+8bp d / ≈+2bp wk",
+      "dir": "up",
+      "note": "Bear flattener on the week"
+    },
+    {
+      "label": "UST 30Y",
+      "value": "≈5.32%",
+      "change": "≈+7bp d / ≈flat wk",
+      "dir": "flat"
+    },
+    {
+      "label": "Fed funds",
+      "value": "3.75–4.00%",
+      "change": "Dec 9 +25bp ≈98%",
+      "dir": "up",
+      "note": "Snapshots range ≈90–99%; blackout from today"
+    },
+    {
+      "label": "VIX",
+      "value": "23.81",
+      "change": "−11.2% d / ≈−34% wk",
+      "dir": "down",
+      "note": "One source lists 26.36"
+    },
+    {
+      "label": "Gold (spot)",
+      "value": "≈$3,637–3,660",
+      "change": "≈+2–3% d / ≈+3–4% wk",
+      "dir": "up",
+      "note": "≈−6% for Nov; 15-mo low midweek"
+    },
+    {
+      "label": "Silver (spot)",
+      "value": "≈$43.7–43.9",
+      "change": "≈+6% wk",
+      "dir": "up",
+      "note": "Quotes conflict (one has ≈$41.4)"
+    },
+    {
+      "label": "Copper",
+      "value": "COMEX ≈$5.53/lb; LME >$12,600/t",
+      "change": "LME up to +6.5% d",
+      "dir": "up",
+      "note": "Biggest intraday gain since Jan 29"
+    },
+    {
+      "label": "Brent",
+      "value": "$95.44",
+      "change": "−1.2% d / ≈+3% wk",
+      "dir": "up",
+      "note": "First weekly gain of Nov; OPEC+ Sun"
+    },
+    {
+      "label": "WTI",
+      "value": "$83.08",
+      "change": "−0.7% d / ≈−0.9% wk",
+      "dir": "down"
+    },
+    {
+      "label": "Dollar",
+      "value": "DXY ≈103.8",
+      "change": "Steady",
+      "dir": "flat",
+      "note": "USD/JPY ≈159.5, near the 160 intervention line"
+    }
+  ],
+  "calendar": [
+    {
+      "time": "Sun 5:00 PM",
+      "event": "CME Globex reopens: equity index, Treasury, SOFR, metals futures",
+      "consensus": "—",
+      "prior": "—",
+      "why": "First read on whether the relief rally and Friday's bond selloff carry into month-end. Watch ES/NQ, the 10Y note future and gold for a gap."
+    },
+    {
+      "time": "Sun (online)",
+      "event": "OPEC+ (7-country group) monthly meeting: Q1 2027 output and 2027 baselines",
+      "consensus": "Q1 output held flat",
+      "prior": "Dec held at Sep levels (Nov 1)",
+      "why": "No outcome had been reported as of 6 AM CT. Rystad calls this the bigger test because it sets the 2027 framework, and the Iran war has made capacity estimates unreliable. Brent closed Friday at $95.44 and will gap on any surprise when Globex reopens."
+    },
+    {
+      "time": "Sun 7:05 PM",
+      "event": "BoJ Gov. Ueda speech (Nagoya)",
+      "consensus": "—",
+      "prior": "Policy rate 1.25%",
+      "why": "Swaps price ≈70–80% for a Dec 18 hike to 1.50%. A hawkish Ueda supports the yen with USD/JPY ≈159.5 near the intervention line, and JGB moves spill into USTs."
+    },
+    {
+      "time": "Sun 7:30 PM",
+      "event": "China NBS Manufacturing PMI (Nov)",
+      "consensus": "49.4",
+      "prior": "49.3",
+      "why": "A sub-50 reading means contraction, which caps copper's Friday bounce. China is the swing buyer of metals."
+    },
+    {
+      "time": "Mon 8:45 AM",
+      "event": "Chicago PMI (Nov) + month-end rebalancing",
+      "consensus": "—",
+      "prior": "—",
+      "why": "This home-team survey is a preview for Tuesday's ISM. Month-end extension buying usually supports the long end, and the session sets November's final monthly bars."
+    },
+    {
+      "time": "Mon (all day)",
+      "event": "Cyber Monday (Adobe forecast)",
+      "consensus": "$15.1B online",
+      "prior": "Black Friday $13.1B (+11.1% y/y)",
+      "why": "Thanksgiving ($7.1B, +10.4%) and Black Friday both beat Adobe's forecasts. A third beat would support the strong-consumer, keep-hiking story before Friday's jobs data."
+    },
+    {
+      "time": "Mon 10:30 AM",
+      "event": "Treasury auctions: 13-week and 26-week bills",
+      "consensus": "—",
+      "prior": "—",
+      "why": "These are the first bill auctions with a Dec 9 hike almost fully priced. Watch whether the 26-week clears above current fed funds, which would show bill buyers demanding the next hike plus some of January's."
+    },
+    {
+      "time": "Tue 4:00 AM",
+      "event": "Euro-area flash HICP (Nov)",
+      "consensus": "—",
+      "prior": "4.0%",
+      "why": "An ECB Dec 17 hike is ≈90–96% priced. A hot print would push Bund yields up (10Y ≈3.26%) and feed global term premium."
+    },
+    {
+      "time": "Tue 9:00 AM",
+      "event": "ISM Manufacturing (Nov) + JOLTS (Oct)",
+      "consensus": "≈55.1 / ≈7.5M",
+      "prior": "55.5 / 7.52M",
+      "why": "Strong activity with a firm prices-paid component keeps a January hike live. JOLTS is the Fed's labor-tightness gauge."
+    },
+    {
+      "time": "Tue PM",
+      "event": "Earnings: Marvell, Okta",
+      "consensus": "MRVL rev ≈$3.16B",
+      "prior": "—",
+      "why": "Marvell tests whether the chip rebound holds after Nvidia paused AI-server sales to four Southeast Asian countries."
+    },
+    {
+      "time": "Wed 7:15 AM",
+      "event": "ADP private payrolls (Nov)",
+      "consensus": "≈80K",
+      "prior": "—",
+      "why": "This is the first hard read on November hiring. A miss would steepen the SOFR curve toward 2027 cuts."
+    },
+    {
+      "time": "Wed PM",
+      "event": "Earnings: Salesforce, Snowflake; BMO pre-market",
+      "consensus": "—",
+      "prior": "—",
+      "why": "Salesforce and Snowflake are AI-software read-throughs (SNOW options imply ≈±17%). BMO is a check on bank credit provisions."
+    },
+    {
+      "time": "Thu 7:30 AM",
+      "event": "Initial jobless claims",
+      "consensus": "—",
+      "prior": "189K",
+      "why": "Claims are still very low, which supports the case that the labor market isn't cracking."
+    },
+    {
+      "time": "Thu 9:00 AM",
+      "event": "ISM Services (Nov) + factory orders",
+      "consensus": "≈54.6–54.8",
+      "prior": "54.5",
+      "why": "Services prices paid is the sticky-inflation tell behind core PCE at 3.3%."
+    },
+    {
+      "time": "Thu AM",
+      "event": "Earnings: Kroger, Dollar General, Ulta",
+      "consensus": "KR EPS ≈$1.16",
+      "prior": "—",
+      "why": "Consumer read-through after Black Friday. Online spending was running ≈+13% y/y (Adobe), but with mix trade-downs."
+    },
+    {
+      "time": "Fri 7:30 AM",
+      "event": "November jobs report",
+      "consensus": "NFP ≈90K; UR 4.1%",
+      "prior": "165K; 4.1%",
+      "why": "This is the week's main event. Previews range from 67K to 105K. Dec 9 is priced either way, so the print moves January odds (≈60–67%) and the 2Y."
+    },
+    {
+      "time": "Fri 9:00 AM",
+      "event": "UMich sentiment (prelim Dec)",
+      "consensus": "53.8",
+      "prior": "51.0",
+      "why": "Watch the 1-yr and 5–10-yr inflation expectations, which the Fed cites when inflation runs hot."
+    },
+    {
+      "time": "Next",
+      "event": "FOMC Dec 8–9 (decision Wed Dec 9, 1:00 PM CT)",
+      "consensus": "+25bp to 4.00–4.25% (≈98%)",
+      "prior": "Held Oct (10–2)",
+      "why": "There is no Fed speaker this week (blackout). The dot plot and any 50bp dissent (Waller has floated it) are the swing factors."
+    }
+  ],
+  "desk": {
+    "rates": [
+      {
+        "title": "Payrolls week: the hike is priced, so the fight is over January",
+        "body": "The 2Y ended the week ≈4.69–4.70% (Tradeweb 4.693%, +6bp Friday) and the 10Y ≈4.92%, after core PCE printed 3.3% y/y vs 3.2% expected. Previews put Friday's NFP at ≈90K (prior 165K). A print above ≈200K would put a 50bp move on Dec 9 back in play, and a miss would pull January odds (≈60–67%) down.",
+        "simple": "The 2-year Treasury yield (the interest the government pays to borrow for two years) tracks where traders think the Fed's rate is going. With a December hike all but certain, the jobs report decides whether the Fed keeps going in January, which flows into mortgage, car-loan and business-loan rates.",
+        "source": "Yahoo Finance (Tradeweb data) / FXEmpire",
+        "url": "https://finance.yahoo.com/markets/currencies/articles/u-treasury-yields-rise-shortened-094900410.html"
+      },
+      {
+        "title": "Street vs market: is Dec 9 the hawkish peak?",
+        "body": "Jefferies argues the Dec 8–9 FOMC should mark the peak of the Fed's hawkishness and doubts the Fed will deliver all the hikes priced into 2027. The SOFR strip still prices hikes into mid-2027 followed by cuts. The Fed took rates to 3.75–4.00% in September and held in October with two hawkish dissents.",
+        "simple": "Banks' strategists sometimes bet that markets are over-pricing future rate hikes. If Jefferies is right, longer-dated rates could fall even as the Fed hikes. That would be good news for borrowers and for banks holding bonds that lost value as rates rose.",
+        "source": "Admiral Markets / Yahoo Finance coverage",
+        "url": "https://admiralmarkets.com/analytics/traders-blog/fed-december-rate-hike-treasury-yields-retail-sales"
+      },
+      {
+        "title": "Cheaper gasoline is a headline relief, not a core one",
+        "body": "Thanksgiving pump prices slid toward ≈$3.50/gal (Bloomberg), after the national average fell below $4 in mid-November for the first time in three months (AAA via NPR). WTI closed at $83.08 and Brent at $95.44. Core PCE at 3.3% excludes energy, so the Fed's hike case doesn't depend on oil.",
+        "simple": "Lower gas prices reduce headline inflation (the overall rise in prices) and help consumers, but the Fed focuses on 'core' inflation (excluding food and energy) because it is less volatile. With core still well above the 2% target, cheaper gas doesn't stop the hike. It can, however, lower inflation expectations, which helps long-term bonds.",
+        "source": "Bloomberg / NPR",
+        "url": "https://bloomberg.com/news/articles/2026-11-28/plunging-fuel-prices-bring-relief-for-drivers-and-central-banks"
+      },
+      {
+        "title": "Global tightening: BoJ and ECB both eye December",
+        "body": "Ueda speaks tonight (7:05 PM CT), with a Dec 18 BoJ hike to 1.50% ≈70–80% priced in swaps and USD/JPY ≈159.5. Euro-area flash HICP is out Tue (prior 4.0%), with an ECB Dec 17 hike ≈90–96% priced and the 10Y Bund ≈3.26%. Higher foreign yields compete with Treasuries for global savings.",
+        "simple": "When Japan and Europe raise rates, their own bonds become more attractive to their investors, who can then buy fewer US Treasuries. That can keep US long-term rates high even if the Fed stops. The yen near 160 per dollar is a level where Japan has stepped in to support its currency before.",
+        "source": "Trading Economics / NYT",
+        "url": "https://tradingeconomics.com/germany/government-bond-yield"
+      }
+    ],
+    "derivatives": [
+      {
+        "title": "Three gauges of Dec 9 odds, one answer",
+        "body": "CME FedWatch shows ≈97.4% for a 25bp hike, Polymarket ≈94–95% as of Nov 29, and other snapshots ≈88–90%. The tail risk is a 50bp move, which SOFR options priced at ≈15% and Polymarket at ≈11% after the hot CPI earlier this month.",
+        "simple": "FedWatch converts fed funds futures prices (contracts that pay off based on the Fed's average rate) into probabilities. Polymarket is a betting market. When both say 95%+, the decision itself won't move markets much; the rate projections and press conference will.",
+        "source": "TokenPost / Prediction News / CME FedWatch coverage",
+        "url": "https://predictionnews.com/story/polymarket-traders-put-december-fed-hike-odds-at-95"
+      },
+      {
+        "title": "Globex reopen + month-end: the first test of the rally",
+        "body": "CME futures reopen at 5 PM CT tonight after Friday's half-day. Monday sets November's monthly bars, and index extension buying usually lifts long-end Treasury futures. Last Monday CME printed a record 71.5M contracts, including 41.4M Treasury futures.",
+        "simple": "Futures trade almost 24 hours, so Sunday evening shows how markets react to weekend news (the bank failure, OPEC+, Ueda) before stocks open. At month-end, bond index funds have to buy longer bonds to match their benchmarks, which tends to push long-term yields down.",
+        "source": "CME Group release via Investing.com",
+        "url": "https://www.investing.com/news/company-news/cme-group-sets-singleday-volume-record-of-715m-contracts-93CH-5048689"
+      },
+      {
+        "title": "Vol crushed: VIX −34% in a week",
+        "body": "The VIX closed Friday at 23.81 (−11.2% on the day, ≈−34% on the week), still above its long-run ≈19–20 average. With payrolls Friday and FOMC Dec 9, event premium should rebuild in short-dated options.",
+        "simple": "The VIX measures how much investors pay for protection on S&P 500 options. It fell sharply as stocks rallied, but the remaining premium shows traders still expect big moves. A bank failure over the weekend could push it higher early in the week.",
+        "source": "The Glass Desk",
+        "url": "https://theglassdesk.substack.com/p/weekly-market-review-nov-27-2026"
+      }
+    ],
+    "metals": [
+      {
+        "title": "Gold: third straight big monthly loss as real yields bite",
+        "body": "Spot gold is ≈$3,640–3,660 after a ≈+3% Friday bounce off a 15-month low, but ≈−6% for November. The 10Y TIPS cleared at 2.903% on Nov 19, the highest auction yield since 2002, and ETFs shed ≈$2.15B in a week while central banks kept buying.",
+        "simple": "Gold pays no interest, so when 'real yields' (bond interest after inflation) rise, holding gold costs more in lost income and investors sell it. Central banks buying for reserves act as a partial floor. A weak jobs report Friday would be gold's best chance to recover.",
+        "source": "Mining.com.au / Kitco",
+        "url": "https://mining.com.au/gold-price-climbs-3-as-tech-stocks-rebound/"
+      },
+      {
+        "title": "Copper: violent rebound, but ≈15% off the record",
+        "body": "LME copper spiked as much as 6.5% Friday to >$12,600/t, its biggest intraday gain since Jan 29, but it remains ≈15% below the Sep 10 record of $14,875/t. The COMEX–LME tariff premium has collapsed to about parity as US refined-copper tariff fears faded.",
+        "simple": "Copper prices reflect factory and construction demand and AI data-center buildouts. Earlier this year, fear of US tariffs pulled metal into US warehouses and lifted the US price above London's. That gap has now closed, which removes one support for prices.",
+        "source": "Discovery Alert / Mining Weekly",
+        "url": "https://discoveryalert.com/analysis/copper-price-rebound-demand-recovery-november-2026/"
+      },
+      {
+        "title": "China PMI tonight sets the metals tone",
+        "body": "NBS manufacturing PMI (Nov) is out 7:30 PM CT, with consensus 49.4 vs 49.3 prior. Below 50 would be another month of contraction. A miss would test Friday's copper and silver bounce (silver ≈$43.7–43.9, ≈+6% wk).",
+        "simple": "A PMI is a survey of factory managers in which 50 is the line between growth and shrinkage. China buys about half the world's copper, so weak Chinese factories usually mean weaker metal prices, regardless of US rates.",
+        "source": "Monex / Trading Economics",
+        "url": "https://www.monex.com/liveprices/"
+      }
+    ]
+  },
+  "banking": [
+    {
+      "title": "United Fidelity Bank fails: biggest since 2024",
+      "body": "The OCC closed Evansville-based United Fidelity (≈$5.9B assets, ≈$5.4B deposits, 22 branches in IN, IL, FL, CO and the USVI) Friday night. The FDIC estimates a $1.83B hit to the Deposit Insurance Fund. First Citizens took $3.1B of loans at an ≈$2.6B discount with no deposit premium; reports conflict on whether it assumed all deposits or ≈$4.5B. Losses came from multifamily and CRE loans.",
+      "simple": "When a bank's loan losses wipe out its capital (its cushion against losses), regulators seize it and sell the pieces. Insured depositors keep their money, and the FDIC fund, paid for by bank fees, absorbs the loss. The concern for investors is whether other mid-size banks with heavy commercial real estate loans have similar problems.",
+      "source": "CNBC / Bloomberg / CNN",
+      "url": "https://www.cnbc.com/2026/11/28/united-fidelity-bank-seized-in-biggest-us-bank-failure-since-2024.html"
+    },
+    {
+      "title": "Basel III endgame 'take two' at White House review",
+      "body": "The revised capital proposal from the FDIC, Fed and OCC is at OIRA review and would cut CET1 requirements ≈4.8% for the largest banks, a reversal of the 2023 draft's ≈16–19% increase.",
+      "simple": "CET1 is the core equity a bank must hold against losses. Lower requirements free capital for lending, buybacks and trading. Friday's failure will give critics an argument that capital rules are being eased too far.",
+      "source": "IndexBox / Freshfields",
+      "url": "https://www.indexbox.io/blog/fdic-submits-revised-basel-iii-endgame-capital-rules-to-white-house-for-review/"
+    },
+    {
+      "title": "Gulf South consolidation: Hancock Whitney–Trustmark ($3.2B)",
+      "body": "Hancock Whitney agreed Nov 12 to buy Trustmark in an all-stock deal valued at ≈$3.2B, closing late Q1 2027 pending approval. Ameris followed Nov 16 with Bank of Central Florida (≈$1.2B assets; 0.6279 ABCB shares per share, ≈$51.80).",
+      "simple": "Mid-size banks are merging to get bigger, spread technology and compliance costs over more customers, and compete with JPMorgan-size rivals. Faster regulatory approvals this year have made deals easier, which also creates M&A advisory work for investment banks.",
+      "source": "SEC 8-K filings",
+      "url": "https://www.sec.gov/Archives/edgar/data/0000750577/000119312526457037/hwc-ex99_1.htm"
+    },
+    {
+      "title": "Sanofi buys Insmed for $41B",
+      "body": "It is the year's largest pharma deal and a large financing mandate for the banks advising and lending. It adds to a strong year for strategic M&A even as the IPO calendar pauses after Anthropic's $81.3B listing.",
+      "simple": "Big takeovers are often paid for partly with borrowed money, which generates fees for banks that arrange loans and bonds. Strong M&A activity is a key revenue driver for capital markets desks heading into 2027.",
+      "source": "SEC 6-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001121404/000119312526473314/d130092dex991.htm"
+    },
+    {
+      "title": "US-backed group signs for Lukoil's foreign assets",
+      "body": "A consortium led by Todd Boehly (with Emirati IHC and the US DFC reportedly involved) agreed to acquire Lukoil's international assets, which Lukoil had written down to ≈$20B. Closing needs a separate OFAC license and could take up to a year.",
+      "simple": "Lukoil is a sanctioned Russian oil company that has to sell its overseas businesses. The US Treasury's sanctions office (OFAC) must approve the transfer. The deal could reshape oil fields in Kazakhstan and Iraq and create a large energy-finance mandate.",
+      "source": "BNN Bloomberg / OilPrice.com",
+      "url": "https://www.bnnbloomberg.ca/business/international/2026/11/26/us-led-consortium-agrees-to-acquire-assets-from-russian-oil-company-lukoil/"
+    }
+  ],
+  "sources": {
+    "cnbc": [
+      {
+        "title": "United Fidelity Bank seized in biggest US failure since 2024",
+        "body": "Regulators closed the ≈$5.9B-asset Indiana lender Friday night. First Citizens is taking over its branches, which reopen as First Citizens branches by Monday, and the FDIC fund takes a $1.83B loss.",
+        "simple": "This is the largest bank collapse in more than two years, and it came from soured property loans rather than a deposit run. Customers keep their insured money, but investors will look harder at other regional banks.",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/2026/11/28/united-fidelity-bank-seized-in-biggest-us-bank-failure-since-2024.html"
+      },
+      {
+        "title": "Dow closes out its best week since 2022",
+        "body": "The Dow gained ≈5.5% to 50,775 and the S&P 5.6% to 7,298 in a holiday-shortened week, led by chips after Nvidia reinstated Jensen Huang. The S&P is still ≈−3.7% for November.",
+        "simple": "Stocks recovered much of a sharp early-November drop. One big week doesn't undo the month, and next week's jobs data will test it.",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/2026/11/26/stock-market-today-live-updates.html"
+      },
+      {
+        "title": "Dangote refinery heads for Africa's biggest IPO",
+        "body": "Nigeria's Dangote refinery is preparing a listing billed as Africa's largest IPO, at a time when US IPOs are paused after Anthropic's record deal.",
+        "simple": "An IPO (initial public offering) is when a company first sells shares to the public. A large African listing would be a test of global investors' appetite for emerging-market energy risk.",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/2026/11/28/dangote-refinery-oil-ipo-nigeria-africa-energy.html"
+      },
+      {
+        "title": "Musk: Google wants more SpaceX computing capacity",
+        "body": "Musk said Google wants to rent more computing capacity from SpaceX, another sign that AI compute demand is outrunning supply.",
+        "simple": "Tech giants need huge amounts of computing power to train AI models and are renting it wherever they can. That demand pulls on chips, electricity and copper.",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/2026/11/28/musk-says-google-wants-to-rent-more-computing-capacity-from-spacex.html"
+      }
+    ],
+    "wsj": [
+      {
+        "title": "Week ahead: jobs data before the Fed's December call",
+        "body": "WSJ frames the week around Friday's November payrolls as the last major input before the Dec 8–9 FOMC. A hike is effectively priced, so the jobs number moves 2027 expectations.",
+        "simple": "The Fed won't speak publicly this week (blackout), so the economic data does the talking. A strong jobs number means higher rates for longer.",
+        "source": "WSJ",
+        "url": "https://www.wsj.com/finance/investing/week-ahead-for-fx-bonds-key-labor-data-in-focus-ahead-of-feds-december-rate-decision-52cad754"
+      },
+      {
+        "title": "New Section 301 tariffs strain the China truce",
+        "body": "The US proposed an additional 20% tariff on Chinese goods ahead of the trade-truce deadline. Caixin covered the WSJ print story.",
+        "simple": "Tariffs are taxes on imports. New ones raise prices for US buyers and can slow China's economy, which affects metals demand and inflation, both of which matter to the Fed.",
+        "source": "Caixin (covering the WSJ print story)",
+        "url": "https://www.caixinglobal.com/2026-11-26/us-proposes-additional-20-tariff-on-china-ahead-of-trade-truce-deadline-102508768.html"
+      },
+      {
+        "title": "Stocks rebound as the AI trade returns",
+        "body": "WSJ's Friday markets coverage tied the rally to investors setting AI-spending worries aside. The Nasdaq rose +2.31% Friday and ≈+6.7% on the week.",
+        "simple": "Investors had worried that companies were overspending on AI. This week they bought back in, although tech is still down for the month.",
+        "source": "WSJ",
+        "url": "https://www.wsj.com/finance/stocks/stocks-poised-to-end-week-strong-as-investors-take-break-from-ai-jitters-ce6b2846"
+      },
+      {
+        "title": "Allstate joins a wave of corporate tech outages",
+        "body": "Northbrook-based Allstate had a multi-day systems outage, part of a broader run of corporate IT failures.",
+        "simple": "Big outages cost money and customer trust, and regulators increasingly treat operational resilience as a risk for financial companies, alongside capital.",
+        "source": "WSJ",
+        "url": "https://www.wsj.com/finance/allstate-joins-growing-list-of-companies-hit-by-tech-outages-77dbb488"
+      }
+    ],
+    "tribune": [
+      {
+        "title": "Failed Indiana bank had Illinois branches, and a Chicago history",
+        "body": "United Fidelity's 22 branches included Illinois locations. The bank grew partly by buying failed lenders, including Chicago's Highland Community Bank (2015) and Fayette County Bank in Illinois (2017). Its branches reopen as First Citizens branches by Monday.",
+        "simple": "A bank that once rescued failed Illinois banks has now failed itself. Local depositors should see no disruption, but it is Illinois's second brush with a 2026 failure after Chicago's Metropolitan Capital.",
+        "source": "CNN / FDIC (Tribune unavailable)",
+        "url": "https://www.cnn.com/2026/11/27/business/united-fidelity-bank-fdic"
+      },
+      {
+        "title": "CME Group sets an all-time daily volume record",
+        "body": "CME cleared 71.5M contracts on Nov 23, including a record 41.4M Treasury futures, as the selloff sent hedging into listed rates products.",
+        "simple": "When markets panic, investors hedge with futures, and CME collects a fee on each contract. Record volume is good for CME's earnings and shows how central Chicago is to global risk management.",
+        "source": "CME release via StockTitan",
+        "url": "https://www.stocktitan.net/news/CME/cme-group-sets-new-daily-volume-record-of-71-5-million-contracts-vdgl4kok2ocd.html"
+      },
+      {
+        "title": "Chicago finances probe widens to bond disclosures",
+        "body": "Scrutiny of the city's budget now covers what Chicago told municipal bond investors.",
+        "simple": "Cities borrow by selling bonds and must tell buyers the truth about their finances. Disclosure problems can raise the city's borrowing costs, which taxpayers end up paying.",
+        "source": "Crain's Chicago Business",
+        "url": "https://www.chicagobusiness.com/politics-policy/ccb-chicago-budget-probe-rfp-20261125/"
+      },
+      {
+        "title": "DRW launches outside asset management",
+        "body": "Chicago trading firm DRW is starting to manage outside money, including crypto and compute strategies.",
+        "simple": "Proprietary trading firms usually trade only their own capital. Taking client money is a new business line, and it means more buy-side jobs in Chicago.",
+        "source": "Crain's Chicago Business",
+        "url": "https://www.chicagobusiness.com/banking-finance/ccb-drw-asset-management-crypto-compute-20261124/"
+      }
+    ],
+    "nyt": [
+      {
+        "title": "Americans trade down rather than cut back",
+        "body": "The NYT reports shoppers are switching to cheaper brands and retailers rather than cutting spending. Adobe since reported Black Friday online sales of $13.1B (+11.1% y/y), beating its $12.9B forecast.",
+        "simple": "People are still spending but are more price-conscious. That is why the Fed sees demand as strong enough to keep raising rates.",
+        "source": "NYT / Adobe (via secondary coverage)",
+        "url": "https://www.nytimes.com/2026/11/27/business/inflation-consumer-spending-trade-offs-holidays.html"
+      },
+      {
+        "title": "Nvidia halts AI-server sales to four Southeast Asian countries",
+        "body": "Nvidia paused shipments to four Southeast Asian markets amid concerns about chips being diverted to China.",
+        "simple": "The US restricts advanced chip sales to China, and some chips reportedly reach China through nearby countries. Closing those routes costs Nvidia sales but reduces regulatory risk.",
+        "source": "NYT",
+        "url": "https://www.nytimes.com/2026/11/26/business/nvidia-southeast-asia-sales.html"
+      },
+      {
+        "title": "ECB picks Hernández de Cos to succeed Lagarde",
+        "body": "Former Bank of Spain governor Pablo Hernández de Cos was chosen as the next ECB president, with a December hike ≈90%+ priced.",
+        "simple": "The ECB sets interest rates for the 20 euro countries. A new leader can shift how fast Europe tightens, which affects the euro, the dollar and global bond yields.",
+        "source": "NYT",
+        "url": "https://www.nytimes.com/2026/11/26/business/ecb-pablo-hernandez-de-cos.html"
+      },
+      {
+        "title": "Stocks rally to end a week of wild swings",
+        "body": "The NYT recaps the rebound: tech led and the VIX fell ≈34%, but November is still a losing month.",
+        "simple": "Big up and down swings show nervous investors. Calm returned this week, but it depends on the jobs data and the Fed.",
+        "source": "NYT",
+        "url": "https://www.nytimes.com/2026/11/27/business/stocks-tech-stocks-ai.html"
+      }
+    ]
+  },
+  "talking_points": [
+    {
+      "topic": "A CRE bank failure in a hiking cycle",
+      "point": "United Fidelity ($5.9B assets) failed on multifamily and CRE losses, its YTD net loss jumped from $2.8M to $249.6M in a quarter, and the FDIC fund lost $1.83B, or ≈31% of assets. First Citizens got $3.1B of loans at an ≈$2.6B discount. With the Fed hiking to 4.00–4.25% on Dec 9 and Basel 'take two' cutting CET1 ≈4.8% for the largest banks, my question would be how the bank's commercial lending team is stress-testing CRE refinancing at today's rates, and whether failures like this pull deposits toward the big banks."
+    },
+    {
+      "topic": "Reading Fed odds across venues",
+      "point": "FedWatch shows ≈97% for Dec 9, Polymarket ≈94–95%, and SOFR options earlier priced a ≈15% tail for 50bp. When the decision is priced, the trade moves to the path. The strip prices hikes into mid-2027 and then cuts, while Jefferies calls Dec 9 the hawkish peak. A good question for an S&T desk is whether clients hedge that hike-then-cut path with SOFR options or with curve trades in Treasury futures."
+    },
+    {
+      "topic": "Copper's tariff premium is gone",
+      "point": "LME copper jumped 6.5% Friday to >$12,600/t but is still ≈15% below the Sep 10 record of $14,875/t, and the COMEX–LME spread has collapsed to about parity as fear of US refined-copper tariffs faded. That changes the trade from shipping metal to the US to a China-demand story, with tonight's PMI (49.4 consensus) the next input. It's a good metals-desk question about how clients hedged the arbitrage, and how they are now unwinding it."
+    }
+  ],
+  "caveats": "Weekend edition: no trading since Friday's half-day, so the market tiles are unchanged Nov 27 closes, with weekly changes against Nov 20. WebFetch was blocked for every outlet this run (CNBC, FXEmpire, Business Standard and others), so figures come from search-result summaries. NYT, WSJ and Tribune were unreachable. The NYT and WSJ items are mostly last week's stories repeated as a recap, and the Tribune bucket uses CNN, FDIC and Crain's. United Fidelity figures differ by source: CNN says First Citizens assumed ≈$4.5B of deposits, while Bloomberg says all deposits. The OPEC+ outcome was not out at publication. Adobe Black Friday figures come from secondary coverage, not Adobe's release. Dec 9 odds range from ≈88% to 97% depending on the snapshot. Week-ahead consensus figures are provisional.",
+  "updates": []
+}
