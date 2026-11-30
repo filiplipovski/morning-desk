@@ -11,104 +11,104 @@
     "Metals: China's official manufacturing PMI was 49.4, in line (prior 49.3). Production is back above 50 (50.5), but new orders stalled and prices fell. LME copper trades ≈$12,200–12,380/t and is down ≈13–17% in November. Gold is ≈$3,656–3,663 (+≈0.6%) and silver ≈$43.7–43.9 (+≈1%), but a firm dollar (DXY ≈104.2, ≈+2.2% in Nov) and 4.9% 10Y yields keep a lid on precious metals.",
     "Deals and banks: per the WSJ, SpaceX and Tesla are nearing an all-stock merger worth ≈$3.4T combined, with Goldman and Morgan Stanley advising SpaceX and Evercore advising Tesla. Clariant agreed to buy Ashland at $74/share cash (≈$4.7B EV). Fortune reports that ≈90% of failed United Fidelity's loans were apartment-backed, and Sen. Jim Banks gets a briefing on the failure today. Watch regional bank stocks for CRE contagion."
   ],
-  "markets_asof": "Pre-market ≈6:15 AM CT Mon Nov 30. Index values are Fri Nov 27 cash closes, and the change column shows this morning's futures move. Yields are CNBC early-session quotes.",
+  "markets_asof": "≈9:15 AM CT Mon Nov 30 (intraday; mixed-source snapshot)",
   "markets": [
     {
       "label": "S&P 500",
-      "value": "7,298.34 (Fri)",
-      "change": "fut ≈+0.45–0.51%",
+      "value": "≈7,337",
+      "change": "≈+0.5%",
       "dir": "up",
-      "note": "≈−3.7% MTD going into the final session"
+      "note": "≈−3.1% MTD; Fri 7,298.34"
     },
     {
       "label": "Dow",
       "value": "50,774.94 (Fri)",
-      "change": "fut ≈+0.2% (≈+113 pts)",
+      "change": "≈+0.3% intraday",
       "dir": "up"
     },
     {
       "label": "Nasdaq Comp",
       "value": "24,129.50 (Fri)",
-      "change": "NDX fut ≈+0.95%",
+      "change": "+200 pts or more intraday",
       "dir": "up",
-      "note": "≈13% below the early-Oct record"
+      "note": "NDX ≈−4.9% MTD"
     },
     {
       "label": "Russell 2000",
       "value": "≈2,750 (Fri)",
       "change": "—",
       "dir": "flat",
-      "note": "No pre-market quote found"
+      "note": "No intraday quote found"
     },
     {
       "label": "UST 2Y",
-      "value": "4.716%",
-      "change": "+≈1bp",
+      "value": "≈4.74–4.76%",
+      "change": "≈+6bp",
       "dir": "up",
-      "note": "CNBC early session; Fri 4.681%"
+      "note": "vs Fri 4.681%; Chicago PMI beat"
     },
     {
       "label": "UST 10Y",
-      "value": "4.930%",
-      "change": "unch",
-      "dir": "flat",
-      "note": "Saxo also ≈4.93%"
+      "value": "≈4.977%",
+      "change": "+4.3bp",
+      "dir": "up",
+      "note": "Bear flattening"
     },
     {
       "label": "UST 30Y",
-      "value": "5.309%",
-      "change": "−≈1bp",
-      "dir": "down",
-      "note": "Slight 2s30s flattening"
+      "value": "5.309% (early)",
+      "change": "—",
+      "dir": "flat",
+      "note": "No fresh print; morning CNBC quote"
     },
     {
       "label": "Fed funds",
       "value": "3.75–4.00%",
-      "change": "Dec 9 +25bp ≈95–99%",
+      "change": "Dec 9 +25bp ≈fully priced",
       "dir": "up",
-      "note": "FedWatch ≈99%, Polymarket 95%"
+      "note": "Jan odds are the swing factor"
     },
     {
       "label": "Gold (spot)",
-      "value": "≈$3,656–3,663",
-      "change": "≈+0.6%",
-      "dir": "up",
-      "note": "≈−6% for Nov"
+      "value": "≈$3,650–3,656",
+      "change": "≈flat",
+      "dir": "flat",
+      "note": "Briefly broke Fri low, recovered"
     },
     {
       "label": "Silver (spot)",
-      "value": "≈$43.7–43.9",
-      "change": "≈+1.0%",
+      "value": "≈$43.94",
+      "change": "+1.05%",
       "dir": "up",
-      "note": "FXStreet: up from $43.48"
+      "note": "FXStreet"
     },
     {
       "label": "Copper",
-      "value": "LME 3M ≈$12,200–12,380/t",
-      "change": "Mixed",
-      "dir": "flat",
-      "note": "≈−13–17% in Nov; SHFE +5.5% catch-up"
+      "value": "COMEX ≈$5.57/lb",
+      "change": "≈−0.6%",
+      "dir": "down",
+      "note": "Snapshot date unconfirmed; approximate"
     },
     {
       "label": "Brent",
-      "value": "≈$94.9–96.7",
-      "change": "−0.5% to +1.3%",
+      "value": "$95.44 (Fri settle)",
+      "change": "—",
       "dir": "flat",
-      "note": "Quotes conflict by time; ≈−19% Nov"
+      "note": "No confirmed intraday quote"
     },
     {
       "label": "WTI",
-      "value": "≈$83.0–83.9",
-      "change": "≈flat to +1%",
+      "value": "≈$84.25",
+      "change": "≈+1.4%",
       "dir": "up",
-      "note": "Fri $83.08; ≈−20% Nov"
+      "note": "Benzinga; Fri $83.08"
     },
     {
       "label": "Dollar",
-      "value": "DXY ≈104.2",
-      "change": "+0.14%",
+      "value": "DXY ≈104 (early)",
+      "change": "bid at month-end",
       "dir": "up",
-      "note": "≈+2.2% Nov; USD/JPY ≈159.3–159.7"
+      "note": "USD/JPY ≈159.64"
     }
   ],
   "calendar": [
@@ -421,5 +421,46 @@
     }
   ],
   "caveats": "Pre-market snapshot ≈6:15 AM CT. WebFetch couldn't reach CNBC, Yahoo or Trading Economics from this environment, so figures come from search-result summaries. WSJ items come from a Reuters press digest (Boursorama), Newsquawk and Yahoo. No NYT or Chicago Tribune pages were reachable, so the NYT bucket uses a third-party roundup and other outlets (NYT Nvidia details unverified), and the Tribune bucket uses Cook County Chronicle, ABC7 Chicago and Markets Media. Brent quotes conflict ($94.94 −0.5% Reuters vs $96.72 +1.3% CNBC) because they were taken at different times. Copper and PGM levels are approximate, and PGMs are mid-November quotes. The Verizon/Fidium $6B report is single-source. Consensus figures vary by provider.",
-  "updates": []
+  "updates": [
+    {
+      "at": "2026-11-30T15:17:06Z",
+      "label": "Post-open",
+      "headline": "Chicago PMI jumped to 57.4 (cons 55.0) and pushed the front end higher: the 2Y is up ≈6bp to ≈4.76% and the 10Y ≈+4bp to ≈4.98%, while stocks extended the rebound (S&P ≈+0.5%).",
+      "points": [
+        "Chicago PMI (Nov) 57.4 vs 55.0 cons and 55.3 prior: a 2.1-pt rise when economists expected a dip. It points to upside risk for Tuesday's ISM (cons ≈55.0–55.2).",
+        "Treasuries are bear-flattening: 2Y ≈4.74–4.76% (≈+6bp vs Fri's 4.681%), 10Y ≈4.977% (+4.3bp). That undercuts the morning call that the 10Y was 'stuck' at 4.93% and that month-end extension buying would hold the long end; so far it hasn't. No fresh 30Y print found.",
+        "Stocks are building on last week: S&P ≈+0.5% (≈7,337), Dow ≈+0.3%, Nasdaq +200 pts or more. The S&P is still ≈−3.1% MTD and the Nasdaq-100 ≈−4.9%, so month-end still looks like a bounce rather than a recovery.",
+        "Metals and oil: gold is ≈flat at ≈$3,650–3,656 after briefly dipping below Friday's low. Silver is ≈$43.94 (+1.05%). WTI is ≈$84.25 (≈+1.4%), and USD/JPY ≈159.6 sits just under the 160 intervention line.",
+        "Fed: no change to Dec 9 pricing (a hike is ≈fully priced). A Midwest beat like this one adds to the January-hike case going into Friday's payrolls. Still to come today: Dallas Fed at 9:30 AM and the 13/26-week bill auctions at 10:30 AM."
+      ],
+      "simple": "The Chicago PMI is a monthly survey of purchasing managers at Midwest businesses. A reading above 50 means activity is growing, and November's came in well above forecasts. A stronger economy makes the Fed more likely to keep raising rates, so short-term Treasury yields (the interest the government pays to borrow) rose the most. That feeds into the cost of car loans, business credit lines and variable-rate bank loans.",
+      "sources": [
+        {
+          "name": "Newsquawk",
+          "url": "https://www.newsquawk.com/headlines/us-chicago-pmi-nov-574-vs-exp-55-prev-553"
+        },
+        {
+          "name": "Benzinga",
+          "url": "https://www.benzinga.com/markets/market-summary/26/11/63702278/nasdaq-surges-over-200-points-us-chicago-pmi-rises-in-november"
+        },
+        {
+          "name": "CoinDesk",
+          "url": "https://www.coindesk.com/tech/2026/11/30/live-news-tech-futures-rise-premarket-as-bitcoin-holds-near-usd59-000"
+        },
+        {
+          "name": "FX.co",
+          "url": "https://www.fx.co/en/forex-news/3314384"
+        },
+        {
+          "name": "TMGM / FXStreet (silver)",
+          "url": "https://www.tmgm.com/en-in/analysis/market-news/article/silver-price-today-silver-rises-according-to-fxstreet-data-202611300932"
+        },
+        {
+          "name": "Investing.com",
+          "url": "https://www.investing.com/analysis/us-dollar-and-equities-bid-at-monthend-200692545"
+        }
+      ]
+    }
+  ],
+  "updatedAt": "2026-11-30T15:17:06Z"
 }
