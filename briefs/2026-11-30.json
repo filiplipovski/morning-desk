@@ -11,27 +11,28 @@
     "Metals: China's official manufacturing PMI was 49.4, in line (prior 49.3). Production is back above 50 (50.5), but new orders stalled and prices fell. LME copper trades ≈$12,200–12,380/t and is down ≈13–17% in November. Gold is ≈$3,656–3,663 (+≈0.6%) and silver ≈$43.7–43.9 (+≈1%), but a firm dollar (DXY ≈104.2, ≈+2.2% in Nov) and 4.9% 10Y yields keep a lid on precious metals.",
     "Deals and banks: per the WSJ, SpaceX and Tesla are nearing an all-stock merger worth ≈$3.4T combined, with Goldman and Morgan Stanley advising SpaceX and Evercore advising Tesla. Clariant agreed to buy Ashland at $74/share cash (≈$4.7B EV). Fortune reports that ≈90% of failed United Fidelity's loans were apartment-backed, and Sen. Jim Banks gets a briefing on the failure today. Watch regional bank stocks for CRE contagion."
   ],
-  "markets_asof": "≈9:15 AM CT Mon Nov 30 (intraday; mixed-source snapshot)",
+  "markets_asof": "≈12:15 PM CT Mon Nov 30 (intraday; mixed-source snapshot)",
   "markets": [
     {
       "label": "S&P 500",
-      "value": "≈7,337",
-      "change": "≈+0.5%",
+      "value": "≈7,327 (est.)",
+      "change": "≈+0.4%",
       "dir": "up",
-      "note": "≈−3.1% MTD; Fri 7,298.34"
+      "note": "Fri 7,298.34; level derived from % change"
     },
     {
       "label": "Dow",
-      "value": "50,774.94 (Fri)",
-      "change": "≈+0.3% intraday",
-      "dir": "up"
+      "value": "≈50,775",
+      "change": "≈flat",
+      "dir": "flat",
+      "note": "Fri 50,774.94"
     },
     {
       "label": "Nasdaq Comp",
-      "value": "24,129.50 (Fri)",
-      "change": "+200 pts or more intraday",
+      "value": "≈24,320 (est.)",
+      "change": "≈+0.8%",
       "dir": "up",
-      "note": "NDX ≈−4.9% MTD"
+      "note": "Fri 24,129.50; chips lead"
     },
     {
       "label": "Russell 2000",
@@ -42,73 +43,73 @@
     },
     {
       "label": "UST 2Y",
-      "value": "≈4.74–4.76%",
-      "change": "≈+6bp",
+      "value": "≈4.72–4.73%",
+      "change": "≈+4bp",
       "dir": "up",
-      "note": "vs Fri 4.681%; Chicago PMI beat"
+      "note": "Off ≈4.76% post-open high after Dallas Fed miss"
     },
     {
       "label": "UST 10Y",
-      "value": "≈4.977%",
-      "change": "+4.3bp",
+      "value": "≈4.98%",
+      "change": "≈+4bp",
       "dir": "up",
-      "note": "Bear flattening"
+      "note": "Last confirmed print (AP); no noon quote"
     },
     {
       "label": "UST 30Y",
-      "value": "5.309% (early)",
-      "change": "—",
-      "dir": "flat",
-      "note": "No fresh print; morning CNBC quote"
+      "value": "≈5.31–5.33%",
+      "change": "≈−1 to −2bp",
+      "dir": "down",
+      "note": "Month-end extension bid"
     },
     {
       "label": "Fed funds",
       "value": "3.75–4.00%",
       "change": "Dec 9 +25bp ≈fully priced",
       "dir": "up",
-      "note": "Jan odds are the swing factor"
+      "note": "26-wk bill 4.37% implies Jan hike partly priced"
     },
     {
       "label": "Gold (spot)",
-      "value": "≈$3,650–3,656",
-      "change": "≈flat",
-      "dir": "flat",
-      "note": "Briefly broke Fri low, recovered"
+      "value": "$3,635.40",
+      "change": "−$17.60 (≈−0.5%)",
+      "dir": "down",
+      "note": "Kitco, 11:11 AM CT"
     },
     {
       "label": "Silver (spot)",
-      "value": "≈$43.94",
-      "change": "+1.05%",
-      "dir": "up",
-      "note": "FXStreet"
+      "value": "≈$43.05",
+      "change": "off ≈$0.90 from post-open",
+      "dir": "down",
+      "note": "Kitco; sources disagree on day change"
     },
     {
       "label": "Copper",
-      "value": "COMEX ≈$5.57/lb",
-      "change": "≈−0.6%",
+      "value": "COMEX ≈$5.55/lb",
+      "change": "≈−0.8%",
       "dir": "down",
-      "note": "Snapshot date unconfirmed; approximate"
+      "note": "≈−14.6% in Nov"
     },
     {
       "label": "Brent",
-      "value": "$95.44 (Fri settle)",
-      "change": "—",
-      "dir": "flat",
-      "note": "No confirmed intraday quote"
+      "value": "$95.94",
+      "change": "≈+0.5%",
+      "dir": "up",
+      "note": "17:11 UTC; Fri $95.44"
     },
     {
       "label": "WTI",
-      "value": "≈$84.25",
-      "change": "≈+1.4%",
+      "value": "$83.60",
+      "change": "≈+0.6%",
       "dir": "up",
-      "note": "Benzinga; Fri $83.08"
+      "note": "17:11 UTC; Fri $83.08"
     },
     {
       "label": "Dollar",
-      "value": "DXY ≈104 (early)",
-      "change": "bid at month-end",
+      "value": "DXY ≈104.0–104.3",
+      "change": "≈22-month high",
       "dir": "up",
-      "note": "USD/JPY ≈159.64"
+      "note": "USD/JPY ≈159.5–159.8"
     }
   ],
   "calendar": [
@@ -423,6 +424,61 @@
   "caveats": "Pre-market snapshot ≈6:15 AM CT. WebFetch couldn't reach CNBC, Yahoo or Trading Economics from this environment, so figures come from search-result summaries. WSJ items come from a Reuters press digest (Boursorama), Newsquawk and Yahoo. No NYT or Chicago Tribune pages were reachable, so the NYT bucket uses a third-party roundup and other outlets (NYT Nvidia details unverified), and the Tribune bucket uses Cook County Chronicle, ABC7 Chicago and Markets Media. Brent quotes conflict ($94.94 −0.5% Reuters vs $96.72 +1.3% CNBC) because they were taken at different times. Copper and PGM levels are approximate, and PGMs are mid-November quotes. The Verizon/Fidium $6B report is single-source. Consensus figures vary by provider.",
   "updates": [
     {
+      "at": "2026-11-30T18:17:00Z",
+      "label": "Midday",
+      "headline": "The Dallas Fed survey undercut the Chicago PMI beat (6.8 vs 10.2 cons), so the 2Y gave back part of its jump to ≈4.72–4.73% and the 30Y slipped, while bill auctions cleared at 4.22% (13-wk) and 4.37% (26-wk), above the current funds range.",
+      "points": [
+        "Dallas Fed manufacturing (Nov): general activity 6.8 vs 10.2 cons and 13.4 prior. Production fell to 4.4 from 15.8, new orders turned negative (−1.0) and company outlook dropped to 3.3 from 16.1. That is the opposite signal from the 57.4 Chicago PMI, so Tuesday's ISM is more of a coin flip than it looked after the open.",
+        "Curve: the 2Y is ≈4.72–4.73% (≈+4bp vs Fri's 4.681%, down from ≈4.76% post-open) and the 30Y ≈5.31–5.33% (≈−1 to −2bp). The 10Y was last seen ≈4.98% (+4bp). That is a twist with the belly highest, not the clean bear flattener of the open. Month-end extension buying looks to be supporting the 30Y.",
+        "Bills (single source, helious.io): 13-week high rate 4.220% (prior wk 4.180%), bid-to-cover 2.70 on $95B. 26-week 4.370% (prior 4.340%), bid-to-cover 2.97 on $82B. Both are well above today's 3.75–4.00% funds range, which says bill buyers are pricing December plus at least part of a January hike, as the morning calendar flagged.",
+        "Stocks are holding gains led by chips (Broadcom, Micron): Nasdaq ≈+0.8%, S&P ≈+0.4%, Dow ≈flat (AP). Gold has turned lower: Kitco has $3,635.40 (−$17.60) at 11:11 AM CT, below Friday's low, as hike pricing firms. Silver has faded to ≈$43.05 from ≈$43.94 post-open. WTI is $83.60 and Brent $95.94, both slightly up vs Friday after OPEC+ deferred its 2027 baseline decision. DXY is ≈104.0–104.3, a ≈22-month high.",
+        "Nothing new on the morning thesis: Fed Dec 9 +25bp remains ≈fully priced, and no Fed speakers or bank deals surfaced. Friday's payrolls still decide January."
+      ],
+      "simple": "Two regional factory surveys disagreed today: Chicago's was strong but Texas's was weak, with new orders shrinking. Traders reversed part of their morning bet on more Fed hikes, so 2-year Treasury yields (the interest on short-term government debt) gave back some of their rise. Meanwhile Treasury bills (government IOUs maturing in 3 or 6 months) were sold at interest rates above what the Fed pays today, which shows investors expect the Fed to raise rates again soon. That keeps savings yields high but also keeps loans expensive.",
+      "sources": [
+        {
+          "name": "Dallas Fed (TMOS Nov 2026)",
+          "url": "https://www.dallasfed.org/research/surveys/tmos/2026/2611"
+        },
+        {
+          "name": "Business Upturn",
+          "url": "https://businessupturn.com/usa/money/us-markets/dallas-fed-manufacturing-index-falls-to-6-8-in-november-missing-forecasts-as-texas-factory-growth-slows/"
+        },
+        {
+          "name": "helious.io (26-week bill)",
+          "url": "https://helious.io/news/auc-912797XF9-2026-11-30/26-week-6-month-bill-auction-in-line"
+        },
+        {
+          "name": "helious.io (13-week bill)",
+          "url": "https://helious.io/news/auc-912797WD5-2026-11-30/13-week-3-month-bill-auction-in-line"
+        },
+        {
+          "name": "Traders Union (citing CNBC)",
+          "url": "https://tradersunion.com/news/economic-data/show/4468570-us-treasury-yields-mixed-labor-data/"
+        },
+        {
+          "name": "Trading Economics (30Y)",
+          "url": "https://tradingeconomics.com/united-states/30-year-bond-yield"
+        },
+        {
+          "name": "Kitco",
+          "url": "https://www.kitco.com/news/article/2026-11-30/gold-slips-below-3650-silver-weakens-fed-tightening-expectations-persist"
+        },
+        {
+          "name": "AP via Pittsburgh Post-Gazette",
+          "url": "https://www.post-gazette.com/business/personal-finance/stock-market-today-november-30-2026-YMHUFZWPLBYIFXPWILGVIQ7TV4/"
+        },
+        {
+          "name": "OilPriceAPI",
+          "url": "https://www.oilpriceapi.com/oil-prices-today"
+        },
+        {
+          "name": "FXStreet (DXY)",
+          "url": "https://www.fxstreet.com/news/united-states-dollar-index-extends-recovery-to-near-10425-at-start-of-us-data-packed-week-202611300407"
+        }
+      ]
+    },
+    {
       "at": "2026-11-30T15:17:06Z",
       "label": "Post-open",
       "headline": "Chicago PMI jumped to 57.4 (cons 55.0) and pushed the front end higher: the 2Y is up ≈6bp to ≈4.76% and the 10Y ≈+4bp to ≈4.98%, while stocks extended the rebound (S&P ≈+0.5%).",
@@ -462,5 +518,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-11-30T15:17:06Z"
+  "updatedAt": "2026-11-30T18:17:00Z"
 }
