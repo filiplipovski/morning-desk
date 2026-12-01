@@ -1,0 +1,398 @@
+{
+  "date": "2026-12-01",
+  "edition": "Morning edition",
+  "generatedAt": "2026-12-01T12:19:47Z",
+  "headline": "December opens with a tech-led futures bid (Nasdaq-100 ≈+0.7–1.1%) and a soft euro-area inflation miss (3.7% vs 3.9%), but the US front end is still pinned near 4.74% by a ≈92–99% priced Dec 9 hike, so today's 9:00 AM ISM prices paid (cons 71.0, prior 75.2) and JOLTS decide whether January stays live.",
+  "summary": [
+    "Pre-market: S&P futures ≈+0.5% (+36 pts), Nasdaq-100 ≈+0.7% (+194 pts; some feeds +1.1%), Dow ≈+0.2% (+≈100 pts) around 6 AM ET, extending Monday's chip-led bounce. Monday closed S&P 7,344.73 (+0.6%), Nasdaq 24,479.21 (+1.45%), Dow 50,823.73 (+0.1%), Russell 2,751.26 (flat). November finished S&P ≈−3.1% and Nasdaq ≈−3.8%, the S&P's third straight monthly loss.",
+    "Rates: Treasury's curve had Monday's 2Y at 4.74% (+5bp) and 10Y at 4.93%, though late screens showed the 10Y nearer 4.97% (yesterday's close update used ≈4.97%). This morning CNBC has the 10Y ≈4.965%, inching up. CME FedWatch per CNBC: Dec 9 +25bp ≈92%, +50bp ≈8%, so the tail risk is now a bigger hike, not a skip. January follow-up odds sit ≈60% (Investing.com, as of last Wednesday).",
+    "Europe went the other way: euro-area flash HICP 3.7% (cons 3.9%, prior 4.0%), core 2.4% (cons 2.6%), energy 18.1% from 21.0%. Bunds ≈3.25%. That still leaves an ECB hike on Dec 17 likely but takes heat off a second move. The BoJ (Dec 18, to 1.50%) is the hawk: 10Y JGB ≈2.64–2.65% after touching 2.69% on Ueda, with USD/JPY in the mid-159s just under the 160 intervention line.",
+    "Metals and oil: CNBC has spot gold −0.7% at ≈$3,602 after a 6.4% November drop (third monthly loss), with silver ≈$43, platinum ≈$1,302 and palladium ≈$883 all lower. The dollar index sits just under 104.50, its strongest since March 2025. LME copper bounced ≈+1.9% to ≈$12,327/t after a ≈15% November loss, its worst month since 2011. Brent (Feb) ≈$91.4–91.6, WTI ≈$83.2–83.4, both ≈+1% on Middle East shipping threats.",
+    "Banks and deals: per Bloomberg, Fed Vice Chair for Supervision Bowman says the Basel III endgame and G-SIB surcharge rules will be finalized soon, a modest net capital cut for the biggest banks (buyback upside). United Fidelity fallout continues: the FDIC puts the Deposit Insurance Fund cost at $1.83B on a $5.9B bank. The WSJ says SpaceX–Tesla all-stock talks are advanced, with a ≈20%+ premium seen as the bar; Tesla rose ≈16% Monday. Advance (Condé Nast's owner) is buying Lindblad for $41/sh cash (≈$3.2B EV, 26% premium).",
+    "Single-stock vol watch: Nvidia's Huang sits for a sworn, closed-door House interview today, his general counsel follows Wednesday, and he testifies publicly before Senate Banking Thursday. NVDA is ≈−25% over the past month. Nvidia named a chief compliance officer reporting to Huang. After the close: Marvell, Credo, MongoDB, Okta and NetApp report, an AI-capex read-through for the Nasdaq."
+  ],
+  "markets_asof": "Pre-market ≈6:00 AM CT Tue Dec 1 (futures, metals, oil, FX); Mon close for Russell and Treasury curve; mixed sources",
+  "markets": [
+    {
+      "label": "S&P 500 fut",
+      "value": "≈+36 pts",
+      "change": "≈+0.5%",
+      "dir": "up",
+      "note": "Mon cash close 7,344.73 (+0.6%)"
+    },
+    {
+      "label": "Nasdaq-100 fut",
+      "value": "≈+194 pts",
+      "change": "≈+0.7% (to +1.1%)",
+      "dir": "up",
+      "note": "Comp closed 24,479.21 (+1.45%)"
+    },
+    {
+      "label": "Dow fut",
+      "value": "≈+100 pts",
+      "change": "≈+0.2%",
+      "dir": "up",
+      "note": "Mon close 50,823.73 (+0.1%)"
+    },
+    {
+      "label": "Russell 2000",
+      "value": "2,751.26",
+      "change": "≈0.0%",
+      "dir": "flat",
+      "note": "Mon close; small caps lag the tech bounce"
+    },
+    {
+      "label": "UST 2Y",
+      "value": "4.74%",
+      "change": "+5bp",
+      "dir": "up",
+      "note": "Mon, Treasury curve; screens ≈4.74–4.76%"
+    },
+    {
+      "label": "UST 10Y",
+      "value": "≈4.965%",
+      "change": "≈+1–3bp",
+      "dir": "up",
+      "note": "Early Tue (CNBC); Mon 4.93% official, ≈4.97% late screens"
+    },
+    {
+      "label": "UST 30Y",
+      "value": "≈5.31–5.32%",
+      "change": "≈−1bp",
+      "dir": "flat",
+      "note": "Mon close; month-end extension bid"
+    },
+    {
+      "label": "Fed funds",
+      "value": "3.75–4.00%",
+      "change": "Dec 9 +25bp ≈92%",
+      "dir": "up",
+      "note": "+50bp ≈8% (FedWatch via CNBC); Jan ≈60%"
+    },
+    {
+      "label": "Gold (spot)",
+      "value": "≈$3,602",
+      "change": "≈−0.7%",
+      "dir": "down",
+      "note": "Nov −6.4%; quotes range $3,600–3,650"
+    },
+    {
+      "label": "Silver (spot)",
+      "value": "≈$43.0",
+      "change": "≈−1%",
+      "dir": "down",
+      "note": "Range $42.96–43.8 by source"
+    },
+    {
+      "label": "Copper (LME 3M)",
+      "value": "≈$12,327/t",
+      "change": "≈+1.9%",
+      "dir": "up",
+      "note": "Nov ≈−15%, worst month since 2011"
+    },
+    {
+      "label": "Brent (Feb)",
+      "value": "≈$91.5",
+      "change": "≈+1%",
+      "dir": "up",
+      "note": "Contract roll from Jan (≈$95.9)"
+    },
+    {
+      "label": "WTI (Jan)",
+      "value": "≈$83.2",
+      "change": "≈+1%",
+      "dir": "up",
+      "note": "Nov ≈−19–21%"
+    },
+    {
+      "label": "Dollar",
+      "value": "DXY ≈104.4",
+      "change": "≈flat, near 20-mo high",
+      "dir": "flat",
+      "note": "USD/JPY mid-159s; EUR ≈+0.4% on HICP miss"
+    }
+  ],
+  "calendar": [
+    {
+      "time": "4:00 AM (done)",
+      "event": "Euro-area flash HICP (Nov)",
+      "consensus": "3.9% / core 2.6%",
+      "prior": "4.0% / core 2.6%",
+      "why": "Came in 3.7% / core 2.4%. Softer Europe trims global term premium a bit and nudges the dollar off its highs, but doesn't stop an ECB Dec 17 hike."
+    },
+    {
+      "time": "8:45 AM",
+      "event": "S&P Global US Manufacturing PMI (Nov, final)",
+      "consensus": "—",
+      "prior": "—",
+      "why": "A cross-check on ISM 15 minutes later; usually only moves markets on a big revision."
+    },
+    {
+      "time": "9:00 AM",
+      "event": "ISM Manufacturing (Nov)",
+      "consensus": "55.0–55.2; prices paid 71.0; employment 52.2",
+      "prior": "55.5; prices paid 75.2; employment 52.4",
+      "why": "The tiebreaker after Monday's split signals (Chicago PMI 57.4 beat, Dallas Fed 6.8 miss). Prices paid above ≈75 would push January hike odds and the 2Y higher."
+    },
+    {
+      "time": "9:00 AM",
+      "event": "JOLTS job openings (Oct)",
+      "consensus": "≈7.46–7.49M",
+      "prior": "7.52M",
+      "why": "A strong openings and quits number argues the labor market can absorb more hikes; a drop toward 7.3M would help the front end rally."
+    },
+    {
+      "time": "All day",
+      "event": "Nvidia CEO Huang: sworn closed-door House interview",
+      "consensus": "—",
+      "prior": "NVDA ≈−25% over 1 month",
+      "why": "A headline risk for the whole Nasdaq. Senate Banking public testimony follows Thursday (Dec 3)."
+    },
+    {
+      "time": "After close",
+      "event": "Earnings: Marvell, Credo, MongoDB, Okta, NetApp",
+      "consensus": "—",
+      "prior": "—",
+      "why": "Marvell and Credo are AI-networking bellwethers. They test whether the November AI selloff was positioning or fundamentals."
+    },
+    {
+      "time": "Wed 7:15 AM",
+      "event": "ADP private payrolls (Nov)",
+      "consensus": "≈75–80K",
+      "prior": "86K",
+      "why": "The first hard read on November hiring ahead of Friday."
+    },
+    {
+      "time": "Thu 9:00 AM",
+      "event": "ISM Services (Nov) + Huang at Senate Banking",
+      "consensus": "≈54.5–54.7",
+      "prior": "54.5",
+      "why": "Services prices paid is the sticky-inflation tell. Tesla's annual meeting is also Thu, though no merger vote is on the ballot."
+    },
+    {
+      "time": "Fri 7:30 AM",
+      "event": "November jobs report",
+      "consensus": "NFP ≈80–90K; UR 4.1–4.2%",
+      "prior": "165K; 4.1%",
+      "why": "The swing factor for a January hike, since Dec 9 is already priced."
+    },
+    {
+      "time": "Next FOMC",
+      "event": "FOMC Dec 8–9 (decision Wed Dec 9, 1:00 PM CT)",
+      "consensus": "+25bp to 4.00–4.25% (≈92%); +50bp ≈8%",
+      "prior": "Held in Oct",
+      "why": "Fed is in blackout. CPI (Dec 10) lands the day after the decision; the ECB (Dec 17) and BoJ (Dec 18) follow."
+    }
+  ],
+  "desk": {
+    "rates": [
+      {
+        "title": "Front end holds the hike; the 10Y edges toward 5%",
+        "body": "Monday's official Treasury curve had the 2Y at 4.74% (+5bp) and the 10Y at 4.93%, while late screens and this morning's CNBC print put the 10Y ≈4.965%. 2s10s is ≈20–23bp and the 30Y ≈5.31%. FedWatch (via CNBC) prices Dec 9 +25bp at ≈92% with an ≈8% chance of +50bp.",
+        "simple": "A Treasury yield is the interest the government pays to borrow; the 2-year mostly tracks where traders think the Fed will set short-term rates. The Fed is expected to raise rates next week because inflation is running hot, and some traders now even bet on a bigger-than-usual move. Higher yields flow straight into mortgage, car-loan and business-loan rates.",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/01/treasury-yields-bonds-fed.html"
+      },
+      {
+        "title": "Euro-area inflation miss gives global bonds a breather",
+        "body": "Flash HICP slowed to 3.7% y/y (cons 3.9%, prior 4.0%) and core to 2.4% (cons 2.6%), with energy at 18.1% from 21.0% and services 3.1% from 3.3%. EUR/USD rose ≈0.4%. The ECB is still expected to hike Dec 17, but a second move looks less certain.",
+        "simple": "HICP is Europe's main inflation gauge. Prices are still rising fast, but slower than economists expected, mainly because energy costs eased. That takes some pressure off the European Central Bank and, through global bond buyers, slightly off US long-term rates too.",
+        "source": "FXStreet",
+        "url": "https://www.fxstreet.com/news/eurozone-flash-hicp-growth-remains-slower-than-expected-at-37-yoy-in-november-202612011002"
+      },
+      {
+        "title": "JGBs: the BoJ is the global term-premium wildcard",
+        "body": "The 10Y JGB is ≈2.64–2.65% (2Y 1.82%) after touching 2.69% on Ueda's signal of a Dec 18 hike to 1.50%. USD/JPY sits in the mid-159s, just under the 160 level that drew intervention earlier this year. Bunds ≈3.25%.",
+        "simple": "JGBs are Japanese government bonds. As Japan's rates rise, Japanese investors, among the biggest foreign buyers of US Treasuries, can earn more at home. That can push US long-term yields up even if the Fed does nothing, and term premium (the extra yield investors demand for locking money up for years) is the channel.",
+        "source": "FXStreet",
+        "url": "https://fxstreet.com/analysis/huang-heads-to-the-hill-while-european-pmis-try-to-shrug-off-talk-of-slowdown-202612011049"
+      }
+    ],
+    "derivatives": [
+      {
+        "title": "CME's record day was a rates day",
+        "body": "CME set a single-day record of 71.46M contracts on Nov 23 (prior 67.12M, Feb 25, 2025). Treasury futures hit an all-time high of 41.38M, and total rates futures and options were 50.92M, the second-highest day ever. Three-month SOFR open interest was ≈13.2M contracts as of Nov 20.",
+        "simple": "Futures are exchange-traded contracts to buy or sell something later at a price fixed today, and banks and funds use Treasury futures to hedge or bet on rate moves. A record day means investors were scrambling to reposition as markets swung toward Fed hikes. Heavy hedging volume is good business for CME, Chicago's biggest exchange operator.",
+        "source": "PR Newswire (CME Group)",
+        "url": "https://www.prnewswire.com/news-releases/cme-group-sets-new-daily-volume-record-of-71-5-million-contracts-driven-by-strong-interest-rates-volume-302949619.html"
+      },
+      {
+        "title": "FedWatch tail flips to +50bp",
+        "body": "CME FedWatch shows Dec 9 at ≈92% for +25bp and ≈8% for +50bp (CNBC). Other snapshots put a 25bp move at 95–99%. January odds were ≈60% last Wednesday (Investing.com), down from ≈67%, and Friday's payrolls decide them. The 26-week bill cleared at 4.37% Monday, ≈40bp above the top of the current range.",
+        "simple": "FedWatch turns the prices of fed funds futures into the odds of each Fed decision. Traders now see a small chance the Fed raises rates by half a point instead of a quarter. Short-term Treasury bills already pay as if more than one hike is coming, which tells you where money markets think rates are headed.",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/01/gold-prices-metal-federal-reserve-dollar.html"
+      },
+      {
+        "title": "Rates vol has cooled from October but stays elevated",
+        "body": "The ICE BofA MOVE index printed ≈96 on Nov 19 versus an Oct 5 high of 113.6, and it is up from ≈66 a year earlier (single-source aggregators; one site shows 106.3 on Nov 20). The VIX fell sharply last week as stocks rebounded.",
+        "simple": "MOVE is the bond market's fear gauge: it measures how much traders expect Treasury yields to swing, priced from options. It is lower than its October peak but still well above last year, so hedging against rate moves costs more. That matters for banks' securities books and for anyone pricing rate options for clients.",
+        "source": "thetrading.tools",
+        "url": "https://www.thetrading.tools/move-index"
+      }
+    ],
+    "metals": [
+      {
+        "title": "Gold slips again as dollar and hike bets bite",
+        "body": "Spot gold −0.7% to ≈$3,602 early Tuesday (CNBC) after −6.4% in November, its third straight monthly loss. Platinum ≈$1,302 (−0.9%) and palladium ≈$883 (−0.6%) are lower too. The dollar logged its biggest monthly gain since July 2025, and gold has fallen from a first-half average of ≈$4,391.",
+        "simple": "Gold pays no interest, so when the Fed raises rates and bonds pay more, holding gold costs more in lost income. A stronger dollar also makes gold pricier for buyers abroad. Both forces are working against gold right now, though central-bank buying still gives it long-run support.",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/01/gold-prices-metal-federal-reserve-dollar.html"
+      },
+      {
+        "title": "Copper bounces after its worst month since 2011",
+        "body": "LME three-month copper is +1.9% at ≈$12,327/t after a ≈15% November drop, ≈18% below September's record. LME inventories are rising. China's official manufacturing PMI was 49.4. SMM sees Chinese cathode output ≈1.08Mt in November, rising to ≈1.12Mt in December.",
+        "simple": "Copper goes into wiring, power grids and electronics, so its price is a read on global factory demand, especially China's. It fell sharply in November as warehouse stockpiles grew and Chinese factories stayed sluggish. Today's bounce is partly the dollar easing, not proof that demand has turned.",
+        "source": "Business Recorder",
+        "url": "https://www.brecorder.com/news/40451556/copper-bounces-after-worst-monthly-loss-in-15-years-as-dollar-softens"
+      },
+      {
+        "title": "Smelter squeeze: 2027 TC/RC talks begin from zero",
+        "body": "Annual copper concentrate negotiations for 2027 have started after 2026's benchmark settled at $0/t, the lowest ever. Spot TCs have risen three weeks running but sit ≈$190–200/dmt above smelters' estimated break-even of roughly −$40 to −$50/dmt (SMM). Chinese smelters had agreed to cut 2026 output by over 10%.",
+        "simple": "Treatment and refining charges (TC/RC) are the fees miners pay smelters to turn ore into pure metal. When mines are short of supply, those fees collapse, even below zero, and smelters lose money. That can choke refined copper output and support prices even while demand looks weak.",
+        "source": "SMM (Shanghai Metals Market)",
+        "url": "https://news.metal.com/newscontent/GGDRAUJUIXY7PQNHCNZMT7RCYVCSCEYPV46WNKY-spot-tcs-have-rebounded-for-three-consecutive-weeks-have-chinese-copper-smelters-really-cut-production-smm-analysis"
+      }
+    ]
+  },
+  "banking": [
+    {
+      "title": "Bowman: final Basel III endgame 'soon'",
+      "body": "Fed Vice Chair for Supervision Bowman expects to finalize big-bank capital rules soon, per Bloomberg. The March re-proposal applies the Basel piece to Category I–II firms (eight GSIBs plus one), replaces the dual risk-based ratio calculation with one, and pairs a small Basel increase with a lower GSIB surcharge, a slight net capital cut. Goldman rose 2.2% Monday on a UBS upgrade.",
+      "simple": "Capital rules set how much of their own money banks must hold as a cushion against losses. Lower requirements free up money for loans, dividends and buybacks, which is why big-bank stocks like the news. Critics say thinner cushions leave banks less room for error.",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-11-30/fed-s-bowman-to-finalize-basel-plan-soon-in-win-for-wall-street"
+    },
+    {
+      "title": "United Fidelity: the anatomy of a CRE failure",
+      "body": "The Evansville, Ind., lender ($5.9B assets, $4.5B deposits) was closed Nov 27. Nearly $2.2B of loans, ≈80% of its apartment book, were noncurrent in September. First Citizens took deposits and assets at a ≈$2.6B discount with no deposit premium, and the FDIC sees a $1.83B DIF hit. It is the seventh US failure of 2026 and the largest since April 2024. KRE closed Friday at $70.35, −2.3% in November.",
+      "simple": "Commercial real estate (CRE) loans are loans on buildings like apartments and offices. This bank lent heavily on apartments, values fell as rates rose, and borrowers stopped paying. Customers' insured deposits are safe, but the cost is spread across other banks through FDIC fees, and investors are checking which other lenders are similarly concentrated.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/11/28/united-fidelity-bank-seized-in-biggest-us-bank-failure-since-2024.html"
+    },
+    {
+      "title": "SpaceX–Tesla: the biggest deal ever is a premium negotiation",
+      "body": "Per the WSJ, the companies are in advanced talks on an all-stock merger (≈$3.4–3.8T combined, depending on the outlet). Goldman and Morgan Stanley advise SpaceX and Evercore advises Tesla, with a five-director negotiating team. Holders reportedly want a ≈20%+ premium, which would give Tesla holders ≈51%. Tesla jumped ≈16% Monday; the Dec 3 annual meeting has no merger item.",
+      "simple": "In an all-stock merger, one company pays with its own shares instead of cash, so the key fight is the exchange ratio: how many new shares each side gets. Tesla's public shareholders want a premium (more than market value) to approve it. For the banks advising, a deal this size means record fees and league-table credit.",
+      "source": "Yahoo Finance (citing WSJ)",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/spacex-tesla-near-stock-merger-033230313.html"
+    },
+    {
+      "title": "Advance takes Lindblad private for $3.2B",
+      "body": "Condé Nast owner Advance agreed to buy expedition-cruise operator Lindblad at $41/share cash, a 26% premium to Nov 27 (≈$3.2B EV). Holders of ≈19% have agreed to vote yes, and closing is targeted for spring 2027. LIND rose 24.2% to $40.36, leaving a thin ≈1.6% merger-arb spread.",
+      "simple": "A take-private means a buyer purchases all public shares so the company leaves the stock market. The stock jumped almost to the offer price, and the small leftover gap is what merger-arbitrage traders earn for betting the deal closes. A narrow gap means the market sees little risk of the deal falling apart.",
+      "source": "The Motley Fool",
+      "url": "https://www.fool.com/investing/2026/11/30/why-lindblad-expeditions-holdings-stock-soared-almost-25-higher-today/"
+    }
+  ],
+  "sources": {
+    "cnbc": [
+      {
+        "title": "Jensen Huang faces Congress amid spy scandal",
+        "body": "Huang sits for a sworn, closed-door interview with four House leaders today, his general counsel follows Wednesday, and he testifies publicly before Senate Banking Thursday. NVDA is ≈−25% over a month and ≈−19% YTD (Benzinga). Nvidia created a chief compliance officer role reporting to Huang.",
+        "simple": "Nvidia's CEO briefly resigned after reports of a relationship with a suspected Chinese intelligence asset, then was reinstated. Congress wants to know whether sensitive chips or information leaked to China. Nvidia is so large in the stock indexes that its swings move many people's retirement funds.",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/01/jensen-huang-congress-nvidia-china.html"
+      },
+      {
+        "title": "Dollar hovers near a 20-month high",
+        "body": "DXY is consolidating just below 104.50, its strongest since March 2025, after its biggest monthly gain since July 2025, driven by higher US yields and a Fed priced to hike while others hesitate. USD/JPY is in the mid-159s.",
+        "simple": "The dollar index measures the dollar against six major currencies. Higher US interest rates pull global money into dollars. A strong dollar makes imports cheaper for Americans but hurts US exporters and weighs on commodities priced in dollars, like gold.",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/01/us-dollar-euro-forex-data-federal-reserve.html"
+      },
+      {
+        "title": "China curbs humanoid-robot exports from Dec 29",
+        "body": "Beijing will restrict exports of the largest humanoid robots and underlying technology from Dec 29. Separately, Morgan Stanley called a bottom in Chinese equities after Beijing's market-support pledge.",
+        "simple": "Export controls are government limits on selling certain products abroad. China is protecting a technology it sees as strategic, much as the US does with AI chips. It is another sign that tech trade between the two countries keeps tightening, which affects supply chains and company planning.",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html"
+      }
+    ],
+    "wsj": [
+      {
+        "title": "SpaceX and Tesla near all-stock merger",
+        "body": "Advanced talks could produce an agreement by year-end or shortly after. The exchange ratio and premium are unresolved, and the Journal's sources warned talks could drag. Kimbal Musk recused himself, and Elon Musk says he is not negotiating because of conflicts.",
+        "simple": "Elon Musk runs both companies, so combining them raises conflict-of-interest questions about who looks out for each set of shareholders. That's why independent directors handle the negotiation. Regulators in the EU and China would also review it.",
+        "source": "Yahoo Finance (citing WSJ)",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/spacex-tesla-near-stock-merger-033230313.html"
+      },
+      {
+        "title": "Robinhood to offer weekend stock trading from January",
+        "body": "Per the Reuters WSJ digest, Robinhood plans to let customers trade stocks on weekends starting in January. The same digest flags rising US chip exports to the Middle East after Washington approved advanced sales to Qatar, with an Nvidia AI-infrastructure deal in Israel following.",
+        "simple": "Weekend trading would let retail investors buy and sell when traditional exchanges are closed, as crypto traders already can. It could shrink Monday-morning price gaps but adds risk, since fewer professional traders and market makers are active then, so prices can be less reliable.",
+        "source": "Boursorama (Reuters WSJ digest)",
+        "url": "https://www.boursorama.com/bourse/actualites/resume-de-la-presse-wall-street-journal-1er-decembre-7511ebb62f9c04a961fa944e9981eb3a"
+      },
+      {
+        "title": "Condé Nast owner Advance buys Lindblad",
+        "body": "The WSJ digest leads with Advance's agreement to buy expedition-cruise operator Lindblad. Deal coverage puts it at $41/share cash, ≈$3.2B EV and a 26% premium; the digest's ≈$2.7B figure likely reflects equity value rather than enterprise value.",
+        "simple": "Enterprise value (EV) is a company's total price including its debt, while equity value is just what shareholders get, which is why the two numbers differ. A family-owned media group buying a travel company shows private buyers are still writing big checks despite high interest rates.",
+        "source": "Boursorama (Reuters WSJ digest)",
+        "url": "https://www.boursorama.com/bourse/actualites/resume-de-la-presse-wall-street-journal-1er-decembre-7511ebb62f9c04a961fa944e9981eb3a"
+      }
+    ],
+    "tribune": [
+      {
+        "title": "Chicago PMI jumps to 57.4, backlogs surge",
+        "body": "The Chicago Business Barometer rose 2.1 points to 57.4 (cons 55.0), and order backlogs jumped 19.2 points to the highest since May 2022. That contrasts with the Dallas Fed's 6.8 miss and sets up today's ISM.",
+        "simple": "The Chicago PMI surveys Midwest purchasing managers; above 50 means activity is growing. A jump in backlogs means orders are piling up faster than firms can fill them, a sign of strong demand that can push prices up. That's why the Fed watchers took it as hawkish.",
+        "source": "Breitbart (MNI/ISM-Chicago data)",
+        "url": "https://www.breitbart.com/economy/2026/11/30/chicago-business-activity-picks-up-in-november-beating-forecasts/"
+      },
+      {
+        "title": "CME logs a 71.5M-contract record on rates hedging",
+        "body": "The Chicago exchange's Nov 23 record (71.46M contracts) was driven by Treasury futures (41.38M, an all-time high). With Fed, ECB and BoJ hikes clustered in December, rates volume is CME's biggest tailwind into Q4 results.",
+        "simple": "CME earns a fee on every contract traded, so record volume means more revenue. The volume came from investors hedging against interest-rate moves, which happens when central-bank policy is in flux. Higher-for-longer rate uncertainty is good business for Chicago's exchange.",
+        "source": "FX News Group",
+        "url": "https://fxnewsgroup.com/forex-news/exchanges/cme-group-registers-new-single-day-volume-record/"
+      },
+      {
+        "title": "South Loop megaproject seeks ≈$2B in state infrastructure help",
+        "body": "Developer Bob Dunn's revived ONE Central plan is a 34-acre lakefront site between McCormick Place and Museum Campus with a transit hub, a Big Ten district and a possible Bears stadium. He wants nearly $2B in state infrastructure financing incentives tied to a bill in Springfield's veto session. The Bears weren't involved in the redesign.",
+        "simple": "Megaprojects like this are often funded partly with public bonds repaid from future tax revenue the project is supposed to generate. Illinois taxpayers would carry risk if that revenue falls short. It's a live public-finance and municipal-bond story for Chicago.",
+        "source": "WTTW News",
+        "url": "https://news.wttw.com/2026/11/30/new-bears-stadium-transit-hub-would-anchor-proposed-south-loop-megaproject"
+      }
+    ],
+    "nyt": [
+      {
+        "title": "Nvidia adds a compliance chief and will track overseas buyers",
+        "body": "Per the Reuters NYT digest, Nvidia will hire a chief compliance officer and begin tracking overseas chip buyers amid concerns that advanced AI systems were smuggled into China. The role reports directly to Huang.",
+        "simple": "Compliance officers make sure a company follows laws, including export rules on who can buy advanced chips. Nvidia is trying to show Washington it can police where its products end up. If it can't, tighter government restrictions could cut into its sales.",
+        "source": "Rallies.ai (NYT digest)",
+        "url": "https://rallies.ai/news/new-york-times-business-news-highlights-for-december-1-0a579f2f8369c28d"
+      },
+      {
+        "title": "Netflix starts a film label with ex-Warner Bros. chiefs",
+        "body": "Netflix hired former Warner Bros. film heads Pamela Abdy and Michael De Luca to launch a production label making movies across budget levels.",
+        "simple": "Netflix is moving deeper into traditional moviemaking by hiring the people who ran a major studio. It signals that streaming companies are absorbing Hollywood's old studio functions, a long-running consolidation story for media dealmakers.",
+        "source": "Rallies.ai (NYT digest)",
+        "url": "https://rallies.ai/news/new-york-times-business-news-highlights-for-december-1-0a579f2f8369c28d"
+      },
+      {
+        "title": "Largest bank failure since 2024 lands on Black Friday",
+        "body": "United Fidelity ($5.9B assets) failed Nov 27 on soured apartment loans. First Citizens assumed all deposits, its second failed-bank deal after SVB in 2023, and its shares rose ≈3% Monday.",
+        "simple": "When a bank fails, the FDIC usually sells it over a weekend to a healthy bank so customers keep access to their money. The buyer gets assets at a discount, which can be very profitable, which is why First Citizens' stock rose. The failure also raises questions about who else is exposed to troubled apartment loans.",
+        "source": "24/7 Wall St.",
+        "url": "https://247wallst.com/investing/2026/11/30/a-5-9-billion-bank-failed-on-black-friday-the-biggest-u-s-bank-failure-since-2024/"
+      }
+    ]
+  },
+  "talking_points": [
+    {
+      "topic": "Divergence: Europe's inflation miss vs. a Fed still hiking",
+      "point": "Euro-area HICP undershot (3.7% vs 3.9%, core 2.4%) the same morning the Fed's Dec 9 hike is ≈92% priced with an 8% tail for 50bp, and the 2Y sits ≈4.74% against Bunds ≈3.25% at 10Y. That gap is why DXY is at a 20-month high. A good question for a rates or FX desk: do clients express Fed-ECB divergence through 2Y UST-Schatz spreads, or through SOFR vs €STR futures on CME and Eurex?"
+    },
+    {
+      "topic": "CME's record rates day and what drives it",
+      "point": "CME's 71.46M-contract record on Nov 23 came mostly from Treasury futures (41.38M, an all-time high), with SOFR OI ≈13.2M. When three central banks hike within ten days and MOVE sits ≈96–106, hedgers use listed futures over OTC swaps for margin efficiency and clearing. As a CME Fellow, ask how cross-margining between Treasury and SOFR futures changes a dealer's balance-sheet cost."
+    },
+    {
+      "topic": "Basel III endgame vs. United Fidelity: two ends of banking",
+      "point": "Bowman is about to finalize a slight net capital cut for GSIBs while a $5.9B apartment lender just cost the DIF $1.83B. Capital relief helps capital-markets businesses like trading and underwriting at the largest banks. The failures are happening at concentrated CRE lenders the rule doesn't touch. For a commercial-banking interview: how would you set a multifamily concentration limit when the 10Y is near 5% and refinancing cap rates reset?"
+    }
+  ],
+  "caveats": "WSJ, NYT and Tribune are paywalled or blocked, and direct page fetches failed in this run, so the brief relies on search snippets, Reuters press digests (via Boursorama and Rallies.ai) and secondary coverage. Treasury levels conflict between Treasury's official par curve (Mon 10Y 4.93%) and late screens (≈4.97%). Gold quotes range ≈$3,600–3,650 by timestamp, Brent tiles reflect the Jan→Feb contract roll, and futures percentages are ≈6 AM ET snapshots. Today's bill auction sizes were not confirmed. Russell 2000 futures were not found. KBW bank index level was not found.",
+  "updates": []
+}
