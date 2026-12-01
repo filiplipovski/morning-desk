@@ -11,105 +11,104 @@
     "Banks and deals: per Bloomberg, Fed Vice Chair for Supervision Bowman says the Basel III endgame and G-SIB surcharge rules will be finalized soon, a modest net capital cut for the biggest banks (buyback upside). United Fidelity fallout continues: the FDIC puts the Deposit Insurance Fund cost at $1.83B on a $5.9B bank. The WSJ says SpaceX–Tesla all-stock talks are advanced, with a ≈20%+ premium seen as the bar; Tesla rose ≈16% Monday. Advance (Condé Nast's owner) is buying Lindblad for $41/sh cash (≈$3.2B EV, 26% premium).",
     "Single-stock vol watch: Nvidia's Huang sits for a sworn, closed-door House interview today, his general counsel follows Wednesday, and he testifies publicly before Senate Banking Thursday. NVDA is ≈−25% over the past month. Nvidia named a chief compliance officer reporting to Huang. After the close: Marvell, Credo, MongoDB, Okta and NetApp report, an AI-capex read-through for the Nasdaq."
   ],
-  "markets_asof": "Pre-market ≈6:00 AM CT Tue Dec 1 (futures, metals, oil, FX); Mon close for Russell and Treasury curve; mixed sources",
+  "markets_asof": "≈8:30–9:15 AM CT Tue (open + post-ISM/JOLTS); mixed sources",
   "markets": [
     {
-      "label": "S&P 500 fut",
-      "value": "≈+36 pts",
-      "change": "≈+0.5%",
+      "label": "S&P 500",
+      "value": "7,368.47",
+      "change": "+0.32%",
       "dir": "up",
-      "note": "Mon cash close 7,344.73 (+0.6%)"
+      "note": "At the open (Reuters)"
     },
     {
-      "label": "Nasdaq-100 fut",
-      "value": "≈+194 pts",
-      "change": "≈+0.7% (to +1.1%)",
+      "label": "Nasdaq Comp",
+      "value": "24,566.44",
+      "change": "+0.36%",
       "dir": "up",
-      "note": "Comp closed 24,479.21 (+1.45%)"
+      "note": "At the open; futures had implied more"
     },
     {
-      "label": "Dow fut",
-      "value": "≈+100 pts",
-      "change": "≈+0.2%",
-      "dir": "up",
-      "note": "Mon close 50,823.73 (+0.1%)"
+      "label": "Dow",
+      "value": "50,771.17",
+      "change": "−0.10%",
+      "dir": "down",
+      "note": "At the open"
     },
     {
       "label": "Russell 2000",
-      "value": "2,751.26",
-      "change": "≈0.0%",
+      "value": "—",
+      "change": "—",
       "dir": "flat",
-      "note": "Mon close; small caps lag the tech bounce"
+      "note": "Mon close 2,751.26; no intraday quote found"
     },
     {
       "label": "UST 2Y",
-      "value": "4.74%",
-      "change": "+5bp",
+      "value": "≈4.78%",
+      "change": "≈+5bp",
       "dir": "up",
-      "note": "Mon, Treasury curve; screens ≈4.74–4.76%"
+      "note": "Vs Mon close"
     },
     {
       "label": "UST 10Y",
-      "value": "≈4.965%",
-      "change": "≈+1–3bp",
+      "value": "≈5.00%",
+      "change": "≈+7–8bp",
       "dir": "up",
-      "note": "Early Tue (CNBC); Mon 4.93% official, ≈4.97% late screens"
+      "note": "Testing 5%; Mon 4.93% official"
     },
     {
       "label": "UST 30Y",
-      "value": "≈5.31–5.32%",
-      "change": "≈−1bp",
+      "value": "—",
+      "change": "—",
       "dir": "flat",
-      "note": "Mon close; month-end extension bid"
+      "note": "Mon ≈5.31–5.32%; long end said to lead the selloff"
     },
     {
       "label": "Fed funds",
       "value": "3.75–4.00%",
-      "change": "Dec 9 +25bp ≈92%",
+      "change": "Dec 9 +25bp ≈92–95%",
       "dir": "up",
-      "note": "+50bp ≈8% (FedWatch via CNBC); Jan ≈60%"
+      "note": "FedWatch / Kalshi"
     },
     {
       "label": "Gold (spot)",
-      "value": "≈$3,602",
-      "change": "≈−0.7%",
-      "dir": "down",
-      "note": "Nov −6.4%; quotes range $3,600–3,650"
+      "value": "≈$3,654",
+      "change": "≈+0.8%",
+      "dir": "up",
+      "note": "Kitco; reversed overnight dip"
     },
     {
       "label": "Silver (spot)",
-      "value": "≈$43.0",
-      "change": "≈−1%",
-      "dir": "down",
-      "note": "Range $42.96–43.8 by source"
+      "value": "≈$44.0",
+      "change": "≈+1–2%",
+      "dir": "up",
+      "note": "Kitco / FXStreet ≈$43.9–44.0"
     },
     {
       "label": "Copper (LME 3M)",
-      "value": "≈$12,327/t",
-      "change": "≈+1.9%",
+      "value": ">$12,000/t",
+      "change": "firmer",
       "dir": "up",
-      "note": "Nov ≈−15%, worst month since 2011"
-    },
-    {
-      "label": "Brent (Feb)",
-      "value": "≈$91.5",
-      "change": "≈+1%",
-      "dir": "up",
-      "note": "Contract roll from Jan (≈$95.9)"
+      "note": "Exact intraday level not confirmed"
     },
     {
       "label": "WTI (Jan)",
-      "value": "≈$83.2",
-      "change": "≈+1%",
+      "value": "≈$84",
+      "change": "≈+1.8%",
       "dir": "up",
-      "note": "Nov ≈−19–21%"
+      "note": "ISM credits lower oil for softer prices paid"
+    },
+    {
+      "label": "Brent (Feb)",
+      "value": "≈$92",
+      "change": "≈+1%",
+      "dir": "up"
     },
     {
       "label": "Dollar",
-      "value": "DXY ≈104.4",
-      "change": "≈flat, near 20-mo high",
-      "dir": "flat",
-      "note": "USD/JPY mid-159s; EUR ≈+0.4% on HICP miss"
+      "value": "—",
+      "change": "easing off 20-mo high",
+      "dir": "down",
+      "note": "Morning ≈104.4; Kitco says the dollar eased Tue, no fresh level"
     }
   ],
   "calendar": [
@@ -394,5 +393,42 @@
     }
   ],
   "caveats": "WSJ, NYT and Tribune are paywalled or blocked, and direct page fetches failed in this run, so the brief relies on search snippets, Reuters press digests (via Boursorama and Rallies.ai) and secondary coverage. Treasury levels conflict between Treasury's official par curve (Mon 10Y 4.93%) and late screens (≈4.97%). Gold quotes range ≈$3,600–3,650 by timestamp, Brent tiles reflect the Jan→Feb contract roll, and futures percentages are ≈6 AM ET snapshots. Today's bill auction sizes were not confirmed. Russell 2000 futures were not found. KBW bank index level was not found.",
-  "updates": []
+  "updates": [
+    {
+      "at": "2026-12-01T15:17:14Z",
+      "label": "Post-open",
+      "headline": "The 9 AM data split the difference: ISM prices paid cooled to 70.2 (cons 71.0) but JOLTS openings jumped to ≈7.74M (cons 7.45M), and the 10Y is testing 5.00% as stocks open only modestly higher.",
+      "points": [
+        "ISM Manufacturing 55.4 (cons 55.0, prior 55.5); new orders 56.9 from 55.5; employment 54.2 (cons 52.2); prices paid 70.2 from 75.2 (cons 71.0), with ISM crediting lower oil. That is not the >75 print the morning brief flagged as the hawkish risk.",
+        "JOLTS (Oct) openings ≈7.739M vs 7.45M cons and 7.52M prior; quits ≈3.3M (rate 2.1%), hires ≈5.4M (rate 3.4%). Initial figures via InvestingLive, not yet checked against BLS. Hot openings but cooling churn: a mixed labor signal.",
+        "Rates: 10Y ≈5.00% (≈+7–8bp vs Monday's 4.93% official close) and 2Y ≈4.78% (≈+5bp), so the curve is bear-steepening. The brief's 4.965% 10Y is stale. Kalshi/FedWatch still put a Dec 9 +25bp at ≈92–95%. The key level now is whether the 10Y holds above 5%.",
+        "Open (Reuters): S&P 7,368.47 (+0.32%), Nasdaq Comp 24,566.44 (+0.36%), Dow 50,771.17 (−0.10%). That is well short of the ≈+0.5%/+0.7–1.1% futures bid, because higher yields are capping the AI bounce while Huang testifies.",
+        "Metals reversed the overnight dip: Kitco has gold ≈$3,654 (+0.8%) and silver ≈$44.0 as the dollar eased off its 20-month high. WTI ≈$84 (+1.8%), Brent ≈$92, LME copper still above $12,000/t."
+      ],
+      "simple": "Two reports came out at 9 AM. One showed factories' costs (\"prices paid\") rising more slowly than expected, which is mild good news on inflation. The other showed employers posting more job openings than expected, a sign the job market is still strong. A strong job market gives the Fed room to keep raising rates, so the 10-year Treasury yield (what the government pays to borrow for 10 years, which feeds into mortgage and corporate loan rates) touched about 5%. Higher borrowing costs are why stocks rose only a little.",
+      "sources": [
+        {
+          "name": "PiQ Markets (ISM)",
+          "url": "https://piqmarkets.com/story/us-manufacturing-pmi-slips-to-55-4-in-november-near-four-year-high"
+        },
+        {
+          "name": "InvestingLive (JOLTS)",
+          "url": "https://investinglive.com/news/jolts-job-openings-7-739m-vs-7-450m-estimate-higher-than-expectations/"
+        },
+        {
+          "name": "Reuters via Investing.com (open)",
+          "url": "https://investing.com/news/stock-market-news/sp-500-nasdaq-open-higher-as-ai-stocks-continue-to-recover-5059011"
+        },
+        {
+          "name": "Kitco (metals)",
+          "url": "https://www.kitco.com/news/article/2026-12-01/gold-rises-silver-rallies-dollar-eases-ahead-key-us-jobs-data-kitco-am"
+        },
+        {
+          "name": "24/7 Wall St. (Fed odds)",
+          "url": "https://247wallst.com/investing/2026/12/01/sp-500-spx-looks-to-snap-3-month-losing-streak-but-a-95-chance-of-a-fed-rate-hike-threatens-the-rally/"
+        }
+      ]
+    }
+  ],
+  "updatedAt": "2026-12-01T15:17:14Z"
 }
