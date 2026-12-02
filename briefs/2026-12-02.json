@@ -11,104 +11,104 @@
     "Oil keeps adding a supply shock on top of the rate shock. After reports of mine strikes on tankers in Hormuz, WTI is ≈$87.70 and Brent ≈$96.30, up from settles of $86.41 and $94.79, and Goldman raised its December Brent forecast to $105. Gold is stuck near $3,600 with 10Y TIPS ≈2.7%. LME copper holds ≈$12,280–12,340/t.",
     "Banks and deals: Warren Buffett died Dec 1 at 96. Greg Abel, CEO since January, stays in charge, and BRK.B was ≈−1% after hours. SpaceX–Tesla talks remain a negotiation over the premium (GS and MS advise SpaceX, Evercore advises Tesla). Bowman says the Fed's GENIUS Act stablecoin rules will likely miss the Jan 18 deadline."
   ],
-  "markets_asof": "≈11:00 AM–12:15 PM CT (midday; mixed-source snapshots)",
+  "markets_asof": "≈3:15 PM CT (cash close; some figures late-session)",
   "markets": [
     {
       "label": "S&P 500",
-      "value": "≈7,407",
-      "change": "≈+0.0%",
+      "value": "≈7,408.63",
+      "change": "+0.06%",
       "dir": "flat",
-      "note": "≈11 AM CT; Tue close 7,404.20"
+      "note": "Close per Business Upturn; Kiplinger 7,401"
     },
     {
       "label": "Nasdaq Comp",
-      "value": "≈24,624",
-      "change": "≈−0.7%",
+      "value": "≈24,725.96",
+      "change": "−0.30%",
       "dir": "down",
-      "note": "Nvidia ≈−3.4% to −4.1%"
+      "note": "Nvidia ≈−3%"
     },
     {
       "label": "Dow",
-      "value": "≈51,340–51,360",
-      "change": "≈+0.8%",
+      "value": "51,257.32",
+      "change": "+321.99 (+0.63%)",
       "dir": "up",
-      "note": "Rotation into industrials, healthcare"
+      "note": "7th straight gain"
     },
     {
       "label": "Russell 2000",
       "value": "—",
       "change": "—",
       "dir": "flat",
-      "note": "No reliable midday print; Tue close 2,766.06"
+      "note": "No reliable close found; Tue 2,766.06"
     },
     {
       "label": "UST 2Y",
-      "value": "≈4.84–4.86%",
+      "value": "≈4.84–4.87%",
       "change": "≈+1–3bp",
       "dir": "up",
       "note": "Tue ≈4.83%"
     },
     {
       "label": "UST 10Y",
-      "value": "≈5.06%",
-      "change": "≈+1bp",
+      "value": "≈5.07%",
+      "change": "≈+1–2bp",
       "dir": "up",
-      "note": "Briefly >5.08% intraday"
+      "note": "Late session; no confirmed 4 PM ET close"
     },
     {
       "label": "UST 30Y",
       "value": "≈5.42%",
       "change": "≈+1bp",
-      "dir": "up",
-      "note": "Last seen ≈9 AM CT (CNBC)"
+      "dir": "up"
     },
     {
       "label": "Fed funds",
       "value": "3.75–4.00%",
-      "change": "Dec 9 +25bp ≈89–90%",
+      "change": "Dec 9 +25bp >90%",
       "dir": "up",
-      "note": "+50bp ≈10%; no fresh midday FedWatch print"
+      "note": "CNBC; one source 94%"
     },
     {
-      "label": "Gold (spot)",
-      "value": "≈$3,663–3,673",
-      "change": "≈+1.8%",
+      "label": "Gold (Comex Feb)",
+      "value": "≈$3,675",
+      "change": "≈+2% vs Tue",
       "dir": "up",
-      "note": "Up ≈$80 from early low"
+      "note": "Tue Dec settle $3,600.40"
     },
     {
-      "label": "Silver (spot)",
-      "value": "≈$44.12",
-      "change": "≈+3.6%",
-      "dir": "up"
+      "label": "Silver",
+      "value": "≈$44.5",
+      "change": "≈+3–4%",
+      "dir": "up",
+      "note": "Tue Dec settle $42.798"
     },
     {
       "label": "Copper (LME 3M)",
-      "value": "≈$12,170–12,430/t",
-      "change": "day range",
+      "value": "≈$12,265/t",
+      "change": "≈+1.4%",
       "dir": "up",
-      "note": "LME close ≈$12,265 (+1.4%), per LME page"
+      "note": "LME close"
     },
     {
       "label": "WTI (Jan)",
-      "value": "≈$87.93",
-      "change": "≈+1.8%",
+      "value": "$86.99",
+      "change": "+$0.58 (+0.67%)",
       "dir": "up",
-      "note": "Tue settle $86.41; EIA +3.3M bbl build"
+      "note": "Settle; intraday high ≈$87.9"
     },
     {
       "label": "Brent (Feb)",
-      "value": "≈$96.19",
-      "change": "≈+1.5%",
+      "value": "≈$96",
+      "change": "≈+1.3%",
       "dir": "up",
-      "note": "Tue settle $94.79"
+      "note": "Intraday; no settle found"
     },
     {
       "label": "Dollar index",
       "value": "≈104.8",
-      "change": "≈+0.05%",
-      "dir": "up",
-      "note": "High 104.81; USD/JPY high 161.46"
+      "change": "≈flat",
+      "dir": "flat",
+      "note": "21-month high zone; USD/JPY ≈161"
     }
   ],
   "calendar": [
@@ -395,6 +395,53 @@
   "caveats": "Direct page fetches failed in this run (CNBC, Yahoo, Benzinga and Substack hosts are blocked), so the figures come from search-result snippets. The Reuters press digests for WSJ and NYT on Dec 2 were not retrievable: the WSJ and NYT buckets use secondary outlets covering those papers' stories, and the Tribune bucket uses Crain's Chicago headlines only. Futures levels are ≈6:30 AM CT snapshots. Tuesday's 30Y close is ≈5.40–5.42% by source; yesterday's 5.30% tile was too low. Gold and copper levels vary by source and time; the PGM quotes are from Reuters, but their timestamp is unclear. ADP consensus ranges 72.5–80K. The ISM services and payrolls consensus, the Russell futures level and the KBW bank index level were not found.",
   "updates": [
     {
+      "at": "2026-12-02T21:17:12Z",
+      "label": "Close",
+      "headline": "The Dow made it seven straight wins (+0.63% to 51,257) while Nvidia (≈−3%) held the Nasdaq down. Rates finished near their highs (10Y ≈5.07%), and the Fed funds market is still >90% on a 25bp hike Dec 9. Gold and silver held their rebound, but oil gave back most of the day's gain at settlement.",
+      "points": [
+        "Close: Dow 51,257.32 (+321.99, +0.63%), its longest win streak since May 2025, led by healthcare and financials. S&P ≈7,409 (+0.06%) and Nasdaq Comp ≈24,726 (−0.30%) per Business Upturn; Kiplinger's late print was 7,401 / 24,689. The Nasdaq cut its loss from ≈−0.7% at midday. Nvidia ended ≈−3% after lawmakers said Huang admitted chips were diverted to China, reversing earlier denials (Bloomberg/CNBC). Russell 2000 close: —.",
+        "Rates: no relief into the close. 10Y ≈5.07% (+≈1–2bp), 2Y ≈4.84–4.87%, 30Y ≈5.42%. CNBC has >90% odds of +25bp on Dec 9, and one source shows 94%. That's a touch firmer than the morning's ≈88%, so the +50bp tail has shrunk back to single digits. USD/JPY ≈160.9–161.2 stays inside Citi's 162 intervention-risk zone.",
+        "Metals held: Comex Feb gold ≈$3,675 vs Tuesday's Dec settle of $3,600.40 (WSJ/Dow Jones), and silver ≈$44.5 (+≈3–4%). The morning's 'gold stuck near $3,600' call was wrong for today. Oil faded: WTI Jan settled $86.99 (+$0.58, +0.67%) after trading ≈$87.9 intraday, as the 3.3M bbl EIA build finally bit. No confirmed Brent settle (≈$96 intraday).",
+        "After hours: Salesforce (cons EPS $3.45 / rev $11.46B; options implied ±≈8%) and Snowflake (cons $0.60 / $1.65B; ±≈11%) report after the bell; results weren't out when this went up. No new bank M&A today.",
+        "Tomorrow (Thu Dec 3): ISM services (watch prices paid), Huang's public Senate Banking testimony, Japan's 10Y JGB auction (global term-premium test), Tesla annual meeting. Friday's Nov payrolls is the last big input before the FOMC."
+      ],
+      "simple": "By the closing bell, investors were still selling big tech names like Nvidia and buying steadier companies such as healthcare and banks. That's why the Dow, an index of 30 large firms, rose for a seventh day while the tech-heavy Nasdaq fell. The 10-year Treasury yield (the interest the government pays to borrow for 10 years, which feeds into mortgage and business loan rates) stayed just above 5%. Traders now see a Fed rate hike next week as close to certain. Gold and silver kept their gains as a hedge against Middle East risk, while oil lost much of its rise after data showed US crude stockpiles grew.",
+      "sources": [
+        {
+          "name": "CNBC (via search)",
+          "url": "https://www.cnbc.com/2026/12/01/stock-market-today-live-updates.html"
+        },
+        {
+          "name": "Business Upturn",
+          "url": "https://businessupturn.com/usa/money/us-markets/us-stocks-mixed-at-close-as-dow-rises-while-nasdaq-slips/"
+        },
+        {
+          "name": "Kiplinger (via search)",
+          "url": "https://www.kiplinger.com/investing/stocks/dow-adds-322-points-as-investors-look-beyond-ai-concerns-stock-market-today"
+        },
+        {
+          "name": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-02/jensen-huang-admits-nvidia-ai-chips-were-diverted-to-china"
+        },
+        {
+          "name": "CNBC (Treasuries)",
+          "url": "https://www.cnbc.com/2026/12/02/treasury-yields-bonds-fed.html"
+        },
+        {
+          "name": "investingLive",
+          "url": "https://investinglive.com/commodities/wti-crude-oil-settles-at-86-99-as-traders-eye-the-100-and-200-day-moving-averages/"
+        },
+        {
+          "name": "Kitco",
+          "url": "https://www.kitco.com/news/article/2026-12-02/gold-rallies-toward-3700-silver-surges-us-private-hiring-remains-subdued"
+        },
+        {
+          "name": "Unusual Whales",
+          "url": "https://unusualwhales.com/news/salesforce-earnings-preview-implied-move-2026-12-02"
+        }
+      ]
+    },
+    {
       "at": "2026-12-02T18:17:39Z",
       "label": "Midday",
       "headline": "Rotation, not risk-off: the Dow is ≈+0.8% and the Nasdaq ≈−0.7% as Nvidia's slide deepens to ≈−4%, while gold (≈+1.8%) and silver (≈+3.6%) rally straight through a 5.06% 10Y and a 21-month-high dollar.",
@@ -489,5 +536,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-02T18:17:39Z"
+  "updatedAt": "2026-12-02T21:17:12Z"
 }
