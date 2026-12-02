@@ -11,105 +11,104 @@
     "Oil keeps adding a supply shock on top of the rate shock. After reports of mine strikes on tankers in Hormuz, WTI is ≈$87.70 and Brent ≈$96.30, up from settles of $86.41 and $94.79, and Goldman raised its December Brent forecast to $105. Gold is stuck near $3,600 with 10Y TIPS ≈2.7%. LME copper holds ≈$12,280–12,340/t.",
     "Banks and deals: Warren Buffett died Dec 1 at 96. Greg Abel, CEO since January, stays in charge, and BRK.B was ≈−1% after hours. SpaceX–Tesla talks remain a negotiation over the premium (GS and MS advise SpaceX, Evercore advises Tesla). Bowman says the Fed's GENIUS Act stablecoin rules will likely miss the Jan 18 deadline."
   ],
-  "markets_asof": "≈9:15 AM CT (post-open; mixed-source snapshots)",
+  "markets_asof": "≈11:00 AM–12:15 PM CT (midday; mixed-source snapshots)",
   "markets": [
     {
       "label": "S&P 500",
-      "value": "≈7,396",
-      "change": "≈−0.1%",
-      "dir": "down",
-      "note": "Early trade; Tue close 7,404.20"
+      "value": "≈7,407",
+      "change": "≈+0.0%",
+      "dir": "flat",
+      "note": "≈11 AM CT; Tue close 7,404.20"
     },
     {
       "label": "Nasdaq Comp",
-      "value": "≈24,661",
-      "change": "≈−0.6%",
+      "value": "≈24,624",
+      "change": "≈−0.7%",
       "dir": "down",
-      "note": "Nvidia ≈−2%; Tue close 24,800.05"
+      "note": "Nvidia ≈−3.4% to −4.1%"
     },
     {
       "label": "Dow",
-      "value": "≈51,146",
-      "change": "≈+0.4%",
+      "value": "≈51,340–51,360",
+      "change": "≈+0.8%",
       "dir": "up",
-      "note": "Tue close 50,935.33"
+      "note": "Rotation into industrials, healthcare"
     },
     {
       "label": "Russell 2000",
-      "value": "≈2,768–2,780",
-      "change": "≈−0.1% to +0.5%",
+      "value": "—",
+      "change": "—",
       "dir": "flat",
-      "note": "Snapshots conflict; Tue close 2,766.06"
+      "note": "No reliable midday print; Tue close 2,766.06"
     },
     {
       "label": "UST 2Y",
-      "value": "≈4.86%",
-      "change": "≈+3bp",
+      "value": "≈4.84–4.86%",
+      "change": "≈+1–3bp",
       "dir": "up",
-      "note": "Post-ADP (TipRanks)"
+      "note": "Tue ≈4.83%"
     },
     {
       "label": "UST 10Y",
-      "value": "≈5.066%",
+      "value": "≈5.06%",
       "change": "≈+1bp",
       "dir": "up",
-      "note": "CNBC; Tue 5.053%"
+      "note": "Briefly >5.08% intraday"
     },
     {
       "label": "UST 30Y",
-      "value": "≈5.422%",
+      "value": "≈5.42%",
       "change": "≈+1bp",
       "dir": "up",
-      "note": "CNBC"
+      "note": "Last seen ≈9 AM CT (CNBC)"
     },
     {
       "label": "Fed funds",
       "value": "3.75–4.00%",
-      "change": "Dec 9 +25bp ≈89.5%",
+      "change": "Dec 9 +25bp ≈89–90%",
       "dir": "up",
-      "note": "+50bp ≈10% (FedWatch via IBTimes)"
+      "note": "+50bp ≈10%; no fresh midday FedWatch print"
     },
     {
       "label": "Gold (spot)",
-      "value": "≈$3,643",
-      "change": "≈+1%",
+      "value": "≈$3,663–3,673",
+      "change": "≈+1.8%",
       "dir": "up",
-      "note": "Kitco ≈8:16 AM; early low ≈$3,580"
+      "note": "Up ≈$80 from early low"
     },
     {
       "label": "Silver (spot)",
-      "value": "≈$43.72",
-      "change": "≈+1.6%",
-      "dir": "up",
-      "note": "Kitco"
+      "value": "≈$44.12",
+      "change": "≈+3.6%",
+      "dir": "up"
     },
     {
       "label": "Copper (LME 3M)",
       "value": "≈$12,170–12,430/t",
       "change": "day range",
-      "dir": "flat",
-      "note": "Reversed overnight dip"
+      "dir": "up",
+      "note": "LME close ≈$12,265 (+1.4%), per LME page"
     },
     {
       "label": "WTI (Jan)",
-      "value": "≈$87.5–87.7",
-      "change": "≈+1.2–1.5%",
+      "value": "≈$87.93",
+      "change": "≈+1.8%",
       "dir": "up",
-      "note": "Hormuz tanker mines; Tue settle $86.41"
+      "note": "Tue settle $86.41; EIA +3.3M bbl build"
     },
     {
       "label": "Brent (Feb)",
-      "value": "≈$96.0–96.3",
-      "change": "≈+1.3–1.6%",
+      "value": "≈$96.19",
+      "change": "≈+1.5%",
       "dir": "up",
       "note": "Tue settle $94.79"
     },
     {
       "label": "Dollar index",
-      "value": "≈104.76",
-      "change": "≈+0.03%",
-      "dir": "flat",
-      "note": "USD/JPY ≈161.2"
+      "value": "≈104.8",
+      "change": "≈+0.05%",
+      "dir": "up",
+      "note": "High 104.81; USD/JPY high 161.46"
     }
   ],
   "calendar": [
@@ -396,6 +395,53 @@
   "caveats": "Direct page fetches failed in this run (CNBC, Yahoo, Benzinga and Substack hosts are blocked), so the figures come from search-result snippets. The Reuters press digests for WSJ and NYT on Dec 2 were not retrievable: the WSJ and NYT buckets use secondary outlets covering those papers' stories, and the Tribune bucket uses Crain's Chicago headlines only. Futures levels are ≈6:30 AM CT snapshots. Tuesday's 30Y close is ≈5.40–5.42% by source; yesterday's 5.30% tile was too low. Gold and copper levels vary by source and time; the PGM quotes are from Reuters, but their timestamp is unclear. ADP consensus ranges 72.5–80K. The ISM services and payrolls consensus, the Russell futures level and the KBW bank index level were not found.",
   "updates": [
     {
+      "at": "2026-12-02T18:17:39Z",
+      "label": "Midday",
+      "headline": "Rotation, not risk-off: the Dow is ≈+0.8% and the Nasdaq ≈−0.7% as Nvidia's slide deepens to ≈−4%, while gold (≈+1.8%) and silver (≈+3.6%) rally straight through a 5.06% 10Y and a 21-month-high dollar.",
+      "points": [
+        "Equities ≈11 AM CT: Dow ≈51,350 (+≈0.8%, +≈415 pts), S&P ≈7,407 (flat), Nasdaq Comp ≈24,624 (−≈0.7%). Nvidia is now ≈−3.4% to −4.1% (from ≈−2% at the open) after lawmakers called Huang evasive in Tuesday's 12-hour closed-door session. Money is moving into industrials, healthcare and defensives.",
+        "Rates steady: 10Y ≈5.06% after briefly topping 5.08%; 2Y ≈4.84–4.86%. No new data since ADP, and no fresh FedWatch print, so Dec 9 pricing stands near ≈89–90% for +25bp and ≈10% for +50bp. DXY touched 104.81 and USD/JPY 161.46, closer to Citi's possible 162 intervention zone.",
+        "EIA: crude stocks +3.29M bbl vs ≈+1.0M expected (prior +1.11M), with the SPR at 270.5M bbl (from 273.5M). Oil ignored the bearish build: WTI ≈$87.93, Brent ≈$96.19, as the Hormuz mine risk outweighs US supply.",
+        "Correction to the morning summary: gold is no longer 'stuck near $3,600'. Spot is ≈$3,663–3,673, ≈$80 above its early low, and silver ≈$44.12. That's a sign that the oil/geopolitical bid is beating the real-yield headwind today, even with 10Y TIPS ≈2.7%.",
+        "Deals: no new bank M&A today. The John Marshall–Eagle Financial merger (≈$4.3B combined assets) got its last regulatory approval Dec 1. Next: 17-week bill results, then Salesforce and Snowflake after the close; ISM services Thursday."
+      ],
+      "simple": "Investors are selling big tech stocks like Nvidia and buying old-economy companies, so the Dow (30 large industrial-style firms) is up while the tech-heavy Nasdaq is down. Interest rates on 10-year government bonds are holding just above 5%, but gold and silver still jumped because worries about oil tankers hitting mines near the Persian Gulf make investors want safe assets. US crude stockpiles grew more than expected, which normally lowers oil prices, but fear of a supply cutoff kept oil climbing.",
+      "sources": [
+        {
+          "name": "Washington Times (AP)",
+          "url": "https://www.washingtontimes.com/news/2026/dec/2/much-wall-street-rising-nvidias-drop-helps-keep-us-stock-market-mixed/"
+        },
+        {
+          "name": "BNN Bloomberg",
+          "url": "https://www.bnnbloomberg.ca/markets/2026/12/02/us-futures-mixed-tech-sector-falls-ahead-of-appearance-by-nvidias-general-counsel-before-congress/"
+        },
+        {
+          "name": "Ad-hoc News",
+          "url": "https://www.ad-hoc-news.de/boerse/news/marktberichte/s-und-p-500-holds-near-flat-at-midday-as-ai-rally-cools/70586473"
+        },
+        {
+          "name": "24/7 Wall St.",
+          "url": "https://247wallst.com/cards/a-flat-benchmark-is-hiding-a-1-3-point-gap-between-the-dow-a-gspc-market-bell-01m8vv9k9gf6k22aw1vpr7wqnf"
+        },
+        {
+          "name": "Investing.com (EIA)",
+          "url": "https://www.investing.com/economic-calendar/eia-crude-oil-inventories-75"
+        },
+        {
+          "name": "FXStreet",
+          "url": "https://www.fxstreet.com/news/usd-jpy-price-forecast-bullish-momentum-persists-intervention-risks-warrant-caution-202612021612"
+        },
+        {
+          "name": "FinScans",
+          "url": "https://finscans.com/news/2026/12/02/usdjpy-hits-16146-as-fed-rate-hike-bets-drive-dollar-to-21"
+        },
+        {
+          "name": "Business Wire",
+          "url": "https://businesswire.com/news/home/20261201800445/en/John-Marshall-Bancorp-Inc.-and-Eagle-Financial-Services-Inc.-Announce-Receipt-of-Remaining-Regulatory-Approval-for-Merger"
+        }
+      ]
+    },
+    {
       "at": "2026-12-02T15:17:22Z",
       "label": "Post-open",
       "headline": "ADP came in on consensus (+76K vs ≈75–80K, Oct cut to 67K), so the hike math is unchanged: the 10Y holds ≈5.07%, the Nasdaq opens ≈−0.6% on Nvidia, and gold has flipped to ≈+1%.",
@@ -443,5 +489,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-02T15:17:22Z"
+  "updatedAt": "2026-12-02T18:17:39Z"
 }
