@@ -1,0 +1,409 @@
+{
+  "date": "2026-12-03",
+  "edition": "Morning edition",
+  "generatedAt": "2026-12-03T12:20:58Z",
+  "headline": "Futures are ≈0.4–0.5% lower on Salesforce's ≈10% guidance-driven drop and Huang's Senate testimony, but rates still set the day: the 10Y held ≈5.07% for a second close above 5%, a Dec 9 hike is ≈91% priced, and ISM services (9 AM CT, cons 54.5) plus the 8 AM CT Bessent–Katayama call with USD/JPY near 161 are what could move it.",
+  "summary": [
+    "ADP's soft print didn't loosen anything. November private payrolls came in at +76K vs ≈80K consensus, and October was cut to 67K from 86K. Even so, the 10Y closed ≈5.07–5.08% (second straight close above 5%), the 2Y ≈4.86–4.87% and the 30Y ≈5.42%. FedWatch still has a 25bp Dec 9 hike at ≈91%, with the rest on 50bp.",
+    "Equities: Wednesday's tape was split. The Dow made 7 straight (+0.63% to 51,257) and the Russell rose +0.5%, while the Nasdaq fell 0.4% on Nvidia ≈−3%. Overnight, Salesforce is ≈−10–11% pre-market after Q4 revenue guidance of $12.14–12.29B came in below consensus. Snowflake is ≈+7–9% after product revenue grew 45% to $1.68B. Bitcoin has slid to ≈$54–56K.",
+    "The yen is the cross-asset risk. USD/JPY hit 161.47 Wednesday (a 4-month high) and now trades ≈160.85 ahead of a Bessent–Katayama video call at 8 AM CT, four months after the first coordinated yen-buying in 28 years. Japan's 10Y auction was middling (bid-to-cover 3.30 vs 3.21 prior), and the JGB 10Y is up ≈3bp to ≈2.76%.",
+    "Metals are bid despite 5% yields. Silver is +≈3% to ≈$45.8, gold spot is ≈$3,640–3,670 (quotes conflict), and LME copper is ≈$12,150–12,290/t. BHP and Lundin approved stage one of the $8.7B Vicuña copper-gold project in Argentina, with first output in 2H 2030.",
+    "Oil keeps the inflation story alive. Hormuz tanker attacks have Brent ≈$95.5–95.9 after a Wednesday settle of $95.33 (+$0.54), and WTI settled $86.99. That is a direct input to breakevens and the long end ahead of Friday's payrolls (cons ≈86–90K, UR 4.1%) and the Dec 10 CPI, which lands the day after the Fed decides.",
+    "Plumbing: CME posted a record November ADV of 39.5M (+19% y/y), with all-time monthly records in Treasury F&O (14.2M) and equity index (11.5M). That is the volume signature of a hiking cycle and the reason Treasury futures are the instrument of the moment."
+  ],
+  "markets_asof": "Pre-market ≈6:20 AM CT (indices/rates = Wed close)",
+  "markets": [
+    {
+      "label": "S&P 500",
+      "value": "7,401.26",
+      "change": "−2.94 (−0.04%)",
+      "dir": "flat",
+      "note": "Wed close (AP); futures ≈−0.4–0.5% pre-market"
+    },
+    {
+      "label": "Dow",
+      "value": "51,257.32",
+      "change": "+321.99 (+0.63%)",
+      "dir": "up",
+      "note": "7th straight gain"
+    },
+    {
+      "label": "Nasdaq Comp",
+      "value": "24,689.01",
+      "change": "−111.03 (−0.4%)",
+      "dir": "down",
+      "note": "Nvidia ≈−3%; NQ futures ≈−0.4% pre-market"
+    },
+    {
+      "label": "Russell 2000",
+      "value": "2,781.24",
+      "change": "+15.18 (+0.5%)",
+      "dir": "up"
+    },
+    {
+      "label": "UST 2Y",
+      "value": "≈4.86–4.87%",
+      "change": "≈+1–3bp",
+      "dir": "up",
+      "note": "Wed close"
+    },
+    {
+      "label": "UST 10Y",
+      "value": "≈5.07%",
+      "change": "≈+1bp",
+      "dir": "up",
+      "note": "2nd straight close >5%; ≈5.06% early Thu"
+    },
+    {
+      "label": "UST 30Y",
+      "value": "≈5.42%",
+      "change": "≈+1bp",
+      "dir": "up",
+      "note": "Wed close"
+    },
+    {
+      "label": "Fed funds",
+      "value": "3.75–4.00%",
+      "change": "Dec 9 +25bp ≈91%",
+      "dir": "up",
+      "note": "CME FedWatch via Saxo; rest on +50bp; SOFR 4.02%"
+    },
+    {
+      "label": "Gold (spot)",
+      "value": "≈$3,640–3,670",
+      "change": "≈flat to +0.4%",
+      "dir": "flat",
+      "note": "Sources conflict; one pre-market report has >$3,700"
+    },
+    {
+      "label": "Silver (spot)",
+      "value": "≈$45.8",
+      "change": "≈+3%",
+      "dir": "up"
+    },
+    {
+      "label": "Copper (LME 3M)",
+      "value": "≈$12,150–12,290/t",
+      "change": "—",
+      "dir": "flat",
+      "note": "Comex ≈$5.6/lb"
+    },
+    {
+      "label": "WTI (Jan)",
+      "value": "≈$87",
+      "change": "Wed settle $86.99 (+$0.58)",
+      "dir": "up"
+    },
+    {
+      "label": "Brent (Feb)",
+      "value": "≈$95.5–95.9",
+      "change": "≈+0.2–0.6%",
+      "dir": "up",
+      "note": "Wed settle $95.33"
+    },
+    {
+      "label": "USD/JPY",
+      "value": "≈160.85",
+      "change": "off 161.47 high",
+      "dir": "down",
+      "note": "DXY: no reliable quote found"
+    }
+  ],
+  "calendar": [
+    {
+      "time": "7:30 AM",
+      "event": "Initial jobless claims (wk ending Nov 28)",
+      "consensus": "≈188–195K",
+      "prior": "189K",
+      "why": "Claims near multi-decade lows mean layoffs aren't happening. A sub-190K print backs the 'economy too hot, Fed must hike' case that keeps the 2Y near 4.87%."
+    },
+    {
+      "time": "8:00 AM",
+      "event": "Bessent–Katayama video call (US–Japan finance chiefs)",
+      "consensus": "—",
+      "prior": "Coordinated yen buying in late July",
+      "why": "With USD/JPY ≈161, any hint of joint intervention would hit the dollar and could pull UST yields lower if Japan sells Treasuries to fund yen purchases."
+    },
+    {
+      "time": "9:00 AM",
+      "event": "ISM services PMI (Nov)",
+      "consensus": "54.5",
+      "prior": "54.5",
+      "why": "Services make up most of the economy. Watch prices paid: manufacturing prices paid fell to 70.2 on Monday, and a services drop would be the first sign inflation pressure is easing before the Fed meets."
+    },
+    {
+      "time": "9:00 AM",
+      "event": "Jensen Huang testifies at Senate Banking (Megaspeed/China chip diversion)",
+      "consensus": "—",
+      "prior": "House closed session earlier this week",
+      "why": "Nvidia has already fallen ≈3% on the diversion story. Tougher export controls would weigh on the AI trade that carries the Nasdaq."
+    },
+    {
+      "time": "9:30 AM",
+      "event": "EIA natural gas storage",
+      "consensus": "—",
+      "prior": "—",
+      "why": "Low macro impact. Relevant only for the energy side of the inflation picture."
+    },
+    {
+      "time": "10:30 AM",
+      "event": "4- and 8-week T-bill auctions",
+      "consensus": "—",
+      "prior": "—",
+      "why": "Front-end demand ahead of an expected move to 4.00–4.25%. Watch whether bill yields are already pricing above the current range."
+    },
+    {
+      "time": "All day",
+      "event": "Fed blackout (through Dec 10); Tesla annual meeting",
+      "consensus": "—",
+      "prior": "—",
+      "why": "No Fed speakers, so data and FedWatch carry the signal."
+    },
+    {
+      "time": "Fri Dec 4, 7:30 AM",
+      "event": "November jobs report",
+      "consensus": "≈86–90K; UR 4.1%",
+      "prior": "Oct private +159K",
+      "why": "The last big input before the FOMC. A strong print revives the +50bp tail, and a weak one keeps it at a clean 25bp."
+    },
+    {
+      "time": "Wed Dec 9, 1:00 PM",
+      "event": "FOMC decision + SEP/dots",
+      "consensus": "+25bp to 4.00–4.25% (≈91%)",
+      "prior": "3.75–4.00%",
+      "why": "The dots will show whether the Fed endorses the ≈60% odds of a January hike now priced in."
+    },
+    {
+      "time": "Thu Dec 10, 7:30 AM",
+      "event": "CPI (Nov)",
+      "consensus": "—",
+      "prior": "Oct headline ≈3.8%",
+      "why": "It lands after the decision, so a hot print would reprice January immediately."
+    }
+  ],
+  "desk": {
+    "rates": [
+      {
+        "title": "10Y holds above 5% for a second close as ADP fails to dent hike bets",
+        "body": "The 10Y finished ≈5.07–5.08% and the 2Y ≈4.86–4.87%, so 2s10s is ≈+21bp. That is a positively sloped curve during a hiking cycle, which points to term premium rather than just policy expectations. The 30Y is ≈5.42%. ADP's +76K (vs ≈80K, with October revised down 19K) barely moved anything.",
+        "simple": "A Treasury yield (the interest the US government pays to borrow) above 5% on 10-year debt is a level last seen in the mid-2000s. Normally, when the Fed raises its short-term rate, long-term rates rise less. Here they are staying higher than short rates, which suggests investors want extra pay for locking money up for a long time amid deficits and oil-driven inflation. That flows directly into mortgage, auto and corporate loan rates.",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/amp/2026/12/02/treasury-yields-bonds-fed.html"
+      },
+      {
+        "title": "Fed path: Dec 9 hike ≈91% priced, January ≈60%, SOFR already above the range",
+        "body": "CME FedWatch has ≈91% on +25bp to 4.00–4.25% next Wednesday, with the remainder on +50bp. A January 2027 hike was priced at ≈59.5% as of Dec 1. SOFR printed 4.02%, above the 4.00% top of the target range.",
+        "simple": "SOFR (the Secured Overnight Financing Rate, what banks pay to borrow overnight against Treasuries) sitting above the Fed's own range shows money markets already acting as if the hike has happened. Futures let traders bet on where that rate goes, and they now expect the Fed to keep going into early 2027. For borrowers, floating-rate loans tied to SOFR keep getting more expensive.",
+        "source": "TokenPost / Saxo (CME FedWatch)",
+        "url": "https://www.tokenpost.com/news/investing/67042"
+      },
+      {
+        "title": "Japan: average 10Y JGB auction, yen at 161, intervention watch",
+        "body": "The 10Y JGB sale drew a 3.30 bid-to-cover (prior 3.21, 12-month average 3.26) at an average yield of 2.779%, and the secondary 10Y rose ≈3bp to ≈2.76%. USD/JPY hit 161.47 Wednesday before easing to ≈160.85 on news of today's Bessent–Katayama call.",
+        "simple": "Japan is the largest foreign holder of US Treasuries. When Japanese yields rise, Japanese investors have less reason to buy US bonds. If Tokyo intervenes to prop up the yen, it may sell dollar assets to do it. Either way, Japan's bond market is pushing US long-term rates up.",
+        "source": "Bloomberg / Nvdium (MOF data)",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-03/japan-s-10-year-bond-sale-demand-in-line-with-12-month-average"
+      }
+    ],
+    "derivatives": [
+      {
+        "title": "CME sets a record November ADV of 39.5M, with Treasury F&O at an all-time monthly high",
+        "body": "Average daily volume hit 39.5M contracts, up 19% y/y. US Treasury futures and options set an all-time monthly ADV record of 14.2M and equity index F&O an all-time 11.5M. Interest rate, ag and FX each set November records.",
+        "simple": "Futures and options are contracts that let investors hedge or bet on future prices. When rates jump and the Fed is raising them, banks, funds and companies rush to protect themselves, and volume at exchanges like Chicago's CME surges. CME earns a fee on each contract, so a volatile rate environment is good business for it.",
+        "source": "CME Group (PR Newswire)",
+        "url": "https://prnewswire.com/news-releases/cme-group-hits-record-november-adv-of-39-5-million-contracts-up-19-year-over-year-302955298.html"
+      },
+      {
+        "title": "Earnings vol: Salesforce blew through its implied move, Snowflake fell short of its",
+        "body": "Options priced Salesforce at ≈±8% and Snowflake at ≈±11% into the prints. CRM is ≈−10–11% pre-market on Q4 guidance of $12.14–12.29B revenue and $3.39–3.41 EPS (both below consensus). SNOW is ≈+7–9% after product revenue grew 45% to $1.68B and it raised full-year guidance.",
+        "simple": "The 'implied move' is the price swing that options buyers were paying for. When the actual move is bigger, option buyers win; when it's smaller, sellers keep the premium. Salesforce's guidance miss shows the market is punishing slowing software growth when 10-year yields are at 5%.",
+        "source": "Unusual Whales / TechI",
+        "url": "https://www.techi.com/salesforce-snowflake-q3-results-after-hours-forecast-informatica-product-revenue/"
+      },
+      {
+        "title": "Curve pricing: futures see funds ≈4.3% by March and ≈4.8% by late 2027",
+        "body": "Fed funds and SOFR futures imply ≈4.3% by March and ≈4.8% by late 2027. In mid-November, the Dec-2027 SOFR contract repriced 21.5bp higher in a session to 4.63%, which shows how violently the back of the strip has moved.",
+        "simple": "A 'strip' is a row of futures contracts, each locking in the expected rate for a later date. Its shape is the market's best guess of the Fed's path, and right now it shows hikes continuing well into next year. Companies use these contracts to lock in borrowing costs, and banks use them to hedge loan books.",
+        "source": "StreetStats / KuCoin",
+        "url": "https://streetstats.finance/rates/fedfunds"
+      }
+    ],
+    "metals": [
+      {
+        "title": "Silver leads a precious-metals bounce despite a 5% 10Y",
+        "body": "Spot silver is +≈3% to ≈$45.8, and Comex silver rose ≈4.7% to ≈$44.80 in Wednesday's session. Silver is still down ≈11% over the past month. Spot gold is ≈$3,640–3,670 (sources split; one pre-market feed shows $3,741, which we could not confirm). Platinum was ≈$1,310 Wednesday.",
+        "simple": "Gold and silver usually struggle when bond yields rise, because they pay no interest. They are rising anyway because of the Hormuz conflict (a war-risk hedge) and a softer jobs reading. Silver moves more than gold because it is also an industrial metal used in solar panels and electronics, and Chinese buyers have been active ahead of Lunar New Year.",
+        "source": "IndustryWired / Saxo",
+        "url": "https://industrywired.com/business/gold-price-today-december-3-silver-jumps-over-3-gold-rises-to-rs-127630-12861779"
+      },
+      {
+        "title": "BHP and Lundin approve the $8.7B Vicuña copper-gold mine in Argentina",
+        "body": "The 50/50 JV took final investment decisions on stage one, with production slated for 2H 2030. It builds on the 2025 joint purchase of Filo Corp., for which BHP paid Lundin $690M for half of Josemaria.",
+        "simple": "A final investment decision (FID) is the point where a company commits the money to build. Committing $8.7B to a mine that won't produce until 2030 shows miners believe copper (≈$12,000+/t, near records) will stay scarce, since it is needed for power grids, EVs and AI data centers. Projects like this also generate big project-finance loans for banks.",
+        "source": "Bloomberg (also in WSJ press digest)",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-03/bhp-lundin-mining-approve-8-7-billion-copper-mine-in-argentina"
+      },
+      {
+        "title": "Copper consolidates around $12,200 as LME stocks build and the dollar firms",
+        "body": "LME 3M copper traded a $12,065–12,373.5 range and closed ≈$12,143.5 (−0.97%) in SMM's session read. The LME official cash price was ≈$12,291/t on Dec 2, and SHFE was ≈94,450 yuan/t. Rising LME inventories and a strong dollar are capping the price.",
+        "simple": "Copper is priced in dollars, so a strong dollar makes it costlier for buyers in China, the largest consumer, and they buy less. When warehouse stockpiles grow, it signals supply is catching up with demand. Prices are holding near record highs but not pushing higher.",
+        "source": "Shanghai Metals Market / LME",
+        "url": "https://news.metal.com/newscontent/M2OVI5NUKFTEQ777X7MCKGTO2S5BERQYDCJSAHI-lme-inventory-gains-and-a-stronger-us-dollar-keep-copper-prices-consolidating-on-a-subdued-note-smm-copper-morning-meeting-minutes"
+      }
+    ]
+  },
+  "banking": [
+    {
+      "title": "Regulators clear the $3.9B EverBank–WaFd deal",
+      "body": "Approval came Dec 1 for a deal first announced in September 2025, with closing targeted for Q1 2027 pending the remaining approvals. Separately, Virginia cleared John Marshall Bancorp–Eagle Financial (also targeting Q1 2027).",
+      "simple": "Bank mergers need regulators' sign-off, and approvals that once took over a year are now arriving faster. Mid-size banks combine to spread technology and compliance costs over a bigger deposit base, which matters more when rates are high and deposits are expensive.",
+      "source": "WiseVoter",
+      "url": "https://wisevoter.com/world/us/2026/12/01/everbank-wafd-merger-regulators-approve"
+    },
+    {
+      "title": "Regional banks lag (KRX −0.64%) even as margins improve",
+      "body": "The KBW Nasdaq Regional Banking Index closed at 131.94 (−0.64%) on Dec 2. Sector median NIM is ≈3.48%, and Regions reported a Q3 NIM of 3.68% (+9bp y/y), driven by lower funding costs rather than higher loan yields.",
+      "simple": "Net interest margin (NIM) is the gap between what a bank earns on loans and pays on deposits, and it is the main way regional banks make money. Higher rates can widen it, but if depositors demand more interest or bond losses grow, the benefit shrinks. That is why bank stocks aren't rallying on Fed hikes.",
+      "source": "Nasdaq / Investing.com",
+      "url": "https://indexes.nasdaqomx.com/Index/Overview/KRX"
+    },
+    {
+      "title": "M&A tape: Merck KGaA closes $11.3B Bio-Techne; Advance bids $3.2B for Lindblad",
+      "body": "Merck KGaA completed Bio-Techne at $73/share cash (≈$11.3B EV). Advance agreed to pay $41/share cash for Lindblad Expeditions (≈$3.2B). RHI Magnesita agreed a cash-and-share deal for Vesuvius, targeting ≈€160M in annual synergies.",
+      "simple": "These deals show companies still borrowing and spending on acquisitions even with rates high, which keeps investment banks' advisory and financing desks busy. 'EV' (enterprise value) counts the target's debt as well as its stock.",
+      "source": "StockAnalysis / DealAnnouncements",
+      "url": "https://stockanalysis.com/news/merck-kgaa-completes-bio-techne-acquisition"
+    },
+    {
+      "title": "IPO window goes quiet into year-end",
+      "body": "No operating-company IPOs are scheduled for the Nov 30–Dec 4 week. IPOScoop shows only two SPACs on the calendar, and Investing.com lists one $20M micro-cap (RegenLab, $6–8 range).",
+      "simple": "An IPO is when a company first sells shares to the public. Activity usually stops in December, and with tech stocks wobbling and rates at 5%, issuers are waiting for January. For equity capital markets bankers, that means a slow few weeks.",
+      "source": "Kalkine / IPOScoop",
+      "url": "https://kalkine.com/news/general-news/why-the-ipo-calendar-is-empty-this-week-despite-2026s-mega-listings"
+    }
+  ],
+  "sources": {
+    "cnbc": [
+      {
+        "title": "Private payrolls rise 76K in November, close to forecasts",
+        "body": "ADP +76K vs ≈80K (Reuters poll) and ≈75K (WSJ survey), with October cut to 67K from 86K. Education/health +40K and leisure +18K led, while manufacturing and professional services each lost 5K. Pay for job-stayers rose 3.3% y/y.",
+        "simple": "ADP is a private payroll processor whose monthly count previews the government's jobs report. A slow-but-positive number means hiring is cooling, not collapsing. That isn't weak enough to talk the Fed out of hiking next week.",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/02/private-companies-added-76000-jobs-in-november-close-to-expectations.html"
+      },
+      {
+        "title": "Oil extends rally on Gulf shipping attacks",
+        "body": "Brent settled $95.33 (+$0.54) and WTI $86.99 (+$0.58) Wednesday, after a two-day gain of more than 5%, as Iran resumed strikes on vessels near Hormuz. A larger-than-expected US crude build limited the gain.",
+        "simple": "About a fifth of the world's oil passes through the Strait of Hormuz, so attacks there raise fears of shortages. Higher oil feeds into gasoline and shipping costs, which keeps inflation up and gives the Fed another reason to raise rates.",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/02/oil-price-shipping-hormuz-wti-brent.html"
+      },
+      {
+        "title": "Huang heads to public Senate hearing on Megaspeed chip diversion",
+        "body": "Huang's prepared statement says he did not believe Megaspeed was diverting chips to China. House members say he conceded under oath this week that some chips were diverted. Commerce blacklisted Megaspeed last month.",
+        "simple": "US law bars selling top AI chips to China. If Nvidia's chips got there through a middleman, the company could face fines or tighter rules. Because Nvidia is one of the biggest stocks in the market, that risk moves the whole index.",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/03/jensen-huang-nvidia-congress-testimony.html"
+      },
+      {
+        "title": "The 'Buffett premium' is gone: Berkshire after Buffett",
+        "body": "Berkshire traded lower after Buffett's death at 96. Greg Abel is CEO and Howard Buffett is chairman. Berkshire bought back ≈$9.6B of stock in Q3.",
+        "simple": "Investors long paid extra for Berkshire shares because they trusted Buffett's judgment. Without him, the stock trades more on the value of its businesses, and the open question is what Abel does with Berkshire's huge cash pile.",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/02/warren-buffetts-death-berkshire-stock.html"
+      }
+    ],
+    "wsj": [
+      {
+        "title": "BHP and Lundin Mining in the WSJ's top business stories",
+        "body": "The WSJ digest flagged BHP/Lundin, and Bloomberg reports the pair approved the $8.7B stage one of Vicuña in Argentina, with production in 2H 2030.",
+        "simple": "One of the year's biggest new mine commitments is going to copper, the metal most tied to electrification. It's a sign that big miners expect long-term shortages.",
+        "source": "WSJ via Reuters press digest (MarketScreener); details Bloomberg",
+        "url": "https://www.marketscreener.com/news/press-digest-wall-street-journal-december-3-ce7851dddb89f423"
+      },
+      {
+        "title": "WSJ survey had ADP at ≈75K, and the print matched it",
+        "body": "The WSJ survey expected ≈75K, so +76K was in line. The BLS private payroll consensus for Friday is ≈86K, with unemployment at 4.1%.",
+        "simple": "Economists' surveys set the bar that markets judge a number against. An in-line print means little surprise, so attention shifts to Friday's official report.",
+        "source": "WSJ survey via Political.org (Reuters)",
+        "url": "https://political.org/2026/12/02/us-private-payrolls-rise-76000-in-november-just-under-forecasts-as-adp-cuts-october-gain-to-67000/"
+      },
+      {
+        "title": "WSJ seeks $1M+ in legal fees from Trump after Epstein suit tossed",
+        "body": "After a judge dismissed Trump's defamation suit against the Journal in October, the paper's lawyers asked him to cover more than $1M in fees.",
+        "simple": "Asking the losing side to pay legal costs is a standard way for publishers to deter lawsuits they see as meritless. It's a media-business story, not a market mover.",
+        "source": "Washington Post",
+        "url": "https://www.washingtonpost.com/business/2026/12/01/wall-street-journal-seeks-1m-fees-trump-over-tossed-epstein-lawsuit/"
+      }
+    ],
+    "tribune": [
+      {
+        "title": "CME Group posts record November volume",
+        "body": "The Chicago exchange's November ADV was 39.5M (+19% y/y), with all-time monthly records in Treasury F&O (14.2M) and equity index (11.5M).",
+        "simple": "CME, headquartered in Chicago, runs the main US market for interest-rate and commodity futures. Record activity means more fee revenue and confirms the rate shock is driving hedging.",
+        "source": "CME Group press release (Tribune not accessible)",
+        "url": "https://prnewswire.com/news-releases/cme-group-hits-record-november-adv-of-39-5-million-contracts-up-19-year-over-year-302955298.html"
+      },
+      {
+        "title": "Grubhub pays $17.5M to settle Chicago suit over delivery practices",
+        "body": "The delivery app agreed to a $17.5M settlement with the city over how it listed restaurants and charged fees.",
+        "simple": "Cities are increasingly suing app platforms over consumer-protection issues. Settlements like this can force changes in fees that restaurants and customers pay.",
+        "source": "Crain's Chicago Business (newsletter)",
+        "url": "https://www.brandsninja.com/brands/chicagobusiness/30af0858-7730-4823-987c-4956816bbf07"
+      },
+      {
+        "title": "Tempus closes in on $1.5B Personalis deal",
+        "body": "Chicago-based Tempus is closing a $1.5B acquisition of Personalis to expand its cancer-genomics business.",
+        "simple": "Tempus uses AI on medical and genetic data, and buying a sequencing company gives it more testing volume. It's one of the larger Chicago-HQ tech deals this year.",
+        "source": "Crain's Chicago Business (newsletter)",
+        "url": "https://www.brandsninja.com/brands/chicagobusiness/d77c10a7-f077-4c83-8647-fb96d2ad6df2"
+      },
+      {
+        "title": "Bears stadium bill unveiled ahead of Springfield vote",
+        "body": "Pritzker is pitching Chicago sites, and a stadium bill has been introduced, setting up a pivotal Illinois Senate vote.",
+        "simple": "A stadium deal would likely involve public financing such as bonds or tax districts. That's a municipal-finance story with implications for Illinois and Chicago credit.",
+        "source": "Crain's Chicago Business (newsletter)",
+        "url": "https://www.brandsninja.com/brands/chicagobusiness/1a4ff794-a0b2-4d54-a003-e29fc00c1ea3"
+      }
+    ],
+    "nyt": [
+      {
+        "title": "Buffett's death leads the business pages",
+        "body": "The NYT business digest for Dec 2 led with the Berkshire founder's death at 96. Bloomberg published Berkshire's statement and Abel's tribute.",
+        "simple": "Buffett was the best-known investor of the last 60 years. His passing marks the end of the founder era at one of the largest US companies and holders of US Treasury bills.",
+        "source": "NYT via Reuters press digest (MarketScreener)",
+        "url": "https://www.marketscreener.com/news/press-digest-new-york-times-business-news-december-2-ce7851dcdb88ff20"
+      },
+      {
+        "title": "House intel chair seeks classified hearing with Huang",
+        "body": "Beyond today's public Senate session, the House Intelligence chair wants a classified briefing from Huang on the China chip questions.",
+        "simple": "A classified hearing suggests lawmakers see a national-security angle, not just a trade-rule breach. That raises the chance of new export restrictions.",
+        "source": "NYT digest page (MarketScreener)",
+        "url": "https://www.marketscreener.com/news/press-digest-new-york-times-business-news-december-2-ce7851dcdb88ff20"
+      },
+      {
+        "title": "Foreigners sell Japanese stocks for a fourth straight week on AI jitters",
+        "body": "Overseas investors were net sellers of Japanese equities for a fourth week. The Nikkei still rebounded 1.6% on Thursday and the Kospi 3.2%.",
+        "simple": "Japan's market has been a big AI-hardware play. Foreign selling shows global investors trimming AI exposure, even as Asian markets bounced today.",
+        "source": "NYT digest page (MarketScreener) / Saxo",
+        "url": "https://www.marketscreener.com/news/press-digest-new-york-times-business-news-december-2-ce7851dcdb88ff20"
+      }
+    ]
+  },
+  "talking_points": [
+    {
+      "topic": "Why the curve is steepening into a hiking cycle",
+      "point": "The Fed is about to hike to 4.00–4.25%, yet 2s10s is ≈+21bp with the 10Y above 5%. That is unusual, because hikes normally flatten the curve. It says term premium is doing the work: deficits, oil-driven inflation via Hormuz, and weaker Japanese demand (JGB 10Y ≈2.76%, USD/JPY 161). Ask how a desk would express that: a 5s30s steepener, or receive-fixed only at the front end."
+    },
+    {
+      "topic": "CME's record month as a hedging signal",
+      "point": "CME's November ADV of 39.5M (+19% y/y) included all-time records in Treasury F&O (14.2M/day) and equity index (11.5M). In a hike cycle with SOFR (4.02%) already above the funds range, hedging demand moves to listed futures. That supports the case for CME's rate franchise and for basis and swap-spread trading as a career area."
+    },
+    {
+      "topic": "Copper capex at $12K: the bank angle",
+      "point": "BHP–Lundin committed $8.7B to Vicuña with copper ≈$12,200/t and first output in 2030. That is a long-dated commodity bet that needs hedging (forward sales, collars) and project finance. Commercial and corporate banks lend into it, and metals desks provide the price hedges. It's a concrete example of where banking, derivatives and metals meet."
+    }
+  ],
+  "caveats": "WSJ, NYT and Tribune stories were sourced through Reuters press digests, Crain's newsletter previews and other outlets' coverage, because the papers themselves are paywalled and direct fetches were blocked. Index and Treasury figures are Wednesday closes, and pre-market futures are approximate, with sources ranging from −0.1% to −0.7%. Gold quotes conflict ($3,640–3,741), so we show the range from mainstream feeds. No reliable DXY or KBW Bank Index (BKX) level was found. The jobless-claims consensus varies by source (188–195K).",
+  "updates": []
+}
