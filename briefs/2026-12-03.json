@@ -11,49 +11,42 @@
     "Oil keeps the inflation story alive. Hormuz tanker attacks have Brent ≈$95.5–95.9 after a Wednesday settle of $95.33 (+$0.54), and WTI settled $86.99. That is a direct input to breakevens and the long end ahead of Friday's payrolls (cons ≈86–90K, UR 4.1%) and the Dec 10 CPI, which lands the day after the Fed decides.",
     "Plumbing: CME posted a record November ADV of 39.5M (+19% y/y), with all-time monthly records in Treasury F&O (14.2M) and equity index (11.5M). That is the volume signature of a hiking cycle and the reason Treasury futures are the instrument of the moment."
   ],
-  "markets_asof": "≈9:15 AM CT (some tiles pre-ISM or Wed close, as noted)",
+  "markets_asof": "≈10:00–11:00 AM CT (latest found; 30Y is Wed close)",
   "markets": [
     {
       "label": "S&P 500",
-      "value": "≈7,348",
-      "change": "≈−53 (−0.72%)",
-      "dir": "down",
-      "note": "8:33 AM CT, single live report"
+      "value": "≈7,403",
+      "change": "≈+2 (≈flat)",
+      "dir": "flat",
+      "note": "≈10:30 AM CT; rebounded from −0.7% open"
     },
     {
       "label": "Dow",
-      "value": "51,257.32",
-      "change": "—",
-      "dir": "flat",
-      "note": "Thu open level not confirmed; Wed close shown"
+      "value": "≈51,079",
+      "change": "≈−178 (−0.3%)",
+      "dir": "down",
+      "note": "≈10:30 AM CT"
     },
     {
       "label": "Nasdaq Comp",
-      "value": "24,689.01",
-      "change": "—",
-      "dir": "flat",
-      "note": "Thu open level not confirmed; Wed close shown; CRM ≈−10.4%"
-    },
-    {
-      "label": "Russell 2000",
-      "value": "2,781.24",
-      "change": "—",
-      "dir": "flat",
-      "note": "Thu open level not confirmed; Wed close shown"
+      "value": "≈24,804",
+      "change": "≈+115 (+0.5%)",
+      "dir": "up",
+      "note": "≈10:30 AM CT; tech/cyber lead, CRM ≈−10%"
     },
     {
       "label": "UST 2Y",
-      "value": "≈4.85%",
-      "change": "≈−1bp",
+      "value": "≈4.79–4.82%",
+      "change": "≈−5 to −7bp",
       "dir": "down",
-      "note": "CNBC, pre-ISM"
+      "note": "Haven bid; sources differ on timing"
     },
     {
       "label": "UST 10Y",
-      "value": "≈5.06%",
-      "change": "≈−2bp",
+      "value": "≈5.01–5.03%",
+      "change": "≈−4 to −6bp",
       "dir": "down",
-      "note": "CNBC, pre-ISM; still >5%"
+      "note": "Still just above 5%"
     },
     {
       "label": "UST 30Y",
@@ -65,51 +58,58 @@
     {
       "label": "Fed funds",
       "value": "3.75–4.00%",
-      "change": "Dec 9 +25bp ≈91–100%",
+      "change": "Dec 9 +25bp ≈92%",
       "dir": "up",
-      "note": "FedWatch readings differ by source"
+      "note": "FedWatch via Yahoo/24/7"
     },
     {
       "label": "Gold (spot)",
-      "value": "≈$3,680–3,750",
-      "change": "up",
+      "value": "≈$3,760",
+      "change": "≈+2.1–2.8%",
       "dir": "up",
-      "note": "USAGold ≈$3,679; Kitco >$3,750 after claims"
+      "note": "Kitco ≈$3,764; Investing.com ≈$3,758 (morning reads)"
     },
     {
       "label": "Silver (spot)",
-      "value": "≈$46",
-      "change": "up",
+      "value": "≈$46.2–46.5",
+      "change": "≈+4%",
       "dir": "up",
-      "note": "Gold/silver ratio ≈80"
+      "note": "Kitco spot / COMEX"
     },
     {
-      "label": "Copper (LME 3M)",
-      "value": "≈$12,447/t",
-      "change": "+84 (≈+0.7%)",
-      "dir": "up",
-      "note": "SP Angel; 3rd straight gain"
+      "label": "Copper (COMEX)",
+      "value": "≈$5.67/lb",
+      "change": "≈+0.1%",
+      "dir": "flat",
+      "note": "≈10:07 AM CT snapshot"
     },
     {
       "label": "WTI (Jan)",
-      "value": "≈$87",
-      "change": "—",
-      "dir": "flat",
-      "note": "Wed settle $86.99; no Thu quote found"
+      "value": "≈$85.00",
+      "change": "≈−2.3%",
+      "dir": "down",
+      "note": "≈10:07 AM CT snapshot"
     },
     {
       "label": "Brent (Feb)",
-      "value": "<$95",
-      "change": "down",
+      "value": "≈$93.4",
+      "change": "≈−2%",
       "dir": "down",
-      "note": "CNBC: slipped below $95 (Wed settle $95.33)"
+      "note": "Wed settle $95.33"
     },
     {
       "label": "USD/JPY",
-      "value": "≈160.2",
-      "change": "≈−0.4% from 160.85",
+      "value": "≈160.3",
+      "change": "off 161.47 high",
       "dir": "down",
-      "note": "Off ≈161.5 after Bessent–Katayama call"
+      "note": "DXY ≈104.7–105.1, near 21-mo high"
+    },
+    {
+      "label": "Bitcoin",
+      "value": "≈$51–53K",
+      "change": "≈−10 to −15%",
+      "dir": "down",
+      "note": "2-yr low on NSA encryption warning"
     }
   ],
   "calendar": [
@@ -410,6 +410,57 @@
   "caveats": "WSJ, NYT and Tribune stories were sourced through Reuters press digests, Crain's newsletter previews and other outlets' coverage, because the papers themselves are paywalled and direct fetches were blocked. Index and Treasury figures are Wednesday closes, and pre-market futures are approximate, with sources ranging from −0.1% to −0.7%. Gold quotes conflict ($3,640–3,741), so we show the range from mainstream feeds. No reliable DXY or KBW Bank Index (BKX) level was found. The jobless-claims consensus varies by source (188–195K).",
   "updates": [
     {
+      "at": "2026-12-03T18:17:29Z",
+      "label": "Midday",
+      "headline": "An NSA warning that AI labs found weaknesses in encryption now in use crashed bitcoin ≈10–15% to a 2-year low and sent money into gold (+≈2.5%), silver (+≈4%) and Treasuries (10Y ≈5.01–5.03%, −4 to −6bp), while the Nasdaq shook off Salesforce and Huang's testimony to trade ≈+0.5%.",
+      "points": [
+        "Thesis shift: the morning brief framed today around rates and ISM, but the cross-asset driver is a Dec 2 NSA advisory citing 'recent discoveries' by frontier AI firms that threaten some cryptography in use. Bitcoin fell to ≈$51–53K (−10–15%, lowest since Aug 2024), with Strategy −12% (≈$73), Coinbase ≈−9%, Robinhood ≈−9% and Circle ≈−11.5%. Crypto liquidations topped $1.8B (FXStreet). CISA/ONCD said the threat is not 'immediate and widespread' and named financial services among the sectors it is working with on upgrades. Cybersecurity stocks rallied, Cloudflare ≈+13%.",
+        "Rates: the haven bid plus ISM prices paid easing to 68.5 pulled yields lower. The 2Y is ≈4.79–4.82% (−5 to −7bp) and the 10Y ≈5.01–5.03%, just above 5% (reports conflict on timing). No 30Y print was found. FedWatch Dec 9 +25bp is still ≈92%, so the rally is a flight to quality, not repricing of the hike.",
+        "Metals and oil: spot gold ≈$3,758–3,764 (+≈2.1–2.8%, Kitco/Investing.com). This is above both of the morning's conflicting quotes, so the morning gold tile range is stale. Silver ≈$46.2–46.5 (+≈4%). COMEX copper ≈$5.67/lb, flat. WTI ≈$85.00 (−≈2.3%) and Brent ≈$93.4 (−≈2%), well below Wednesday's $95.33 settle. Lower oil helps the breakevens story.",
+        "Equities have rebounded from the −0.7% open. As of ≈10:30 AM CT (Motley Fool), the S&P was ≈7,403 (≈flat), the Nasdaq ≈24,804 (+≈0.5%) and the Dow ≈51,079 (−≈0.3%), led by tech, with Salesforce still ≈−10%. Nvidia turned roughly flat to positive while Huang testified. He conceded chips were likely smuggled into China but denied knowing MegaSpeed was diverting them.",
+        "FX: the dollar index is ≈104.7–105.1 near a 21-month high, and USD/JPY is ≈160.3. There was no official Bessent–Katayama readout. Spectra Markets puts the 'max intervention' zone at 162.8–164. Banking: no new major bank M&A found today. Small deals were announced Dec 2: NATCOM–Center National ($243M assets) and Alliant–Bank of Brookfield Purdin ($110M)."
+      ],
+      "simple": "Encryption is the math that keeps bank logins, card payments and bitcoin wallets secure. The NSA (the U.S. spy agency that also guards government codes) warned that AI companies found ways to weaken some of it. That spooked bitcoin holders, because bitcoin's security rests entirely on that math, and the price fell sharply. Investors moved money into things that don't depend on code, such as gold and U.S. government bonds. Buying bonds pushes their yields (the interest they pay) down, which slightly eases borrowing costs. It doesn't change the expectation that the Fed raises rates next week.",
+      "sources": [
+        {
+          "name": "The Record (NSA/CISA cryptography warning)",
+          "url": "https://therecord.media/cisa-oncd-nsa-cryptography-warnings-quantum-resistance-guidance"
+        },
+        {
+          "name": "Euronews (bitcoin 2-year low)",
+          "url": "https://www.euronews.com/2026/12/03/bitcoin-plunges-to-two-year-low-after-nsa-warns-ai-discoveries-threaten-cryptography"
+        },
+        {
+          "name": "FXStreet (crypto liquidations)",
+          "url": "https://www.fxstreet.com/cryptocurrencies/news/bitcoin-price-forecast-btc-slips-to-a-new-yearly-low-as-crypto-liquidations-exceed-180-billion-202612031233"
+        },
+        {
+          "name": "Motley Fool (midday indices)",
+          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/03/stock-market-today-dec-3-wall-street-s-ai-trade-takes-a-turn-as-cybersecurity-stocks-surge-and-nvidia-ceo-faces-congress/"
+        },
+        {
+          "name": "24/7 Wall St. (midday)",
+          "url": "https://247wallst.com/cards/tech-is-doing-all-the-lifting-at-midday-with-the-nasdaq-up-gspc-market-bell-01m8ydpmqcht5e6kswh6nkd1j8"
+        },
+        {
+          "name": "BigGo Finance (bitcoin, yields)",
+          "url": "https://finance.biggo.com/news/86b18257-adc8-4c50-9533-06f50d11fce4"
+        },
+        {
+          "name": "Kitco (gold/silver)",
+          "url": "https://www.kitco.com/price/precious-metals"
+        },
+        {
+          "name": "CNBC (Huang testimony)",
+          "url": "https://www.cnbc.com/2026/12/03/nvidia-ceo-jensen-huang-testimony-live-updates.html"
+        },
+        {
+          "name": "ABA Banking Journal (bank deals)",
+          "url": "https://bankingjournal.aba.com/2026/12/bank-acquisitions-announced-in-minnesota-missouri"
+        }
+      ]
+    },
+    {
       "at": "2026-12-03T15:17:24Z",
       "label": "Post-open",
       "headline": "Data came in hot on activity but cooler on prices: claims hit a 57-year low (181K) and ISM services beat at 55.8 with prices paid easing, while the Bessent–Katayama call pulled USD/JPY back to ≈160.2 and stocks opened ≈0.7% lower on Salesforce.",
@@ -453,5 +504,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-03T15:17:24Z"
+  "updatedAt": "2026-12-03T18:17:29Z"
 }
