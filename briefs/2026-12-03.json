@@ -11,102 +11,105 @@
     "Oil keeps the inflation story alive. Hormuz tanker attacks have Brent ≈$95.5–95.9 after a Wednesday settle of $95.33 (+$0.54), and WTI settled $86.99. That is a direct input to breakevens and the long end ahead of Friday's payrolls (cons ≈86–90K, UR 4.1%) and the Dec 10 CPI, which lands the day after the Fed decides.",
     "Plumbing: CME posted a record November ADV of 39.5M (+19% y/y), with all-time monthly records in Treasury F&O (14.2M) and equity index (11.5M). That is the volume signature of a hiking cycle and the reason Treasury futures are the instrument of the moment."
   ],
-  "markets_asof": "Pre-market ≈6:20 AM CT (indices/rates = Wed close)",
+  "markets_asof": "≈9:15 AM CT (some tiles pre-ISM or Wed close, as noted)",
   "markets": [
     {
       "label": "S&P 500",
-      "value": "7,401.26",
-      "change": "−2.94 (−0.04%)",
-      "dir": "flat",
-      "note": "Wed close (AP); futures ≈−0.4–0.5% pre-market"
+      "value": "≈7,348",
+      "change": "≈−53 (−0.72%)",
+      "dir": "down",
+      "note": "8:33 AM CT, single live report"
     },
     {
       "label": "Dow",
       "value": "51,257.32",
-      "change": "+321.99 (+0.63%)",
-      "dir": "up",
-      "note": "7th straight gain"
+      "change": "—",
+      "dir": "flat",
+      "note": "Thu open level not confirmed; Wed close shown"
     },
     {
       "label": "Nasdaq Comp",
       "value": "24,689.01",
-      "change": "−111.03 (−0.4%)",
-      "dir": "down",
-      "note": "Nvidia ≈−3%; NQ futures ≈−0.4% pre-market"
+      "change": "—",
+      "dir": "flat",
+      "note": "Thu open level not confirmed; Wed close shown; CRM ≈−10.4%"
     },
     {
       "label": "Russell 2000",
       "value": "2,781.24",
-      "change": "+15.18 (+0.5%)",
-      "dir": "up"
+      "change": "—",
+      "dir": "flat",
+      "note": "Thu open level not confirmed; Wed close shown"
     },
     {
       "label": "UST 2Y",
-      "value": "≈4.86–4.87%",
-      "change": "≈+1–3bp",
-      "dir": "up",
-      "note": "Wed close"
+      "value": "≈4.85%",
+      "change": "≈−1bp",
+      "dir": "down",
+      "note": "CNBC, pre-ISM"
     },
     {
       "label": "UST 10Y",
-      "value": "≈5.07%",
-      "change": "≈+1bp",
-      "dir": "up",
-      "note": "2nd straight close >5%; ≈5.06% early Thu"
+      "value": "≈5.06%",
+      "change": "≈−2bp",
+      "dir": "down",
+      "note": "CNBC, pre-ISM; still >5%"
     },
     {
       "label": "UST 30Y",
       "value": "≈5.42%",
-      "change": "≈+1bp",
-      "dir": "up",
-      "note": "Wed close"
+      "change": "—",
+      "dir": "flat",
+      "note": "Wed close; no Thu quote found"
     },
     {
       "label": "Fed funds",
       "value": "3.75–4.00%",
-      "change": "Dec 9 +25bp ≈91%",
+      "change": "Dec 9 +25bp ≈91–100%",
       "dir": "up",
-      "note": "CME FedWatch via Saxo; rest on +50bp; SOFR 4.02%"
+      "note": "FedWatch readings differ by source"
     },
     {
       "label": "Gold (spot)",
-      "value": "≈$3,640–3,670",
-      "change": "≈flat to +0.4%",
-      "dir": "flat",
-      "note": "Sources conflict; one pre-market report has >$3,700"
+      "value": "≈$3,680–3,750",
+      "change": "up",
+      "dir": "up",
+      "note": "USAGold ≈$3,679; Kitco >$3,750 after claims"
     },
     {
       "label": "Silver (spot)",
-      "value": "≈$45.8",
-      "change": "≈+3%",
-      "dir": "up"
+      "value": "≈$46",
+      "change": "up",
+      "dir": "up",
+      "note": "Gold/silver ratio ≈80"
     },
     {
       "label": "Copper (LME 3M)",
-      "value": "≈$12,150–12,290/t",
-      "change": "—",
-      "dir": "flat",
-      "note": "Comex ≈$5.6/lb"
+      "value": "≈$12,447/t",
+      "change": "+84 (≈+0.7%)",
+      "dir": "up",
+      "note": "SP Angel; 3rd straight gain"
     },
     {
       "label": "WTI (Jan)",
       "value": "≈$87",
-      "change": "Wed settle $86.99 (+$0.58)",
-      "dir": "up"
+      "change": "—",
+      "dir": "flat",
+      "note": "Wed settle $86.99; no Thu quote found"
     },
     {
       "label": "Brent (Feb)",
-      "value": "≈$95.5–95.9",
-      "change": "≈+0.2–0.6%",
-      "dir": "up",
-      "note": "Wed settle $95.33"
+      "value": "<$95",
+      "change": "down",
+      "dir": "down",
+      "note": "CNBC: slipped below $95 (Wed settle $95.33)"
     },
     {
       "label": "USD/JPY",
-      "value": "≈160.85",
-      "change": "off 161.47 high",
+      "value": "≈160.2",
+      "change": "≈−0.4% from 160.85",
       "dir": "down",
-      "note": "DXY: no reliable quote found"
+      "note": "Off ≈161.5 after Bessent–Katayama call"
     }
   ],
   "calendar": [
@@ -405,5 +408,50 @@
     }
   ],
   "caveats": "WSJ, NYT and Tribune stories were sourced through Reuters press digests, Crain's newsletter previews and other outlets' coverage, because the papers themselves are paywalled and direct fetches were blocked. Index and Treasury figures are Wednesday closes, and pre-market futures are approximate, with sources ranging from −0.1% to −0.7%. Gold quotes conflict ($3,640–3,741), so we show the range from mainstream feeds. No reliable DXY or KBW Bank Index (BKX) level was found. The jobless-claims consensus varies by source (188–195K).",
-  "updates": []
+  "updates": [
+    {
+      "at": "2026-12-03T15:17:24Z",
+      "label": "Post-open",
+      "headline": "Data came in hot on activity but cooler on prices: claims hit a 57-year low (181K) and ISM services beat at 55.8 with prices paid easing, while the Bessent–Katayama call pulled USD/JPY back to ≈160.2 and stocks opened ≈0.7% lower on Salesforce.",
+      "points": [
+        "Jobless claims (wk to Nov 28): 181K vs ≈195K consensus and 191K prior (revised from the 189K in our calendar). Lowest since May 1969, though Thanksgiving week distorts seasonals. Continuing claims rose 44K to 1.73M and the 4-week average is 194K.",
+        "ISM services (Nov): 55.8 vs 54.5 consensus and prior. New orders 61.9 (from 55.9, highest since Dec 2021), employment 48.9 (from 51.4, contraction) and prices paid 68.5 (from 73.0). The prices drop is the easing signal the morning brief flagged, but strong orders keep the Dec 9 hike locked in.",
+        "Rates before ISM: CNBC had the 10Y ≈5.056% (−≈2bp) and the 2Y ≈4.851% (−1bp), with Brent slipping under $95. The 10Y is still above 5%. FedWatch Dec +25bp reads ≈91–100% depending on the source. No post-ISM yield print was confirmed at writing.",
+        "FX: after the Bessent–Katayama call, USD/JPY fell from ≈161.5 to ≈160.2–160.25 (FXStreet), which markets read as verbal intervention. There was no official readout. Citi sees the next real intervention before ≈164, the July level.",
+        "Equities and metals: S&P ≈7,348 (−0.72%) at 8:33 AM CT, with CRM ≈$172 (−10.4%). Gold is up, with quotes ranging from ≈$3,679 (USAGold) to above $3,750 (Kitco) after claims. Silver is >$46 and the gold/silver ratio is near 80. LME copper is ≈$12,447/t, up for a 3rd day despite the strong dollar."
+      ],
+      "simple": "Two reports came out this morning. Jobless claims count people newly filing for unemployment, and almost nobody was laid off last week. The ISM survey asks service companies how business is going, and they said new orders are the strongest in nearly five years while their own cost increases slowed a bit. That combination tells the Fed the economy is still running hot enough to justify raising rates next week. Separately, the U.S. and Japanese finance chiefs talked about the weak yen, which nudged the dollar down against it.",
+      "sources": [
+        {
+          "name": "Reuters via Investing.com (claims)",
+          "url": "https://www.investing.com/news/economic-indicators/us-weekly-jobless-claims-decline-further-5064579"
+        },
+        {
+          "name": "Reuters via Investing.com (ISM services)",
+          "url": "https://www.investing.com/news/economy-news/us-services-sector-activity-rises-in-november-as-orders-jump-to-near-fiveyear-high-5064910"
+        },
+        {
+          "name": "CNBC (Treasury yields)",
+          "url": "https://www.cnbc.com/2026/12/03/treasury-yields-bonds-fed.html"
+        },
+        {
+          "name": "FXStreet (yen / Katayama–Bessent)",
+          "url": "https://www.fxstreet.com/analysis/katayama-bessent-call-saps-energy-from-yen-bears-202612031214"
+        },
+        {
+          "name": "Kitco (gold/silver)",
+          "url": "https://www.kitco.com/news/article/2026-12-03/gold-surges-above-3750-silver-rallies-us-jobless-claims-fall-kitco-am"
+        },
+        {
+          "name": "USAGold (metals)",
+          "url": "https://www.usagold.com/daily-precious-metals-market-report-december-3-2026/"
+        },
+        {
+          "name": "SP Angel via Share-Talk (copper)",
+          "url": "https://www.share-talk.com/sp-angel-todays-market-view-thursday-3rd-december-2026/"
+        }
+      ]
+    }
+  ],
+  "updatedAt": "2026-12-03T15:17:24Z"
 }
