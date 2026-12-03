@@ -11,89 +11,89 @@
     "Oil keeps the inflation story alive. Hormuz tanker attacks have Brent ≈$95.5–95.9 after a Wednesday settle of $95.33 (+$0.54), and WTI settled $86.99. That is a direct input to breakevens and the long end ahead of Friday's payrolls (cons ≈86–90K, UR 4.1%) and the Dec 10 CPI, which lands the day after the Fed decides.",
     "Plumbing: CME posted a record November ADV of 39.5M (+19% y/y), with all-time monthly records in Treasury F&O (14.2M) and equity index (11.5M). That is the volume signature of a hiking cycle and the reason Treasury futures are the instrument of the moment."
   ],
-  "markets_asof": "≈10:00–11:00 AM CT (latest found; 30Y is Wed close)",
+  "markets_asof": "Thu close (stocks/oil/yields); metals ≈10:07 AM CT COMEX read",
   "markets": [
     {
       "label": "S&P 500",
-      "value": "≈7,403",
-      "change": "≈+2 (≈flat)",
+      "value": "7,405.97",
+      "change": "+0.06%",
       "dir": "flat",
-      "note": "≈10:30 AM CT; rebounded from −0.7% open"
+      "note": "Close"
     },
     {
       "label": "Dow",
-      "value": "≈51,079",
-      "change": "≈−178 (−0.3%)",
+      "value": "51,156.87",
+      "change": "−100.45 (−0.2%)",
       "dir": "down",
-      "note": "≈10:30 AM CT"
+      "note": "Snaps 7-day win streak"
     },
     {
       "label": "Nasdaq Comp",
-      "value": "≈24,804",
-      "change": "≈+115 (+0.5%)",
+      "value": "24,773.02",
+      "change": "+0.34%",
       "dir": "up",
-      "note": "≈10:30 AM CT; tech/cyber lead, CRM ≈−10%"
+      "note": "Cyber stocks led; NVDA ≈−3%"
     },
     {
       "label": "UST 2Y",
-      "value": "≈4.79–4.82%",
-      "change": "≈−5 to −7bp",
-      "dir": "down",
-      "note": "Haven bid; sources differ on timing"
+      "value": "≈4.86%",
+      "change": "≈flat",
+      "dir": "flat",
+      "note": "NY close, single source"
     },
     {
       "label": "UST 10Y",
-      "value": "≈5.01–5.03%",
-      "change": "≈−4 to −6bp",
-      "dir": "down",
-      "note": "Still just above 5%"
+      "value": "≈5.07%",
+      "change": "≈+1bp",
+      "dir": "up",
+      "note": "Intraday low ≈5.01%; 3rd close >5%"
     },
     {
       "label": "UST 30Y",
       "value": "≈5.42%",
-      "change": "—",
-      "dir": "flat",
-      "note": "Wed close; no Thu quote found"
+      "change": "≈+1bp",
+      "dir": "up",
+      "note": "NY close, single source"
     },
     {
       "label": "Fed funds",
       "value": "3.75–4.00%",
-      "change": "Dec 9 +25bp ≈92%",
+      "change": "Dec 9 +25bp ≈91–92%",
       "dir": "up",
-      "note": "FedWatch via Yahoo/24/7"
+      "note": "No fresh afternoon FedWatch read"
     },
     {
-      "label": "Gold (spot)",
-      "value": "≈$3,760",
-      "change": "≈+2.1–2.8%",
+      "label": "Gold (COMEX)",
+      "value": "≈$3,779",
+      "change": "≈+2.7%",
       "dir": "up",
-      "note": "Kitco ≈$3,764; Investing.com ≈$3,758 (morning reads)"
+      "note": "≈10:07 AM CT; no settle found"
     },
     {
-      "label": "Silver (spot)",
-      "value": "≈$46.2–46.5",
-      "change": "≈+4%",
+      "label": "Silver (COMEX)",
+      "value": "≈$46.5",
+      "change": "≈+4.0%",
       "dir": "up",
-      "note": "Kitco spot / COMEX"
+      "note": "≈10:07 AM CT; no settle found"
     },
     {
       "label": "Copper (COMEX)",
       "value": "≈$5.67/lb",
       "change": "≈+0.1%",
       "dir": "flat",
-      "note": "≈10:07 AM CT snapshot"
+      "note": "≈10:07 AM CT"
     },
     {
       "label": "WTI (Jan)",
-      "value": "≈$85.00",
-      "change": "≈−2.3%",
+      "value": "≈$84.86",
+      "change": "≈−2.5%",
       "dir": "down",
-      "note": "≈10:07 AM CT snapshot"
+      "note": "US crude build (Qz)"
     },
     {
       "label": "Brent (Feb)",
-      "value": "≈$93.4",
-      "change": "≈−2%",
+      "value": "≈$93.19",
+      "change": "≈−2.2%",
       "dir": "down",
       "note": "Wed settle $95.33"
     },
@@ -102,14 +102,14 @@
       "value": "≈160.3",
       "change": "off 161.47 high",
       "dir": "down",
-      "note": "DXY ≈104.7–105.1, near 21-mo high"
+      "note": "Midday read; no close found"
     },
     {
       "label": "Bitcoin",
-      "value": "≈$51–53K",
-      "change": "≈−10 to −15%",
+      "value": "≈$54.6K",
+      "change": "≈−8%",
       "dir": "down",
-      "note": "2-yr low on NSA encryption warning"
+      "note": "Low ≈$51K on NSA encryption warning"
     }
   ],
   "calendar": [
@@ -410,6 +410,45 @@
   "caveats": "WSJ, NYT and Tribune stories were sourced through Reuters press digests, Crain's newsletter previews and other outlets' coverage, because the papers themselves are paywalled and direct fetches were blocked. Index and Treasury figures are Wednesday closes, and pre-market futures are approximate, with sources ranging from −0.1% to −0.7%. Gold quotes conflict ($3,640–3,741), so we show the range from mainstream feeds. No reliable DXY or KBW Bank Index (BKX) level was found. The jobless-claims consensus varies by source (188–195K).",
   "updates": [
     {
+      "at": "2026-12-03T21:17:18Z",
+      "label": "Close",
+      "headline": "Treasuries gave back the whole morning haven rally: the 10Y went from ≈5.01% back to ≈5.07% for a third close above 5%. The S&P finished flat (+0.06%) and the Dow ended its 7-day win streak, while gold (+≈2.7%) and silver (+≈4%) held their gains and oil fell ≈2.5%.",
+      "points": [
+        "Rates reversal (correction to Midday): the −4 to −6bp move we reported did not last. The 10Y bottomed ≈5.01% in the morning and closed ≈5.07% (+≈1bp, one wrap says it touched 5.09%). The 2Y closed ≈4.86% (≈flat) and the 30Y ≈5.42% (+≈1bp). Strong ISM new orders (61.9) and the 181K claims print beat the crypto-driven haven bid. Closing yields come from a single wire, so treat them as approximate.",
+        "Stocks at the close (CNBC): S&P 500 7,405.97 (+0.06%), Nasdaq 24,773.02 (+0.34%), Dow 51,156.87 (−100.45, −0.2%), ending a 7-session Dow win streak. Salesforce finished ≈−9 to −10.5%. Nvidia ended ≈−3% (one report: −3.3% to $151.51) after Huang's Senate testimony, and cybersecurity stocks led the Nasdaq.",
+        "Commodities: WTI ≈$84.86 (−2.5%) and Brent ≈$93.19 (−2.2%) (Qz). A US crude stock build outweighed the Hormuz risk, even with flows at 53% of prewar levels. Gold ≈$3,779 (+≈2.7%), silver ≈$46.5 (+≈4%) and copper ≈$5.67/lb (flat) in late-morning COMEX reads; no official settles were found. Bitcoin is ≈$54.6K (−≈8%), off its ≈$51K low.",
+        "Thesis check: the morning's call that 'rates set the day' held up at the close. Yields ended where they started despite a 10%+ crypto crash, and Dec 9 +25bp is still ≈91–92% (no new FedWatch read found). Lower oil is the one input that helps breakevens.",
+        "Tomorrow (Fri Dec 4): the November jobs report at 7:30 AM CT is the last big data point before the FOMC, with consensus ≈86–90K and UR 4.1%. A print well above ≈150K could put the 50bp tail back in play and test 10Y highs. Watch the 2Y around 4.86% and USD/JPY ≈160 (the 162.8–164 zone is where intervention risk rises)."
+      ],
+      "simple": "Bond prices jumped in the morning as scared investors sold bitcoin and bought safe US government debt. That pushed yields (the interest rate the government pays to borrow) down. By the close, strong economic data had pulled yields right back up, because a busy economy keeps the Fed on track to raise rates next week, and that keeps loan and mortgage costs high. Gold and silver kept their gains as a different kind of safe haven, while oil fell on news of a US supply build, which helps a little on inflation.",
+      "sources": [
+        {
+          "name": "CNBC (stock close)",
+          "url": "https://www.cnbc.com/2026/12/02/stock-market-today-live-updates.html"
+        },
+        {
+          "name": "Yahoo Finance (live blog)",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-crypto-encryption-nvidia-ceo-jensen-huang-173424234.html"
+        },
+        {
+          "name": "Longbridge (Treasury close)",
+          "url": "https://longbridge.com/en/news/307658511"
+        },
+        {
+          "name": "Spectrum News / AP (bitcoin, 10Y)",
+          "url": "https://spectrumlocalnews.com/tx/austin/business/2026/12/03/bitcoin-falls-nvidia-moves"
+        },
+        {
+          "name": "Qz (oil)",
+          "url": "https://qz.com/oil-slides-us-crude-buildup-hormuz-shipping-fears-120326"
+        },
+        {
+          "name": "COMEX Live (metals snapshot)",
+          "url": "https://comexlive.org/"
+        }
+      ]
+    },
+    {
       "at": "2026-12-03T18:17:29Z",
       "label": "Midday",
       "headline": "An NSA warning that AI labs found weaknesses in encryption now in use crashed bitcoin ≈10–15% to a 2-year low and sent money into gold (+≈2.5%), silver (+≈4%) and Treasuries (10Y ≈5.01–5.03%, −4 to −6bp), while the Nasdaq shook off Salesforce and Huang's testimony to trade ≈+0.5%.",
@@ -504,5 +543,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-03T18:17:29Z"
+  "updatedAt": "2026-12-03T21:17:18Z"
 }
