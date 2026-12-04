@@ -11,105 +11,103 @@
     "Politics and the Fed: Trump said Warsh called him before next week's meeting and that rates should go down, not up. Markets ignored it, and the Fed is in its blackout through Dec 10. On the banking side, bank trade groups (BPI, ABA) are dropping their stress-test lawsuit against the Fed after its overhaul of the exam.",
     "Next week's setup: the 3Y auction is Monday Dec 7, CME Securities Clearing launches the same day (pending approvals) ahead of the Dec 31 Treasury clearing mandate, the FOMC and dots come Wednesday Dec 9 at 1 PM CT, and CPI plus the 30Y reopening are Thursday Dec 10."
   ],
-  "markets_asof": "Pre-market ≈6:15 AM CT Fri (index levels are Thu closes; futures % from early-morning wires)",
+  "markets_asof": "≈9:20 AM CT (stocks as of 9:50 AM ET; other figures from post-payrolls wires)",
   "markets": [
     {
       "label": "S&P 500",
-      "value": "7,405.97",
-      "change": "Fut ≈−0.8 to −1.0%",
+      "value": "7,318.73",
+      "change": "−1.18%",
       "dir": "down",
-      "note": "Thu close +0.06%"
+      "note": "9:50 AM ET"
     },
     {
       "label": "Nasdaq Comp",
-      "value": "24,773.02",
-      "change": "NQ fut ≈−1.9 to −2.1%",
+      "value": "24,232.56",
+      "change": "−2.18%",
       "dir": "down",
-      "note": "OpenAI revenue report"
+      "note": "AI selloff, NVDA ≈−7%"
     },
     {
       "label": "Dow",
-      "value": "51,156.87",
-      "change": "Fut ≈−0.1 to −0.3%",
-      "dir": "down",
-      "note": "Thu close −0.2%"
+      "value": "51,092.05",
+      "change": "−0.13%",
+      "dir": "down"
     },
     {
       "label": "UST 2Y",
-      "value": "4.863%",
-      "change": "flat",
-      "dir": "flat",
-      "note": "CNBC, early Fri"
+      "value": "≈4.83%",
+      "change": "−5bp",
+      "dir": "down",
+      "note": "Post-NFP"
     },
     {
       "label": "UST 10Y",
-      "value": "5.066%",
-      "change": "−1bp",
+      "value": "≈5.05%",
+      "change": "−4bp",
       "dir": "down",
-      "note": "Still >5%"
+      "note": "Bull steepener"
     },
     {
       "label": "UST 30Y",
-      "value": "5.402%",
-      "change": "<−1bp",
+      "value": "—",
+      "change": "—",
       "dir": "flat",
-      "note": "CNBC, early Fri"
+      "note": "No clean intraday read"
     },
     {
       "label": "Fed funds",
       "value": "3.75–4.00%",
-      "change": "Dec 9 +25bp ≈91.5%",
+      "change": "Dec 9 +25bp ≈88–93%",
       "dir": "up",
-      "note": "+50bp ≈8.5%"
+      "note": "Post-print reads vary"
     },
     {
       "label": "Gold (spot)",
-      "value": "≈$3,632–3,648",
-      "change": "≈−2.2 to −2.7%",
+      "value": "≈$3,700–3,719",
+      "change": "≈−0.4%",
       "dir": "down",
-      "note": "After >3% Thu gain"
+      "note": "Off ≈$3,640 low"
     },
     {
       "label": "Silver (spot)",
-      "value": "≈$43.5–43.8",
-      "change": "≈−4.6 to −5.2%",
-      "dir": "down",
-      "note": "Fut Thu close $45.93"
-    },
-    {
-      "label": "Platinum",
-      "value": "$1,331.63",
-      "change": "−2.4%",
-      "dir": "down",
-      "note": "Early Asia read"
+      "value": "≈$44.5",
+      "change": "≈−4%",
+      "dir": "down"
     },
     {
       "label": "Copper (LME 3M)",
-      "value": "≈$12,320–12,424/t",
-      "change": "Thu ≈+0.5%",
+      "value": "—",
+      "change": "—",
       "dir": "flat",
-      "note": "No clean Fri read"
+      "note": "No Fri read"
     },
     {
       "label": "WTI / Brent",
-      "value": "≈$84.86 / ≈$93.19",
-      "change": "Thu ≈−2.5% / −2.2%",
+      "value": "≈$83.5 / ≈$92.5",
+      "change": "lower",
       "dir": "down",
-      "note": "No Fri quote found"
+      "note": "Brent = Feb"
     },
     {
-      "label": "Dollar",
-      "value": "21-month high",
-      "change": "USD/JPY <161",
+      "label": "Dollar (DXY)",
+      "value": "≈104.70",
+      "change": "≈−0.45% on print",
+      "dir": "down",
+      "note": "From ≈105.17 pre-NFP"
+    },
+    {
+      "label": "Nvidia",
+      "value": "—",
+      "change": "≈−7% at open",
+      "dir": "down",
+      "note": "10-Q delay report"
+    },
+    {
+      "label": "UMich sentiment",
+      "value": "55.7",
+      "change": "vs 53.0 exp",
       "dir": "up",
-      "note": "No DXY level confirmed"
-    },
-    {
-      "label": "Nvidia (pre)",
-      "value": "≈$145.32",
-      "change": "≈−3.5 to −4.3%",
-      "dir": "down",
-      "note": "Oracle ≈−4 to −5%"
+      "note": "10-month high"
     }
   ],
   "calendar": [
@@ -380,5 +378,50 @@
     }
   ],
   "caveats": "WSJ and NYT items were sourced through MarketScreener/Reuters reports and a Boursorama translation of the NYT press digest, because those papers are paywalled. Direct page fetches were blocked this run, so all figures come from search-result summaries. Futures percentages differ by timestamp (TipRanks 5:35 AM ET vs Benzinga later), so ranges are shown. Gold, silver and copper quotes conflict across feeds, and no Friday oil quote or confirmed DXY level was found, so oil tiles are Thursday levels. The Chicago bucket uses the Sun-Times, Front Office Sports and Chicago Business Journal because Tribune and Crain's pages were unavailable, and the Ferrara item's date is unconfirmed. The 3Y auction size and the 10Y reopening date for next week were not confirmed.",
-  "updates": []
+  "updates": [
+    {
+      "at": "2026-12-04T15:17:24Z",
+      "label": "Post-open",
+      "headline": "Payrolls fell 6K (vs ≈+90K expected) with −78K of revisions, yet UR dropped to 4.0% and UMich jumped to 55.7, so the Dec 9 hike stays ≈90% priced while the AI selloff deepens: Nasdaq ≈−2.2% with Nvidia ≈−7% on a delayed 10-Q.",
+      "points": [
+        "Jobs: NFP −6K vs ≈+86–90K consensus; Sep revised to +3K (from +60K) and Oct to +144K (from +165K), −78K combined. UR 4.0% (from 4.1%) but only because the labor force shrank 178K. AHE +3.0% y/y vs 3.2% prior.",
+        "UMich Dec prelim 55.7 vs 53.0 expected (51.5 prior), a 10-month high; expectations 58.8 (52.9). 1Y inflation expectations 3.5% (3.7%), 5–10Y 3.2% (3.3%).",
+        "Rates: bull steepener, 2Y ≈4.83% (−5bp) and 10Y ≈5.05% (−4bp) per Bloomberg, 2s10s ≈+22bp. DXY slipped ≈105.17→104.70 on the print (FXEmpire). FedWatch Dec +25bp read anywhere from ≈88% to ≈92.6% across post-print snapshots; the hike is not in doubt, the January follow-up is what got softer.",
+        "Equities (9:50 AM ET, CNBC via search): S&P 7,318.73 (−1.18%), Nasdaq 24,232.56 (−2.18%), Dow 51,092.05 (−0.13%). Nvidia opened ≈−7% after a Semafor report that its 10-Q (due today) will be delayed amid an internal probe; Oracle ≈−5.8%, AMD ≈−5.2%. DocuSign +21% on earnings.",
+        "Metals bounced off the lows as the dollar and yields eased: spot gold ≈$3,700–3,719 (Kitco, ≈−0.4%), up from ≈$3,640 pre-print; silver ≈$44.5 (≈−4%). WTI ≈$83.5, Brent (Feb) ≈$92.5. Morning thesis correction: the dollar is no longer at its high and Treasuries, not just USD, are now catching a bid."
+      ],
+      "simple": "The government's monthly jobs count (nonfarm payrolls) showed employers cut jobs in November instead of adding them, and earlier months were marked down too. That normally pushes interest rates down, and short-term Treasury yields (the interest the government pays to borrow) did fall a bit. But the unemployment rate dropped and a consumer survey came in upbeat, so traders still expect the Fed to raise rates next Wednesday. Separately, tech stocks are falling hard on worries that AI spending is outrunning AI revenue, and on Nvidia holding back a required quarterly filing.",
+      "sources": [
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html"
+        },
+        {
+          "name": "CBS News",
+          "url": "https://www.cbsnews.com/news/november-jobs-report-us-hiring-unemployment-rate/"
+        },
+        {
+          "name": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-04/treasuries-rise-after-weak-jobs-report-pares-fed-rate-hike-bets"
+        },
+        {
+          "name": "Bloomberg (UMich)",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-04/us-consumer-sentiment-rises-to-10-month-high-on-economic-outlook"
+        },
+        {
+          "name": "FXEmpire",
+          "url": "https://www.fxempire.com/forecasts/article/us-non-farm-payrolls-fall-by-6000-dollar-and-treasury-yields-retreat-1649783"
+        },
+        {
+          "name": "Kitco",
+          "url": "https://www.kitco.com/news/article/2026-12-04/gold-silver-retreat-us-payrolls-unexpectedly-decline-kitco-am-report"
+        },
+        {
+          "name": "Reuters via TradingView",
+          "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L4N47F11Y:0-nasdaq-s-p-500-open-lower-as-nvidia-falls-on-report-of-delayed-quarterly-filing/"
+        }
+      ]
+    }
+  ],
+  "updatedAt": "2026-12-04T15:17:24Z"
 }
