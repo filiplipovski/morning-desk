@@ -11,100 +11,100 @@
     "Politics and the Fed: Trump said Warsh called him before next week's meeting and that rates should go down, not up. Markets ignored it, and the Fed is in its blackout through Dec 10. On the banking side, bank trade groups (BPI, ABA) are dropping their stress-test lawsuit against the Fed after its overhaul of the exam.",
     "Next week's setup: the 3Y auction is Monday Dec 7, CME Securities Clearing launches the same day (pending approvals) ahead of the Dec 31 Treasury clearing mandate, the FOMC and dots come Wednesday Dec 9 at 1 PM CT, and CPI plus the 30Y reopening are Thursday Dec 10."
   ],
-  "markets_asof": "≈12:15 PM CT (index ETF and yield reads vary across feeds)",
+  "markets_asof": "≈3:15 PM CT (Fri close; some figures late-session, not final)",
   "markets": [
     {
       "label": "S&P 500",
-      "value": "—",
-      "change": "≈−1.2%",
+      "value": "≈7,306",
+      "change": "≈−1.3%",
       "dir": "down",
-      "note": "SPY −1.23% late AM"
+      "note": "Late session"
     },
     {
-      "label": "Nasdaq-100 (QQQ)",
-      "value": "—",
-      "change": "≈−2.56%",
-      "dir": "down",
-      "note": "12:01 PM CT"
+      "label": "Nasdaq Composite",
+      "value": "≈24,171",
+      "change": "≈−2.4%",
+      "dir": "down"
     },
     {
       "label": "Dow",
-      "value": "—",
-      "change": "—",
-      "dir": "flat",
-      "note": "No fresh midday read"
+      "value": "≈51,123",
+      "change": "≈−0.1%",
+      "dir": "down"
+    },
+    {
+      "label": "Russell 2000",
+      "value": "≈2,776",
+      "change": "≈−0.1%",
+      "dir": "down"
     },
     {
       "label": "UST 2Y",
-      "value": "≈4.81%",
+      "value": "≈4.78–4.83%",
       "change": "≈−5bp",
       "dir": "down"
     },
     {
       "label": "UST 10Y",
-      "value": "≈5.00–5.03%",
-      "change": "−5 to −7bp",
-      "dir": "down",
-      "note": "Testing 5%"
+      "value": "≈5.00–5.04%",
+      "change": "−4 to −7bp",
+      "dir": "down"
     },
     {
       "label": "UST 30Y",
       "value": "≈5.36–5.39%",
       "change": "−3 to −6bp",
-      "dir": "down"
+      "dir": "down",
+      "note": "Midday read; no close found"
     },
     {
       "label": "Fed funds",
       "value": "3.75–4.00%",
-      "change": "Dec +25bp ≈92–95%",
+      "change": "Dec +25bp ≈90%+",
       "dir": "up",
-      "note": "Jan ≈65–77%"
+      "note": "≈3 hikes priced by Jun 2027"
     },
     {
       "label": "Gold (spot)",
-      "value": "≈$3,727–3,753",
-      "change": "≈flat",
+      "value": "≈$3,700–3,750",
+      "change": "≈flat to −1%",
       "dir": "flat",
-      "note": "Low $3,630"
+      "note": "No settle found; COMEX Feb $3,680.60 pre-data"
     },
     {
       "label": "Silver (spot)",
       "value": "≈$43.7–44.5",
       "change": "≈−4%",
-      "dir": "down"
+      "dir": "down",
+      "note": "Midday read"
     },
     {
       "label": "Copper (COMEX)",
       "value": "≈$5.44–5.57/lb",
       "change": "lower",
       "dir": "down",
-      "note": "Range across feeds"
+      "note": "Midday range"
     },
     {
       "label": "WTI / Brent",
-      "value": "≈$82.9 / ≈$91.1",
-      "change": "lower",
-      "dir": "down"
+      "value": "$83.15 / $91.63",
+      "change": "−1.4% / −1.4%",
+      "dir": "down",
+      "note": "Settles (Rigzone)"
     },
     {
       "label": "Dollar (DXY)",
-      "value": "104.81",
-      "change": "−0.23%",
+      "value": "≈104.8",
+      "change": "≈−0.2%",
       "dir": "down",
-      "note": "Pre-NFP high 105.16"
+      "note": "Off 105.16 high"
     },
     {
       "label": "Nvidia",
-      "value": "≈$137.4",
-      "change": "≈−8.8%",
+      "value": "≈$138.92",
+      "change": "−7.7%",
       "dir": "down",
-      "note": "10-Q delay + Senate testimony"
-    },
-    {
-      "label": "USD/JPY",
-      "value": "≈160.50",
-      "change": "lower",
-      "dir": "down"
+      "note": "≈$281B value lost"
     }
   ],
   "calendar": [
@@ -377,6 +377,49 @@
   "caveats": "WSJ and NYT items were sourced through MarketScreener/Reuters reports and a Boursorama translation of the NYT press digest, because those papers are paywalled. Direct page fetches were blocked this run, so all figures come from search-result summaries. Futures percentages differ by timestamp (TipRanks 5:35 AM ET vs Benzinga later), so ranges are shown. Gold, silver and copper quotes conflict across feeds, and no Friday oil quote or confirmed DXY level was found, so oil tiles are Thursday levels. The Chicago bucket uses the Sun-Times, Front Office Sports and Chicago Business Journal because Tribune and Crain's pages were unavailable, and the Ferrara item's date is unconfirmed. The 3Y auction size and the 10Y reopening date for next week were not confirmed.",
   "updates": [
     {
+      "at": "2026-12-04T21:17:12Z",
+      "label": "Close",
+      "headline": "Friday ended as a split tape: the AI rout held into the bell (Nasdaq ≈−2.4%, Nvidia −7.7% to ≈$138.92, its third-worst day of 2026) while Treasuries kept the payrolls rally with the 10Y pinned near 5.00%, and the Dec 9 hike is still the base case.",
+      "points": [
+        "Equities (late session, not confirmed closes): S&P 500 ≈7,306 (≈−1.3%), Nasdaq Composite ≈24,171 (≈−2.4%), Dow ≈51,123 (≈−0.1%), Russell 2000 ≈2,776 (≈−0.1%). Nvidia ≈$138.92 (−7.7%), ≈$281B of market value gone (Benzinga). Bitcoin slipped below $50K. The damage was concentrated in AI and chips; the Dow and small caps barely moved.",
+        "Rates: 10Y ≈5.00–5.04% (−4 to −7bp; CNBC vs Reuters), 2Y ≈4.78–4.83%. Bull steepener intact into the weekend. Even after the miss, fed funds futures still price roughly three 25bp hikes by June 2027 (Private Banker). Reuters' take: the data won't stop a Dec 9 hike but could make Warsh's press conference sound more balanced.",
+        "Commodities: WTI (Jan) settled $83.15 and Brent (Feb) $91.63, both −1.4% (Rigzone), with Brent down on the week. COMEX gold Feb was $3,680.60 (−2.4%) before the data vs Thursday's $3,770.90 settle; spot then bounced to ≈$3,700–3,750. No confirmed gold/silver/copper settles found, so metals tiles carry the midday reads. DXY ≈−0.2%, off the 105.16 high.",
+        "Morning-thesis check: the headline said the dollar sat at a 21-month high and Treasuries were holding. By the close the dollar had faded and bonds had rallied, so the AI shock ended up hitting equities and silver, not rates.",
+        "Next week: Mon Dec 7, 3-year note auction and the planned CME Securities Clearing launch (pending approvals); Wed Dec 9, FOMC + dots + Warsh press conference (+25bp to 4.00–4.25% ≈90%+ priced); Thu Dec 10, Nov CPI and the 30-year reopening. Fed blackout runs through Dec 10. No notable bank M&A or IPO news this afternoon."
+      ],
+      "simple": "Two separate stories collided today. Tech stocks fell hard because investors worry AI companies like OpenAI aren't making money as fast as hoped, which threatens chipmakers like Nvidia that sell to them. Meanwhile a weak jobs report made bonds more attractive, so their yields (the interest rate the government pays to borrow) dipped. The Fed is still expected to raise its rate next Wednesday, but traders now think it may slow down after that, which matters for mortgage rates and bank lending costs.",
+      "sources": [
+        {
+          "name": "Benzinga",
+          "url": "https://www.benzinga.com/markets/equities/26/12/63884869/stock-market-today-nvidia-10q-filing-delay-health-care-jobs-report"
+        },
+        {
+          "name": "MarketDownToday",
+          "url": "https://marketdowntoday.com/"
+        },
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/04/treasury-yields-bonds-fed.html"
+        },
+        {
+          "name": "Reuters via Investing.com",
+          "url": "https://www.investing.com/news/economic-indicators/instant-view-soft-november-jobs-report-complicates-fed-math-5067510"
+        },
+        {
+          "name": "The Private Banker",
+          "url": "https://leprivatebanker.com/2026/12/04/treasury-rate-regime-after-the-payroll-miss-overheating-reading-holds-as-futures-still-price-three-fed-hikes/"
+        },
+        {
+          "name": "Rigzone",
+          "url": "https://www.rigzone.com/news/oil_ends_week_lower_amid_market_slump-04-dec-2026-185247-article"
+        },
+        {
+          "name": "Invezz",
+          "url": "https://invezz.com/ca/news/2026/12/04/gold-price-today-stays-below-dollar3700-ahead-of-payrolls-data/"
+        }
+      ]
+    },
+    {
       "at": "2026-12-04T18:16:56Z",
       "label": "Midday",
       "headline": "The AI rout is deepening into midday (Nasdaq-100 ≈−2.6%, Nvidia ≈−8.8% to ≈$137) while Treasuries extend the payrolls rally, with the 10Y testing 5.00%. January hike odds have slipped to ≈65–77%, but next Wednesday's hike is still ≈92–95% priced.",
@@ -467,5 +510,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-04T18:16:56Z"
+  "updatedAt": "2026-12-04T21:17:12Z"
 }
