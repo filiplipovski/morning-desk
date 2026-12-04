@@ -11,103 +11,100 @@
     "Politics and the Fed: Trump said Warsh called him before next week's meeting and that rates should go down, not up. Markets ignored it, and the Fed is in its blackout through Dec 10. On the banking side, bank trade groups (BPI, ABA) are dropping their stress-test lawsuit against the Fed after its overhaul of the exam.",
     "Next week's setup: the 3Y auction is Monday Dec 7, CME Securities Clearing launches the same day (pending approvals) ahead of the Dec 31 Treasury clearing mandate, the FOMC and dots come Wednesday Dec 9 at 1 PM CT, and CPI plus the 30Y reopening are Thursday Dec 10."
   ],
-  "markets_asof": "≈9:20 AM CT (stocks as of 9:50 AM ET; other figures from post-payrolls wires)",
+  "markets_asof": "≈12:15 PM CT (index ETF and yield reads vary across feeds)",
   "markets": [
     {
       "label": "S&P 500",
-      "value": "7,318.73",
-      "change": "−1.18%",
+      "value": "—",
+      "change": "≈−1.2%",
       "dir": "down",
-      "note": "9:50 AM ET"
+      "note": "SPY −1.23% late AM"
     },
     {
-      "label": "Nasdaq Comp",
-      "value": "24,232.56",
-      "change": "−2.18%",
+      "label": "Nasdaq-100 (QQQ)",
+      "value": "—",
+      "change": "≈−2.56%",
       "dir": "down",
-      "note": "AI selloff, NVDA ≈−7%"
+      "note": "12:01 PM CT"
     },
     {
       "label": "Dow",
-      "value": "51,092.05",
-      "change": "−0.13%",
-      "dir": "down"
-    },
-    {
-      "label": "UST 2Y",
-      "value": "≈4.83%",
-      "change": "−5bp",
-      "dir": "down",
-      "note": "Post-NFP"
-    },
-    {
-      "label": "UST 10Y",
-      "value": "≈5.05%",
-      "change": "−4bp",
-      "dir": "down",
-      "note": "Bull steepener"
-    },
-    {
-      "label": "UST 30Y",
       "value": "—",
       "change": "—",
       "dir": "flat",
-      "note": "No clean intraday read"
+      "note": "No fresh midday read"
+    },
+    {
+      "label": "UST 2Y",
+      "value": "≈4.81%",
+      "change": "≈−5bp",
+      "dir": "down"
+    },
+    {
+      "label": "UST 10Y",
+      "value": "≈5.00–5.03%",
+      "change": "−5 to −7bp",
+      "dir": "down",
+      "note": "Testing 5%"
+    },
+    {
+      "label": "UST 30Y",
+      "value": "≈5.36–5.39%",
+      "change": "−3 to −6bp",
+      "dir": "down"
     },
     {
       "label": "Fed funds",
       "value": "3.75–4.00%",
-      "change": "Dec 9 +25bp ≈88–93%",
+      "change": "Dec +25bp ≈92–95%",
       "dir": "up",
-      "note": "Post-print reads vary"
+      "note": "Jan ≈65–77%"
     },
     {
       "label": "Gold (spot)",
-      "value": "≈$3,700–3,719",
-      "change": "≈−0.4%",
-      "dir": "down",
-      "note": "Off ≈$3,640 low"
+      "value": "≈$3,727–3,753",
+      "change": "≈flat",
+      "dir": "flat",
+      "note": "Low $3,630"
     },
     {
       "label": "Silver (spot)",
-      "value": "≈$44.5",
+      "value": "≈$43.7–44.5",
       "change": "≈−4%",
       "dir": "down"
     },
     {
-      "label": "Copper (LME 3M)",
-      "value": "—",
-      "change": "—",
-      "dir": "flat",
-      "note": "No Fri read"
+      "label": "Copper (COMEX)",
+      "value": "≈$5.44–5.57/lb",
+      "change": "lower",
+      "dir": "down",
+      "note": "Range across feeds"
     },
     {
       "label": "WTI / Brent",
-      "value": "≈$83.5 / ≈$92.5",
+      "value": "≈$82.9 / ≈$91.1",
       "change": "lower",
-      "dir": "down",
-      "note": "Brent = Feb"
+      "dir": "down"
     },
     {
       "label": "Dollar (DXY)",
-      "value": "≈104.70",
-      "change": "≈−0.45% on print",
+      "value": "104.81",
+      "change": "−0.23%",
       "dir": "down",
-      "note": "From ≈105.17 pre-NFP"
+      "note": "Pre-NFP high 105.16"
     },
     {
       "label": "Nvidia",
-      "value": "—",
-      "change": "≈−7% at open",
+      "value": "≈$137.4",
+      "change": "≈−8.8%",
       "dir": "down",
-      "note": "10-Q delay report"
+      "note": "10-Q delay + Senate testimony"
     },
     {
-      "label": "UMich sentiment",
-      "value": "55.7",
-      "change": "vs 53.0 exp",
-      "dir": "up",
-      "note": "10-month high"
+      "label": "USD/JPY",
+      "value": "≈160.50",
+      "change": "lower",
+      "dir": "down"
     }
   ],
   "calendar": [
@@ -380,6 +377,53 @@
   "caveats": "WSJ and NYT items were sourced through MarketScreener/Reuters reports and a Boursorama translation of the NYT press digest, because those papers are paywalled. Direct page fetches were blocked this run, so all figures come from search-result summaries. Futures percentages differ by timestamp (TipRanks 5:35 AM ET vs Benzinga later), so ranges are shown. Gold, silver and copper quotes conflict across feeds, and no Friday oil quote or confirmed DXY level was found, so oil tiles are Thursday levels. The Chicago bucket uses the Sun-Times, Front Office Sports and Chicago Business Journal because Tribune and Crain's pages were unavailable, and the Ferrara item's date is unconfirmed. The 3Y auction size and the 10Y reopening date for next week were not confirmed.",
   "updates": [
     {
+      "at": "2026-12-04T18:16:56Z",
+      "label": "Midday",
+      "headline": "The AI rout is deepening into midday (Nasdaq-100 ≈−2.6%, Nvidia ≈−8.8% to ≈$137) while Treasuries extend the payrolls rally, with the 10Y testing 5.00%. January hike odds have slipped to ≈65–77%, but next Wednesday's hike is still ≈92–95% priced.",
+      "points": [
+        "Equities: QQQ ≈−2.56% at 12:01 PM CT and SPY ≈−1.23% late morning (StockTitan via search). Nvidia ≈$137.4 (−8.8% from $150.57) on the reported 10-Q delay and Huang's Senate admission that chips were likely smuggled into China. AMD ≈−9.1%, Broadcom ≈−8.2%, CoreWeave ≈−12.2% (Bloomberg via BNN). Morning correction: the pre-market NVDA read of ≈−4% has more than doubled.",
+        "Rates: the 10Y is ≈5.00–5.03% (−5 to −7bp; CNBC 5.028%, later prints ≈5.002%), the 2Y ≈4.81% (−5bp) and the 30Y ≈5.36–5.39% (−3 to −6bp). This fills in the 30Y that was missing at the open. The bull steepener holds, with 2s10s ≈+19–22bp.",
+        "Fed: FedWatch puts January +25bp at ≈65% (from ≈70% Thu) on one read and ≈77% on another; December is still ≈92–95%. Payrolls trimmed the second hike, not the first. Fed blackout runs through Dec 10, so no speakers.",
+        "FX/metals: DXY ≈104.81 (−0.23%), off the 105.16 pre-NFP high (its highest since Mar 2025), and USD/JPY ≈160.50. Gold has rebounded to ≈$3,727–3,753 from a $3,630 low, roughly flat on the day. Silver ≈$43.7–44.5 (≈−4%) and copper ≈$5.44–5.57/lb are still lower. WTI ≈$82.9, Brent ≈$91.1.",
+        "Banking/deals: quiet. Bogota Financial (BSBK) has all regulatory approvals for its GSL Savings merger and targets ≈Jan 1 closing. No large bank M&A or IPO news since the open."
+      ],
+      "simple": "Tech stocks are falling harder as the day goes on. Investors are losing confidence that the AI boom will pay off, and Nvidia, the market's biggest AI chipmaker, hasn't filed a required quarterly report on time. Money is flowing into government bonds, which pushes their yields (the interest they pay) down, and the 10-year yield is now near 5%. Traders still expect the Fed to raise rates next week, but they're less sure it will raise them again in January.",
+      "sources": [
+        {
+          "name": "StockTitan",
+          "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-4-2026"
+        },
+        {
+          "name": "BNN Bloomberg",
+          "url": "https://www.bnnbloomberg.ca/markets/2026/12/04/us-futures-mixed-as-cryptocurrencies-extend-losses-ahead-of-november-jobs-report/"
+        },
+        {
+          "name": "CNBC",
+          "url": "https://cnbc.com/amp/2026/12/04/treasury-yields-bonds-fed.html"
+        },
+        {
+          "name": "rallies.ai (TLT News)",
+          "url": "https://rallies.ai/news/us-treasury-yields-fall-as-tech-stocks-tumble-and-payrolls-show-unexpected-decline-b293f5f6773caeaf"
+        },
+        {
+          "name": "Proactive Investors",
+          "url": "https://www.proactiveinvestors.com/companies/news/1103007/nvidia-shares-fall-almost-9-after-huang-says-chips-were-likely-smuggled-into-china-1103007.html"
+        },
+        {
+          "name": "FXStreet",
+          "url": "https://www.fxstreet.com/news/gold-rallies-as-us-payrolls-shrink-fed-hawkish-bets-unchanged-202612041727"
+        },
+        {
+          "name": "Investing.com",
+          "url": "https://www.investing.com/analysis/us-dollar-near-20month-highs-as-traders-bet-on-backtoback-fed-hikes-200692923"
+        },
+        {
+          "name": "GlobeNewswire",
+          "url": "https://www.globenewswire.com/news-release/2026/12/04/3415548/0/en/bogota-savings-bank-and-gsl-savings-bank-announce-receipt-of-regulatory-approvals-and-targeted-closing-date-of-pending-merger.html"
+        }
+      ]
+    },
+    {
       "at": "2026-12-04T15:17:24Z",
       "label": "Post-open",
       "headline": "Payrolls fell 6K (vs ≈+90K expected) with −78K of revisions, yet UR dropped to 4.0% and UMich jumped to 55.7, so the Dec 9 hike stays ≈90% priced while the AI selloff deepens: Nasdaq ≈−2.2% with Nvidia ≈−7% on a delayed 10-Q.",
@@ -423,5 +467,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-04T15:17:24Z"
+  "updatedAt": "2026-12-04T18:16:56Z"
 }
