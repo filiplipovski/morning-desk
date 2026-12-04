@@ -1,0 +1,384 @@
+{
+  "date": "2026-12-04",
+  "edition": "Morning edition",
+  "generatedAt": "2026-12-04T12:20:24Z",
+  "headline": "November payrolls at 7:30 AM CT (consensus 86–90K, UR 4.1%) are the last hurdle before a Dec 9 hike that is ≈91.5% priced. The overnight shock was elsewhere: a WSJ report that OpenAI's annualized revenue stalled near $50B, ≈20% under its Q4 target, has Nasdaq futures ≈−2%, gold ≈−2.5% and silver ≈−5% with the dollar at a 21-month high, while the 10Y holds ≈5.07%.",
+  "summary": [
+    "AI shock before the open: the WSJ reports OpenAI ended November near $50B annualized revenue, ≈20% below its internal Q4 goal and about where it stood two months ago, and that it is struggling to close a $20B raise first planned at $30B. Nasdaq-100 futures are ≈−1.9 to −2.1%, S&P futures ≈−0.8 to −1.0% and Dow futures only ≈−0.1 to −0.3%. Nvidia is ≈−3.5 to −4.3% pre-market and Oracle ≈−4 to −5%.",
+    "Jobs report (7:30 AM CT): consensus is 86K (Reuters) to 90K (Bloomberg/TD) with UR 4.1%, after +165K in October. Thursday's 181K claims and ISM services new orders at 61.9 lean strong. FedWatch has +25bp on Dec 9 at ≈91.5% and +50bp at ≈8.5%. A print well above 150K brings the 50bp tail back into play, and a sub-50K print would challenge the January follow-up hike.",
+    "Rates are calm despite the equity selloff: the 10Y is ≈5.066% (−1bp), the 2Y 4.863% (flat) and the 30Y 5.402% (CNBC), so 2s10s is ≈+20bp. The haven bid is going to the dollar rather than Treasuries, which tells you the market is still positioned for hikes.",
+    "Metals reverse Thursday's crypto-driven haven bid: spot gold is ≈$3,632–3,648 (−2.2 to −2.7%) after rising >3% on Thursday, silver ≈$43.5–43.8 (−4.6 to −5.2%) and platinum $1,331.63 (−2.4%). The driver is a dollar at a 21-month high plus pre-payrolls hike pricing.",
+    "Politics and the Fed: Trump said Warsh called him before next week's meeting and that rates should go down, not up. Markets ignored it, and the Fed is in its blackout through Dec 10. On the banking side, bank trade groups (BPI, ABA) are dropping their stress-test lawsuit against the Fed after its overhaul of the exam.",
+    "Next week's setup: the 3Y auction is Monday Dec 7, CME Securities Clearing launches the same day (pending approvals) ahead of the Dec 31 Treasury clearing mandate, the FOMC and dots come Wednesday Dec 9 at 1 PM CT, and CPI plus the 30Y reopening are Thursday Dec 10."
+  ],
+  "markets_asof": "Pre-market ≈6:15 AM CT Fri (index levels are Thu closes; futures % from early-morning wires)",
+  "markets": [
+    {
+      "label": "S&P 500",
+      "value": "7,405.97",
+      "change": "Fut ≈−0.8 to −1.0%",
+      "dir": "down",
+      "note": "Thu close +0.06%"
+    },
+    {
+      "label": "Nasdaq Comp",
+      "value": "24,773.02",
+      "change": "NQ fut ≈−1.9 to −2.1%",
+      "dir": "down",
+      "note": "OpenAI revenue report"
+    },
+    {
+      "label": "Dow",
+      "value": "51,156.87",
+      "change": "Fut ≈−0.1 to −0.3%",
+      "dir": "down",
+      "note": "Thu close −0.2%"
+    },
+    {
+      "label": "UST 2Y",
+      "value": "4.863%",
+      "change": "flat",
+      "dir": "flat",
+      "note": "CNBC, early Fri"
+    },
+    {
+      "label": "UST 10Y",
+      "value": "5.066%",
+      "change": "−1bp",
+      "dir": "down",
+      "note": "Still >5%"
+    },
+    {
+      "label": "UST 30Y",
+      "value": "5.402%",
+      "change": "<−1bp",
+      "dir": "flat",
+      "note": "CNBC, early Fri"
+    },
+    {
+      "label": "Fed funds",
+      "value": "3.75–4.00%",
+      "change": "Dec 9 +25bp ≈91.5%",
+      "dir": "up",
+      "note": "+50bp ≈8.5%"
+    },
+    {
+      "label": "Gold (spot)",
+      "value": "≈$3,632–3,648",
+      "change": "≈−2.2 to −2.7%",
+      "dir": "down",
+      "note": "After >3% Thu gain"
+    },
+    {
+      "label": "Silver (spot)",
+      "value": "≈$43.5–43.8",
+      "change": "≈−4.6 to −5.2%",
+      "dir": "down",
+      "note": "Fut Thu close $45.93"
+    },
+    {
+      "label": "Platinum",
+      "value": "$1,331.63",
+      "change": "−2.4%",
+      "dir": "down",
+      "note": "Early Asia read"
+    },
+    {
+      "label": "Copper (LME 3M)",
+      "value": "≈$12,320–12,424/t",
+      "change": "Thu ≈+0.5%",
+      "dir": "flat",
+      "note": "No clean Fri read"
+    },
+    {
+      "label": "WTI / Brent",
+      "value": "≈$84.86 / ≈$93.19",
+      "change": "Thu ≈−2.5% / −2.2%",
+      "dir": "down",
+      "note": "No Fri quote found"
+    },
+    {
+      "label": "Dollar",
+      "value": "21-month high",
+      "change": "USD/JPY <161",
+      "dir": "up",
+      "note": "No DXY level confirmed"
+    },
+    {
+      "label": "Nvidia (pre)",
+      "value": "≈$145.32",
+      "change": "≈−3.5 to −4.3%",
+      "dir": "down",
+      "note": "Oracle ≈−4 to −5%"
+    }
+  ],
+  "calendar": [
+    {
+      "time": "7:30 AM",
+      "event": "November jobs report (payrolls, UR, wages)",
+      "consensus": "86K (Reuters) / 90K (Bloomberg, TD); UR 4.1%",
+      "prior": "+165K; UR 4.1%",
+      "why": "The last major data point before the Dec 9 FOMC. A strong print (>150K) revives the ≈8.5% chance of a 50bp hike and pressures the 2Y above 4.90%. A weak one cuts January hike odds and could pull the 10Y back under 5%."
+    },
+    {
+      "time": "9:00 AM",
+      "event": "UMich consumer sentiment (Dec prelim) + inflation expectations",
+      "consensus": "53.0",
+      "prior": "51.5",
+      "why": "Watch the 1-year and 5–10-year inflation expectations more than the headline. A rise would back the Fed's case for hiking even with sentiment this weak."
+    },
+    {
+      "time": "All day",
+      "event": "Fed blackout (through Dec 10)",
+      "consensus": "—",
+      "prior": "—",
+      "why": "No Fed speakers, so payrolls and FedWatch carry the signal. Trump's comment that Warsh called him is noise for pricing."
+    },
+    {
+      "time": "Mon Dec 7",
+      "event": "3-year note auction; CME Securities Clearing launch (pending approvals)",
+      "consensus": "—",
+      "prior": "—",
+      "why": "The first auction test of hike-week demand. CME's new Treasury clearinghouse competes with FICC ahead of the SEC's Dec 31, 2026 clearing mandate."
+    },
+    {
+      "time": "Wed Dec 9, 1:00 PM",
+      "event": "FOMC decision + SEP/dots, Warsh press conference",
+      "consensus": "+25bp to 4.00–4.25% (≈91.5%)",
+      "prior": "3.75–4.00%",
+      "why": "The dots will show whether the Fed endorses the 2–3 more hikes into mid-2027 that SOFR futures are pricing."
+    },
+    {
+      "time": "Thu Dec 10, 7:30 AM",
+      "event": "CPI (Nov); 30-year bond reopening (noon)",
+      "consensus": "—",
+      "prior": "—",
+      "why": "The first inflation read after the hike, plus a long-end supply test with the 30Y ≈5.40%."
+    }
+  ],
+  "desk": {
+    "rates": [
+      {
+        "title": "10Y holds ≈5.07% into payrolls as stocks wobble",
+        "body": "CNBC has the 10Y at 5.066% (−1bp), the 2Y at 4.863% (unchanged) and the 30Y at 5.402% early Friday, leaving 2s10s ≈+20bp. Nasdaq futures are off ≈2%, yet the haven bid is going to the dollar instead of duration.",
+        "simple": "A Treasury yield is the interest the government pays to borrow, and the 10-year sets the tone for mortgages and corporate loans. Usually when stocks slide, investors pile into Treasuries and yields fall, but that isn't happening much today. Traders expect the Fed to keep raising rates, so they won't buy bonds aggressively until the jobs report tells them how far it will go.",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/04/treasury-yields-bonds-fed.html"
+      },
+      {
+        "title": "Dec 9: +25bp ≈91.5%, +50bp ≈8.5%. Warsh called Trump",
+        "body": "FedWatch puts +25bp to 4.00–4.25% at 91.5% and +50bp at 8.5%. Trump said Warsh phoned him before the meeting and that the Fed 'should lower' rates. Warsh hiked 25bp in September, the Fed's first hike since 2023.",
+        "simple": "The fed funds rate is the overnight rate banks charge each other, and it anchors every other borrowing cost. Markets treat next week's hike as almost certain, and the only debate is whether it's a quarter or a half point. The President wants cuts, but the Fed sets rates independently, so his comment barely moved prices.",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/03/trump-says-he-received-phone-call-from-warsh-ahead-of-fed-meeting.html"
+      },
+      {
+        "title": "Katayama warns on yen after Bessent call. USD/JPY sits just under 161",
+        "body": "After Thursday's call with Bessent, Japan's finance minister said the two would stay 'highly vigilant' on FX and that 'firm action' is available. USD/JPY is trading just below 161.00, and analysts see intervention risk rising sharply in the 162–163 zone.",
+        "simple": "When the yen gets too weak, Japan can sell dollar assets (including Treasuries) to buy yen, which is called intervention. That matters for US rates because Japan is one of the biggest foreign holders of Treasuries. The verbal warning bought time, but if the dollar keeps climbing toward 162–163, a real intervention becomes more likely.",
+        "source": "FXStreet",
+        "url": "https://www.fxstreet.com/news/japans-katayama-vows-action-against-excessive-yen-moves-after-us-talks-202612040139"
+      }
+    ],
+    "derivatives": [
+      {
+        "title": "SOFR options cluster at the 96.50 strike across Dec26/Mar27/Jun27",
+        "body": "Rate futures fully price a 25bp hike next week plus 2–3 more by mid-2027. The 96.50 strike (≈3.50% implied rate) is the most-populated across Dec26, Mar27 and Jun27 SOFR options, and recent flow included Mar27 96.50/97.25 2x3 call spreads.",
+        "simple": "SOFR futures and options let traders bet on where short-term rates will be. A 96.50 strike means 100 − 96.50 = 3.50% rates. Heavy open interest there, well below where rates are now, means many traders are buying cheap insurance that the Fed eventually reverses and cuts, even while the near-term path is up.",
+        "source": "The Edge Malaysia (Dec 2 roundup)",
+        "url": "https://theedgemalaysia.com/node/828154"
+      },
+      {
+        "title": "CME Securities Clearing targets a Dec 7 launch ahead of the Treasury clearing mandate",
+        "body": "CME plans to launch CME Securities Clearing Inc. on Dec 7, pending regulatory approvals, offering a second clearinghouse for cash Treasuries and repo before the SEC's Dec 31, 2026 central-clearing mandate kicks in.",
+        "simple": "A clearinghouse stands between buyer and seller so one side's default doesn't sink the other. The SEC is forcing more Treasury trades to be cleared, and until now FICC has been almost the only option. CME's pitch is lower margin costs for firms that also hold offsetting Treasury futures at CME.",
+        "source": "Finviz (CME release)",
+        "url": "https://finviz.com/news/390926/cme-group-to-launch-cme-securities-clearing-on-december-7-to-expand-clearing-capacity-choice-and-capital-efficiency-in-the-us-treasury-market"
+      },
+      {
+        "title": "Earnings vol: Veeva gaps ≈−8.75% on a flat guide, DocuSign ≈+2.5–3.4%",
+        "body": "Veeva is $244.08 (−8.75%) pre-market after guiding Q4 revenue to $950–953M, roughly flat with the quarter it just beat. DocuSign is +2.5–3.4% and Ulta is ≈−0.2%. Nvidia is ≈−3.5 to −4.3% on the OpenAI report.",
+        "simple": "Options prices build in an 'expected move' around earnings. Veeva beat on results, but its guidance implied growth stalling, and the stock fell more than a typical earnings swing. In software, the forward guide matters more than the quarter just reported.",
+        "source": "Investing.com",
+        "url": "https://www.investing.com/news/stock-market-news/why-is-veeva-systems-stock-tumbling-today-93CH-5066640"
+      }
+    ],
+    "metals": [
+      {
+        "title": "Gold gives back Thursday's crypto-haven rally",
+        "body": "Spot gold is ≈$3,632–3,648 (−2.2 to −2.7%) after rising >3% Thursday when bitcoin fell ≈14%. The dollar at a 21-month high and ≈91% hike odds are the drag.",
+        "simple": "Gold pays no interest, so when the dollar and interest rates rise, holding it becomes less attractive, especially for buyers paying in other currencies. Thursday's jump was a panic trade out of crypto, and today the stronger dollar is undoing it.",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/04/gold-eases-as-dollar-firms-ahead-of-us-payrolls-data.html"
+      },
+      {
+        "title": "Silver ≈−5% to ≈$43.5–43.8. PGMs follow",
+        "body": "Silver futures are near $43.83 (−4.6% from Thursday's $45.93 close), and one spot read shows $43.48 (−5.2%). Platinum is $1,331.63 (−2.4%) and palladium $946.45 (−0.5%) in early Asia.",
+        "simple": "Silver moves like gold but with bigger swings, because it is a smaller market and also an industrial metal. That's why its −5% is about double gold's move. Platinum and palladium, used mostly in car exhaust systems, are falling less because they track industrial demand more than the dollar.",
+        "source": "The Company Chronicle",
+        "url": "https://thecompanychronicle.com/story/silver-plunges-4-percent-gold-falls-2-percent-dollar-firm-ahead-of-payrolls-december-4-2026"
+      },
+      {
+        "title": "Copper firm near $12,300–12,400/t despite the strong dollar",
+        "body": "LME 3M copper was ≈$12,320–12,424/t Thursday. Asian equity outflows and a 21-month dollar high have not broken it, but no clean Friday read was found.",
+        "simple": "Copper usually falls when the dollar rises, because it's priced in dollars. Holding near record-high levels anyway suggests physical demand (grids, data centers, EVs) is still strong. If the OpenAI news makes investors doubt data-center spending, copper is one of the metals that would feel it.",
+        "source": "Business Recorder",
+        "url": "https://brecorder.com/news/40452031/copper-prices-firm-as-stronger-dollar-offsets-support-from-asia-stock-outflows"
+      }
+    ]
+  },
+  "banking": [
+    {
+      "title": "Bank groups drop stress-test lawsuit against the Fed",
+      "body": "BPI, the ABA and other groups are moving to dismiss their suit after the Fed overhauled its annual stress test, ending a years-long dispute over how the tests set capital buffers.",
+      "simple": "Stress tests check whether big banks could survive a severe recession, and the results set how much capital (a loss cushion) each bank must hold. Banks sued because they said the tests were opaque. The Fed has now changed the rules in their favor, which should mean more predictable and likely lower capital requirements, leaving more room for buybacks and lending.",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-03/bank-groups-to-drop-suit-against-fed-after-stress-test-changes"
+    },
+    {
+      "title": "Basel III endgame moves to White House review",
+      "body": "The FDIC sent the revised interagency capital rules to the White House on Nov 13, a step toward finalizing the Basel endgame package.",
+      "simple": "'Basel III endgame' is the last piece of the post-2008 global rules on how much capital banks hold against loans and trading. The revised version is expected to be lighter than the 2023 draft. Together with the stress-test changes, that points to excess capital for large banks heading into 2027.",
+      "source": "American Banker",
+      "url": "https://www.americanbanker.com/news/bank-capital-rules-inch-closer-to-finalization"
+    },
+    {
+      "title": "OpenAI miss tests the AI capex financing chain",
+      "body": "The WSJ says OpenAI is struggling to close a $20B round, scaled down from a planned $30B. Contracts tied to OpenAI are ≈45% of Oracle's $664B backlog, and the company's CFO has reportedly warned about paying for future compute.",
+      "simple": "Much of the AI data-center buildout is financed with loans and bonds that banks underwrite, backed by contracts from a few big customers like OpenAI. If OpenAI's revenue disappoints, lenders and bond buyers will demand higher rates on those deals. That hits banks' capital-markets fees and their loan books.",
+      "source": "MarketScreener (WSJ report)",
+      "url": "https://www.marketscreener.com/news/openai-trails-internal-fourth-quarter-revenue-targets-wsj-reports-ce7851d2d98dfe23"
+    },
+    {
+      "title": "Credit unions keep buying banks: Peak CU to take over Southwest Heritage",
+      "body": "Peak Credit Union agreed to acquire substantially all assets and liabilities of Southwest Heritage Bank (Bancorp 34) in an all-cash deal. Terms were not disclosed, and closing is expected in H2 2027.",
+      "simple": "Credit unions are tax-exempt member cooperatives, and more of them are buying small banks for cash. Bankers object that the tax advantage tilts the field. Sellers like it because cash is certain, but the long approval timeline (into 2027) shows regulators still move slowly on these deals.",
+      "source": "Webull (company release)",
+      "url": "https://www.webull.com/news/15998168824308736"
+    }
+  ],
+  "sources": {
+    "cnbc": [
+      {
+        "title": "Treasury yields move lower as investors await jobs data",
+        "body": "10Y 5.066%, 2Y 4.863%, 30Y 5.402% early Friday. Economists see +90K payrolls versus 165K in October, with UR 4.1%.",
+        "simple": "Bond yields barely moved before the jobs number because traders don't want to bet before the data lands. A strong report would push yields up, and a weak one would push them down.",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/04/treasury-yields-bonds-fed.html"
+      },
+      {
+        "title": "Gold eases as the dollar firms ahead of payrolls",
+        "body": "Gold is down >2% as the dollar hits a 21-month high, reversing a >3% Thursday gain made as bitcoin tumbled ≈14%.",
+        "simple": "A stronger dollar makes gold more expensive for overseas buyers, so demand falls. Thursday's rally was investors fleeing crypto, and that move is fading.",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/04/gold-eases-as-dollar-firms-ahead-of-us-payrolls-data.html"
+      },
+      {
+        "title": "Trump says Warsh called him ahead of the Fed meeting",
+        "body": "Speaking at an Interior Department event, Trump said Warsh phoned him and that rates should be lowered, not raised. A second 25bp hike is widely expected on Dec 9.",
+        "simple": "The Fed is designed to set rates without taking orders from the White House. Public pressure like this matters only if markets start to doubt that independence, and so far they haven't.",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/03/trump-says-he-received-phone-call-from-warsh-ahead-of-fed-meeting.html"
+      },
+      {
+        "title": "Thursday's biggest movers: SentinelOne, Guidewire, Veeva",
+        "body": "Cyber names rallied, with SentinelOne up ≈14% on earnings, while Veeva fell ≈8% after hours on its flat Q4 guide.",
+        "simple": "Security software is getting a lift from Thursday's NSA warning about AI-driven threats to encryption. Companies that sell protection look more necessary when the threat is in the headlines.",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/03/stocks-moving-the-most-today-live-updates.html"
+      }
+    ],
+    "wsj": [
+      {
+        "title": "OpenAI trails its internal Q4 revenue target",
+        "body": "The WSJ reports OpenAI ended November near $50B annualized revenue, ≈20% below its Q4 goal and flat over two months, and ties the stall to a lukewarm reception for GPT-6.2. Nasdaq-100 futures fell >2% and the Kospi lost >5%.",
+        "simple": "OpenAI is private, but chipmakers, cloud providers and Oracle have built huge plans around its growth. If its sales are flattening, investors worry those suppliers' future orders are less certain, so the whole AI stock complex sells off.",
+        "source": "MarketScreener (via WSJ/Reuters)",
+        "url": "https://www.marketscreener.com/news/openai-trails-internal-fourth-quarter-revenue-targets-wsj-reports-ce7851d2d98dfe23"
+      },
+      {
+        "title": "OpenAI's fundraise shrinks, and IPO timing is questioned",
+        "body": "Per the WSJ, OpenAI is struggling to close a $20B round that was first planned at $30B. Some outlets read that as pushing a listing into 2027.",
+        "simple": "A smaller raise means investors are less willing to pay up. For Wall Street banks that would underwrite an eventual OpenAI IPO, a later or smaller deal means smaller fees.",
+        "source": "Crypto Briefing (WSJ report)",
+        "url": "https://cryptobriefing.com/openai-revenue-misses-target-ipo-delayed-to-2027-wsj/"
+      },
+      {
+        "title": "Futures lower as OpenAI reignites AI concerns",
+        "body": "Pre-market selling is concentrated in AI hardware and cloud. Nvidia is ≈−3.5 to −4.3% and Oracle ≈−4 to −5%, while Dow futures are nearly flat.",
+        "simple": "The selloff is narrow: it hits the AI winners and largely spares old-economy stocks. That's why the Nasdaq is falling much more than the Dow.",
+        "source": "MarketScreener",
+        "url": "https://www.marketscreener.com/news/futures-lower-openai-reignites-ai-concerns-ce7851d2d980fe24"
+      }
+    ],
+    "tribune": [
+      {
+        "title": "Suburban contractor's O'Hare and Midway work balloons without bids",
+        "body": "A Sun-Times watchdog report finds a Northlake construction company's airport concrete contracts have grown sharply in cost without competitive bidding.",
+        "simple": "When contracts expand without new bids, taxpayers and airlines (through landing fees) can end up overpaying. That matters as Chicago funds its multi-billion-dollar O'Hare expansion.",
+        "source": "Chicago Sun-Times",
+        "url": "https://chicago.suntimes.com/the-watchdogs/2026/12/04/ohare-airport-midway-rossi-contractors-concrete-work-no-bid-ballooning-costs"
+      },
+      {
+        "title": "Bears stadium bill faces its last shot in the veto session",
+        "body": "Votes on the Arlington Heights megaprojects bill were expected in the second half of Springfield's veto session in early December. The bill passed the Senate 37–17 in the spring before the House adjourned without a vote.",
+        "simple": "The bill would give the Bears tax breaks and infrastructure help to build in Arlington Heights instead of Indiana. Deals like this are often funded with public bonds, so the outcome affects Illinois borrowing as well as the team.",
+        "source": "Front Office Sports",
+        "url": "https://frontofficesports.com/?p=256213"
+      },
+      {
+        "title": "Ferrara to close its Chicago candy plant, cutting 154 jobs",
+        "body": "Chicago Business Journal reports Ferrara will close its Chicago manufacturing facility in April 2027, eliminating 154 jobs. The post's date could not be confirmed.",
+        "simple": "Chicago has long been a candy-making hub, but high costs keep pushing production elsewhere. Each closure chips away at the city's manufacturing base.",
+        "source": "Chicago Business Journal",
+        "url": "https://x.com/ChiBizJournal"
+      }
+    ],
+    "nyt": [
+      {
+        "title": "Huang and Nvidia's legal chief gave conflicting accounts of chip diversion",
+        "body": "The NYT reports Huang and legal chief Tim Teter contradicted each other in closed-door sessions about illegal chip transfers to China. Thursday's Senate grilling ran >3 hours.",
+        "simple": "If lawmakers conclude Nvidia knew chips were reaching China, they could tighten export rules or pursue penalties. That's a risk to Nvidia's sales and to the AI stocks that move with it.",
+        "source": "Boursorama (NYT press digest)",
+        "url": "https://www.boursorama.com/bourse/actualites/resume-de-la-presse-actualites-economiques-du-new-york-times-3-decembre-b38afada388e8352b6efcdb0efc2644e"
+      },
+      {
+        "title": "Trump Media borrows $450M from crypto firms to pay down debt",
+        "body": "Trump Media borrowed $450M from Coinbase and Blockchain.com to repay part of its debt, per the NYT digest.",
+        "simple": "It's unusual for a public company to refinance through crypto firms instead of banks or bond markets. It came the same week bitcoin crashed ≈14%, which raises questions about the lenders' own risk.",
+        "source": "Boursorama (NYT press digest)",
+        "url": "https://www.boursorama.com/bourse/actualites/resume-de-la-presse-actualites-economiques-du-new-york-times-3-decembre-b38afada388e8352b6efcdb0efc2644e"
+      },
+      {
+        "title": "Ford recalls ≈700K vehicles over a carbon-monoxide defect",
+        "body": "A defect let exhaust fumes into the cabin and was linked to two deaths earlier this year.",
+        "simple": "Large safety recalls cost automakers repair money and can lead to lawsuits. For lenders and investors, they're a reminder that Ford's warranty costs keep climbing.",
+        "source": "Boursorama (NYT press digest)",
+        "url": "https://www.boursorama.com/bourse/actualites/resume-de-la-presse-actualites-economiques-du-new-york-times-3-decembre-b38afada388e8352b6efcdb0efc2644e"
+      },
+      {
+        "title": "Kalshi bars under-21 users in New York from sports contracts",
+        "body": "The prediction-market operator now blocks New York users under 21 from sports event contracts, per the NYT digest.",
+        "simple": "Kalshi is a CFTC-regulated exchange, and states argue its sports contracts are really gambling. Age limits are a concession to state regulators, and the outcome matters for how event contracts fit into derivatives regulation, including at CME.",
+        "source": "Boursorama (NYT press digest)",
+        "url": "https://www.boursorama.com/bourse/actualites/resume-de-la-presse-actualites-economiques-du-new-york-times-3-decembre-b38afada388e8352b6efcdb0efc2644e"
+      }
+    ]
+  },
+  "talking_points": [
+    {
+      "topic": "Rates: why Treasuries aren't rallying on an equity selloff",
+      "point": "With Nasdaq futures ≈−2%, the 10Y is only −1bp at ≈5.07% and the 2Y is flat at 4.86%. The haven bid is going to the dollar (21-month high), not duration, because the front end is anchored by a ≈91.5% priced Dec 9 hike and 2–3 more priced by mid-2027. The trade I'd watch is 2s10s at ≈+20bp: a hot payroll print should bear-flatten it, while a miss steepens it as January hike odds come out."
+    },
+    {
+      "topic": "Derivatives/market structure: the Treasury clearing mandate",
+      "point": "CME Securities Clearing is slated to launch Dec 7, ahead of the SEC's Dec 31, 2026 mandate to centrally clear more cash Treasury and repo trades. The case for a second clearinghouse beyond FICC is cross-margining: a dealer long cash Treasuries and short CME futures could post less total margin. That frees balance sheet just as Treasury supply keeps growing."
+    },
+    {
+      "topic": "Metals/banking: AI capex is now a credit story",
+      "point": "The OpenAI report ($50B run-rate, ≈20% under target, a $20B raise cut from $30B) matters for banks as much as for tech. OpenAI-linked contracts are ≈45% of Oracle's $664B backlog, and that backlog anchors data-center loans and bonds that banks underwrite. Copper holding ≈$12.3–12.4K/t is the commodity read on whether investors believe the buildout continues."
+    }
+  ],
+  "caveats": "WSJ and NYT items were sourced through MarketScreener/Reuters reports and a Boursorama translation of the NYT press digest, because those papers are paywalled. Direct page fetches were blocked this run, so all figures come from search-result summaries. Futures percentages differ by timestamp (TipRanks 5:35 AM ET vs Benzinga later), so ranges are shown. Gold, silver and copper quotes conflict across feeds, and no Friday oil quote or confirmed DXY level was found, so oil tiles are Thursday levels. The Chicago bucket uses the Sun-Times, Front Office Sports and Chicago Business Journal because Tribune and Crain's pages were unavailable, and the Ferrara item's date is unconfirmed. The 3Y auction size and the 10Y reopening date for next week were not confirmed.",
+  "updates": []
+}
