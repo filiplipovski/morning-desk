@@ -10,28 +10,28 @@
     "Commodities: Brent rose ≈1.8% to ≈$93 and WTI to ≈$84.5 after as many as six tanker attacks off the UAE near Fujairah, the Hormuz bypass port. Gold slipped ≈0.5% to ≈$3,775 even as the PBOC reported its 25th straight month of buying (+640K oz). Copper is ≈$12,230 on the LME, caught between Shanghai tightness and AI jitters. Barrick has halted its Reko Diq copper-gold project after a militant attack.",
     "Chicago: CME Securities Clearing is slated to go live today (pending final approvals), 24 days before the SEC's cash-Treasury clearing mandate. U.S. exchanges also began 23-hour-a-day stock trading Sunday night. The DXY is back at ≈105.0 ahead of the FOMC."
   ],
-  "markets_asof": "≈9:15 AM CT (opening prints; metals/yields per morning reports)",
+  "markets_asof": "≈11:25 AM CT (stocks); yields/metals per late-morning reports",
   "markets": [
     {
       "label": "S&P 500",
-      "value": "7,238.55",
-      "change": "−0.80%",
+      "value": "≈7,219",
+      "change": "−1.07%",
       "dir": "down",
-      "note": "At the open; Fri 7,297.07"
+      "note": "11:24 AM CT; Fri 7,297.07"
     },
     {
       "label": "Nasdaq Composite",
-      "value": "23,832.75",
-      "change": "−1.46%",
+      "value": "≈23,804",
+      "change": "−1.58%",
       "dir": "down",
-      "note": "At the open; Nvidia −7.1%"
+      "note": "11:24 AM CT; Nvidia ≈−6%, Tesla ≈−10%+"
     },
     {
       "label": "Dow",
-      "value": "50,774.64",
-      "change": "+0.03%",
+      "value": "—",
+      "change": "≈flat",
       "dir": "flat",
-      "note": "At the open; Fri 50,760.79"
+      "note": "≈+0.1% in early trade; Fri 50,760.79"
     },
     {
       "label": "Russell 2000",
@@ -42,45 +42,45 @@
     },
     {
       "label": "UST 2Y",
-      "value": "4.81%",
+      "value": "≈4.80–4.81%",
       "change": "≈flat",
       "dir": "flat",
-      "note": "$58B 3Y auction 12 PM CT"
+      "note": "3Y auction stopped at 4.819%, 2.74x"
     },
     {
       "label": "UST 10Y",
       "value": "≈5.01–5.04%",
       "change": "≈flat",
       "dir": "flat",
-      "note": "Sources split; Oct high 5.351%"
+      "note": "$39B 10Y reopening Tue noon CT"
     },
     {
       "label": "UST 30Y",
-      "value": "≈5.39%",
-      "change": "—",
-      "dir": "flat",
-      "note": "Pre-market level; no fresh confirmed quote"
+      "value": "≈5.37%",
+      "change": "≈−2bp vs AM",
+      "dir": "down",
+      "note": "Morning ≈5.39%"
     },
     {
       "label": "Fed funds",
       "value": "3.75–4.00%",
       "change": "Dec 9 +25bp 94.3%",
       "dir": "up",
-      "note": "CME FedWatch"
+      "note": "CME FedWatch; unchanged"
     },
     {
       "label": "Gold (spot)",
-      "value": "≈$3,755–3,783",
-      "change": "≈−0.5 to −1%",
+      "value": "≈$3,753–3,762",
+      "change": "≈−0.5%",
       "dir": "down",
-      "note": "Range across reports"
+      "note": "Failed at ≈$3,823 intraday"
     },
     {
       "label": "Silver (spot)",
       "value": "≈$46.07",
       "change": "−0.35%",
       "dir": "down",
-      "note": "FXStreet; gold/silver ≈82"
+      "note": "Morning FXStreet print; no fresh quote"
     },
     {
       "label": "Copper (LME 3M)",
@@ -91,17 +91,24 @@
     },
     {
       "label": "Brent",
-      "value": "≈$92",
-      "change": "pared gains",
+      "value": "≈$92–94",
+      "change": "—",
       "dir": "flat",
-      "note": "Earlier ≈$93.1 on UAE tanker attacks; WTI —"
+      "note": "UAE tanker attacks; Fortune $94.40 at 7:15 AM CT"
     },
     {
       "label": "Dollar (DXY)",
-      "value": "≈105",
-      "change": "≈flat",
-      "dir": "flat",
-      "note": "Near 21-month high"
+      "value": "≈104.6–104.9",
+      "change": "≈−0.3%",
+      "dir": "down",
+      "note": "Off its 21-month high"
+    },
+    {
+      "label": "NY Fed 1-yr infl. exp.",
+      "value": "3.5%",
+      "change": "−0.4pp",
+      "dir": "down",
+      "note": "Nov SCE; 3-yr 3.2%, 5-yr 3.0%"
     }
   ],
   "calendar": [
@@ -409,6 +416,57 @@
   "caveats": "WSJ, NYT, the Chicago Tribune and CNBC pages could not be fetched directly; this session's network blocked most sites. Stories rely on search results, the Reuters press digest and other outlets named in each item, and the Tribune bucket uses Crain's and trade press. Futures figures conflict across sources (Reuters 5:25 AM ET used; Yahoo showed S&P −0.34%). Gold ranges $3,766–3,790 by timestamp, silver has no confirmed Monday quote, DXY and copper are intraday, and Russell futures and the VIX are single-source. RBA and China trade timing are approximate, and the NY Fed survey had no consensus.",
   "updates": [
     {
+      "at": "2026-12-07T18:16:44Z",
+      "label": "Midday",
+      "headline": "The 3Y auction went well (4.819%, 2.74x, ≈0.8bp stop-through) and NY Fed 1-yr inflation expectations fell to 3.5%, so the 'last hike' camp got two wins while the tech sell-off widened: Nasdaq ≈−1.6%, Tesla ≈−10–12% after the SpaceX deal collapsed.",
+      "points": [
+        "3Y auction ($58B): high yield 4.819% vs Nov 4.627%. Bid-to-cover 2.74 (Nov 2.53, ≈2.64 avg); indirects took 70.2%, dealers 7.9%. One auction tracker reports a ≈0.8bp stop-through (sold below the pre-auction yield), which means strong demand. I have only one source for the stop-through and the bidder split. TipRanks/The Fly confirms bidding was heavier than November's.",
+        "NY Fed SCE (Nov): the 1-yr median fell 0.4pp to 3.5% (≈3.49%, the biggest drop since May 2025; one outlet cited a 3.7% consensus). The 3-yr eased to 3.2% from 3.3%, the 5-yr held at 3.0%, and job-loss and credit-access worries rose. This matches UMich's 3.5% and argues for a 'one-and-watch' dot rather than a January follow-up.",
+        "Rates are still pinned: 2Y ≈4.80–4.81%, 10Y ≈5.01–5.04% and 30Y ≈5.37% (≈−2bp vs the morning 5.39%). FedWatch is unchanged at 94.3% for +25bp Wednesday. Futu/Reuters-style wires say the tech sell-off is lifting haven demand and trimming bets on 2027 hikes. Next: the $39B 10Y Tuesday at noon CT.",
+        "Stocks at ≈11:25 AM CT: S&P 7,219 (−1.1%), Nasdaq 23,804 (−1.6%), Dow ≈flat. Nvidia is ≈−6% after disclosing 'material weaknesses' in internal controls tied to the CEO's and a former executive's conduct. SpaceX's 8-K says its special committee ended merger talks with Tesla over price and terms; TSLA ≈−10–12%. Correction to the morning calendar: several outlets have Nvidia's filing/earnings on Tuesday, not Wednesday.",
+        "Cross-asset: DXY ≈104.6–104.9 (≈−0.3%, off its 21-month high). Gold ≈$3,753–3,762 (≈−0.5%) after a failed push toward $3,823; gold ETFs had $2.2B of outflows last week. Brent ≈$92–94 on the UAE tanker attacks. I found no fresh copper print."
+      ],
+      "simple": "An auction is how the government borrows: it sells IOUs (here, 3-year notes) to the highest bidders. Today's sale drew more bids than usual at a slightly lower rate than traders expected, which means investors still want Treasuries at about 4.8%. Separately, a New York Fed survey found Americans expect prices to rise 3.5% over the next year, down from 3.9%. That gives the Fed room to stop after Wednesday's hike, which is good news for anyone borrowing on a car loan or a bank credit line. Stocks fell anyway because Nvidia admitted gaps in its accounting controls and Tesla's merger with SpaceX fell apart.",
+      "sources": [
+        {
+          "name": "Helious (3Y auction detail)",
+          "url": "https://helious.io/news/auc-91282CSB8-2026-12-07/3-year-note-auction-strong"
+        },
+        {
+          "name": "TipRanks/The Fly (auction)",
+          "url": "https://www.tipranks.com/news/the-fly-forex/treasury-note-sale-pulls-in-heavier-bidding-than-last-month"
+        },
+        {
+          "name": "Seeking Alpha (NY Fed SCE)",
+          "url": "https://seekingalpha.com/news/4679997-consumers-short-and-long-term-inflation-expectations-ease-in-november-ny-fed-says?feed_item_type=news"
+        },
+        {
+          "name": "Transport Topics (NY Fed SCE)",
+          "url": "https://www.ttnews.com/articles/inflation-expectations-nov-2026"
+        },
+        {
+          "name": "Motley Fool via Yahoo (midday stocks)",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-7-174419730.html"
+        },
+        {
+          "name": "BNN Bloomberg (Nvidia, Tesla)",
+          "url": "https://www.bnnbloomberg.ca/markets/dow-jones/2026/12/07/global-shares-mostly-decline-as-caution-sets-in-over-ai-related-shares/"
+        },
+        {
+          "name": "SpaceX 8-K (SEC)",
+          "url": "https://www.sec.gov/Archives/edgar/data/0001181412/000162828026077534/spcx-20261207.htm"
+        },
+        {
+          "name": "El Fondo (Treasury yields)",
+          "url": "https://www.el-fondo.com/en/news/treasury-yields-hold-steady-ahead-of-fed-interest-rate-call"
+        },
+        {
+          "name": "Futu News (havens, dollar, gold)",
+          "url": "https://news.futunn.com/en/post/1006679748/sell-off-in-tech-stocks-bolsters-safe-haven-demand-market"
+        }
+      ]
+    },
+    {
       "at": "2026-12-07T15:17:21Z",
       "label": "Post-open",
       "headline": "Chips are leading the market lower at the open: Nvidia is down ≈7% and the Nasdaq ≈−1.5%, while Treasuries stay pinned (10Y ≈5.01–5.04%, 2Y 4.81%) ahead of the $58B 3Y auction and Wednesday's ≈94% priced hike.",
@@ -448,5 +506,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-07T15:17:21Z"
+  "updatedAt": "2026-12-07T18:16:44Z"
 }
