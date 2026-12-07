@@ -10,105 +10,98 @@
     "Commodities: Brent rose ≈1.8% to ≈$93 and WTI to ≈$84.5 after as many as six tanker attacks off the UAE near Fujairah, the Hormuz bypass port. Gold slipped ≈0.5% to ≈$3,775 even as the PBOC reported its 25th straight month of buying (+640K oz). Copper is ≈$12,230 on the LME, caught between Shanghai tightness and AI jitters. Barrick has halted its Reko Diq copper-gold project after a militant attack.",
     "Chicago: CME Securities Clearing is slated to go live today (pending final approvals), 24 days before the SEC's cash-Treasury clearing mandate. U.S. exchanges also began 23-hour-a-day stock trading Sunday night. The DXY is back at ≈105.0 ahead of the FOMC."
   ],
-  "markets_asof": "Pre-market ≈6:15 AM CT Mon (futures as of 5:25 AM ET; Russell, silver from Fri close)",
+  "markets_asof": "≈9:15 AM CT (opening prints; metals/yields per morning reports)",
   "markets": [
     {
-      "label": "S&P 500 futures",
-      "value": "≈flat",
-      "change": "+0.02%",
-      "dir": "flat",
-      "note": "Cash close Fri 7,297.07 (−1.5%); Reuters 5:25 AM ET"
-    },
-    {
-      "label": "Nasdaq 100 futures",
-      "value": "−90 pts",
-      "change": "−0.33%",
+      "label": "S&P 500",
+      "value": "7,238.55",
+      "change": "−0.80%",
       "dir": "down",
-      "note": "Comp closed Fri 24,186.78 (−2.4%)"
+      "note": "At the open; Fri 7,297.07"
     },
     {
-      "label": "Dow futures",
-      "value": "+124 pts",
-      "change": "+0.24%",
-      "dir": "up",
-      "note": "Cash close Fri 50,760.79"
+      "label": "Nasdaq Composite",
+      "value": "23,832.75",
+      "change": "−1.46%",
+      "dir": "down",
+      "note": "At the open; Nvidia −7.1%"
+    },
+    {
+      "label": "Dow",
+      "value": "50,774.64",
+      "change": "+0.03%",
+      "dir": "flat",
+      "note": "At the open; Fri 50,760.79"
     },
     {
       "label": "Russell 2000",
       "value": "2,772.90",
-      "change": "fut ≈−0.5%",
-      "dir": "down",
-      "note": "Fri close; futures move single-source (Yahoo)"
+      "change": "—",
+      "dir": "flat",
+      "note": "Fri close; no confirmed intraday print"
     },
     {
       "label": "UST 2Y",
-      "value": "≈4.81%",
+      "value": "4.81%",
       "change": "≈flat",
       "dir": "flat",
-      "note": "Fri −≈5bp after payrolls"
+      "note": "$58B 3Y auction 12 PM CT"
     },
     {
       "label": "UST 10Y",
-      "value": "≈5.04%",
-      "change": "≈+1bp",
-      "dir": "up",
-      "note": "Fri ≈5.02%; 2s10s ≈+23bp"
+      "value": "≈5.01–5.04%",
+      "change": "≈flat",
+      "dir": "flat",
+      "note": "Sources split; Oct high 5.351%"
     },
     {
       "label": "UST 30Y",
-      "value": "5.39%",
-      "change": "+1bp",
-      "dir": "up",
-      "note": "CNBC; $22B reopening Thu"
+      "value": "≈5.39%",
+      "change": "—",
+      "dir": "flat",
+      "note": "Pre-market level; no fresh confirmed quote"
     },
     {
       "label": "Fed funds",
       "value": "3.75–4.00%",
-      "change": "Dec 9 +25bp ≈94%",
+      "change": "Dec 9 +25bp 94.3%",
       "dir": "up",
-      "note": "FedWatch; Jan 26–27 next"
+      "note": "CME FedWatch"
     },
     {
       "label": "Gold (spot)",
-      "value": "≈$3,775",
-      "change": "≈−0.5%",
+      "value": "≈$3,755–3,783",
+      "change": "≈−0.5 to −1%",
       "dir": "down",
-      "note": "Range $3,766–3,790 across reports; ≈−8.5% m/m"
+      "note": "Range across reports"
     },
     {
       "label": "Silver (spot)",
-      "value": "≈$46.25",
-      "change": "—",
-      "dir": "flat",
-      "note": "Fri close; no confirmed Mon quote"
+      "value": "≈$46.07",
+      "change": "−0.35%",
+      "dir": "down",
+      "note": "FXStreet; gold/silver ≈82"
     },
     {
       "label": "Copper (LME 3M)",
       "value": "≈$12,233/t",
       "change": "≈−0.9%",
       "dir": "down",
-      "note": "Intraday; Fri $12,368 (−0.5%)"
+      "note": "Morning print; no fresh confirmed quote"
     },
     {
-      "label": "WTI / Brent",
-      "value": "≈$84.5 / ≈$93.1",
-      "change": "≈+1.6% / ≈+1.6%",
-      "dir": "up",
-      "note": "UAE tanker attacks; Fri $83.15 / $91.63"
+      "label": "Brent",
+      "value": "≈$92",
+      "change": "pared gains",
+      "dir": "flat",
+      "note": "Earlier ≈$93.1 on UAE tanker attacks; WTI —"
     },
     {
       "label": "Dollar (DXY)",
-      "value": "≈105.0",
-      "change": "≈+0.1%",
-      "dir": "up",
-      "note": "21-month high 105.30 is resistance"
-    },
-    {
-      "label": "10Y JGB / Bund",
-      "value": "2.75% / 3.23%",
+      "value": "≈105",
       "change": "≈flat",
       "dir": "flat",
-      "note": "Nikkei 59,623 (−0.5%); gilt ≈5.18%"
+      "note": "Near 21-month high"
     }
   ],
   "calendar": [
@@ -414,5 +407,46 @@
     }
   ],
   "caveats": "WSJ, NYT, the Chicago Tribune and CNBC pages could not be fetched directly; this session's network blocked most sites. Stories rely on search results, the Reuters press digest and other outlets named in each item, and the Tribune bucket uses Crain's and trade press. Futures figures conflict across sources (Reuters 5:25 AM ET used; Yahoo showed S&P −0.34%). Gold ranges $3,766–3,790 by timestamp, silver has no confirmed Monday quote, DXY and copper are intraday, and Russell futures and the VIX are single-source. RBA and China trade timing are approximate, and the NY Fed survey had no consensus.",
-  "updates": []
+  "updates": [
+    {
+      "at": "2026-12-07T15:17:21Z",
+      "label": "Post-open",
+      "headline": "Chips are leading the market lower at the open: Nvidia is down ≈7% and the Nasdaq ≈−1.5%, while Treasuries stay pinned (10Y ≈5.01–5.04%, 2Y 4.81%) ahead of the $58B 3Y auction and Wednesday's ≈94% priced hike.",
+      "points": [
+        "Opening prints: S&P 500 7,238.55 (−58, −0.8%), Nasdaq Comp 23,832.75 (−354, −1.5%), Dow 50,774.64 (+14, ≈flat). Futures weakened before the bell. Reuters had Nasdaq futures −0.70% vs the −0.33% in the morning brief.",
+        "Nvidia is −7.1% to $128.92, ≈−31% in a month and ≈$2.5T off its October-peak market value, on the delayed 10-Q and controls-weakness scrutiny. CoreWeave is ≈−4% after filing a mixed shelf (registration to sell stock/debt later). Correction: some outlets say Nvidia reports Tuesday, not Wednesday as the morning calendar says. Check the timing.",
+        "Rates are flat: 2Y 4.81%, 10Y 5.01–5.04% depending on the source (≈+21–23bp 2s10s), and FedWatch is 94.3% for +25bp Wednesday. The tech sell-off has not produced a bid for duration yet. The 3Y auction at noon CT (prior 4.627%, 2.53x) is the next test. The NY Fed's inflation-expectations survey is due at 10 AM CT (prior 1-yr 3.9%).",
+        "Metals are softer: gold ≈$3,755–3,783 (Sunday-night low ≈$3,755, −1%+), silver ≈$46.07 (−0.35%) and the gold/silver ratio ≈82. Brent has pared its tanker-attack gains to ≈$92. DXY is holding near its ≈105 21-month high.",
+        "Thesis intact: the hike is priced, and the trade is still curve shape and the 2027 dots. Today's tape adds a risk-off equity layer led by AI semis, not by rates."
+      ],
+      "simple": "Stocks opened lower, led by Nvidia, the AI chipmaker that is now worth trillions less than in October after problems with its financial filings. Bond yields (the interest rate the government pays to borrow) barely moved, because traders already expect the Fed to raise rates on Wednesday. Today's question for bonds is whether buyers show up for $58 billion of new 3-year Treasury notes at noon Chicago time. Weak demand would push borrowing costs up for banks, companies and homebuyers.",
+      "sources": [
+        {
+          "name": "Yahoo Finance (live blog, Dec 7)",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-7-dow-sp-500-nasdaq-092820982.html"
+        },
+        {
+          "name": "24/7 Wall St.",
+          "url": "https://247wallst.com/investing/2026/12/07/stock-market-today-dow-sp-500-and-nasdaq-in-focus-at-the-opening-bell-5/"
+        },
+        {
+          "name": "Morningbeat (Treasuries)",
+          "url": "https://morningbeat.net/article/finance/4699596/treasury-yields-hold-steady-ahead-of-fed-decision-and-119-billion-in-auctions"
+        },
+        {
+          "name": "Benzinga (gold/silver)",
+          "url": "https://benzinga.com/markets/commodities/26/12/63903025/gold-silver-prices-falling-today-fed-rate-action-2026"
+        },
+        {
+          "name": "TMGM/FXStreet (silver)",
+          "url": "https://www.tmgm.com/en-eu/analysis/market-news/article/silver-price-today-silver-falls-according-to-fxstreet-data-202612070930"
+        },
+        {
+          "name": "FinancialContent (FedWatch 94%)",
+          "url": "https://markets.financialcontent.com/stocks/article/optimistfi-2026-12-7-traders-cut-gold-and-nasdaq-bets-before-a-fed-hike-priced-at-94"
+        }
+      ]
+    }
+  ],
+  "updatedAt": "2026-12-07T15:17:21Z"
 }
