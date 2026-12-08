@@ -11,33 +11,171 @@
     "Commodities: copper is firm at ≈$12,220/t on the LME. China's November unwrought copper imports jumped 17% y/y to 503Kt, the most since Dec 2024, and the Yangshan premium is ≈$435/t. Gold is stuck at ≈$3,776–3,786 with the 10Y real yield near 2.8–2.9% and DXY ≈104.7 (last week's 21-month high was 105.31). Silver is ≈$45.75 (+0.9%). Brent (≈$89.4) and WTI (≈$81.0) are down a fourth day on 2027 surplus fears.",
     "Chicago: CME Securities Clearing is live (first trade Buckler–ASL) 23 days before the Dec 31 cash-Treasury clearing mandate, and CME printed the first-ever tungsten futures trade Monday. The Goldman Sachs U.S. Financial Services Conference starts today (Goldman CFO Coleman ≈9 AM CT, Schwab CFO 8:20 AM CT). It is the first read on Q4 trading and investment-banking fees."
   ],
-  "markets_asof": "Pre-market ≈6:15 AM CT (indices = Mon close)",
+  "markets_asof": "≈8:45 AM CT (post-open)",
   "markets": [
-    {"label": "S&P 500", "value": "≈7,223", "change": "≈−1.0%", "dir": "down", "note": "Mon close; futures ≈+0.55% early Tue"},
-    {"label": "Nasdaq Composite", "value": "—", "change": "≈−1.5 to −1.6%", "dir": "down", "note": "Mon close; NDX futures ≈+0.89% early Tue"},
-    {"label": "Dow", "value": "≈50,430", "change": "≈−0.65%", "dir": "down", "note": "Mon close; futures ≈+0.27%"},
-    {"label": "Russell 2000", "value": "≈2,730", "change": "≈−1.6%", "dir": "down", "note": "Mon late-session level"},
-    {"label": "UST 2Y", "value": "≈4.81–4.82%", "change": "≈flat to +1bp", "dir": "flat", "note": "Early Tue; FOMC decision Wed"},
-    {"label": "UST 10Y", "value": "≈5.00–5.02%", "change": "≈flat", "dir": "flat", "note": "$39B reopening noon CT; Nov 5.020%, 2.46x"},
-    {"label": "UST 30Y", "value": "≈5.38%", "change": "≈+1bp", "dir": "flat", "note": "$22B 30Y Thu after CPI"},
-    {"label": "Fed funds", "value": "3.75–4.00%", "change": "Dec 9 +25bp ≈95%", "dir": "up", "note": "CME FedWatch; Jan hike ≈60%"},
-    {"label": "Gold (spot)", "value": "≈$3,776–3,786", "change": "≈−0.1%", "dir": "flat", "note": "+≈8% from Nov 20 low; OCBC support $3,400–3,500"},
-    {"label": "Silver (spot)", "value": "$45.75", "change": "+0.94%", "dir": "up", "note": "FXStreet; Mon $45.33"},
-    {"label": "Copper (LME)", "value": "≈$12,222/t", "change": "—", "dir": "flat", "note": "SP Angel; Yangshan premium $435/t"},
-    {"label": "Brent", "value": "≈$89.4", "change": "≈−0.5%", "dir": "down", "note": "4th straight loss; WTI ≈$81.0"},
-    {"label": "Dollar (DXY)", "value": "≈104.6–104.8", "change": "—", "dir": "flat", "note": "21-month high 105.31 last week; USD/JPY ≈160.4"},
-    {"label": "Bund 10Y", "value": "≈3.21%", "change": "4th day lower", "dir": "down", "note": "Lowest since Aug; gilt ≈5.15%, JGB ≈2.68%"}
+    {
+      "label": "S&P 500",
+      "value": "≈7,251",
+      "change": "≈+0.4%",
+      "dir": "up",
+      "note": "8:41 AM CT; Mon close ≈7,223"
+    },
+    {
+      "label": "Nasdaq Composite",
+      "value": "—",
+      "change": "≈+200 pts",
+      "dir": "up",
+      "note": "Chip-led rebound; Nvidia ≈+1–2%"
+    },
+    {
+      "label": "Dow",
+      "value": "≈50,580",
+      "change": "≈+150 pts",
+      "dir": "up",
+      "note": "Opened +154; trying to snap a 3-day losing streak"
+    },
+    {
+      "label": "Russell 2000",
+      "value": "—",
+      "change": "—",
+      "dir": "flat",
+      "note": "No intraday print found"
+    },
+    {
+      "label": "UST 2Y",
+      "value": "≈4.81%",
+      "change": "≈flat",
+      "dir": "flat",
+      "note": "FOMC decision Wed 1 PM CT"
+    },
+    {
+      "label": "UST 10Y",
+      "value": "≈4.99–5.00%",
+      "change": "≈flat to −1bp",
+      "dir": "flat",
+      "note": "$39B reopening noon CT; Nov 5.020%, 2.46x"
+    },
+    {
+      "label": "UST 30Y",
+      "value": "≈5.38%",
+      "change": "≈flat",
+      "dir": "flat",
+      "note": "No fresh print; morning level"
+    },
+    {
+      "label": "Fed funds",
+      "value": "3.75–4.00%",
+      "change": "Dec 9 +25bp ≈95%",
+      "dir": "up",
+      "note": "CME FedWatch"
+    },
+    {
+      "label": "Gold (spot)",
+      "value": "≈$3,772",
+      "change": "≈−0.2%",
+      "dir": "flat",
+      "note": "Fortune 8:05 AM CT; futures touched ≈$3,812"
+    },
+    {
+      "label": "Silver (spot)",
+      "value": "≈$45.22",
+      "change": "≈−0.2%",
+      "dir": "down",
+      "note": "Fortune 7:30 AM CT; early-morning high ≈$45.75"
+    },
+    {
+      "label": "Copper (LME)",
+      "value": "$12,238.5/t",
+      "change": "+1.24%",
+      "dir": "up",
+      "note": "China Nov imports 503Kt; COMEX ≈$5.57/lb"
+    },
+    {
+      "label": "Brent",
+      "value": "≈$89.5",
+      "change": "≈−0.4%",
+      "dir": "down",
+      "note": "4th straight loss; WTI ≈$81.15 (−0.5%)"
+    },
+    {
+      "label": "Dollar (DXY)",
+      "value": "≈104.76",
+      "change": "≈+0.1%",
+      "dir": "flat",
+      "note": "Single source"
+    },
+    {
+      "label": "Bund 10Y",
+      "value": "≈3.21%",
+      "change": "—",
+      "dir": "flat",
+      "note": "Morning level; no fresh print"
+    }
   ],
   "calendar": [
-    {"time": "Overnight", "event": "RBA decision (done): held 4.85%, unanimous", "consensus": "Hold 4.85%", "prior": "4.85% (Nov hike)", "why": "First pause after five 2026 hikes. Bullock says the job is not done and expects inflation above 3% for most of 2027. AUD ≈0.655, near its YTD low."},
-    {"time": "Overnight", "event": "China Nov trade (done): surplus $117.5B; exports +30.2% y/y; imports +41.8%", "consensus": "Surplus $120.3B; exports +31.0%", "prior": "—", "why": "Unwrought copper imports were 503Kt (+17% y/y, the most since Dec 2024) and crude imports 50.31Mt (a 2026 high). That is real demand behind copper at ≈$12.2K."},
-    {"time": "5:00 AM", "event": "NFIB Small Business Optimism (Nov)", "consensus": "—", "prior": "97.8", "why": "Small-firm hiring and price-raising plans, a check on Friday's −6K payrolls."},
-    {"time": "7:30 AM", "event": "Trade balance (Oct) and Q3 productivity/unit labor costs", "consensus": "—", "prior": "—", "why": "Unit labor costs feed the Fed's wage-inflation read the day before the decision. A trade gap feeds Q4 GDP tracking."},
-    {"time": "7:30 AM", "event": "AutoZone FQ1 (reported): EPS $37.51 vs ≈$35.1–35.2; revenue ≈$5.0B vs $4.94B", "consensus": "EPS ≈$35.1–35.2", "prior": "—", "why": "Same-store sales +3.7% (domestic +3.5%). A consumer-durability read with tariffs and high rates."},
-    {"time": "8:20 AM", "event": "Goldman Sachs U.S. Financial Services Conference: Schwab CFO; Goldman CFO Denis Coleman ≈9:00 AM", "consensus": "—", "prior": "—", "why": "Mid-quarter guidance on Q4 FICC/equities trading and IB fees. JPMorgan's Barnum and Blackstone's Gray speak Wed."},
-    {"time": "All day", "event": "FOMC day 1 (two-day meeting)", "consensus": "—", "prior": "—", "why": "No statement today. Decision Wed 1:00 PM CT with new SEP/dots and Chair Warsh's presser at 1:30 PM CT."},
-    {"time": "12:00 PM", "event": "$39B 10-year note reopening (5% Nov-2036)", "consensus": "WI ≈5.00%", "prior": "5.020%, 2.46x, 61.2% indirects (Nov 10, $42B)", "why": "A tail at ≈5% the day before a hike would show weak duration demand and push the curve steeper. A stop-through would support the 'last hike' camp."},
-    {"time": "Wed 1:00 PM", "event": "FOMC decision + SEP (next FOMC: Jan 26–27, 2027)", "consensus": "+25bp to 4.00–4.25% (≈95%)", "prior": "3.75–4.00%", "why": "The 2027 median dot is the trade. Market prices ≈4.7% by late 2027. Nvidia's 10-Q is also due Wed. CPI follows Thu 7:30 AM CT, then the $22B 30Y."}
+    {
+      "time": "Overnight",
+      "event": "RBA decision (done): held 4.85%, unanimous",
+      "consensus": "Hold 4.85%",
+      "prior": "4.85% (Nov hike)",
+      "why": "First pause after five 2026 hikes. Bullock says the job is not done and expects inflation above 3% for most of 2027. AUD ≈0.655, near its YTD low."
+    },
+    {
+      "time": "Overnight",
+      "event": "China Nov trade (done): surplus $117.5B; exports +30.2% y/y; imports +41.8%",
+      "consensus": "Surplus $120.3B; exports +31.0%",
+      "prior": "—",
+      "why": "Unwrought copper imports were 503Kt (+17% y/y, the most since Dec 2024) and crude imports 50.31Mt (a 2026 high). That is real demand behind copper at ≈$12.2K."
+    },
+    {
+      "time": "5:00 AM",
+      "event": "NFIB Small Business Optimism (Nov)",
+      "consensus": "—",
+      "prior": "97.8",
+      "why": "Small-firm hiring and price-raising plans, a check on Friday's −6K payrolls."
+    },
+    {
+      "time": "7:30 AM",
+      "event": "Trade balance (Oct) and Q3 productivity/unit labor costs",
+      "consensus": "—",
+      "prior": "—",
+      "why": "Unit labor costs feed the Fed's wage-inflation read the day before the decision. A trade gap feeds Q4 GDP tracking."
+    },
+    {
+      "time": "7:30 AM",
+      "event": "AutoZone FQ1 (reported): EPS $37.51 vs ≈$35.1–35.2; revenue ≈$5.0B vs $4.94B",
+      "consensus": "EPS ≈$35.1–35.2",
+      "prior": "—",
+      "why": "Same-store sales +3.7% (domestic +3.5%). A consumer-durability read with tariffs and high rates."
+    },
+    {
+      "time": "8:20 AM",
+      "event": "Goldman Sachs U.S. Financial Services Conference: Schwab CFO; Goldman CFO Denis Coleman ≈9:00 AM",
+      "consensus": "—",
+      "prior": "—",
+      "why": "Mid-quarter guidance on Q4 FICC/equities trading and IB fees. JPMorgan's Barnum and Blackstone's Gray speak Wed."
+    },
+    {
+      "time": "All day",
+      "event": "FOMC day 1 (two-day meeting)",
+      "consensus": "—",
+      "prior": "—",
+      "why": "No statement today. Decision Wed 1:00 PM CT with new SEP/dots and Chair Warsh's presser at 1:30 PM CT."
+    },
+    {
+      "time": "12:00 PM",
+      "event": "$39B 10-year note reopening (5% Nov-2036)",
+      "consensus": "WI ≈5.00%",
+      "prior": "5.020%, 2.46x, 61.2% indirects (Nov 10, $42B)",
+      "why": "A tail at ≈5% the day before a hike would show weak duration demand and push the curve steeper. A stop-through would support the 'last hike' camp."
+    },
+    {
+      "time": "Wed 1:00 PM",
+      "event": "FOMC decision + SEP (next FOMC: Jan 26–27, 2027)",
+      "consensus": "+25bp to 4.00–4.25% (≈95%)",
+      "prior": "3.75–4.00%",
+      "why": "The 2027 median dot is the trade. Market prices ≈4.7% by late 2027. Nvidia's 10-Q is also due Wed. CPI follows Thu 7:30 AM CT, then the $22B 30Y."
+    }
   ],
   "desk": {
     "rates": [
@@ -249,5 +387,50 @@
     }
   ],
   "caveats": "WSJ, NYT and the Chicago Tribune were paywalled or unreachable, so those buckets use other outlets' coverage and Reuters/MarketScreener digests, and no Tribune-specific story for today turned up. Direct page fetches were blocked by the session's network policy, so figures come from search-result summaries. Futures, yields, gold and DXY vary by source and timestamp and are marked ≈. Nasdaq's closing level and the Q3 productivity, trade-balance and NFIB consensus figures weren't found and are shown as —. GameStop's report timing was not confirmed and is left off the calendar.",
-  "updates": []
+  "updates": [
+    {
+      "at": "2026-12-08T15:16:47Z",
+      "label": "Post-open",
+      "headline": "Soft data into the Fed: NFIB sank to a 2-year low of 95.2, Q3 productivity was revised up to 4.9% with unit labor costs −2.0%, and stocks opened higher on an Nvidia bounce while the 10Y held just under 5% ahead of the noon reopening.",
+      "points": [
+        "NFIB Nov: 95.2 vs ≈98.0–98.5 expected (prior 97.8), the lowest since Oct 2024. The Uncertainty Index rose 5 to 89 and the net share expecting better conditions fell 17 pts to −9%. That fits Friday's −6K payrolls more than a 95%-priced hike does.",
+        "Q3 productivity was revised to +4.9% annualized (from +3.6%) and unit labor costs to −2.0% (from −0.7%). Falling wage costs per unit of output undercut the wage-inflation case for more 2027 hikes, which is a dovish input for tomorrow's dots.",
+        "Oct trade gap: $120.3B vs ≈$119B consensus (Sep rev. $104.5B). Imports hit a record $451.6B on AI hardware and the goods gap was $150.3B. That drags on Q4 GDP tracking.",
+        "Markets ≈9:40 AM ET: S&P ≈7,251 (+0.4%), Dow ≈+150 pts, Nasdaq ≈+200 pts. Nvidia is up ≈1–2% after a 16% four-day slide. The 10Y is ≈4.99–5.00%, roughly flat, and the $39B reopening is at noon CT.",
+        "Metals/oil: LME copper +1.2% to $12,238.5/t on the China import data. Gold spot is ≈$3,772 and silver has slipped to ≈$45.2, giving back the early gain flagged in the morning tiles. Brent is ≈$89.5 (−0.4%) and WTI ≈$81.15 (−0.5%) for a fourth straight loss. DXY ≈104.76."
+      ],
+      "simple": "Three reports this morning all point to a cooling economy. Small-business owners are the gloomiest in two years. Workers are producing a lot more per hour, so companies' labor cost per item they make actually fell (that is 'unit labor costs'). Cheaper production means less pressure to raise prices, which makes it harder for the Fed to justify many more rate hikes after tomorrow's. Bond traders are still waiting for the noon auction of 10-year Treasuries before moving.",
+      "sources": [
+        {
+          "name": "NFIB",
+          "url": "https://www.nfib.com/news/press-release/nfib-survey-small-business-optimism-declines-in-november/"
+        },
+        {
+          "name": "Advisor Perspectives",
+          "url": "https://www.advisorperspectives.com/dshort/updates/2026/12/08/nfib-small-business-optimism-survey-november-2026"
+        },
+        {
+          "name": "BEA",
+          "url": "https://www.bea.gov/news/2026/us-international-trade-goods-and-services-october-2026"
+        },
+        {
+          "name": "piQ Markets",
+          "url": "https://piqmarkets.com/story/us-third-quarter-productivity-revised-up-to-4-9-annualized-rate"
+        },
+        {
+          "name": "JBizNews",
+          "url": "https://jbiznews.com/stocks-open-higher-as-fed-meeting-gets-underway/"
+        },
+        {
+          "name": "Fortune",
+          "url": "https://fortune.com/article/current-price-of-gold-12-08-2026"
+        },
+        {
+          "name": "Morgan Downey's Commodity News",
+          "url": "https://commoditynews.morgandowney.com/news/2026-12-08"
+        }
+      ]
+    }
+  ],
+  "updatedAt": "2026-12-08T15:16:47Z"
 }
