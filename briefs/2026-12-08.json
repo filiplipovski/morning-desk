@@ -11,56 +11,56 @@
     "Commodities: copper is firm at ≈$12,220/t on the LME. China's November unwrought copper imports jumped 17% y/y to 503Kt, the most since Dec 2024, and the Yangshan premium is ≈$435/t. Gold is stuck at ≈$3,776–3,786 with the 10Y real yield near 2.8–2.9% and DXY ≈104.7 (last week's 21-month high was 105.31). Silver is ≈$45.75 (+0.9%). Brent (≈$89.4) and WTI (≈$81.0) are down a fourth day on 2027 surplus fears.",
     "Chicago: CME Securities Clearing is live (first trade Buckler–ASL) 23 days before the Dec 31 cash-Treasury clearing mandate, and CME printed the first-ever tungsten futures trade Monday. The Goldman Sachs U.S. Financial Services Conference starts today (Goldman CFO Coleman ≈9 AM CT, Schwab CFO 8:20 AM CT). It is the first read on Q4 trading and investment-banking fees."
   ],
-  "markets_asof": "≈10:30 AM–12:15 PM CT (midday; mixed sources)",
+  "markets_asof": "Close ≈3:15 PM CT (stocks prelim close; yields/commodities late intraday)",
   "markets": [
     {
       "label": "S&P 500",
-      "value": "—",
-      "change": "≈−0.2%",
-      "dir": "down",
-      "note": "10:31 AM CT (Motley Fool); opened ≈+0.4%; Mon close ≈7,223"
+      "value": "7,255.63",
+      "change": "+0.47%",
+      "dir": "up",
+      "note": "Reuters prelim close; Mon 7,222.54"
     },
     {
       "label": "Nasdaq Composite",
-      "value": "—",
-      "change": "≈0.0%",
-      "dir": "flat",
-      "note": "10:31 AM CT; Tesla drag offsets MSFT ≈+3%"
+      "value": "24,028.19",
+      "change": "+0.85%",
+      "dir": "up",
+      "note": "Tech led the rebound"
     },
     {
       "label": "Dow",
-      "value": "—",
-      "change": "≈−0.1%",
-      "dir": "down",
-      "note": "10:31 AM CT; opened ≈+150 pts"
+      "value": "50,734.02",
+      "change": "+313 (+0.62%)",
+      "dir": "up",
+      "note": "Snapped 3-day losing streak"
     },
     {
       "label": "Russell 2000",
-      "value": "—",
-      "change": "—",
-      "dir": "flat",
-      "note": "No intraday print found"
+      "value": "≈2,714",
+      "change": "≈−0.4%",
+      "dir": "down",
+      "note": "Late intraday; no final print found"
     },
     {
       "label": "UST 2Y",
-      "value": "≈4.81%",
+      "value": "≈4.80%",
       "change": "≈flat",
       "dir": "flat",
-      "note": "No fresh post-auction print"
+      "note": "Benzinga midday; no settle found"
     },
     {
       "label": "UST 10Y",
       "value": "≈5.00%",
       "change": "≈flat",
       "dir": "flat",
-      "note": "Reopening 4.977%, ≈0.9bp stop-through, 2.64x"
+      "note": "4.998–5.016% PM range; reopening 4.977%, 0.9bp stop-through"
     },
     {
       "label": "UST 30Y",
-      "value": "≈5.38%",
-      "change": "≈flat",
-      "dir": "flat",
-      "note": "Morning level; $22B 30Y Thu"
+      "value": "≈5.34%",
+      "change": "≈−2bp",
+      "dir": "down",
+      "note": "Midday; $22B 30Y Thu"
     },
     {
       "label": "Fed funds",
@@ -71,45 +71,38 @@
     },
     {
       "label": "Gold (spot)",
-      "value": "≈$3,776–3,806",
-      "change": "≈−0.1% to +0.6%",
+      "value": "≈$3,764–3,800",
+      "change": "≈−0.7% to +0.3%",
       "dir": "flat",
-      "note": "Sources differ by timestamp; futures hit ≈$3,812"
+      "note": "Sources differ by timestamp; futures ≈$3,797"
     },
     {
       "label": "Silver (spot)",
-      "value": "≈$45.75",
-      "change": "≈+0.9%",
+      "value": "≈$45.8",
+      "change": "≈+2.6%",
       "dir": "up",
-      "note": "Futures ≈$46 in one report"
+      "note": "Rio Times board"
     },
     {
-      "label": "Copper (LME)",
-      "value": "$12,238.5/t",
-      "change": "+1.24%",
+      "label": "Copper (COMEX)",
+      "value": "≈$5.62/lb",
+      "change": "≈+2.7%",
       "dir": "up",
-      "note": "China Nov imports 503Kt; COMEX ≈$5.55/lb"
+      "note": "LME +1.2% to $12,238.5/t earlier"
     },
     {
       "label": "Brent",
-      "value": "≈$89.5",
-      "change": "≈−0.4%",
+      "value": "≈$89.4–89.9",
+      "change": "≈−0.5%",
       "dir": "down",
-      "note": "4th straight loss; WTI ≈$81.1 (−0.6%)"
+      "note": "4th straight loss; WTI ≈$81.1–81.8; Mon settles $89.89 / $81.59"
     },
     {
       "label": "Dollar (DXY)",
-      "value": "≈104.76",
-      "change": "≈+0.1%",
-      "dir": "flat",
-      "note": "Morning level; no fresh print"
-    },
-    {
-      "label": "Bund 10Y",
-      "value": "≈3.21%",
-      "change": "—",
-      "dir": "flat",
-      "note": "Morning level; no fresh print"
+      "value": "≈104.7",
+      "change": "≈−0.2%",
+      "dir": "down",
+      "note": "Rio Times / Kitco"
     }
   ],
   "calendar": [
@@ -389,6 +382,49 @@
   "caveats": "WSJ, NYT and the Chicago Tribune were paywalled or unreachable, so those buckets use other outlets' coverage and Reuters/MarketScreener digests, and no Tribune-specific story for today turned up. Direct page fetches were blocked by the session's network policy, so figures come from search-result summaries. Futures, yields, gold and DXY vary by source and timestamp and are marked ≈. Nasdaq's closing level and the Q3 productivity, trade-balance and NFIB consensus figures weren't found and are shown as —. GameStop's report timing was not confirmed and is left off the calendar.",
   "updates": [
     {
+      "at": "2026-12-08T21:17:08Z",
+      "label": "Close",
+      "headline": "Stocks reversed the midday fade to close higher (S&P +0.47% to 7,255.63, Nasdaq +0.85%, Dow +313 pts, snapping a 3-day losing streak) as tech rebounded, while the 10Y hovered around 5.00% after the strong reopening and a hike stays ≈95% priced for tomorrow.",
+      "points": [
+        "Close (Reuters prelim via Investing.com): S&P 500 7,255.63 (+33.09, +0.47%), Nasdaq 24,028.19 (+202.15, +0.85%), Dow 50,734.02 (+313.41, +0.62%). Tech led the 11 sectors. Charter jumped ≈13% (best day since Jul 2024) on cable/cyber strength. Small caps lagged: the Russell 2000 was ≈−0.4% to 2,714 late, and I found no final print. Correction to Midday: the 'stocks fade to red' read was an early snapshot, not the day's direction.",
+        "Rates: the 10Y spent the afternoon in a 4.998–5.016% band (Kiplinger live blog) after the reopening stopped through by ≈0.9bp at 4.977%. Benzinga had the 2Y ≈4.80% and the 30Y ≈5.34% (−2bp) midday. No firm settle yet, so treat levels as approximate. FedWatch is still ≈95% for +25bp to 4.00–4.25%.",
+        "Oil fell for a 4th session (Brent ≈$89.4–89.9, WTI ≈$81.1–81.8 intraday) on the IEA's surplus forecast and OPEC+ holding quotas into 2027. Monday's settles were WTI $81.59 and Brent $89.89. I found no official Tuesday settles.",
+        "Metals: spot gold ≈$3,764–3,800 (Riotimes board: futures ≈$3,797, +0.3%). Silver ≈$45.8 (+≈2.6%) and COMEX copper ≈$5.62/lb (+≈2.7%), extending the China-imports bid. DXY ≈104.7 (−0.2%).",
+        "Tomorrow (CT): FOMC decision + SEP at 1:00 PM, Warsh presser at 1:30 PM. The 2027 median dot is the trade vs ≈4.7% priced. JPMorgan's Barnum and Blackstone's Gray speak at the GS conference. Nvidia's delayed 10-Q is due. CPI Thu 7:30 AM, then the $22B 30Y."
+      ],
+      "simple": "Stocks bounced back by the close, led by tech companies that had sold off earlier in the week, so the S&P 500 (an index of 500 big U.S. companies) recovered about half of Monday's drop. Bond yields (the interest the government pays to borrow) barely moved after the 10-year auction found plenty of buyers right around 5%. Everyone is waiting for tomorrow's Fed decision. Traders expect the Fed to raise its rate by a quarter point, which makes loans, mortgages and credit cards a bit more expensive. What matters more is what the Fed signals about 2027: more hikes would hurt borrowers, and a pause would help them.",
+      "sources": [
+        {
+          "name": "Reuters via Investing.com",
+          "url": "https://au.investing.com/news/economy-news/wall-street-indexes-gain-as-tech-rebounds-investors-await-fed-decision-4821586"
+        },
+        {
+          "name": "Kiplinger (Fed live blog)",
+          "url": "https://kiplinger.com/investing/live/december-fed-meeting-2026-updates-and-commentary"
+        },
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/08/treasury-yields-fed-rate-decision-december.html"
+        },
+        {
+          "name": "Benzinga",
+          "url": "https://www.benzinga.com/markets/equities/26/12/63965912/stock-market-today-cybersecurity-rebound-charter-sailpoint-microsoft"
+        },
+        {
+          "name": "Rio Times",
+          "url": "https://www.riotimesonline.com/global-economy-briefing-december-8-2026/"
+        },
+        {
+          "name": "Kitco",
+          "url": "https://www.kitco.com/news/article/2026-12-08/gold-silver-slip-ahead-fed-productivity-gains-ease-labor-cost-pressures"
+        },
+        {
+          "name": "NarrowIt (oil)",
+          "url": "https://www.narrowit.com/news/brent-below-90-opec-holds-quotas-iea-surplus-2026-12-08"
+        }
+      ]
+    },
+    {
       "at": "2026-12-08T18:17:13Z",
       "label": "Midday",
       "headline": "The $39B 10Y reopening went well (reported 4.977% high, ≈0.9bp stop-through, 2.64x, 73% indirects), the opposite of November's tail, but the morning stock bounce faded to flat or red as Tesla kept falling.",
@@ -475,5 +511,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-08T18:17:13Z"
+  "updatedAt": "2026-12-08T21:17:08Z"
 }
