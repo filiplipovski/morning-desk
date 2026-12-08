@@ -11,28 +11,28 @@
     "Commodities: copper is firm at ≈$12,220/t on the LME. China's November unwrought copper imports jumped 17% y/y to 503Kt, the most since Dec 2024, and the Yangshan premium is ≈$435/t. Gold is stuck at ≈$3,776–3,786 with the 10Y real yield near 2.8–2.9% and DXY ≈104.7 (last week's 21-month high was 105.31). Silver is ≈$45.75 (+0.9%). Brent (≈$89.4) and WTI (≈$81.0) are down a fourth day on 2027 surplus fears.",
     "Chicago: CME Securities Clearing is live (first trade Buckler–ASL) 23 days before the Dec 31 cash-Treasury clearing mandate, and CME printed the first-ever tungsten futures trade Monday. The Goldman Sachs U.S. Financial Services Conference starts today (Goldman CFO Coleman ≈9 AM CT, Schwab CFO 8:20 AM CT). It is the first read on Q4 trading and investment-banking fees."
   ],
-  "markets_asof": "≈8:45 AM CT (post-open)",
+  "markets_asof": "≈10:30 AM–12:15 PM CT (midday; mixed sources)",
   "markets": [
     {
       "label": "S&P 500",
-      "value": "≈7,251",
-      "change": "≈+0.4%",
-      "dir": "up",
-      "note": "8:41 AM CT; Mon close ≈7,223"
+      "value": "—",
+      "change": "≈−0.2%",
+      "dir": "down",
+      "note": "10:31 AM CT (Motley Fool); opened ≈+0.4%; Mon close ≈7,223"
     },
     {
       "label": "Nasdaq Composite",
       "value": "—",
-      "change": "≈+200 pts",
-      "dir": "up",
-      "note": "Chip-led rebound; Nvidia ≈+1–2%"
+      "change": "≈0.0%",
+      "dir": "flat",
+      "note": "10:31 AM CT; Tesla drag offsets MSFT ≈+3%"
     },
     {
       "label": "Dow",
-      "value": "≈50,580",
-      "change": "≈+150 pts",
-      "dir": "up",
-      "note": "Opened +154; trying to snap a 3-day losing streak"
+      "value": "—",
+      "change": "≈−0.1%",
+      "dir": "down",
+      "note": "10:31 AM CT; opened ≈+150 pts"
     },
     {
       "label": "Russell 2000",
@@ -46,63 +46,63 @@
       "value": "≈4.81%",
       "change": "≈flat",
       "dir": "flat",
-      "note": "FOMC decision Wed 1 PM CT"
+      "note": "No fresh post-auction print"
     },
     {
       "label": "UST 10Y",
-      "value": "≈4.99–5.00%",
-      "change": "≈flat to −1bp",
+      "value": "≈5.00%",
+      "change": "≈flat",
       "dir": "flat",
-      "note": "$39B reopening noon CT; Nov 5.020%, 2.46x"
+      "note": "Reopening 4.977%, ≈0.9bp stop-through, 2.64x"
     },
     {
       "label": "UST 30Y",
       "value": "≈5.38%",
       "change": "≈flat",
       "dir": "flat",
-      "note": "No fresh print; morning level"
+      "note": "Morning level; $22B 30Y Thu"
     },
     {
       "label": "Fed funds",
       "value": "3.75–4.00%",
       "change": "Dec 9 +25bp ≈95%",
       "dir": "up",
-      "note": "CME FedWatch"
+      "note": "CME FedWatch; decision Wed 1 PM CT"
     },
     {
       "label": "Gold (spot)",
-      "value": "≈$3,772",
-      "change": "≈−0.2%",
+      "value": "≈$3,776–3,806",
+      "change": "≈−0.1% to +0.6%",
       "dir": "flat",
-      "note": "Fortune 8:05 AM CT; futures touched ≈$3,812"
+      "note": "Sources differ by timestamp; futures hit ≈$3,812"
     },
     {
       "label": "Silver (spot)",
-      "value": "≈$45.22",
-      "change": "≈−0.2%",
-      "dir": "down",
-      "note": "Fortune 7:30 AM CT; early-morning high ≈$45.75"
+      "value": "≈$45.75",
+      "change": "≈+0.9%",
+      "dir": "up",
+      "note": "Futures ≈$46 in one report"
     },
     {
       "label": "Copper (LME)",
       "value": "$12,238.5/t",
       "change": "+1.24%",
       "dir": "up",
-      "note": "China Nov imports 503Kt; COMEX ≈$5.57/lb"
+      "note": "China Nov imports 503Kt; COMEX ≈$5.55/lb"
     },
     {
       "label": "Brent",
       "value": "≈$89.5",
       "change": "≈−0.4%",
       "dir": "down",
-      "note": "4th straight loss; WTI ≈$81.15 (−0.5%)"
+      "note": "4th straight loss; WTI ≈$81.1 (−0.6%)"
     },
     {
       "label": "Dollar (DXY)",
       "value": "≈104.76",
       "change": "≈+0.1%",
       "dir": "flat",
-      "note": "Single source"
+      "note": "Morning level; no fresh print"
     },
     {
       "label": "Bund 10Y",
@@ -389,6 +389,49 @@
   "caveats": "WSJ, NYT and the Chicago Tribune were paywalled or unreachable, so those buckets use other outlets' coverage and Reuters/MarketScreener digests, and no Tribune-specific story for today turned up. Direct page fetches were blocked by the session's network policy, so figures come from search-result summaries. Futures, yields, gold and DXY vary by source and timestamp and are marked ≈. Nasdaq's closing level and the Q3 productivity, trade-balance and NFIB consensus figures weren't found and are shown as —. GameStop's report timing was not confirmed and is left off the calendar.",
   "updates": [
     {
+      "at": "2026-12-08T18:17:13Z",
+      "label": "Midday",
+      "headline": "The $39B 10Y reopening went well (reported 4.977% high, ≈0.9bp stop-through, 2.64x, 73% indirects), the opposite of November's tail, but the morning stock bounce faded to flat or red as Tesla kept falling.",
+      "points": [
+        "10Y reopening (unofficial, one source: Helious): high yield 4.977% vs ≈5.00% when-issued (WI) for a ≈0.9bp stop-through. Bid-to-cover was 2.64x vs 2.46x in Nov and ≈2.60 average. Indirects took 73.4% (Nov 61.2%) and dealers just 4.0% (Nov 9.7%). This answers the morning's tail-risk worry. Real-money demand is there at 5%.",
+        "Yields: the 10Y has stayed pinned near ≈5.00–5.01% through the morning. I found no post-auction 2Y or 30Y print. Thursday's $22B 30Y after CPI is now the bigger supply test. FOMC odds are unchanged at ≈95% for +25bp Wednesday.",
+        "Stocks: the open's +0.4% faded. Motley Fool had the S&P −0.18%, Dow −0.13% and Nasdaq −0.03% at 10:31 AM CT. Tesla is extending Monday's ≈10% SpaceX-deal drop. Software held up: Microsoft ≈+3%, CrowdStrike ≈+5%, Palantir ≈+4%. One later 24/7 Wall St. card showed the S&P ≈−1% and Nasdaq ≈−1.4%, but its timestamp is unclear, so check it at the close.",
+        "Banks at the Goldman conference: Goldman CFO Coleman called Q4 activity strong and flagged elevated Asset & Wealth Management incentive fees. Schwab kept its Q4 NIM guide at 3.15–3.20%. Pinnacle guided Q4 NIM to 3.40–3.41%. An Investing.com recap has Citi guiding Q4 Markets revenue +1–2% y/y and IB ≈−10% y/y. That is single-source and I could not confirm the date.",
+        "Commodities: gold is ≈$3,776–3,806 (sources differ by timestamp; futures touched ≈$3,812, a 3-week high). Silver is ≈$45.75–46, giving back the morning dip. LME copper is holding +1.2% at $12,238.5/t. Brent is ≈$89.5 and WTI ≈$81.1, still lower for a 4th session."
+      ],
+      "simple": "The government borrowed $39 billion for 10 years at noon, and buyers lined up. The yield (the interest rate Treasury must pay) came in slightly below where traders expected, which is called a 'stop-through'. Foreign and institutional buyers took almost three-quarters of the notes, so dealers (the banks that must absorb leftovers) were barely needed. That calms fears that investors are refusing to fund U.S. deficits at around 5%, which matters for mortgage and loan rates. Stocks gave up their early gains as Tesla kept sliding.",
+      "sources": [
+        {
+          "name": "Helious (auction results)",
+          "url": "https://helious.io/news/auc-91282CRX1-2026-12-08/10-year-note-auction-in-line"
+        },
+        {
+          "name": "Motley Fool",
+          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/08/stock-market-midday-dec-8-tesla-extends-10-rout-as-nasdaq-struggles-ahead-of-fed-decision/"
+        },
+        {
+          "name": "24/7 Wall St.",
+          "url": "https://247wallst.com/cards/the-long-end-is-still-pinned-at-5-01-even-after-a-7-basis-p-macro-release-01m99f8yhe7qz2kv1793rtzf9t"
+        },
+        {
+          "name": "Investing.com (Citigroup at GS conference)",
+          "url": "https://ca.investing.com/news/stock-market-news/citigroup-at-goldman-sachs-conference-growth-and-efficiency-advance-93CH-5002421"
+        },
+        {
+          "name": "Investing.com (Schwab at GS conference)",
+          "url": "https://ca.investing.com/news/stock-market-news/charles-schwab-at-goldman-sachs-conference-growth-advice-and-ai-93CH-5002192"
+        },
+        {
+          "name": "USAGOLD",
+          "url": "https://www.usagold.com/daily-precious-metals-market-report-december-8-2026/"
+        },
+        {
+          "name": "Morgan Downey's Commodity News",
+          "url": "https://commoditynews.morgandowney.com/news/2026-12-08"
+        }
+      ]
+    },
+    {
       "at": "2026-12-08T15:16:47Z",
       "label": "Post-open",
       "headline": "Soft data into the Fed: NFIB sank to a 2-year low of 95.2, Q3 productivity was revised up to 4.9% with unit labor costs −2.0%, and stocks opened higher on an Nvidia bounce while the 10Y held just under 5% ahead of the noon reopening.",
@@ -432,5 +475,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-08T15:16:47Z"
+  "updatedAt": "2026-12-08T18:17:13Z"
 }
