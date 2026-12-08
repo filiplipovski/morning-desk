@@ -1,0 +1,253 @@
+{
+  "date": "2026-12-08",
+  "edition": "Morning edition",
+  "generatedAt": "2026-12-08T12:17:26Z",
+  "headline": "The FOMC opens its two-day meeting with a hike to 4.00–4.25% ≈95% priced, so today's real test is whether the $39B 10Y reopening can clear near 5% without a tail, while the Bund (≈3.21%) and JGB (≈2.68%) rally and the RBA's pause pull global duration the other way.",
+  "summary": [
+    "Rates: the 10Y sits at ≈5.00–5.02%, the 2Y at ≈4.81–4.82% and the 30Y at ≈5.38%, about where they were Monday, as the FOMC meeting opens. The noon CT $39B 10Y reopening (5% Nov-2036) is the event. November's 10Y tailed ≈1bp at 5.020% with a weak 2.46x bid-to-cover, so a second tail would push term premium up just before the dots.",
+    "Fed: CME FedWatch has ≈95% odds of +25bp to 4.00–4.25% Wednesday, and pricing points to ≈4.3% by March and ≈4.7% by late 2027. Goolsbee has said he won't rule out a larger hike. Deutsche Bank expects January and March hikes. The 2027 median dot and the dissents will decide whether 2s10s (≈+19–20bp) flattens.",
+    "Global bonds are rallying without the U.S. The RBA held at 4.85% (unanimous, after five 2026 hikes), the Bund is down a fourth straight day to ≈3.21% (lowest since August), and the JGB 10Y fell ≈5bp to ≈2.68%. If the Fed sounds less hawkish, U.S. yields have room to catch up lower. If not, the U.S.–Bund spread (≈180bp) widens further.",
+    "Equities are trying to bounce after back-to-back tech-led losses (S&P ≈−1.0% Monday after Tesla's SpaceX deal collapsed and Nvidia fell ≈5%). Early futures: S&P ≈+0.55%, Nasdaq 100 ≈+0.89%, Dow ≈+0.27%. Nvidia's delayed 10-Q is due Wednesday and Huang testifies to House Intelligence Thursday. A released transcript shows Nvidia's general counsel contradicting Huang's account of the Megaspeed sales block.",
+    "Commodities: copper is firm at ≈$12,220/t on the LME. China's November unwrought copper imports jumped 17% y/y to 503Kt, the most since Dec 2024, and the Yangshan premium is ≈$435/t. Gold is stuck at ≈$3,776–3,786 with the 10Y real yield near 2.8–2.9% and DXY ≈104.7 (last week's 21-month high was 105.31). Silver is ≈$45.75 (+0.9%). Brent (≈$89.4) and WTI (≈$81.0) are down a fourth day on 2027 surplus fears.",
+    "Chicago: CME Securities Clearing is live (first trade Buckler–ASL) 23 days before the Dec 31 cash-Treasury clearing mandate, and CME printed the first-ever tungsten futures trade Monday. The Goldman Sachs U.S. Financial Services Conference starts today (Goldman CFO Coleman ≈9 AM CT, Schwab CFO 8:20 AM CT). It is the first read on Q4 trading and investment-banking fees."
+  ],
+  "markets_asof": "Pre-market ≈6:15 AM CT (indices = Mon close)",
+  "markets": [
+    {"label": "S&P 500", "value": "≈7,223", "change": "≈−1.0%", "dir": "down", "note": "Mon close; futures ≈+0.55% early Tue"},
+    {"label": "Nasdaq Composite", "value": "—", "change": "≈−1.5 to −1.6%", "dir": "down", "note": "Mon close; NDX futures ≈+0.89% early Tue"},
+    {"label": "Dow", "value": "≈50,430", "change": "≈−0.65%", "dir": "down", "note": "Mon close; futures ≈+0.27%"},
+    {"label": "Russell 2000", "value": "≈2,730", "change": "≈−1.6%", "dir": "down", "note": "Mon late-session level"},
+    {"label": "UST 2Y", "value": "≈4.81–4.82%", "change": "≈flat to +1bp", "dir": "flat", "note": "Early Tue; FOMC decision Wed"},
+    {"label": "UST 10Y", "value": "≈5.00–5.02%", "change": "≈flat", "dir": "flat", "note": "$39B reopening noon CT; Nov 5.020%, 2.46x"},
+    {"label": "UST 30Y", "value": "≈5.38%", "change": "≈+1bp", "dir": "flat", "note": "$22B 30Y Thu after CPI"},
+    {"label": "Fed funds", "value": "3.75–4.00%", "change": "Dec 9 +25bp ≈95%", "dir": "up", "note": "CME FedWatch; Jan hike ≈60%"},
+    {"label": "Gold (spot)", "value": "≈$3,776–3,786", "change": "≈−0.1%", "dir": "flat", "note": "+≈8% from Nov 20 low; OCBC support $3,400–3,500"},
+    {"label": "Silver (spot)", "value": "$45.75", "change": "+0.94%", "dir": "up", "note": "FXStreet; Mon $45.33"},
+    {"label": "Copper (LME)", "value": "≈$12,222/t", "change": "—", "dir": "flat", "note": "SP Angel; Yangshan premium $435/t"},
+    {"label": "Brent", "value": "≈$89.4", "change": "≈−0.5%", "dir": "down", "note": "4th straight loss; WTI ≈$81.0"},
+    {"label": "Dollar (DXY)", "value": "≈104.6–104.8", "change": "—", "dir": "flat", "note": "21-month high 105.31 last week; USD/JPY ≈160.4"},
+    {"label": "Bund 10Y", "value": "≈3.21%", "change": "4th day lower", "dir": "down", "note": "Lowest since Aug; gilt ≈5.15%, JGB ≈2.68%"}
+  ],
+  "calendar": [
+    {"time": "Overnight", "event": "RBA decision (done): held 4.85%, unanimous", "consensus": "Hold 4.85%", "prior": "4.85% (Nov hike)", "why": "First pause after five 2026 hikes. Bullock says the job is not done and expects inflation above 3% for most of 2027. AUD ≈0.655, near its YTD low."},
+    {"time": "Overnight", "event": "China Nov trade (done): surplus $117.5B; exports +30.2% y/y; imports +41.8%", "consensus": "Surplus $120.3B; exports +31.0%", "prior": "—", "why": "Unwrought copper imports were 503Kt (+17% y/y, the most since Dec 2024) and crude imports 50.31Mt (a 2026 high). That is real demand behind copper at ≈$12.2K."},
+    {"time": "5:00 AM", "event": "NFIB Small Business Optimism (Nov)", "consensus": "—", "prior": "97.8", "why": "Small-firm hiring and price-raising plans, a check on Friday's −6K payrolls."},
+    {"time": "7:30 AM", "event": "Trade balance (Oct) and Q3 productivity/unit labor costs", "consensus": "—", "prior": "—", "why": "Unit labor costs feed the Fed's wage-inflation read the day before the decision. A trade gap feeds Q4 GDP tracking."},
+    {"time": "7:30 AM", "event": "AutoZone FQ1 (reported): EPS $37.51 vs ≈$35.1–35.2; revenue ≈$5.0B vs $4.94B", "consensus": "EPS ≈$35.1–35.2", "prior": "—", "why": "Same-store sales +3.7% (domestic +3.5%). A consumer-durability read with tariffs and high rates."},
+    {"time": "8:20 AM", "event": "Goldman Sachs U.S. Financial Services Conference: Schwab CFO; Goldman CFO Denis Coleman ≈9:00 AM", "consensus": "—", "prior": "—", "why": "Mid-quarter guidance on Q4 FICC/equities trading and IB fees. JPMorgan's Barnum and Blackstone's Gray speak Wed."},
+    {"time": "All day", "event": "FOMC day 1 (two-day meeting)", "consensus": "—", "prior": "—", "why": "No statement today. Decision Wed 1:00 PM CT with new SEP/dots and Chair Warsh's presser at 1:30 PM CT."},
+    {"time": "12:00 PM", "event": "$39B 10-year note reopening (5% Nov-2036)", "consensus": "WI ≈5.00%", "prior": "5.020%, 2.46x, 61.2% indirects (Nov 10, $42B)", "why": "A tail at ≈5% the day before a hike would show weak duration demand and push the curve steeper. A stop-through would support the 'last hike' camp."},
+    {"time": "Wed 1:00 PM", "event": "FOMC decision + SEP (next FOMC: Jan 26–27, 2027)", "consensus": "+25bp to 4.00–4.25% (≈95%)", "prior": "3.75–4.00%", "why": "The 2027 median dot is the trade. Market prices ≈4.7% by late 2027. Nvidia's 10-Q is also due Wed. CPI follows Thu 7:30 AM CT, then the $22B 30Y."}
+  ],
+  "desk": {
+    "rates": [
+      {
+        "title": "10Y holds ≈5% into the $39B reopening and the FOMC",
+        "body": "The 10Y is ≈5.00–5.02% and the 2Y ≈4.81–4.82% early Tuesday, after the 3Y cleared strong Monday at 4.819% (2.74x). Today's $39B reopening follows a November sale that tailed ≈1bp at 5.020% with a 2.46x bid-to-cover. November's 10Y TIPS sold at a 2.903% real yield, the highest since 2002.",
+        "simple": "A yield is the interest rate a bond pays. The 10-year Treasury yield is the anchor for mortgages and corporate loans. The government is selling $39 billion of new 10-year debt today, and if buyers demand a higher rate than the market expected (a 'tail'), it means investors are getting nervous about holding long-term U.S. debt. That would push borrowing costs up for everyone.",
+        "source": "CNBC / Treasury auction trackers",
+        "url": "https://www.cnbc.com/2026/12/08/treasury-yields-fed-rate-decision-december.html"
+      },
+      {
+        "title": "Fed ≈95% priced to hike; the fight is over 2027",
+        "body": "FedWatch shows ≈95% for +25bp to 4.00–4.25% Wednesday, and futures imply ≈4.3% by March and ≈4.7% by late 2027. Deutsche Bank sees hikes in January and March. Nomura's CIO warns 2s10s could flatten or invert if the Fed has to get more aggressive.",
+        "simple": "The Fed sets the short-term interest rate that banks charge each other overnight. Markets are nearly certain it will raise that rate by 0.25 percentage points tomorrow to fight inflation. The bigger question is how many more hikes come in 2027, and that will show up in the Fed's 'dot plot', a chart of where each official expects rates to go.",
+        "source": "CNBC / Kiplinger",
+        "url": "https://www.kiplinger.com/investing/live/december-fed-meeting-2026-updates-and-commentary"
+      },
+      {
+        "title": "Global duration rallies: RBA pauses, Bund at a 4-month low",
+        "body": "The RBA held at 4.85% unanimously, its first pause since August after five 2026 hikes, and the Bund fell a fourth day to ≈3.212%. The JGB 10Y slipped ≈5bp to ≈2.68% and the gilt is ≈5.15%. The 10Y UST–Bund spread is ≈180bp.",
+        "simple": "Australia's central bank stopped raising rates for now, and bond yields fell in Germany and Japan, partly because investors are worried about AI-driven tech stocks. U.S. yields haven't followed because the Fed is still hiking. When U.S. rates stay much higher than Europe's, money flows into dollars, which keeps the dollar strong.",
+        "source": "Investing.com / FXStreet",
+        "url": "https://ng.investing.com/news/forex-news/global-bonds-rally-as-rba-pause-and-tech-jitters-fuel-bids-ahead-of-fed-2848729"
+      }
+    ],
+    "derivatives": [
+      {
+        "title": "Big SOFR options hedge bets on cuts by mid-2028",
+        "body": "Bloomberg flagged ≈270K SOFR options (≈$40M premium) in June-2028 mid-curve call spreads that pay >$100M if that contract prices a ≈3.25% policy rate. The 96.50 strike is the most-traded area in Dec-26, Mar-27 and Jun-27 options, and Treasury options skew favors calls.",
+        "simple": "SOFR futures are contracts that let traders bet on where U.S. short-term interest rates will be on a future date. Options on them work like insurance. Someone spent about $40 million on insurance that pays off big if the Fed reverses course and cuts rates sharply by 2028. It is a hedge against the hiking cycle breaking something, not a forecast.",
+        "source": "Hellenic Shipping News (Bloomberg report)",
+        "url": "https://www.hellenicshippingnews.com/sofr-options-bets-on-fed-cuts-signal-a-hedge-not-a-rate-forecast/"
+      },
+      {
+        "title": "CME Securities Clearing goes live ahead of the Dec 31 mandate",
+        "body": "CME's new clearing house for cash Treasuries and repo is live, with a first trade between Buckler Securities and ASL Capital Markets. FICC already clears >$1.2T a day, with an estimated $300–400B still to migrate before the Dec 31 cash deadline (repo: Jun 30, 2027). The CME–FICC cross-margin saves >$2B a day in margin.",
+        "simple": "A clearing house stands in the middle of a trade so that if one side goes bust, the other still gets paid. The SEC is forcing most Treasury trades through one by year-end to make the market safer. Until now there was essentially one option (FICC), and CME's entry gives banks a choice and a chance to post less collateral by netting bond trades against futures they already hold at CME.",
+        "source": "MLQ.ai / CME Group",
+        "url": "https://mlq.ai/news/cme-group-launches-cme-securities-clearing-ahead-of-dec-31-us-treasury-mandate/"
+      },
+      {
+        "title": "CME prints the world's first tungsten futures trade",
+        "body": "CME executed the first trade in its new tungsten futures Monday. Metals head Jin Hennig called it the first time tungsten price exposure can be hedged with futures. Tungsten is a critical mineral dominated by Chinese supply.",
+        "simple": "Tungsten is a very hard metal used in weapons, drill bits and electronics, and China produces most of it. Until now, companies that buy it couldn't lock in a price ahead of time. A futures contract lets them do that and gives CME a new product in the 'critical minerals' theme.",
+        "source": "CME Group",
+        "url": "https://www.cmegroup.com/media-room/press-releases/2026/12/07/cme-group-announcesworldsfirsttradesoftungstenfutures"
+      }
+    ],
+    "metals": [
+      {
+        "title": "Gold pinned below $3,800 as real yields and the dollar dominate",
+        "body": "Spot is ≈$3,776–3,786, ≈8% above its Nov 20 low, with DXY ≈104.7 near last week's 21-month high of 105.31. Analysts put the 10Y real yield at ≈2.78–2.95%. OCBC says gold needs lower real yields and a weaker dollar to rally and sees support at $3,400–3,500. Upside cases cite central-bank buying and a path toward $4,000 by mid-2027 if the dots soften.",
+        "simple": "Gold pays no interest, so it gets less attractive when safe bonds pay a high 'real yield' (interest after inflation), which is near 3% now. A strong dollar also makes gold pricier for foreign buyers. Tomorrow's Fed decision matters for gold because it moves both of those.",
+        "source": "FXStreet / The Company Chronicle / FXEmpire",
+        "url": "https://fxstreet.com/news/gold-consolidates-below-3-800-amid-pre-fed-caution-us-dollar-rebound-202612081111"
+      },
+      {
+        "title": "China's copper imports hit a 23-month high",
+        "body": "November unwrought copper imports were 503Kt, up 17% y/y and the most since Dec 2024, because the arbitrage window was open. Ore and concentrate imports fell 11% y/y per customs, while SMM counts 2.246Mt (+3.65% m/m). The Yangshan premium rose to $435/t and LME copper is ≈$12,222/t.",
+        "simple": "China uses about half the world's copper, which goes into wiring, power grids and EVs. It imported a lot more refined copper last month because local prices rose enough above London's to make shipping it in profitable. A high 'Yangshan premium' (the extra price Chinese buyers pay at port) is a sign of real physical demand, which supports copper prices.",
+        "source": "Bloomberg / Business Recorder / SP Angel",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-08/china-copper-imports-jumped-in-november-as-arbitrage-window-open"
+      },
+      {
+        "title": "Silver outperforms gold into the Fed",
+        "body": "Silver is $45.75 (+0.94% from $45.33), beating gold on the day after Monday's ≈2% drop. The gold/silver ratio is ≈83.",
+        "simple": "Silver is partly a precious metal and partly an industrial one (solar panels, electronics), so it swings more than gold. The gold/silver ratio (how many ounces of silver buy one ounce of gold) is high, which some traders read as silver being cheap.",
+        "source": "FXStreet",
+        "url": "https://fxstreet.com/news/silver-price-today-silver-rises-according-to-fxstreet-data-202612080929"
+      }
+    ]
+  },
+  "banking": [
+    {
+      "title": "Goldman Sachs Financial Services Conference kicks off",
+      "body": "Goldman CFO Denis Coleman speaks ≈9 AM CT and Schwab's CFO at 8:20 AM CT today. JPMorgan CFO Jeremy Barnum (9 AM CT) and Blackstone's Jon Gray follow Wednesday. Expect mid-quarter guidance on Q4 trading, IB fees and NII with the Fed hiking.",
+      "simple": "Every December, big-bank executives preview how the quarter is going at this conference, and their comments often move bank stocks. With rates rising, the key question is whether banks earn more on loans than they pay on deposits (net interest income) and whether trading desks are busy.",
+      "source": "Goldman Sachs / JPMorganChase press releases",
+      "url": "https://www.goldmansachs.com/pressroom/press-releases/2026/denis-coleman-to-speak-at-goldman-sachs-us-financial-services-conference"
+    },
+    {
+      "title": "Bank First closes PSB Holdings; combined ≈$7.5B in assets",
+      "body": "Bank First closed its acquisition of PSB Holdings (Peoples State Bank) effective Dec 5. It issued ≈1.4M shares at 0.3470 BFC per PSB share, and the combined bank has ≈$7.5B in assets.",
+      "simple": "Two Wisconsin community banks combined into one. Small banks merge to spread the costs of technology and compliance over more customers, and paying in stock means no cash changed hands.",
+      "source": "FinScans / SEC filing",
+      "url": "https://finscans.com/news/2026/12/04/bank-first-completes-75-billion-acquisition-of-psb-holdings"
+    },
+    {
+      "title": "Fed approves First Bancorp–First Carolina",
+      "body": "The Fed approved First Bancorp's (≈$13.0B in assets) purchase of First Carolina Bancshares on Dec 4, over one adverse public comment. The combined bank will have ≈$13.9B in assets.",
+      "simple": "Regulators have to sign off before banks merge. Approvals are coming faster in 2026, which analysts expect to drive more regional bank deals in 2027.",
+      "source": "Briefs.co / WRE News",
+      "url": "https://www.briefs.co/news/fed-approves-first-bancorp-acquisition-after-one-adverse-pub/"
+    },
+    {
+      "title": "CoreWeave files a shelf to sell stock and bonds; shares −5%",
+      "body": "The neocloud filed a mixed securities shelf of unspecified size Monday, and the stock fell >5% as neocloud peers dropped 8–9%. It is another sign that the funding for the AI buildout is moving into public debt and equity markets.",
+      "simple": "A 'shelf' filing lets a company sell new shares or bonds quickly whenever it wants. Investors sold because new shares dilute existing owners. For capital-markets bankers, AI infrastructure companies are among the biggest sources of deal fees right now.",
+      "source": "CNBC (live updates)",
+      "url": "https://www.cnbc.com/2026/12/06/stock-market-today-live-updates.html"
+    }
+  ],
+  "sources": {
+    "cnbc": [
+      {
+        "title": "Treasury yields little changed ahead of the Fed's December meeting",
+        "body": "The 10Y was flat at ≈4.998% in early trading and the 2Y was unchanged as the two-day meeting began, with ≈95% priced for +25bp.",
+        "simple": "Bond traders are sitting still until the Fed speaks tomorrow. That makes today's 10-year auction the only real test of demand.",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/08/treasury-yields-fed-rate-decision-december.html"
+      },
+      {
+        "title": "Tech sell-off: Tesla ≈−10%, Nvidia ≈−5% Monday",
+        "body": "Tesla fell ≈10% after the SpaceX merger talks ended over valuation, and Nvidia lost ≈5% ahead of its delayed 10-Q. The S&P posted back-to-back losses.",
+        "simple": "Two of the biggest stocks fell hard on company-specific news. They are so large that they pulled the whole market down.",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/06/stock-market-today-live-updates.html"
+      },
+      {
+        "title": "Nvidia's top lawyer contradicted Huang on the Megaspeed block",
+        "body": "A released transcript shows general counsel Tim Teter told lawmakers he informed Huang 'right away' after blocking chip sales to Megaspeed in Oct 2025. He said the U.S. government wasn't notified and that he couldn't account for all the chips.",
+        "simple": "Congress is investigating whether Nvidia's AI chips reached China through a middleman. When a company's lawyer and its leader tell different stories, investors worry about legal and governance risk. That is why the stock keeps falling.",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/07/nvidia-tim-teter-congress-jensen-huang.html"
+      }
+    ],
+    "wsj": [
+      {
+        "title": "Tesla and SpaceX end merger talks over valuation",
+        "body": "Tesla's SEC filing says the companies couldn't agree on terms and its special committee was dissolved. SpaceX will pursue a stand-alone strategy. WSJ coverage was paywalled; this is the Washington Post's version.",
+        "simple": "A deal that investors had partly priced into Tesla's stock is off, so that value came out of the shares. The 'special committee' was the independent board group set up because Musk runs both companies.",
+        "source": "Washington Post (WSJ paywalled)",
+        "url": "https://washingtonpost.com/business/2026/12/07/tesla-spacex-end-merger-talks-after-failing-agree-valuation-terms"
+      },
+      {
+        "title": "Huang's image dented by Senate grilling on export lapses",
+        "body": "The WSJ's Friday front page focused on senators pressing Huang on export-control lapses. Huang now faces House Intelligence on Thursday, the day after Nvidia's delayed 10-Q is due.",
+        "simple": "Lawmakers are questioning whether Nvidia did enough to keep its chips out of China. More hearings mean more headline risk for the most important stock in the AI trade.",
+        "source": "The Week (WSJ front-page roundup)",
+        "url": "https://theweek.com/edition/theweekus-morning-report-2026-12-04-114529"
+      },
+      {
+        "title": "Big bet on SOFR options for 2028 Fed cuts",
+        "body": "≈270K SOFR options worth ≈$40M of premium target a ≈3.25% policy rate by mid-2028, while the market prices 2–3 more hikes by mid-2027. (Bloomberg-reported; no WSJ access.)",
+        "simple": "While most traders bet on higher rates, one large player bought cheap protection in case the Fed has to reverse course. Watching where the big hedges sit tells you what the market fears.",
+        "source": "Hellenic Shipping News (Bloomberg)",
+        "url": "https://www.hellenicshippingnews.com/sofr-options-bets-on-fed-cuts-signal-a-hedge-not-a-rate-forecast/"
+      }
+    ],
+    "tribune": [
+      {
+        "title": "CME Securities Clearing goes live in Chicago's Treasury push",
+        "body": "CME's cash-Treasury and repo clearing house started clearing Dec 7, ahead of the SEC's Dec 31 mandate, and is challenging FICC for the ≈$300–400B in daily activity still to migrate.",
+        "simple": "Chicago's biggest exchange is moving into a core part of Wall Street's plumbing that New York has long owned. If banks use it, CME earns fees on trillions in bond trades.",
+        "source": "Securities Finance Times / MLQ.ai",
+        "url": "https://www.securitiesfinancetimes.com/securitieslendingnews/industryarticle.php?article_id=228963"
+      },
+      {
+        "title": "CME lists the first tungsten futures",
+        "body": "The first trade printed Dec 7. CME also goes ex-dividend ($1.30) on Dec 11.",
+        "simple": "CME keeps adding contracts on metals that matter for defense and tech supply chains. New products mean new trading fees.",
+        "source": "CME Group",
+        "url": "https://www.cmegroup.com/media-room/press-releases/2026/12/07/cme-group-announcesworldsfirsttradesoftungstenfutures"
+      },
+      {
+        "title": "Chicago Fed's Goolsbee won't rule out a bigger December hike",
+        "body": "Goolsbee, who called October CPI 'borderline disturbing', did not rule out a larger move. He speaks at the Chicago Fed's Economic Outlook Symposium on Dec 11.",
+        "simple": "Goolsbee, the head of the Chicago Fed and usually one of the more cautious officials about raising rates, sounds worried about inflation. That makes a dovish surprise tomorrow less likely.",
+        "source": "Quartz / Chicago Fed",
+        "url": "https://qz.com/goolsbee-chicago-fed-larger-rate-hike-december-112026"
+      }
+    ],
+    "nyt": [
+      {
+        "title": "New York Times buys Letterboxd for $330M",
+        "body": "The NYT is acquiring the film social network for $330M. Free use continues and the paid tier stays.",
+        "simple": "The Times keeps buying consumer apps (Wordle, The Athletic, now Letterboxd) to make subscriptions more valuable, so readers pay for more than just news.",
+        "source": "The Hill",
+        "url": "https://thehill.com/media/6263498-nytimes-acquires-letterboxd-330m/"
+      },
+      {
+        "title": "NYSE and Nasdaq begin 23-hour-a-day trading",
+        "body": "U.S. exchanges now let investors trade stocks 23 hours a day, five days a week. The rollout started Sunday night.",
+        "simple": "You can now buy U.S. stocks at almost any hour, which helps investors in Asia and Europe. Overnight trading is thinner, though, so prices can jump more on news.",
+        "source": "MarketScreener (PRESS DIGEST-NYT)",
+        "url": "https://www.marketscreener.com/news/press-digest-new-york-times-business-news-december-7-ce7851d3d888f724"
+      },
+      {
+        "title": "A24 raises $400M",
+        "body": "The indie studio raised $400M in new funding, according to the NYT business digest.",
+        "simple": "Private investors are still putting big money into media companies with strong brands, even as public media stocks struggle.",
+        "source": "MarketScreener (PRESS DIGEST-NYT)",
+        "url": "https://www.marketscreener.com/news/press-digest-new-york-times-business-news-december-7-ce7851d3d888f724"
+      }
+    ]
+  },
+  "talking_points": [
+    {
+      "topic": "Rates: the U.S. is decoupling from global duration",
+      "point": "The RBA paused at 4.85%, the Bund is at a 4-month low (≈3.21%) and the JGB 10Y fell to ≈2.68%, but the UST 10Y is stuck at ≈5% with the Fed ≈95% priced to hike. If the 2027 dots come in below the ≈4.7% the market prices, the ≈180bp UST–Bund spread is the obvious compression trade. If not, today's 10Y reopening (Nov tailed at 5.020%) tells you whether real money will absorb supply at these levels."
+    },
+    {
+      "topic": "Derivatives: CME vs. FICC in Treasury clearing",
+      "point": "With ≈$300–400B a day still to migrate before Dec 31, CME's pitch is cross-margining cash Treasuries against Treasury and SOFR futures, a capital-efficiency argument for basis traders and dealer balance sheets. Ask how desks are choosing between done-away clearing at FICC and the new CME model."
+    },
+    {
+      "topic": "Metals: copper's physical signal vs. gold's real-yield ceiling",
+      "point": "China's Nov copper imports hit 503Kt (+17% y/y) with the Yangshan premium at $435/t. That is physical tightness backing LME ≈$12.2K. Gold, by contrast, can't break $3,800 with 10Y real yields ≈2.8–2.9% and DXY near 105, so a long copper / short gold relative-value trade mostly rests on whether the Fed's dots lift real yields further."
+    }
+  ],
+  "caveats": "WSJ, NYT and the Chicago Tribune were paywalled or unreachable, so those buckets use other outlets' coverage and Reuters/MarketScreener digests, and no Tribune-specific story for today turned up. Direct page fetches were blocked by the session's network policy, so figures come from search-result summaries. Futures, yields, gold and DXY vary by source and timestamp and are marked ≈. Nasdaq's closing level and the Q3 productivity, trade-balance and NFIB consensus figures weren't found and are shown as —. GameStop's report timing was not confirmed and is left off the calendar.",
+  "updates": []
+}
