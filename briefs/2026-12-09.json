@@ -11,112 +11,105 @@
     "Banks: BofA's Moynihan and Wells Fargo's Scharf speak at the Goldman financials conference this morning. Mike Mayo calls BofA (−15% YTD) a possible 'clearing event' as the NII guide, expenses and markets revenue are the worries. Chicago angle: Fitch cut the city 2 notches to BBB−, one step above junk. CME launched its Treasury clearing house ahead of this month's central-clearing mandate.",
     "Metals: spot gold ≈$3,755–3,802 is still on track for its worst year since 2013, even as the PBOC added ≈19.9t in November (25th straight month, ≈2,455t). Silver ≈$44.6–45.4. COMEX copper ≈$5.58–5.62/lb and LME ≈$12,220/t are held up by Shanghai inventories at under one day of Chinese consumption."
   ],
-  "markets_asof": "≈8:30–9:20 AM CT Wed (cash open); yields from early CNBC read",
+  "markets_asof": "≈11:30 AM–12:15 PM CT Wed (pre-FOMC); metals from 9:30 AM ET Kitco snapshot",
   "markets": [
     {
       "label": "S&P 500",
-      "value": "7,239.39",
-      "change": "−0.24%",
+      "value": "≈7,242",
+      "change": "≈−0.2%",
       "dir": "down",
-      "note": "At open; Tue close 7,257.08"
+      "note": "≈11:30 AM ET; Tue close 7,257.08"
     },
     {
       "label": "Nasdaq Comp",
-      "value": "23,920.44",
-      "change": "−0.44%",
+      "value": "≈23,990",
+      "change": "≈−0.1%",
       "dir": "down",
-      "note": "At open; NQ futures had been −1.1%; Nvidia ≈+2%"
+      "note": "Midday; sources differ (one has +0.15%)"
     },
     {
       "label": "Dow",
-      "value": "≈50,634",
-      "change": "−0.21%",
+      "value": "≈50,652",
+      "change": "≈−0.2%",
       "dir": "down",
-      "note": "At open (−104 pts)"
+      "note": "Midday"
     },
     {
       "label": "UST 2Y",
       "value": "≈4.79%",
       "change": "≈−3bp",
       "dir": "down",
-      "note": "Last CNBC read; no fresh post-open print"
+      "note": "CNBC/live blogs; 4.788–4.790%"
     },
     {
       "label": "UST 10Y",
-      "value": "≈4.985%",
-      "change": "≈−2bp",
+      "value": "≈4.975%",
+      "change": "≈−3bp",
       "dir": "down",
-      "note": "Last CNBC read; Tue close ≈5.01%"
+      "note": "CNBC; back below 5%"
     },
     {
       "label": "UST 30Y",
-      "value": "≈5.353%",
+      "value": "≈5.35%",
       "change": "≈−1bp",
       "dir": "down",
-      "note": "$22B 30Y auction Thu"
+      "note": "No fresh midday print; $22B 30Y Thu"
     },
     {
       "label": "Fed funds",
       "value": "3.75–4.00%",
       "change": "+25bp ≈95% today",
       "dir": "up",
-      "note": "CME FedWatch; 50bp ≈5%; decision 1 PM CT"
-    },
-    {
-      "label": "VIX",
-      "value": "—",
-      "change": "—",
-      "dir": "flat",
-      "note": "No fresh print found"
+      "note": "CME FedWatch; 50bp ≈5%; 1 PM CT"
     },
     {
       "label": "Gold (spot)",
-      "value": "≈$3,782–3,802",
-      "change": "≈+0.6%",
+      "value": "≈$3,787",
+      "change": "≈+0.8%",
       "dir": "up",
-      "note": "Investing.com $3,782.43; FXStreet $3,802"
+      "note": "Kitco, 9:30 AM ET"
     },
     {
       "label": "Silver (spot)",
-      "value": "≈$45.42",
-      "change": "≈+0.7%",
+      "value": "≈$45.79",
+      "change": "≈+1.9%",
       "dir": "up",
-      "note": "Investing.com"
+      "note": "Kitco, 9:30 AM ET"
     },
     {
-      "label": "Copper (COMEX)",
-      "value": "≈$5.55/lb",
-      "change": "≈+0.8%",
+      "label": "Copper (LME)",
+      "value": "≈$12,298/t",
+      "change": "≈+1.7%",
       "dir": "up",
-      "note": "Earlier range $5.58–5.62"
+      "note": "Early Wed (Asia); Tue settle $12,166.50"
     },
     {
       "label": "WTI",
-      "value": "≈$82.3",
+      "value": "≈$82.3–83.0",
       "change": "≈flat",
       "dir": "flat",
-      "note": "No fresh print; EIA 9:30 AM CT"
+      "note": "EIA crude +2.4M vs +1.3M exp."
     },
     {
       "label": "Brent",
-      "value": "≈$90.7",
+      "value": "≈$90.7–91.3",
       "change": "≈flat",
       "dir": "flat",
-      "note": "No fresh print since Reuters 0711 GMT"
+      "note": "Tue settle $90.75"
     },
     {
       "label": "Dollar (DXY)",
-      "value": "≈104.78",
+      "value": "≈104.4–104.8",
       "change": "≈flat",
       "dir": "flat",
-      "note": "Friday high 105.31"
+      "note": "Sources differ; Friday high 105.31"
     },
     {
       "label": "Bitcoin",
-      "value": ">$48,100",
-      "change": "≈+5%",
+      "value": ">$50,000",
+      "change": "≈+5–6%",
       "dir": "up",
-      "note": "FXStreet; crypto equities bid"
+      "note": "Yahoo Finance"
     }
   ],
   "calendar": [
@@ -424,6 +417,49 @@
   "caveats": "WebFetch was blocked for every outlet in this run, so all figures come from search-result summaries. Pre-market levels come from different timestamps (≈4:15–6:00 AM CT) and many are ranges. WSJ, NYT and Tribune are paywalled, so those buckets use the Reuters press digests and other outlets' coverage of the same stories. Chicago items come from Crain's/CBS/WGN, not the Tribune. RBNZ's hike is reported by Saxo, but I couldn't confirm the exact rate. Broadcom consensus varies by source. MBA, CPI consensus and the KBW bank index were not found.",
   "updates": [
     {
+      "at": "2026-12-09T18:16:52Z",
+      "label": "Midday",
+      "headline": "Into the 1 PM CT decision, stocks are pinned near flat (S&P ≈−0.2%) and the 10Y is holding just under 5% (≈4.975%). The only fresh data, a bigger-than-expected EIA crude build, softens the oil-inflation story slightly; nothing yet changes the ≈95% priced 25bp hike.",
+      "points": [
+        "Indexes ≈11:30 AM ET: S&P 7,241–7,244 (≈−0.2%), Nasdaq Comp ≈23,990 (≈−0.1%), Dow ≈50,652 (≈−0.2%). Single names are doing the moving: Micron ≈+10% (a CHIPS Act buyback restriction expired), Chewy ≈+29–31% on a raised outlook, Petco lower on a revenue miss and guide-cut, Microsoft ≈−4% on EU regulatory pressure.",
+        "Rates: CNBC has the 10Y ≈4.975% (≈−3bp, back below 5%) and the 2Y ≈4.79%. FedWatch is unchanged at ≈95% for +25bp and ≈5% for +50bp. ING expects a balanced-to-hawkish Warsh. With 2s10s ≈+18–19bp, the curve is waiting on the 2027 dot.",
+        "EIA: crude +2.4M bbl to 424.6M (Reuters poll +1.3M), gasoline +4.4M (vs +1.7M), distillates +5.9M (vs +1.9M). All three builds beat forecasts, and crude is still ≈1% below the 5-year average. WTI ≈$82.3–83.0 and Brent ≈$90.7–91.3 are roughly flat, so Hormuz risk is offsetting the glut.",
+        "Metals: Kitco had gold $3,787 (+0.8%) and silver $45.79 (+1.9%) at the 9:30 ET open; silver is outperforming. LME copper had risen ≈1.7% to ≈$12,298/t in Asia after a 3% two-day drop, but it is still well off September's ≈$15,000 record. Bitcoin is >$50K.",
+        "Still pending: Nvidia's 10-Q (deadline 5:30 PM ET; not yet confirmed filed, and Semafor says some directors want more time). Moynihan (BofA) started at the GS conference at 12:00 CT; we found no remarks yet. The morning's 'tech-led sell-off' framing is now mostly stale, since the Nasdaq is roughly flat."
+      ],
+      "simple": "Markets are mostly standing still while they wait for the Federal Reserve's decision at 1 PM Chicago time, where a quarter-point (0.25%) rate hike is almost certain. The real question is how many more hikes the Fed signals for 2027. A weekly government report showed US oil and fuel stockpiles (supplies sitting in storage) rose more than expected. Bigger stockpiles mean less pressure on fuel prices, which slightly eases the inflation worry pushing the Fed to raise rates.",
+      "sources": [
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/09/treasury-yields-bonds-fed.html"
+        },
+        {
+          "name": "Motley Fool",
+          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/09/stock-market-midday-dec-9-investors-await-fed-rate-decision-and-chewy-soars-almost-30/"
+        },
+        {
+          "name": "Journal Arta",
+          "url": "https://journalarta.com/en/2026/12/10/stock-market-today-sp-500-slips-0-19-at-midday-as-micron-jumps-and-software-stocks-sag-before-the-fed/"
+        },
+        {
+          "name": "BOE Report (Reuters)",
+          "url": "https://boereport.com/2026/12/09/us-crude-stocks-gasoline-and-distillate-inventories-rise-eia-says-2/"
+        },
+        {
+          "name": "Kitco",
+          "url": "https://www.kitco.com/news/article/2026-12-09/gold-rebounds-toward-3800-silver-jumps-over-1-fed-rate-announcement-kitco"
+        },
+        {
+          "name": "Moneyweb",
+          "url": "https://www.moneyweb.co.za/mineweb/copper-climbs-after-two-day-drop-ahead-of-fed-decision-on-rates/"
+        },
+        {
+          "name": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-9-dow-sp-500-nasdaq-091741216.html"
+        }
+      ]
+    },
+    {
       "at": "2026-12-09T15:16:52Z",
       "label": "Post-open",
       "headline": "The BoC delivered its expected hike to 2.75% and called it neutral. Cash equities opened only 0.2–0.4% lower, much milder than the −1.1% Nasdaq futures, because Nvidia flipped to ≈+2% on reports it will meet tonight's 10-Q deadline.",
@@ -467,5 +503,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-09T15:16:52Z"
+  "updatedAt": "2026-12-09T18:16:52Z"
 }
