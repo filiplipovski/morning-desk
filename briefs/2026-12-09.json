@@ -11,105 +11,105 @@
     "Banks: BofA's Moynihan and Wells Fargo's Scharf speak at the Goldman financials conference this morning. Mike Mayo calls BofA (−15% YTD) a possible 'clearing event' as the NII guide, expenses and markets revenue are the worries. Chicago angle: Fitch cut the city 2 notches to BBB−, one step above junk. CME launched its Treasury clearing house ahead of this month's central-clearing mandate.",
     "Metals: spot gold ≈$3,755–3,802 is still on track for its worst year since 2013, even as the PBOC added ≈19.9t in November (25th straight month, ≈2,455t). Silver ≈$44.6–45.4. COMEX copper ≈$5.58–5.62/lb and LME ≈$12,220/t are held up by Shanghai inventories at under one day of Chinese consumption."
   ],
-  "markets_asof": "≈11:30 AM–12:15 PM CT Wed (pre-FOMC); metals from 9:30 AM ET Kitco snapshot",
+  "markets_asof": "Wed close 3:00 PM CT (equities); rates/metals/oil are latest available post-Fed prints",
   "markets": [
     {
       "label": "S&P 500",
-      "value": "≈7,242",
-      "change": "≈−0.2%",
-      "dir": "down",
-      "note": "≈11:30 AM ET; Tue close 7,257.08"
+      "value": "≈7,258",
+      "change": "+0.01%",
+      "dir": "flat",
+      "note": "CNBC close; ≈−0.8% low during presser"
     },
     {
       "label": "Nasdaq Comp",
-      "value": "≈23,990",
-      "change": "≈−0.1%",
-      "dir": "down",
-      "note": "Midday; sources differ (one has +0.15%)"
+      "value": "≈24,065",
+      "change": "+0.16%",
+      "dir": "up",
+      "note": "CNBC close (level derived from Tue 24,026.10)"
     },
     {
       "label": "Dow",
-      "value": "≈50,652",
-      "change": "≈−0.2%",
-      "dir": "down",
-      "note": "Midday"
+      "value": "≈50,736",
+      "change": "−0.01%",
+      "dir": "flat",
+      "note": "CNBC close; was −419 pts intraday"
     },
     {
       "label": "UST 2Y",
       "value": "≈4.79%",
       "change": "≈−3bp",
       "dir": "down",
-      "note": "CNBC/live blogs; 4.788–4.790%"
+      "note": "Post-Fed; no settle print found"
     },
     {
       "label": "UST 10Y",
-      "value": "≈4.975%",
-      "change": "≈−3bp",
+      "value": "≈4.95–4.99%",
+      "change": "≈−2 to −5bp",
       "dir": "down",
-      "note": "CNBC; back below 5%"
+      "note": "Reuters: yields pull back after hike; Tue 5.01%"
     },
     {
       "label": "UST 30Y",
-      "value": "≈5.35%",
+      "value": "≈5.34%",
       "change": "≈−1bp",
       "dir": "down",
-      "note": "No fresh midday print; $22B 30Y Thu"
+      "note": "Last CNBC print; $22B 30Y auction Thu"
     },
     {
       "label": "Fed funds",
-      "value": "3.75–4.00%",
-      "change": "+25bp ≈95% today",
+      "value": "4.00–4.25%",
+      "change": "+25bp",
       "dir": "up",
-      "note": "CME FedWatch; 50bp ≈5%; 1 PM CT"
+      "note": "12-0; 2027 median dot ≈4.6% (+50bp)"
     },
     {
       "label": "Gold (spot)",
-      "value": "≈$3,787",
-      "change": "≈+0.8%",
+      "value": "≈$3,780–3,800",
+      "change": "≈+0.5%",
       "dir": "up",
-      "note": "Kitco, 9:30 AM ET"
+      "note": "Trimmed gains post-Fed (FXStreet); no settle found"
     },
     {
       "label": "Silver (spot)",
-      "value": "≈$45.79",
-      "change": "≈+1.9%",
+      "value": "≈$45.4–45.9",
+      "change": "≈+1%",
       "dir": "up",
-      "note": "Kitco, 9:30 AM ET"
+      "note": "Pre-Fed range; no post-Fed print"
     },
     {
-      "label": "Copper (LME)",
-      "value": "≈$12,298/t",
-      "change": "≈+1.7%",
+      "label": "Copper (COMEX)",
+      "value": "≈$5.55–5.58/lb",
+      "change": "≈+1%",
       "dir": "up",
-      "note": "Early Wed (Asia); Tue settle $12,166.50"
+      "note": "Intraday quotes"
     },
     {
       "label": "WTI",
-      "value": "≈$82.3–83.0",
+      "value": "≈$82.35",
       "change": "≈flat",
       "dir": "flat",
-      "note": "EIA crude +2.4M vs +1.3M exp."
+      "note": "Kitco; EIA build +2.4M bbl"
     },
     {
       "label": "Brent",
-      "value": "≈$90.7–91.3",
+      "value": "≈$90.84",
       "change": "≈flat",
       "dir": "flat",
-      "note": "Tue settle $90.75"
+      "note": "Kitco"
     },
     {
       "label": "Dollar (DXY)",
-      "value": "≈104.4–104.8",
+      "value": "≈104.7",
       "change": "≈flat",
       "dir": "flat",
-      "note": "Sources differ; Friday high 105.31"
+      "note": "Spiked on hike, faded during Warsh (FXStreet)"
     },
     {
       "label": "Bitcoin",
       "value": ">$50,000",
-      "change": "≈+5–6%",
+      "change": "≈+5%",
       "dir": "up",
-      "note": "Yahoo Finance"
+      "note": "Yahoo Finance, intraday"
     }
   ],
   "calendar": [
@@ -417,6 +417,53 @@
   "caveats": "WebFetch was blocked for every outlet in this run, so all figures come from search-result summaries. Pre-market levels come from different timestamps (≈4:15–6:00 AM CT) and many are ranges. WSJ, NYT and Tribune are paywalled, so those buckets use the Reuters press digests and other outlets' coverage of the same stories. Chicago items come from Crain's/CBS/WGN, not the Tribune. RBNZ's hike is reported by Saxo, but I couldn't confirm the exact rate. Broadcom consensus varies by source. MBA, CPI consensus and the KBW bank index were not found.",
   "updates": [
     {
+      "at": "2026-12-09T21:24:00Z",
+      "label": "Close",
+      "headline": "The Fed hiked 25bp to 4.00–4.25% on a 12-0 vote, and the median 2027 dot of ≈4.6% signals two more hikes, more than September's dot and roughly what the market already priced. Stocks swung from about −0.8% during Warsh's presser back to a flat close, and Treasuries ended slightly firmer.",
+      "points": [
+        "Fed: +25bp to 4.00–4.25% (12-0), the second hike of 2026 after September and the highest range since Sep 2025. The median 2027 dot is ≈4.6% (≈4.625%), which means +50bp more. Reuters counts 8 of 18 officials at three 2027 hikes, one official pencils in two cuts, and Warsh again submitted no dot. Kiplinger says the dots show cuts in 2028–29. The morning brief's framing holds: the dot validated the ≈two hikes priced and didn't add a third.",
+        "Warsh: 'raised rates to support the dual mandate', citing geopolitics and sticky inflation. He is 'not terribly focused' on stocks, said he did not receive Trump's email, and will keep the dot plot until a replacement disclosure format is ready, likely in 2027. Janus Henderson called it 'decidedly hawkish' for the front end.",
+        "Close (CNBC): S&P +0.01% (≈7,258), Nasdaq +0.16% (≈24,065), Dow −0.01% (≈−3 pts, ≈50,736). Around 2 PM ET the S&P and Dow had been ≈−0.8% (Dow −419). Some aggregators show bigger gains; we're using CNBC's figures.",
+        "Rates: yields pulled back into and after the hike (Reuters). The 10Y traded ≈4.95–4.99% after 5.01% late Tue, and the 2Y ≈4.79% (≈−3bp), so 2s10s is ≈+17–19bp. Pre-meeting FedWatch had ≈67% for another 25bp in January and ≈50% for March; we found no post-decision update.",
+        "Metals/FX: per FXStreet, gold trimmed its rise toward $3,800 on the headline, and the dollar spiked on the hike, then faded as Warsh spoke. We found no post-Fed settles for silver, copper or oil. Still pending: no confirmation that Nvidia filed its 10-Q (deadline 5:30 PM ET), and Broadcom/Adobe after-hours results weren't out at writing. Tomorrow: November CPI at 7:30 AM CT and the $22B 30Y auction."
+      ],
+      "simple": "The Federal Reserve raised its key interest rate (what banks charge each other overnight, which feeds into loan and card rates) by a quarter point, and most officials expect two more increases next year because inflation is still too high. Investors had already expected about that much, so stocks wobbled during Chair Warsh's press conference but ended the day flat. Long-term bond yields (the interest the government pays to borrow) dipped slightly, partly because investors think the hikes will eventually bring inflation down.",
+      "sources": [
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/08/stock-market-today-live-updates.html"
+        },
+        {
+          "name": "CNBC (Fed live)",
+          "url": "https://www.cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html"
+        },
+        {
+          "name": "Reuters via Investing.com",
+          "url": "https://www.investing.com/news/economy-news/fed-raises-rates-by-quarter-percentage-point-sees-multiple-hikes-in-2027-5077188"
+        },
+        {
+          "name": "Reuters via Kitco",
+          "url": "https://www.kitco.com/news/off-the-wire/2026-12-09/fed-unanimously-raises-rates-treasury-yields-pull-back"
+        },
+        {
+          "name": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/economy/live/fed-meeting-live-updates-federal-reserve-meets-for-final-interest-rate-decision-of-2026-with-dot-plot-in-focus-153511028.html"
+        },
+        {
+          "name": "Kiplinger",
+          "url": "https://www.kiplinger.com/investing/live/december-fed-meeting-2026-updates-and-commentary"
+        },
+        {
+          "name": "FXStreet",
+          "url": "https://www.fxstreet.com/news/gold-price-nears-3-800-as-fed-decision-puts-2027-rates-in-focus-202612091803"
+        },
+        {
+          "name": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-09/us-stock-futures-fall-ahead-of-fed-meeting-broadcom-earnings"
+        }
+      ]
+    },
+    {
       "at": "2026-12-09T18:16:52Z",
       "label": "Midday",
       "headline": "Into the 1 PM CT decision, stocks are pinned near flat (S&P ≈−0.2%) and the 10Y is holding just under 5% (≈4.975%). The only fresh data, a bigger-than-expected EIA crude build, softens the oil-inflation story slightly; nothing yet changes the ≈95% priced 25bp hike.",
@@ -503,5 +550,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-09T18:16:52Z"
+  "updatedAt": "2026-12-09T21:24:00Z"
 }
