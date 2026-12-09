@@ -11,46 +11,46 @@
     "Banks: BofA's Moynihan and Wells Fargo's Scharf speak at the Goldman financials conference this morning. Mike Mayo calls BofA (−15% YTD) a possible 'clearing event' as the NII guide, expenses and markets revenue are the worries. Chicago angle: Fitch cut the city 2 notches to BBB−, one step above junk. CME launched its Treasury clearing house ahead of this month's central-clearing mandate.",
     "Metals: spot gold ≈$3,755–3,802 is still on track for its worst year since 2013, even as the PBOC added ≈19.9t in November (25th straight month, ≈2,455t). Silver ≈$44.6–45.4. COMEX copper ≈$5.58–5.62/lb and LME ≈$12,220/t are held up by Shanghai inventories at under one day of Chinese consumption."
   ],
-  "markets_asof": "Pre-market ≈4:15–6:00 AM CT Wed; equity closes are Tue",
+  "markets_asof": "≈8:30–9:20 AM CT Wed (cash open); yields from early CNBC read",
   "markets": [
     {
-      "label": "S&P 500 futures",
-      "value": "−44.25 pts",
-      "change": "−0.61%",
+      "label": "S&P 500",
+      "value": "7,239.39",
+      "change": "−0.24%",
       "dir": "down",
-      "note": "Reuters 5:17 AM ET; cash closed Tue ≈7,255.6–7,257.1 (+0.5%)"
+      "note": "At open; Tue close 7,257.08"
     },
     {
-      "label": "Nasdaq-100 futures",
-      "value": "−295.25 pts",
-      "change": "−1.11%",
+      "label": "Nasdaq Comp",
+      "value": "23,920.44",
+      "change": "−0.44%",
       "dir": "down",
-      "note": "Nvidia ≈−1% pre-market; Nasdaq Comp closed Tue 24,028.19 (+0.85%)"
+      "note": "At open; NQ futures had been −1.1%; Nvidia ≈+2%"
     },
     {
-      "label": "Dow futures",
-      "value": "−228 pts",
-      "change": "−0.45%",
+      "label": "Dow",
+      "value": "≈50,634",
+      "change": "−0.21%",
       "dir": "down",
-      "note": "Dow closed Tue 50,734.02 (+0.62%)"
+      "note": "At open (−104 pts)"
     },
     {
       "label": "UST 2Y",
       "value": "≈4.79%",
       "change": "≈−3bp",
       "dir": "down",
-      "note": "CNBC early Wed; Tue close ≈4.83%"
+      "note": "Last CNBC read; no fresh post-open print"
     },
     {
       "label": "UST 10Y",
       "value": "≈4.985%",
       "change": "≈−2bp",
       "dir": "down",
-      "note": "Back under 5%; Tue ≈5.01–5.03%"
+      "note": "Last CNBC read; Tue close ≈5.01%"
     },
     {
       "label": "UST 30Y",
-      "value": "≈5.35%",
+      "value": "≈5.353%",
       "change": "≈−1bp",
       "dir": "down",
       "note": "$22B 30Y auction Thu"
@@ -60,56 +60,63 @@
       "value": "3.75–4.00%",
       "change": "+25bp ≈95% today",
       "dir": "up",
-      "note": "CME FedWatch; 50bp ≈5%"
+      "note": "CME FedWatch; 50bp ≈5%; decision 1 PM CT"
     },
     {
       "label": "VIX",
-      "value": "≈21.5–23.3",
+      "value": "—",
       "change": "—",
       "dir": "flat",
-      "note": "Tue readings vary by source; 1-day VIX ≈17.9, 9-day ≈25.4"
+      "note": "No fresh print found"
     },
     {
       "label": "Gold (spot)",
-      "value": "≈$3,755–3,802",
-      "change": "≈flat",
-      "dir": "flat",
-      "note": "Reuters $3,755.69 at 0120 GMT; FXStreet later ≈$3,802"
+      "value": "≈$3,782–3,802",
+      "change": "≈+0.6%",
+      "dir": "up",
+      "note": "Investing.com $3,782.43; FXStreet $3,802"
     },
     {
       "label": "Silver (spot)",
-      "value": "≈$44.6–45.4",
-      "change": "≈−1.1% early",
-      "dir": "down",
-      "note": "Reuters early −1.1% to $44.57; recovered later"
+      "value": "≈$45.42",
+      "change": "≈+0.7%",
+      "dir": "up",
+      "note": "Investing.com"
     },
     {
       "label": "Copper (COMEX)",
-      "value": "≈$5.58–5.62/lb",
-      "change": "≈+0.7%",
+      "value": "≈$5.55/lb",
+      "change": "≈+0.8%",
       "dir": "up",
-      "note": "LME 3M ≈$12,220/t Tue"
+      "note": "Earlier range $5.58–5.62"
     },
     {
       "label": "WTI",
       "value": "≈$82.3",
       "change": "≈flat",
       "dir": "flat",
-      "note": "API crude +2.23M bbl vs ≈1.3M exp; EIA 9:30 AM CT"
+      "note": "No fresh print; EIA 9:30 AM CT"
     },
     {
       "label": "Brent",
-      "value": "≈$90.7–90.8",
+      "value": "≈$90.7",
       "change": "≈flat",
       "dir": "flat",
-      "note": "Reuters 0711 GMT $90.72"
+      "note": "No fresh print since Reuters 0711 GMT"
     },
     {
       "label": "Dollar (DXY)",
-      "value": "≈104.8–104.9",
-      "change": "≈+0.25%",
+      "value": "≈104.78",
+      "change": "≈flat",
+      "dir": "flat",
+      "note": "Friday high 105.31"
+    },
+    {
+      "label": "Bitcoin",
+      "value": ">$48,100",
+      "change": "≈+5%",
       "dir": "up",
-      "note": "Friday high 105.31; USD/JPY ≈161.2, EUR ≈$1.085"
+      "note": "FXStreet; crypto equities bid"
     }
   ],
   "calendar": [
@@ -415,5 +422,50 @@
     }
   ],
   "caveats": "WebFetch was blocked for every outlet in this run, so all figures come from search-result summaries. Pre-market levels come from different timestamps (≈4:15–6:00 AM CT) and many are ranges. WSJ, NYT and Tribune are paywalled, so those buckets use the Reuters press digests and other outlets' coverage of the same stories. Chicago items come from Crain's/CBS/WGN, not the Tribune. RBNZ's hike is reported by Saxo, but I couldn't confirm the exact rate. Broadcom consensus varies by source. MBA, CPI consensus and the KBW bank index were not found.",
-  "updates": []
+  "updates": [
+    {
+      "at": "2026-12-09T15:16:52Z",
+      "label": "Post-open",
+      "headline": "The BoC delivered its expected hike to 2.75% and called it neutral. Cash equities opened only 0.2–0.4% lower, much milder than the −1.1% Nasdaq futures, because Nvidia flipped to ≈+2% on reports it will meet tonight's 10-Q deadline.",
+      "points": [
+        "Bank of Canada: +25bp to 2.75% (Bank Rate 3.00%, deposit 2.70%), its 2nd straight hike and in line with consensus. Macklem called 2.75% mid-neutral and gave no forward guidance, so markets price ≈April/October 2027 hikes. The move is not a hawkish read-through for the Fed at 1 PM CT.",
+        "Open (≈8:30 CT): S&P 7,239.39 (−0.24%), Nasdaq Comp 23,920.44 (−0.44%), Dow ≈50,634 (−0.21%). Futures were −0.6% / −1.1% / −0.45% pre-market, so the morning's tech-led sell-off thesis is about half faded.",
+        "Nvidia is ≈+2% (one report ≈+3.4%) after Semafor said finance staff worked overnight to file the delayed 10-Q before the 5:30 PM ET SEC grace-period deadline. The filing is unconfirmed, and per one report the stock had lost ≈$620B over four sessions. Bitcoin is +5% to >$48.1K, lifting crypto names.",
+        "Rates: there is no fresh post-open print. The last CNBC read had the 2Y 4.79% (−3bp), 10Y 4.985% (−2bp) and 30Y 5.353% (−1bp), with FedWatch still ≈95% for +25bp and ≈5% for +50bp. Metals are firmer: spot gold ≈$3,782 (+0.6%) to $3,802, silver ≈$45.42 (+0.7%), copper ≈$5.55/lb (+0.8%), DXY ≈104.78 (flat).",
+        "Calendar correction: Moynihan (BofA) speaks at the GS conference at 12:00 PM CT, an hour before the FOMC and not this morning. Scharf (WFC) presented at 7:00 AM CT; early coverage has him upbeat on loan, deposit and fee growth while flagging inflation, higher rates and cyber risk. We found no MBA applications print."
+      ],
+      "simple": "Canada's central bank raised its main interest rate (the rate banks charge each other overnight) by a quarter point, as expected, and said rates are now roughly 'neutral', meaning neither pushing the economy forward nor holding it back. US stocks opened only slightly lower because Nvidia, the market's biggest company, bounced on hopes it will file its late financial report on time. Bond yields (the interest the government pays to borrow) are slightly lower ahead of the Fed's decision this afternoon, where a quarter-point hike is almost fully expected.",
+      "sources": [
+        {
+          "name": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-09/bank-of-canada-hikes-to-2-75-sees-neutral-stance-appropriate"
+        },
+        {
+          "name": "BNN Bloomberg",
+          "url": "https://www.bnnbloomberg.ca/business/economics/2026/12/09/bank-of-canada-raises-key-interest-rate-for-second-time-in-a-row/"
+        },
+        {
+          "name": "Business Upturn",
+          "url": "https://businessupturn.com/usa/money/us-markets/dow-jones-nasdaq-and-s-p-500-fall-after-wall-street-opening-as-investors-await-fed-decision/"
+        },
+        {
+          "name": "Investing.com",
+          "url": "https://www.investing.com/news/stock-market-news/nvidia-stock-rises-2-amid-speculation-company-will-meet-10q-deadline-5076818"
+        },
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/09/treasury-yields-bonds-fed.html"
+        },
+        {
+          "name": "FXStreet",
+          "url": "https://www.fxstreet.com/analysis/fed-decision-day-showdown-bitcoin-holds-above-48-100-and-gold-reclaims-3-802-202612091011"
+        },
+        {
+          "name": "Investing.com (Wells Fargo transcript)",
+          "url": "https://www.investing.com/news/transcripts/wells-fargo-at-goldman-sachs-conference-returns-rise-risks-stay-93CH-5076571"
+        }
+      ]
+    }
+  ],
+  "updatedAt": "2026-12-09T15:16:52Z"
 }
