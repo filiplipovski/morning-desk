@@ -1,0 +1,419 @@
+{
+  "date": "2026-12-09",
+  "edition": "Morning edition",
+  "generatedAt": "2026-12-09T12:19:25Z",
+  "headline": "A 25bp hike to 4.00–4.25% is ≈95% priced for 1 PM CT, so the real trade is whether the 2027 dot validates the ≈two extra hikes the market prices; going in, yields are 1–3bp lower (10Y ≈4.99%), the dollar is near a 21-month high and Nasdaq futures are −1.1% on Nvidia/Megaspeed risk.",
+  "summary": [
+    "FOMC at 1:00 PM CT, Warsh presser at 1:30. CME FedWatch has ≈95% for +25bp to 4.00–4.25% and ≈5% for 50bp; Polymarket has 98% for 25bp. That would be the second hike since September. The 2027 median dot is the swing factor: September's was 4.125%. JPMorgan and BofA see three straight hikes to 4.50–4.75%, while Goldman and UBS see a 4.25–4.50% peak in March. A median showing fewer than two 2027 hikes would read dovish.",
+    "Rates are drifting lower into the decision. CNBC has the 2Y ≈4.79% (−3bp), 10Y ≈4.985% (−2bp) and 30Y ≈5.35% (−1bp), leaving 2s10s ≈+19bp. Bunds are ≈3.17–3.21%, their 4th straight decline and near the lowest since August. Monday's 10Y reopening stopped through at 4.977%, so demand near 5% looks solid going into Thursday's CPI and $22B 30Y.",
+    "Global hikers cluster today. The Bank of Canada (8:45 AM CT) is expected to go +25bp to 2.75%. Saxo reports the RBNZ hiked and guided to more tightening (kiwi firmer). The DXY is ≈104.8–104.9, just under Friday's 105.31 high, and USD/JPY is ≈161.2, at the edge of the intervention zone. A hawkish Fed plus a strong dollar is the main headwind for gold.",
+    "Equities: at 5:17 AM ET, Reuters had E-minis at S&P −0.61%, Nasdaq-100 −1.11% and Dow −0.45%, giving back Tuesday's tech rebound (S&P closed ≈7,256, +0.5%). Nvidia is ≈−1% pre-market on today's deadline for its delayed 10-Q and the DOJ's superseding indictment over ≈$2.5B of Nvidia servers diverted via Megaspeed. Broadcom and Adobe report after the close.",
+    "Banks: BofA's Moynihan and Wells Fargo's Scharf speak at the Goldman financials conference this morning. Mike Mayo calls BofA (−15% YTD) a possible 'clearing event' as the NII guide, expenses and markets revenue are the worries. Chicago angle: Fitch cut the city 2 notches to BBB−, one step above junk. CME launched its Treasury clearing house ahead of this month's central-clearing mandate.",
+    "Metals: spot gold ≈$3,755–3,802 is still on track for its worst year since 2013, even as the PBOC added ≈19.9t in November (25th straight month, ≈2,455t). Silver ≈$44.6–45.4. COMEX copper ≈$5.58–5.62/lb and LME ≈$12,220/t are held up by Shanghai inventories at under one day of Chinese consumption."
+  ],
+  "markets_asof": "Pre-market ≈4:15–6:00 AM CT Wed; equity closes are Tue",
+  "markets": [
+    {
+      "label": "S&P 500 futures",
+      "value": "−44.25 pts",
+      "change": "−0.61%",
+      "dir": "down",
+      "note": "Reuters 5:17 AM ET; cash closed Tue ≈7,255.6–7,257.1 (+0.5%)"
+    },
+    {
+      "label": "Nasdaq-100 futures",
+      "value": "−295.25 pts",
+      "change": "−1.11%",
+      "dir": "down",
+      "note": "Nvidia ≈−1% pre-market; Nasdaq Comp closed Tue 24,028.19 (+0.85%)"
+    },
+    {
+      "label": "Dow futures",
+      "value": "−228 pts",
+      "change": "−0.45%",
+      "dir": "down",
+      "note": "Dow closed Tue 50,734.02 (+0.62%)"
+    },
+    {
+      "label": "UST 2Y",
+      "value": "≈4.79%",
+      "change": "≈−3bp",
+      "dir": "down",
+      "note": "CNBC early Wed; Tue close ≈4.83%"
+    },
+    {
+      "label": "UST 10Y",
+      "value": "≈4.985%",
+      "change": "≈−2bp",
+      "dir": "down",
+      "note": "Back under 5%; Tue ≈5.01–5.03%"
+    },
+    {
+      "label": "UST 30Y",
+      "value": "≈5.35%",
+      "change": "≈−1bp",
+      "dir": "down",
+      "note": "$22B 30Y auction Thu"
+    },
+    {
+      "label": "Fed funds",
+      "value": "3.75–4.00%",
+      "change": "+25bp ≈95% today",
+      "dir": "up",
+      "note": "CME FedWatch; 50bp ≈5%"
+    },
+    {
+      "label": "VIX",
+      "value": "≈21.5–23.3",
+      "change": "—",
+      "dir": "flat",
+      "note": "Tue readings vary by source; 1-day VIX ≈17.9, 9-day ≈25.4"
+    },
+    {
+      "label": "Gold (spot)",
+      "value": "≈$3,755–3,802",
+      "change": "≈flat",
+      "dir": "flat",
+      "note": "Reuters $3,755.69 at 0120 GMT; FXStreet later ≈$3,802"
+    },
+    {
+      "label": "Silver (spot)",
+      "value": "≈$44.6–45.4",
+      "change": "≈−1.1% early",
+      "dir": "down",
+      "note": "Reuters early −1.1% to $44.57; recovered later"
+    },
+    {
+      "label": "Copper (COMEX)",
+      "value": "≈$5.58–5.62/lb",
+      "change": "≈+0.7%",
+      "dir": "up",
+      "note": "LME 3M ≈$12,220/t Tue"
+    },
+    {
+      "label": "WTI",
+      "value": "≈$82.3",
+      "change": "≈flat",
+      "dir": "flat",
+      "note": "API crude +2.23M bbl vs ≈1.3M exp; EIA 9:30 AM CT"
+    },
+    {
+      "label": "Brent",
+      "value": "≈$90.7–90.8",
+      "change": "≈flat",
+      "dir": "flat",
+      "note": "Reuters 0711 GMT $90.72"
+    },
+    {
+      "label": "Dollar (DXY)",
+      "value": "≈104.8–104.9",
+      "change": "≈+0.25%",
+      "dir": "up",
+      "note": "Friday high 105.31; USD/JPY ≈161.2, EUR ≈$1.085"
+    }
+  ],
+  "calendar": [
+    {
+      "time": "6:00 AM",
+      "event": "MBA mortgage applications (weekly)",
+      "consensus": "—",
+      "prior": "—",
+      "why": "First read on whether mortgage demand is holding up with the 10Y near 5%."
+    },
+    {
+      "time": "7:35 AM",
+      "event": "Goldman Sachs U.S. Financial Services Conference: Wells Fargo CEO Charlie Scharf; BofA CEO Brian Moynihan also on today's slate",
+      "consensus": "—",
+      "prior": "BofA −15% YTD",
+      "why": "Watch for Q4 NII, expense and trading guidance. Mayo sees BofA as a possible clearing event."
+    },
+    {
+      "time": "8:45 AM",
+      "event": "Bank of Canada rate decision (presser 9:30 AM CT)",
+      "consensus": "+25bp to 2.75%",
+      "prior": "2.50%",
+      "why": "A second G10 hiker this week after RBNZ. Macklem has hinted December could be the last hike for a while."
+    },
+    {
+      "time": "9:30 AM",
+      "event": "EIA weekly crude inventories",
+      "consensus": "≈+1.3M bbl (API: +2.23M)",
+      "prior": "—",
+      "why": "The API also showed gasoline +5.15M and distillates +5.06M. A confirmed build caps the energy-driven inflation impulse."
+    },
+    {
+      "time": "All day",
+      "event": "Nvidia delayed 10-Q deadline (period ended Oct 25)",
+      "consensus": "—",
+      "prior": "Filed NT 10-Q Dec 4",
+      "why": "A miss or new control-weakness disclosure would hit the index's biggest weight on Fed day."
+    },
+    {
+      "time": "1:00 PM",
+      "event": "FOMC decision + SEP/dot plot",
+      "consensus": "+25bp to 4.00–4.25% (≈95%)",
+      "prior": "3.75–4.00%",
+      "why": "The 2027 median dot vs September's 4.125% and the ≈two hikes priced decides the front end."
+    },
+    {
+      "time": "1:30 PM",
+      "event": "Chair Warsh press conference",
+      "consensus": "—",
+      "prior": "—",
+      "why": "Tone on 2027 tightening, the balance sheet and Trump's pressure on governors."
+    },
+    {
+      "time": "After close",
+      "event": "Broadcom FQ4 and Adobe FQ4 earnings",
+      "consensus": "AVGO EPS ≈$3.83 / rev ≈$34.9B (estimates vary); ADBE EPS ≈$6.33 / rev ≈$6.83B",
+      "prior": "—",
+      "why": "An AI-capex read-through after this week's tech sell-off. ADBE is ≈−38% YTD."
+    },
+    {
+      "time": "Thu 7:30 AM",
+      "event": "November CPI",
+      "consensus": "—",
+      "prior": "—",
+      "why": "The first test of the new dots. Oil-driven inflation is the reason the Fed is hiking."
+    },
+    {
+      "time": "Next FOMC",
+      "event": "Jan 26–27, 2027",
+      "consensus": "JPM/BofA see another hike; GS/UBS see a peak by March",
+      "prior": "—",
+      "why": "Today's guidance sets the January pricing."
+    }
+  ],
+  "desk": {
+    "rates": [
+      {
+        "title": "The dot plot, not the hike, is the event",
+        "body": "A 25bp move to 4.00–4.25% is ≈95% priced. September's 2027 median was 4.125%. About 8 of 18 participants already lean toward ≥2 more hikes, and Wells Fargo looks for a 4.375% median. A Duke survey of ex-Fed officials puts end-2027 at 4.6%.",
+        "simple": "The 'dot plot' is a chart where each Fed official marks where they think rates should be in future years. Today's hike is already expected, so it won't move markets much. The dots will, because they show how many more increases are coming in 2027, and that sets what banks charge for loans and mortgages next year.",
+        "source": "Kiplinger / FXBrokerTrust / Fattail previews",
+        "url": "https://fattail.ai/dec-9-fomc-preview-2026/"
+      },
+      {
+        "title": "Yields slip into the decision; 10Y back under 5%",
+        "body": "Early Wednesday the 2Y was ≈4.79% (−3bp), the 10Y ≈4.985% (−2bp) and the 30Y ≈5.35% (−1bp), after the 10Y traded ≈5.01–5.03% Tuesday. The 2s10s curve is ≈+19bp. The bull steepening is small and looks like pre-event short covering more than a view change.",
+        "simple": "A yield is the interest the government pays to borrow, and it moves opposite to the bond's price. Yields dipped a little this morning as traders trimmed bets ahead of the Fed. The 10-year yield drives 30-year mortgage rates, so being just under 5% matters to home buyers.",
+        "source": "CNBC (via search summary)",
+        "url": "https://www.cnbc.com/2026/12/08/treasury-yields-fed-rate-decision-december.html"
+      },
+      {
+        "title": "Global tightening cluster: RBNZ hikes, BoC expected to follow",
+        "body": "Saxo reports the RBNZ hiked (it held at 2.75% in October on a 4–3 vote) and guided to more tightening. The BoC is expected +25bp to 2.75% at 8:45 AM CT. Bunds are going the other way at ≈3.17–3.21%, a 4th straight decline and near their August low.",
+        "simple": "Several central banks are raising rates at once because energy prices from the Iran conflict have pushed inflation up. Europe's bond yields are falling instead, which shows investors see weaker growth there. These gaps between countries move currencies: they're why the dollar is strong.",
+        "source": "Saxo / Bank of Canada / Finwire",
+        "url": "https://www.home.saxo/en-sg/content/articles/macro/market-quick-take--market-looking-for-fed-hike-late-today--9-december-2026-09122026"
+      },
+      {
+        "title": "Trump presses Fed governors before an expected hike",
+        "body": "Trump reportedly emailed Board governors Saturday via aide Natalie Harp demanding lower rates, then posted similar comments Tuesday. He aimed at the governors rather than Warsh. Analysts don't expect it to change today's vote.",
+        "simple": "The President is publicly pushing the Fed, which is meant to be independent, to cut rates while it is raising them. Markets watch this because political pressure on a central bank can make investors demand higher long-term rates to cover inflation risk (this is called the 'term premium').",
+        "source": "Forbes / Bloomberg (NYT-reported)",
+        "url": "https://www.forbes.com/sites/siladityaray/2026/12/09/trump-reportedly-emailed-fed-governors-demanding-rate-cuts-ahead-of-key-policy-decision/"
+      }
+    ],
+    "derivatives": [
+      {
+        "title": "Fed-day options: short-dated vol bid, 1-day vol crushed",
+        "body": "Into the decision, 9-day S&P vol was 25.38 vs the VIX at 23.26 and 3-month at 23.80, while 1-day vol fell 14.6% to 17.94. SPY options imply ≈0.9% for today and ≈2.1% through Friday, which also covers Thursday's CPI. The VIX was lower the day after 5 of 7 Fed meetings in 2026.",
+        "simple": "Options are contracts that pay off if a price moves past a set level. Their price shows how big a move traders expect. Traders are paying more to protect the whole week (Fed plus inflation data) than for today alone. After big events that protection usually loses value quickly, which is called a 'vol crush.'",
+        "source": "Saxo Options Brief / Beinsure",
+        "url": "https://www.home.saxo/content/articles/options/the-next-nine-days-carry-the-premium---options-brief---8-december-2026-08122026"
+      },
+      {
+        "title": "CME launches Treasury clearing house before the mandate",
+        "body": "CME Securities Clearing went live Dec 7 and cleared its first trades, ahead of the SEC's central-clearing mandate for Treasuries later this month. It competes with FICC for cash and repo clearing and pitches cross-margining against CME Treasury and SOFR futures.",
+        "simple": "A clearing house stands between buyer and seller so one side's failure doesn't spread. Regulators are making more Treasury trades go through one. CME wants to let banks offset their bond trades against their futures positions, which frees up capital and could make the $30T Treasury market run more smoothly.",
+        "source": "PR Newswire (CME Group)",
+        "url": "https://prnewswire.com/news-releases/cme-group-launches-cme-securities-clearing-ahead-of-central-clearing-mandate-for-us-treasury-market-302959456.html"
+      },
+      {
+        "title": "CME volumes at records as the rate cycle turns",
+        "body": "CME reported record November ADV of 39.5M contracts (+19% y/y). RBC lifted its CME target to $330 from $302 (shares ≈$321–323). Prediction markets price a 25bp hike at 98% vs FedWatch's ≈95%, and the SOFR/fed funds strip carries ≈two 2027 hikes.",
+        "simple": "ADV means average daily volume: how many futures and options contracts change hands each day. When the Fed changes direction, banks and funds trade far more rate futures to hedge, and exchanges like Chicago's CME earn more from every contract.",
+        "source": "Finexus / GuruFocus / Unusual Whales",
+        "url": "https://www.gurufocus.com/news/9245352/cme-raised-to-330-by-rbc-capital-sector-perform-maintained"
+      }
+    ],
+    "metals": [
+      {
+        "title": "Gold stuck near $3,800 into the Fed: worst year since 2013",
+        "body": "Reuters had spot gold ≈$3,755.69 early, and FXStreet later had it reclaiming ≈$3,802. A 10Y near 5%, a DXY near 105 and a hiking Fed keep it on track for its weakest year since 2013, despite war-driven inflation.",
+        "simple": "Gold pays no interest. When Treasuries pay almost 5% and the dollar is strong, holding gold costs more and overseas buyers pay more for it. That's why gold has struggled this year even with inflation and conflict, which normally help it.",
+        "source": "Reuters via Investing.com / FXStreet",
+        "url": "https://www.investing.com/news/commodities-news/gold-prices-steady-as-traders-await-fed-decision-assess-2027-rate-outlook-5075189"
+      },
+      {
+        "title": "PBOC buys for a 25th month but slows",
+        "body": "China added ≈19.9t (≈640k oz) in November, down from 830k oz in October, taking official reserves to ≈2,455t. That puts China roughly third behind the U.S. and Germany. The marked-to-market value of its gold fell to $288.4B from $306.4B on the price drop.",
+        "simple": "China's central bank keeps buying gold to rely less on the U.S. dollar. It bought less this month, though, and that steady official buying is a big part of what keeps a floor under gold prices.",
+        "source": "Mining.com.au / BigGo Finance",
+        "url": "https://mining.com.au/china-becomes-third-largest-global-gold-reserve-holder/"
+      },
+      {
+        "title": "Copper and silver hold up on China tightness",
+        "body": "LME 3M copper ≈$12,220/t (+1.1% Tue) and SHFE ≈94,220 yuan/t. Shanghai inventories are below one day of Chinese consumption after strong November imports. COMEX ≈$5.58–5.62/lb. Silver dipped ≈1.1% to $44.57 early before recovering to ≈$45.3. Platinum ≈$1,373, palladium ≈$953.",
+        "simple": "Copper goes into wiring, power grids and data centers, so its price tracks industrial demand. China's warehouses are nearly empty, which pushes prices up even as the Fed's hikes slow growth. Silver is used both in industry and as a store of value, so it moves with copper and with gold.",
+        "source": "MINING.COM / The Library (commodities open)",
+        "url": "https://mining.com/web/copper-price-claws-back-ground-on-china-supply-squeeze-import-jump"
+      }
+    ]
+  },
+  "banking": [
+    {
+      "title": "BofA, Wells CEOs face investors at Goldman conference",
+      "body": "Moynihan and Scharf present today (Scharf 8:35 AM ET per WFC's events page). Mayo keeps BofA Overweight with a $64 PT, calls the talk a possible 'clearing event,' and lists the fears as weaker markets revenue, a lower NII guide and higher expenses. BofA is ≈−15% YTD.",
+      "simple": "NII (net interest income) is what a bank earns on loans minus what it pays depositors. It's the main profit source for commercial banks. Investors want to hear whether rising rates are helping or hurting that, and whether trading desks had a weak quarter.",
+      "source": "CNBC / Wells Fargo newsroom",
+      "url": "https://www.cnbc.com/2026/12/06/stock-market-today-live-updates.html"
+    },
+    {
+      "title": "Goldman conference read-through: fees solid, caution on growth",
+      "body": "State Street sees fee growth at the low end of 13–14% because of markets and FX. Pinnacle expects capital-markets fees up >20%, and Zions targets 2–4% loan growth and 6–9% fee growth. Lazard says its fee rate is up y/y.",
+      "simple": "Banks are telling investors their fee businesses (advisory, custody, trading) are growing faster than lending. That's typical when rates are high and borrowers hold back. It also hints at where hiring is happening, in capital markets more than in lending.",
+      "source": "Investing.com transcripts",
+      "url": "https://www.investing.com/news/transcripts/pinnacle-financial-group-at-goldman-sachs-conference-merger-gains-traction-93CH-5074330"
+    },
+    {
+      "title": "Regional bank consolidation keeps closing",
+      "body": "National Capital Bancorp closed its ODNB Financial deal Dec 8, and Bank First closed PSB Holdings Dec 4–5. Hancock Whitney–Trustmark ($3.2B all-stock, announced Nov 12) targets a late-Q1 2027 close pending approvals. I found no new bank deal announced this week.",
+      "simple": "Smaller banks are merging to spread technology and compliance costs over more customers. Faster regulatory approvals have made closings quicker. For a commercial banking candidate, these deals reshape which lenders are hiring and where.",
+      "source": "SEC filings (8-K)",
+      "url": "https://www.sec.gov/Archives/edgar/data/0000036146/000119312526457072/d152581dex991.htm"
+    },
+    {
+      "title": "Samsung nears ≈$15B all-cash deal for Modexus (ex-Modine)",
+      "body": "Bloomberg reports Samsung is in advanced talks for Racine, WI-based Modexus (NYSE: MOD), a data-center cooling maker. The ≈$15B price including debt is ≈2× its pre-report $7.6B market cap, ≈31× EBITDA per TechTimes. It would be Samsung's largest deal, above Harman's ≈$8B in 2017. Samsung says no final decision.",
+      "simple": "A Korean tech giant wants to buy a Midwest maker of the cooling systems that keep AI data centers from overheating. Paying double the market value shows how much buyers will pay for anything tied to AI infrastructure, and it's the kind of cross-border deal that keeps advisory bankers busy.",
+      "source": "Bloomberg Government",
+      "url": "https://news.bgov.com/esg/samsung-is-said-to-near-15-billion-deal-for-modexus-solutions"
+    },
+    {
+      "title": "Anthropic's first lockup expiry looms Dec 15",
+      "body": "Up to 303M pre-IPO shares become sellable Dec 15, about a week before Anthropic's Nasdaq-100 addition. It priced at $83 and closed day one +17% (≈$1.27T valuation). It is the year's dominant listing and has helped tilt 2026 IPO proceeds toward Nasdaq.",
+      "simple": "A lockup stops early investors from selling for a set time after an IPO. When it ends, lots of shares can hit the market at once, which can pull the price down. Capital-markets desks watch these dates closely because they often bring big block trades.",
+      "source": "Kalkine",
+      "url": "https://kalkine.ca/news/artificial-intelligence/anthropic-nasdaqant-sees-its-first-share-unlock-on-december-15-roughly-a-week-ahead-of-nasdaq-100-addition"
+    }
+  ],
+  "sources": {
+    "cnbc": [
+      {
+        "title": "Treasury yields edge higher ahead of the Fed's December meeting",
+        "body": "Tuesday's 10Y held above 5% (≈5.01–5.03%) with the 2Y up ≈4bp to ≈4.83% before easing early Wednesday. A hike to 4.00–4.25% is ≈95% priced, and Deutsche Bank sees two more hikes in Jan and Mar 2027.",
+        "simple": "Government borrowing costs stayed around their highest levels in years ahead of the Fed meeting. Some big banks expect the Fed to keep raising rates into early next year, which would keep loan costs high.",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/08/treasury-yields-fed-rate-decision-december.html"
+      },
+      {
+        "title": "Megaspeed executives reportedly linked to China's spy agency",
+        "body": "Per NYT reporting cited by CNBC, multiple Megaspeed executives had contact with China's Ministry of State Security. DOJ separately filed a superseding indictment against Shuwei 'Sam' Shao over ≈$2.5B of Nvidia-GPU servers allegedly diverted to China.",
+        "simple": "U.S. prosecutors say a company used middlemen to sneak restricted Nvidia AI chips into China. The spy-agency link raises the stakes for Nvidia, the biggest stock in the market, while it's already late on a required financial filing.",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/09/megaspeed-nvidia-china-spy-chip-diversion.html"
+      },
+      {
+        "title": "Stock futures slip as traders await Fed decision",
+        "body": "S&P futures turned lower after Tuesday's tech-led rebound (S&P +0.5%, Nasdaq +0.85%, Dow +313 to snap a 3-day losing streak). Fed odds are ≈95% for 25bp, and the focus is Warsh's guidance.",
+        "simple": "Stocks rose yesterday but are set to fall this morning. Investors are nervous before the Fed's announcement and about Nvidia's legal problems.",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/08/stock-market-today-live-updates.html"
+      },
+      {
+        "title": "BofA's Moynihan up at Goldman conference; Mayo sees 'clearing event'",
+        "body": "Wells Fargo's Mike Mayo keeps BofA Overweight with a $64 PT. He flags investor fears over markets trading, a lower NII guide and higher expenses, with BofA ≈−15% YTD.",
+        "simple": "A top bank analyst thinks Bank of America's CEO could calm worried investors today. The stock has fallen this year on worries that its profits from lending will shrink.",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/06/stock-market-today-live-updates.html"
+      }
+    ],
+    "wsj": [
+      {
+        "title": "DOJ accuses Chinese executive of helping Megaspeed divert Nvidia chips",
+        "body": "The lead item in the WSJ digest. Prosecutors say Shao financed and coordinated shipments of servers with export-controlled Nvidia GPUs. After Megaspeed failed a Super Micro compliance review, a co-defendant allegedly ordered 1,000+ servers via a Japanese firm. Megaspeed denies wrongdoing.",
+        "simple": "The government says a businessman helped get banned high-end chips into China through a chain of companies. It's the latest sign that export controls on AI chips are being enforced harder, which could limit where Nvidia can sell.",
+        "source": "Reuters 'PRESS DIGEST-WSJ' via MarketScreener; details via The Hill",
+        "url": "https://www.marketscreener.com/news/press-digest-wall-street-journal-december-9-ce7850dade8bf52d"
+      },
+      {
+        "title": "Dollar near 21-month high before the Fed",
+        "body": "The DXY was ≈104.8 early (Friday high 105.31, highest since early 2025). USD/JPY ≈161.2 is near last week's 161.47 four-month peak, and the euro ≈$1.085 is near a 19-month low. The kiwi jumped on the RBNZ hike.",
+        "simple": "The dollar is strong because U.S. rates are higher than most countries'. A strong dollar makes imports cheaper for Americans but hurts U.S. exporters and makes gold and oil cost more abroad.",
+        "source": "Reuters via Business Standard",
+        "url": "https://www.business-standard.com/markets/news/dollar-near-21-month-high-ahead-of-fed-decision-2027-rate-outlook-in-focus-126120900078_1.html"
+      },
+      {
+        "title": "Oil steady as U.S. stocks build against Gulf risk",
+        "body": "Brent ≈$90.7 and WTI ≈$82.3 were flat. The API showed crude +2.23M bbl (vs ≈1.3M expected), gasoline +5.15M and distillates +5.06M. Prices are coming off a 4-session losing streak on the IEA's surplus call and OPEC+ holding quotas.",
+        "simple": "U.S. fuel stockpiles are rising, which points to plenty of supply. That offsets fears about Middle East shipping. Lower oil eases the inflation pressure that's pushing the Fed to raise rates.",
+        "source": "Reuters via Grafa",
+        "url": "https://grafa.com/en/news/united-states/oil-prices-steady-us-crude-inventories-build-december-2026"
+      }
+    ],
+    "tribune": [
+      {
+        "title": "Fitch cuts Chicago two notches to BBB−, one step above junk",
+        "body": "Fitch cut Chicago's GO rating from BBB+ to BBB− on Dec 7, its second cut this year, citing one-time 2027 budget fixes, the mayor–council standoff and CFO turnover. It also cut sales-tax securitization bonds from AA+ to AA−. Outlook is stable, and S&P has warned it could follow within ~90 days.",
+        "simple": "A credit rating is a grade for how likely a borrower is to repay. Chicago's is now one step above 'junk,' so the city will pay more interest when it borrows. One estimate is $50–75M extra per $1B borrowed if other agencies follow, and taxpayers bear that cost.",
+        "source": "CBS Chicago / WGN",
+        "url": "https://www.cbsnews.com/chicago/news/chicago-credit-rating-downgraded-another-budget-battle/"
+      },
+      {
+        "title": "CME Group starts clearing Treasuries",
+        "body": "Chicago-based CME launched CME Securities Clearing on Dec 7 ahead of the SEC central-clearing mandate. It also logged record November ADV of 39.5M (+19% y/y) and the first-ever trades of tungsten futures.",
+        "simple": "Chicago's biggest exchange is moving into clearing U.S. government bonds, a business long dominated by one New York utility. It's a large expansion for a hometown firm and ties directly to Chicago's rates and derivatives job market.",
+        "source": "PR Newswire / Finexus",
+        "url": "https://api.finexus.net/api/news/earnings/133082/html"
+      },
+      {
+        "title": "Big Law's free-agency era reshapes Chicago's legal market",
+        "body": "Crain's reports large firms are competing hard for Chicago partners, with lateral moves reshaping the city's legal power structure.",
+        "simple": "Big law firms are poaching each other's top lawyers in Chicago. It's a sign of busy deal and lawsuit activity, which usually goes along with strong M&A and capital-markets work for the banks in town.",
+        "source": "Crain's Chicago Business (via Cooley)",
+        "url": "https://www.cooley.com/news/coverage/2026/2026-12-08-big-laws-free-agency-era-is-reshaping-chicagos-legal-power-structure"
+      }
+    ],
+    "nyt": [
+      {
+        "title": "Trump contacted Fed governors Saturday demanding rate cuts",
+        "body": "The NYT reported Trump reached Board members Saturday evening. Other outlets say it was an email via aide Natalie Harp whose contents matched a Tuesday Truth Social post. It comes days before an expected hike to ≈4.1% midpoint.",
+        "simple": "The President personally pressed Fed officials to cut rates right before they were expected to raise them. Investors worry that if the Fed looks political, inflation could be harder to control.",
+        "source": "NYT via Forbes",
+        "url": "https://www.forbes.com/sites/siladityaray/2026/12/09/trump-reportedly-emailed-fed-governors-demanding-rate-cuts-ahead-of-key-policy-decision/"
+      },
+      {
+        "title": "Chinese intelligence had broad contact with Megaspeed executives",
+        "body": "Citing U.S. officials, the NYT says China's MSS engaged with multiple Megaspeed executives, beyond those charged. Nvidia shares fell ≈6% Monday after its 10-Q delay and testimony from GC Tim Teter that contradicted CEO Jensen Huang.",
+        "simple": "Reports say Chinese spies were closely involved with a company that obtained banned Nvidia chips. Combined with Nvidia's late filing and conflicting statements from its leaders, investors are worried about legal and governance risk.",
+        "source": "NYT via Yahoo Finance / The Boston Report",
+        "url": "https://finance.yahoo.com/technology/article/nvidia-now-has-espionage-thriller-levels-of-risk--which-is-exactly-what-wall-street-hates-most-110000227.html"
+      },
+      {
+        "title": "New York Times Co. to buy Letterboxd for $330M",
+        "body": "NYT Co. agreed Dec 7 to buy the film-review social app for $330M, closing expected in Q1 2027, which extends its bundle strategy beyond news.",
+        "simple": "The Times is buying a popular movie-rating app to keep subscribers engaged with more than news. It's a small, strategic media acquisition, the kind mid-market M&A bankers work on.",
+        "source": "The Boston Report (NYT Co. announcement)",
+        "url": "https://thebostonreport.com/2026/12/09/morning-briefing-december-9-2026"
+      }
+    ]
+  },
+  "talking_points": [
+    {
+      "topic": "Rates: trading the dots, not the hike",
+      "point": "With +25bp ≈95% priced, the information is in the 2027 median against September's 4.125% and the ≈two 2027 hikes in the strip. A median at or below one extra hike is a dovish surprise: buy the front end and steepen 2s10s from ≈+19bp. A 4.375%+ median flattens it. I'd express the view in 2027 SOFR futures rather than outright 10s, because the long end is also absorbing term premium from political pressure on the Fed."
+    },
+    {
+      "topic": "Derivatives: Treasury central clearing as a market-structure shift",
+      "point": "CME Securities Clearing went live Dec 7, ahead of this month's SEC clearing mandate. The pitch is cross-margining cash Treasuries and repo against CME Treasury and SOFR futures, which lowers margin for basis traders and dealers and frees bank balance sheet. That's a direct challenge to FICC's monopoly and a growth leg on top of CME's record 39.5M November ADV."
+    },
+    {
+      "topic": "Metals: why central-bank buying hasn't saved gold",
+      "point": "The PBOC has bought for 25 straight months (≈2,455t), yet gold is heading for its worst year since 2013 at ≈$3,750–3,800. With 10Y real and nominal yields near cycle highs, the DXY at a 21-month high and a hiking Fed, the opportunity cost wins. Copper ≈$12,200/t on SHFE stocks under one day of consumption shows the industrial complex trading on physical tightness rather than rates."
+    }
+  ],
+  "caveats": "WebFetch was blocked for every outlet in this run, so all figures come from search-result summaries. Pre-market levels come from different timestamps (≈4:15–6:00 AM CT) and many are ranges. WSJ, NYT and Tribune are paywalled, so those buckets use the Reuters press digests and other outlets' coverage of the same stories. Chicago items come from Crain's/CBS/WGN, not the Tribune. RBNZ's hike is reported by Saxo, but I couldn't confirm the exact rate. Broadcom consensus varies by source. MBA, CPI consensus and the KBW bank index were not found.",
+  "updates": []
+}
