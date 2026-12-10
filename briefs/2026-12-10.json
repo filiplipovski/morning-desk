@@ -11,33 +11,163 @@
     "Metals are taking the hawkish dots badly. Spot gold is ≈$3,775 (−1.6%) after Wednesday's 3-week high, and silver is ≈$45.4–45.7 (−2.7% to −3.5%). LME copper closed ≈$12,329/t (+1.3%) as Shanghai spot premiums sat at parity on arriving imports, but it is still headed for its first annual decline since 2022.",
     "Banks and Chicago: Moynihan guided BofA NII to +8% in 2026 and more than 8% in 2027, with Q4 IB fees ≈−10% y/y and trading flat to +2%. Nvidia filed its delayed 10-Q, which names Megaspeed 17 times, lists 8 shareholder suits and flags possible material export fines; Huang now takes a $1 salary. The Senate must clear the House stopgap (funding through Mar 19) by midnight Friday. In Chicago, Fitch's BBB− cut is still the story; CME goes ex-dividend ($1.30) Friday."
   ],
-  "markets_asof": "Pre-market ≈6:15 AM CT (futures, metals, oil); cash indices are Wed close",
+  "markets_asof": "≈8:48 AM CT (indices, yields, gold); silver, copper, oil and DXY are pre-CPI quotes",
   "markets": [
-    {"label": "S&P 500 fut", "value": "≈7,210", "change": "≈−0.8%", "dir": "down", "note": "Wed cash close ≈7,258 (+0.01%)"},
-    {"label": "Nasdaq-100 fut", "value": "≈26,540", "change": "≈−1.2%", "dir": "down", "note": "Nscale pause; Broadcom faded"},
-    {"label": "Dow fut", "value": "≈50,390", "change": "≈−0.8%", "dir": "down", "note": "Wed cash close ≈50,736"},
-    {"label": "UST 2Y", "value": "≈4.79–4.83%", "change": "≈flat", "dir": "flat", "note": "Sources differ; Reuters 4.79% post-Fed"},
-    {"label": "UST 10Y", "value": "4.943%", "change": "flat", "dir": "flat", "note": "CNBC early Thu"},
-    {"label": "UST 30Y", "value": "5.313%", "change": "flat", "dir": "flat", "note": "$22B auction 12 PM CT; Nov cleared 5.441%"},
-    {"label": "Fed funds", "value": "4.00–4.25%", "change": "+25bp Wed", "dir": "up", "note": "Jan +25bp odds ≈74–75%"},
-    {"label": "Gold (spot)", "value": "≈$3,775", "change": "≈−1.6%", "dir": "down", "note": "06:30 GMT; Wed hit 3-week high"},
-    {"label": "Silver (spot)", "value": "≈$45.4–45.7", "change": "≈−2.7% to −3.5%", "dir": "down", "note": "Range across reports"},
-    {"label": "Copper (COMEX)", "value": "≈$5.54/lb", "change": "≈−0.6%", "dir": "down", "note": "LME closed ≈$12,329/t (+1.3%)"},
-    {"label": "WTI", "value": "≈$81.8–82.2", "change": "≈−0.3%", "dir": "down", "note": "Supply surplus, firmer dollar"},
-    {"label": "Brent", "value": "≈$89.6–89.9", "change": "≈−0.1%", "dir": "down"},
-    {"label": "USD/JPY", "value": "≈161.25", "change": "—", "dir": "flat", "note": "Above 160 intervention line; DXY print not confirmed"},
-    {"label": "Bund 10Y", "value": "≈3.15–3.17%", "change": "near 4-mo low", "dir": "down", "note": "JGB 10Y ≈2.62–2.65%"}
+    {
+      "label": "Dow",
+      "value": "≈50,158",
+      "change": "−1.14%",
+      "dir": "down",
+      "note": "Opened −568 pts"
+    },
+    {
+      "label": "S&P 500",
+      "value": "≈7,231",
+      "change": "−0.37%",
+      "dir": "down",
+      "note": "Level derived from Wed close 7,258"
+    },
+    {
+      "label": "Nasdaq Comp",
+      "value": "≈24,085",
+      "change": "+0.09%",
+      "dir": "up",
+      "note": "Recovered pre-market losses"
+    },
+    {
+      "label": "UST 2Y",
+      "value": "4.834%",
+      "change": "+5.4bp",
+      "dir": "up",
+      "note": "Post-CPI"
+    },
+    {
+      "label": "UST 10Y",
+      "value": "4.977%",
+      "change": "+4bp",
+      "dir": "up"
+    },
+    {
+      "label": "UST 30Y",
+      "value": "—",
+      "change": "—",
+      "dir": "flat",
+      "note": "No post-CPI print found; pre-mkt 5.313%. Auction 12 PM CT"
+    },
+    {
+      "label": "Fed funds",
+      "value": "4.00–4.25%",
+      "change": "Jan hike ≈80%",
+      "dir": "up",
+      "note": "From ≈74% Wed"
+    },
+    {
+      "label": "Gold (fut)",
+      "value": "≈$3,795",
+      "change": "−0.18%",
+      "dir": "down",
+      "note": "Recovered from overnight lows"
+    },
+    {
+      "label": "Silver (spot)",
+      "value": "≈$45.7",
+      "change": "≈−2.8%",
+      "dir": "down",
+      "note": "Pre-CPI"
+    },
+    {
+      "label": "Copper (COMEX)",
+      "value": "≈$5.62/lb",
+      "change": "—",
+      "dir": "flat",
+      "note": "Pre-CPI; failed at $5.70"
+    },
+    {
+      "label": "WTI",
+      "value": "≈$82.3",
+      "change": "—",
+      "dir": "flat",
+      "note": "Pre-CPI"
+    },
+    {
+      "label": "Brent",
+      "value": "≈$90.0",
+      "change": "—",
+      "dir": "flat",
+      "note": "Pre-CPI"
+    },
+    {
+      "label": "DXY",
+      "value": "≈104.5–104.6",
+      "change": "—",
+      "dir": "flat",
+      "note": "Pre-CPI; reports say it firmed after"
+    }
   ],
   "calendar": [
-    {"time": "7:30 AM", "event": "November CPI", "consensus": "Headline ≈−0.1% m/m, 3.7% y/y; core +0.2% m/m (DJ: +0.3%), 2.9% y/y", "prior": "Core +0.3% m/m three months running", "why": "The first data point after the hike. Core at 0.3% or higher pushes January toward fully priced and lifts the 2Y; 0.2% or lower supports the curve-flattening/peak-rate trade."},
-    {"time": "7:30 AM", "event": "Initial jobless claims", "consensus": "≈191–194K", "prior": "181K", "why": "Claims are still historically low, which is the labor-market cover for continued hikes."},
-    {"time": "12:00 PM", "event": "$22B 30-year bond reopening (results)", "consensus": "WI ≈5.31%", "prior": "Nov 12: 5.441%", "why": "Monday's 10Y stopped through. A tail here would say the long end won't absorb supply at the post-Fed level."},
-    {"time": "All day", "event": "Senate votes on House-passed stopgap (funds government through Mar 19, 2027)", "consensus": "House passed it 344-74", "prior": "Senate's own package failed 45-50", "why": "Funding lapses at midnight Friday. A shutdown would delay data, including possibly next week's releases, and add bill-supply noise."},
-    {"time": "After close", "event": "Costco FQ1 2027 (call 4:00 PM CT)", "consensus": "EPS ≈$4.92; rev ≈$74.54B", "prior": "—", "why": "A consumer read in an oil-inflation, rising-rate tape."},
-    {"time": "Fri Dec 11", "event": "CME Group ex-dividend; federal funding deadline", "consensus": "$1.30/sh, paid Dec 30", "prior": "—", "why": "CME stock is near its 52-week high (≈$329) after the JPM upgrade."},
-    {"time": "Mon Dec 14", "event": "Oracle FQ2 2027", "consensus": "EPS ≈$1.89; rev ≈$21.32B", "prior": "—", "why": "The next AI-capex and financing test after the Nscale pause."},
-    {"time": "Fri Dec 18", "event": "Bank of Japan decision", "consensus": "+25bp to 1.5% (70/70 Reuters poll)", "prior": "1.25%", "why": "Higher JGB yields pull Japanese money home and pressure the US long end; USD/JPY ≈161."},
-    {"time": "Next FOMC", "event": "Jan 26–27, 2027", "consensus": "+25bp ≈74–75% (FedWatch)", "prior": "≈67% pre-meeting", "why": "Today's CPI and January data decide whether it's back-to-back hikes or a March move (Goldman's call)."}
+    {
+      "time": "7:30 AM",
+      "event": "November CPI",
+      "consensus": "Headline ≈−0.1% m/m, 3.7% y/y; core +0.2% m/m (DJ: +0.3%), 2.9% y/y",
+      "prior": "Core +0.3% m/m three months running",
+      "why": "The first data point after the hike. Core at 0.3% or higher pushes January toward fully priced and lifts the 2Y; 0.2% or lower supports the curve-flattening/peak-rate trade."
+    },
+    {
+      "time": "7:30 AM",
+      "event": "Initial jobless claims",
+      "consensus": "≈191–194K",
+      "prior": "181K",
+      "why": "Claims are still historically low, which is the labor-market cover for continued hikes."
+    },
+    {
+      "time": "12:00 PM",
+      "event": "$22B 30-year bond reopening (results)",
+      "consensus": "WI ≈5.31%",
+      "prior": "Nov 12: 5.441%",
+      "why": "Monday's 10Y stopped through. A tail here would say the long end won't absorb supply at the post-Fed level."
+    },
+    {
+      "time": "All day",
+      "event": "Senate votes on House-passed stopgap (funds government through Mar 19, 2027)",
+      "consensus": "House passed it 344-74",
+      "prior": "Senate's own package failed 45-50",
+      "why": "Funding lapses at midnight Friday. A shutdown would delay data, including possibly next week's releases, and add bill-supply noise."
+    },
+    {
+      "time": "After close",
+      "event": "Costco FQ1 2027 (call 4:00 PM CT)",
+      "consensus": "EPS ≈$4.92; rev ≈$74.54B",
+      "prior": "—",
+      "why": "A consumer read in an oil-inflation, rising-rate tape."
+    },
+    {
+      "time": "Fri Dec 11",
+      "event": "CME Group ex-dividend; federal funding deadline",
+      "consensus": "$1.30/sh, paid Dec 30",
+      "prior": "—",
+      "why": "CME stock is near its 52-week high (≈$329) after the JPM upgrade."
+    },
+    {
+      "time": "Mon Dec 14",
+      "event": "Oracle FQ2 2027",
+      "consensus": "EPS ≈$1.89; rev ≈$21.32B",
+      "prior": "—",
+      "why": "The next AI-capex and financing test after the Nscale pause."
+    },
+    {
+      "time": "Fri Dec 18",
+      "event": "Bank of Japan decision",
+      "consensus": "+25bp to 1.5% (70/70 Reuters poll)",
+      "prior": "1.25%",
+      "why": "Higher JGB yields pull Japanese money home and pressure the US long end; USD/JPY ≈161."
+    },
+    {
+      "time": "Next FOMC",
+      "event": "Jan 26–27, 2027",
+      "consensus": "+25bp ≈74–75% (FedWatch)",
+      "prior": "≈67% pre-meeting",
+      "why": "Today's CPI and January data decide whether it's back-to-back hikes or a March move (Goldman's call)."
+    }
   ],
   "desk": {
     "rates": [
@@ -114,32 +244,32 @@
     {
       "title": "BofA: NII growth intact, deal fees soft",
       "body": "At the Goldman conference, Moynihan guided NII to ≈+8% in 2026 and more than 8% in 2027 on loan and deposit growth and fixed-rate asset repricing, with 200–300bp of operating leverage. Q4 IB fees are seen ≈−10% y/y and sales & trading (≈$4.5B) flat to +1–2%.",
-        "simple": "NII (net interest income) is what a bank earns on loans minus what it pays on deposits. Higher rates let BofA reinvest old low-yield bonds at better rates, which drives the growth. Fewer deals mean lower investment-banking fees, but that's only about a fifth of its earnings.",
-        "source": "MarketBeat via TradingView / Yahoo Finance",
-        "url": "https://www.tradingview.com/news/marketbeat:a9d5bb972094b:0-bank-of-america-sees-8-net-interest-income-growth-in-2026-faster-gains-in-2027/"
-      },
-      {
-        "title": "Nscale pauses $45B Anthropic campus over financing",
-        "body": "Nscale is winding down work on its West Virginia 'Monarch' site, more than a third of its contracted capacity, because full financing isn't secured. It expects to close in Q1 2027. It also delayed a ≈$35B IPO and dropped its $1.65B Anyscale acquisition in favor of a partnership.",
-        "simple": "Huge AI data centers are funded mostly with borrowed money arranged by banks and private lenders. When that money gets harder to raise, which is likelier as rates climb, projects stall. That's a warning sign for lenders and for chip and cloud companies counting on the build-out.",
-        "source": "Yahoo Finance; Investing.com; WSJ via Reuters press digest",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/neocloud-stocks-fall-hours-nscale-060531425.html"
-      },
-      {
-        "title": "Advent/Bain near £8.79B GKN owner buyout",
-        "body": "Melrose, owner of GKN Aerospace, is expected to recommend an £8.79B offer from Advent and Bain Capital if the consortium makes a formal bid. It's a large sponsor-backed take-private that will need sizable acquisition financing.",
-        "simple": "A take-private is when private-equity firms buy a public company, usually with a lot of borrowed money. Deals like this generate fees for the banks that arrange and sell the loans and bonds. They're a key source of revenue for leveraged-finance desks.",
-        "source": "WSJ via Reuters press digest (Boursorama)",
-        "url": "https://boursorama.com/bourse/actualites/resume-de-presse-wall-street-journal-10-decembre-e740229cb953dcd2d47ee3a95fd9278b"
-      },
-      {
-        "title": "Community bank consolidation keeps ticking",
-        "body": "ODNB Financial's merger closed Dec 8, and the combined company, National Capital Bancorp, began trading on Nasdaq as NACB on Dec 9. Capital Bancorp/Peoples Bancorp filed an amended S-4 on Dec 9 for its pending deal. Outside banking, Ensign Group agreed to buy 38 Texas nursing facilities for $1.06B.",
-        "simple": "Small banks merge to spread fixed costs, such as technology and compliance, over a bigger base and to compete for deposits. Regulators have been approving deals faster. For a junior banker, small-bank M&A is a steady source of advisory work.",
-        "source": "SEC filings",
-        "url": "https://www.sec.gov/Archives/edgar/data/1947463/000110465926135582/tm2631321d2_ex99-1.htm"
-      }
-    ],
+      "simple": "NII (net interest income) is what a bank earns on loans minus what it pays on deposits. Higher rates let BofA reinvest old low-yield bonds at better rates, which drives the growth. Fewer deals mean lower investment-banking fees, but that's only about a fifth of its earnings.",
+      "source": "MarketBeat via TradingView / Yahoo Finance",
+      "url": "https://www.tradingview.com/news/marketbeat:a9d5bb972094b:0-bank-of-america-sees-8-net-interest-income-growth-in-2026-faster-gains-in-2027/"
+    },
+    {
+      "title": "Nscale pauses $45B Anthropic campus over financing",
+      "body": "Nscale is winding down work on its West Virginia 'Monarch' site, more than a third of its contracted capacity, because full financing isn't secured. It expects to close in Q1 2027. It also delayed a ≈$35B IPO and dropped its $1.65B Anyscale acquisition in favor of a partnership.",
+      "simple": "Huge AI data centers are funded mostly with borrowed money arranged by banks and private lenders. When that money gets harder to raise, which is likelier as rates climb, projects stall. That's a warning sign for lenders and for chip and cloud companies counting on the build-out.",
+      "source": "Yahoo Finance; Investing.com; WSJ via Reuters press digest",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/neocloud-stocks-fall-hours-nscale-060531425.html"
+    },
+    {
+      "title": "Advent/Bain near £8.79B GKN owner buyout",
+      "body": "Melrose, owner of GKN Aerospace, is expected to recommend an £8.79B offer from Advent and Bain Capital if the consortium makes a formal bid. It's a large sponsor-backed take-private that will need sizable acquisition financing.",
+      "simple": "A take-private is when private-equity firms buy a public company, usually with a lot of borrowed money. Deals like this generate fees for the banks that arrange and sell the loans and bonds. They're a key source of revenue for leveraged-finance desks.",
+      "source": "WSJ via Reuters press digest (Boursorama)",
+      "url": "https://boursorama.com/bourse/actualites/resume-de-presse-wall-street-journal-10-decembre-e740229cb953dcd2d47ee3a95fd9278b"
+    },
+    {
+      "title": "Community bank consolidation keeps ticking",
+      "body": "ODNB Financial's merger closed Dec 8, and the combined company, National Capital Bancorp, began trading on Nasdaq as NACB on Dec 9. Capital Bancorp/Peoples Bancorp filed an amended S-4 on Dec 9 for its pending deal. Outside banking, Ensign Group agreed to buy 38 Texas nursing facilities for $1.06B.",
+      "simple": "Small banks merge to spread fixed costs, such as technology and compliance, over a bigger base and to compete for deposits. Regulators have been approving deals faster. For a junior banker, small-bank M&A is a steady source of advisory work.",
+      "source": "SEC filings",
+      "url": "https://www.sec.gov/Archives/edgar/data/1947463/000110465926135582/tm2631321d2_ex99-1.htm"
+    }
+  ],
   "sources": {
     "cnbc": [
       {
@@ -263,5 +393,42 @@
     }
   ],
   "caveats": "WSJ items come from the Reuters press digest. We found no NYT digest, so that bucket uses other outlets' coverage of NYT-type stories. We couldn't access Tribune content, so that bucket uses Chicago TV and CME releases. Futures, metals and oil levels are pre-market and vary across outlets (ranges shown). We found no confirmed DXY, Russell 2000 or KBW bank index print. Some details (SOFR positioning, PGM prices) come from secondary sources.",
-  "updates": []
+  "updates": [
+    {
+      "at": "2026-12-10T15:16:41Z",
+      "label": "Post-open",
+      "headline": "November CPI landed in line (headline −0.1% m/m, 3.7% y/y; core +0.2% m/m, 2.9% y/y), but the front end sold off anyway: 2Y +5bp to ≈4.83%, January hike odds ≈80%, and the Dow opened −1.1%.",
+      "points": [
+        "CPI: headline −0.1% m/m and 3.7% y/y, matching consensus, with gasoline −8.6% doing the work. Core was +0.2% m/m, below the Dow Jones/Benzinga 0.3% call and in line with the 0.2% consensus, but y/y core rose to 2.9% from 2.6% in September. That breaks the three-month run of 0.3% core prints.",
+        "Claims were 193K vs 191K expected and 181K prior (4-week average 191,750). Continuing claims fell 51K to 1.661M. Median unemployment duration hit a five-year high of 12.2 weeks.",
+        "Rates at 8:48 AM CT: 2Y 4.834% (+5.4bp), 10Y 4.977% (+4bp), so 2s10s stays ≈14bp, near the two-year flat. FedWatch January +25bp ≈80% vs ≈74% Wednesday. The morning's 'only a hot core makes January a lock' framing was too narrow: an in-line core still added ≈6pts of hike odds because the y/y trend is rising.",
+        "Equities at 8:48 AM CT: Dow −1.14% (≈50,158), S&P −0.37%, Nasdaq +0.09%. Tech recovered its pre-market losses while the Dow lagged. Gold futures were −0.2% (≈$3,795), recovering most of the overnight −1.6%.",
+        "Still ahead: $22B 30Y reopening at 12 PM CT (WI ≈5.31%; Nov 5.441%), the Senate stopgap vote, and Costco after the close."
+      ],
+      "simple": "CPI (the consumer price index, the main inflation gauge) showed prices dipped last month, but only because gasoline got much cheaper. Underlying 'core' inflation, which ignores food and energy, rose a normal-looking amount, yet its 12-month pace keeps creeping higher. Traders took that as confirmation the Fed will raise rates again in January, so short-term Treasury yields (the interest the government pays to borrow) rose. That pushes up borrowing costs on things like car loans and floating-rate business loans.",
+      "sources": [
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html"
+        },
+        {
+          "name": "Benzinga",
+          "url": "https://www.benzinga.com/markets/economic-data/26/12/64028873/november-inflation-cpi-data"
+        },
+        {
+          "name": "Reuters via Yahoo Finance",
+          "url": "https://finance.yahoo.com/economy/articles/us-weekly-jobless-claims-increase-134318633.html"
+        },
+        {
+          "name": "AP via ClickOnDetroit",
+          "url": "https://www.clickondetroit.com/business/2026/12/10/us-jobless-claims-tick-up-to-193000-but-layoffs-remain-rare/"
+        },
+        {
+          "name": "TipRanks",
+          "url": "https://www.tipranks.com/news/u-s-stocks-waver-as-investors-assess-november-cpi-report"
+        }
+      ]
+    }
+  ],
+  "updatedAt": "2026-12-10T15:16:41Z"
 }
