@@ -1,0 +1,267 @@
+{
+  "date": "2026-12-10",
+  "edition": "Morning edition",
+  "generatedAt": "2026-12-10T12:35:00Z",
+  "headline": "November CPI at 7:30 AM CT (consensus ≈−0.1% headline, +0.2% core) is the first test of a Fed that just hiked to 4.00–4.25% and pencilled in two more for 2027. Going in, futures are −0.8% to −1.2% on Nscale's $45B data-center pause, the 10Y is flat at ≈4.94% and gold is −1.6% at ≈$3,775.",
+  "summary": [
+    "CPI is the event. Consensus is headline ≈−0.1% m/m (3.7% y/y; one outlet has 3.8%) on cheaper gasoline, and core +0.2% m/m (2.9% y/y). The Dow Jones survey is at +0.3%, and Barclays notes core printed 0.3% for three straight months. The Cleveland Fed nowcast is ≈−0.06% headline. Claims are due at the same time: ≈191–194K vs 181K prior.",
+    "The Fed went +25bp to 4.00–4.25% on a 12-0 vote. The 2027 median dot is ≈4.6%, which means two more hikes: 9 officials see two, 8 see three or more, and 1 sees cuts. Reuters says 2s10s closed at its flattest in two years (2Y ≈4.79%, 10Y ≈4.95%). January hike odds rose from ≈67% before the meeting to ≈74–75%. A hot core print would make January close to a lock.",
+    "Equities are risk-off pre-market. Reports have S&P futures ≈−0.8% (≈7,210), Nasdaq-100 ≈−1.2% (≈26,540) and Dow ≈−0.8% (≈50,390). Nscale paused its $45B West Virginia campus for Anthropic because financing isn't secured, and it also delayed a ≈$35B IPO, which hit neoclouds. Broadcom beat, guided Q1 revenue to ≈$38.7B and initially rose ≈4% after hours, but it was trading lower by morning. Adobe fell ≈6% after hours on 4% RPO growth.",
+    "The $22B 30Y reopening at 12:00 PM CT is the long-end test. The 30Y is ≈5.31%, versus 5.441% at November's auction. Bunds (≈3.15–3.17%) are near 4-month lows, so global haven demand is offsetting the Fed. The BOJ is expected to hike to 1.5% on Dec 18 (all 70 economists in a Reuters poll), with USD/JPY ≈161.25 near the intervention line.",
+    "Metals are taking the hawkish dots badly. Spot gold is ≈$3,775 (−1.6%) after Wednesday's 3-week high, and silver is ≈$45.4–45.7 (−2.7% to −3.5%). LME copper closed ≈$12,329/t (+1.3%) as Shanghai spot premiums sat at parity on arriving imports, but it is still headed for its first annual decline since 2022.",
+    "Banks and Chicago: Moynihan guided BofA NII to +8% in 2026 and more than 8% in 2027, with Q4 IB fees ≈−10% y/y and trading flat to +2%. Nvidia filed its delayed 10-Q, which names Megaspeed 17 times, lists 8 shareholder suits and flags possible material export fines; Huang now takes a $1 salary. The Senate must clear the House stopgap (funding through Mar 19) by midnight Friday. In Chicago, Fitch's BBB− cut is still the story; CME goes ex-dividend ($1.30) Friday."
+  ],
+  "markets_asof": "Pre-market ≈6:15 AM CT (futures, metals, oil); cash indices are Wed close",
+  "markets": [
+    {"label": "S&P 500 fut", "value": "≈7,210", "change": "≈−0.8%", "dir": "down", "note": "Wed cash close ≈7,258 (+0.01%)"},
+    {"label": "Nasdaq-100 fut", "value": "≈26,540", "change": "≈−1.2%", "dir": "down", "note": "Nscale pause; Broadcom faded"},
+    {"label": "Dow fut", "value": "≈50,390", "change": "≈−0.8%", "dir": "down", "note": "Wed cash close ≈50,736"},
+    {"label": "UST 2Y", "value": "≈4.79–4.83%", "change": "≈flat", "dir": "flat", "note": "Sources differ; Reuters 4.79% post-Fed"},
+    {"label": "UST 10Y", "value": "4.943%", "change": "flat", "dir": "flat", "note": "CNBC early Thu"},
+    {"label": "UST 30Y", "value": "5.313%", "change": "flat", "dir": "flat", "note": "$22B auction 12 PM CT; Nov cleared 5.441%"},
+    {"label": "Fed funds", "value": "4.00–4.25%", "change": "+25bp Wed", "dir": "up", "note": "Jan +25bp odds ≈74–75%"},
+    {"label": "Gold (spot)", "value": "≈$3,775", "change": "≈−1.6%", "dir": "down", "note": "06:30 GMT; Wed hit 3-week high"},
+    {"label": "Silver (spot)", "value": "≈$45.4–45.7", "change": "≈−2.7% to −3.5%", "dir": "down", "note": "Range across reports"},
+    {"label": "Copper (COMEX)", "value": "≈$5.54/lb", "change": "≈−0.6%", "dir": "down", "note": "LME closed ≈$12,329/t (+1.3%)"},
+    {"label": "WTI", "value": "≈$81.8–82.2", "change": "≈−0.3%", "dir": "down", "note": "Supply surplus, firmer dollar"},
+    {"label": "Brent", "value": "≈$89.6–89.9", "change": "≈−0.1%", "dir": "down"},
+    {"label": "USD/JPY", "value": "≈161.25", "change": "—", "dir": "flat", "note": "Above 160 intervention line; DXY print not confirmed"},
+    {"label": "Bund 10Y", "value": "≈3.15–3.17%", "change": "near 4-mo low", "dir": "down", "note": "JGB 10Y ≈2.62–2.65%"}
+  ],
+  "calendar": [
+    {"time": "7:30 AM", "event": "November CPI", "consensus": "Headline ≈−0.1% m/m, 3.7% y/y; core +0.2% m/m (DJ: +0.3%), 2.9% y/y", "prior": "Core +0.3% m/m three months running", "why": "The first data point after the hike. Core at 0.3% or higher pushes January toward fully priced and lifts the 2Y; 0.2% or lower supports the curve-flattening/peak-rate trade."},
+    {"time": "7:30 AM", "event": "Initial jobless claims", "consensus": "≈191–194K", "prior": "181K", "why": "Claims are still historically low, which is the labor-market cover for continued hikes."},
+    {"time": "12:00 PM", "event": "$22B 30-year bond reopening (results)", "consensus": "WI ≈5.31%", "prior": "Nov 12: 5.441%", "why": "Monday's 10Y stopped through. A tail here would say the long end won't absorb supply at the post-Fed level."},
+    {"time": "All day", "event": "Senate votes on House-passed stopgap (funds government through Mar 19, 2027)", "consensus": "House passed it 344-74", "prior": "Senate's own package failed 45-50", "why": "Funding lapses at midnight Friday. A shutdown would delay data, including possibly next week's releases, and add bill-supply noise."},
+    {"time": "After close", "event": "Costco FQ1 2027 (call 4:00 PM CT)", "consensus": "EPS ≈$4.92; rev ≈$74.54B", "prior": "—", "why": "A consumer read in an oil-inflation, rising-rate tape."},
+    {"time": "Fri Dec 11", "event": "CME Group ex-dividend; federal funding deadline", "consensus": "$1.30/sh, paid Dec 30", "prior": "—", "why": "CME stock is near its 52-week high (≈$329) after the JPM upgrade."},
+    {"time": "Mon Dec 14", "event": "Oracle FQ2 2027", "consensus": "EPS ≈$1.89; rev ≈$21.32B", "prior": "—", "why": "The next AI-capex and financing test after the Nscale pause."},
+    {"time": "Fri Dec 18", "event": "Bank of Japan decision", "consensus": "+25bp to 1.5% (70/70 Reuters poll)", "prior": "1.25%", "why": "Higher JGB yields pull Japanese money home and pressure the US long end; USD/JPY ≈161."},
+    {"time": "Next FOMC", "event": "Jan 26–27, 2027", "consensus": "+25bp ≈74–75% (FedWatch)", "prior": "≈67% pre-meeting", "why": "Today's CPI and January data decide whether it's back-to-back hikes or a March move (Goldman's call)."}
+  ],
+  "desk": {
+    "rates": [
+      {
+        "title": "Hawkish dots, flatter curve",
+        "body": "The Fed hiked 12-0 to 4.00–4.25%, and the 2027 median dot is ≈4.6% (+50bp from here, +50bp vs September). Nine officials see two more hikes, eight see three or more, and one sees two cuts. The 2Y ended ≈4.79% and the 10Y ≈4.95%. Reuters says 2s10s closed at its flattest in two years.",
+        "simple": "The yield curve compares short-term and long-term interest rates. When it flattens, short rates are rising relative to long ones, so investors believe the Fed's hikes will cool the economy later. Banks borrow short and lend long, so a flat curve squeezes their profit margins on new loans.",
+        "source": "Reuters via Investing.com",
+        "url": "https://investing.com/news/economy-news/instant-view-fed-unanimously-raises-rates-by-a-quarterpoint-5077212"
+      },
+      {
+        "title": "CPI then the 30Y: a two-step test for the long end",
+        "body": "Consensus is headline ≈−0.1% m/m and core +0.2%. The Cleveland Fed nowcast had headline ≈−0.06% and core 2.87% y/y. Then the $22B 30Y reopening has to clear near 5.31%, ≈13bp below November's 5.441% stop.",
+        "simple": "CPI (the consumer price index) measures how fast prices are rising. A hot number means more Fed hikes and higher borrowing costs. Hours later the Treasury sells 30-year bonds, and weak demand at that sale would push up mortgage and corporate borrowing rates.",
+        "source": "Admiral Markets / GazeWire CPI previews; CNBC",
+        "url": "https://admiralmarkets.com/education/articles/fundamental-analysys/us-cpi-preview-10-december-2026"
+      },
+      {
+        "title": "Global havens are cushioning Treasuries",
+        "body": "The 10Y Bund is ≈3.15–3.17%, near 4-month lows despite the Fed hike. The JGB 10Y is ≈2.62–2.65%, with all 70 economists in a Reuters poll expecting the BOJ to hike to 1.5% on Dec 18.",
+        "simple": "When investors are nervous they buy safe government bonds from many countries. That keeps US rates from rising as much as Fed hikes alone would suggest. If Japan keeps raising its rates, Japanese investors may bring money home and sell US bonds, which would push US rates up.",
+        "source": "Investing.com; investingLive",
+        "url": "https://ca.investing.com/news/forex-news/global-yields-cling-near-multimonth-lows-as-haven-flows-defy-fed-hike-5006168"
+      }
+    ],
+    "derivatives": [
+      {
+        "title": "January hike is now ≈three-quarters priced",
+        "body": "CME FedWatch odds for another 25bp on Jan 27 rose to ≈73.6% from 66.6% on Tuesday, and Reuters cites ≈75% on Thursday. Goldman still sees the next hike in March, so today's core CPI is the swing factor for Jan/Mar SOFR spreads.",
+        "simple": "FedWatch uses prices of fed funds futures (contracts that bet on the Fed's rate) to estimate the odds of each Fed move. Three-in-four odds of a January hike means traders mostly expect it but aren't sure. A single inflation report can move those odds a lot and reprice loans tied to short-term rates.",
+        "source": "FinancialMarkets.com; Tyrian Trade citing Reuters",
+        "url": "https://www.financialmarkets.com/article/the-fed-hikes-and-splits-on-2027-january-hike-bets-jump-to-68-cents-the-house-passes-its-stopgap-shu"
+      },
+      {
+        "title": "SOFR curve prices hikes, while options hedge a pivot",
+        "body": "The December 2027 SOFR future implies ≈4.78%. Bloomberg-sourced reporting counts ≈270K SOFR options (≈$40M premium) built up as cheap call-spread hedges against a pivot to cuts. One newsletter estimates Dec26 net shorts at $1.2T notional.",
+        "simple": "SOFR is the benchmark overnight lending rate banks use, and futures on it let traders lock in or bet on future rates. The futures say rates go higher, but some investors are buying cheap insurance in case the Fed reverses and cuts. That shows how lopsided the risk feels.",
+        "source": "Hellenic Shipping News (Bloomberg); UCL Financial Journalism",
+        "url": "https://www.hellenicshippingnews.com/sofr-options-bets-on-fed-cuts-signal-a-hedge-not-a-rate-forecast/"
+      },
+      {
+        "title": "CME: record November and a Treasury clearing house",
+        "body": "November ADV hit a record 39.5M contracts (+19% y/y). CME Securities Clearing cleared its first trade ahead of the Treasury central-clearing mandate. JPMorgan upgraded CME to Overweight ($367 PT), RBC raised its PT to $330, and the stock is near its ≈$329 52-week high.",
+        "simple": "ADV (average daily volume) counts how many futures contracts change hands each day. More volatility in rates means more hedging and more fees for CME. New rules require many Treasury trades to go through a central clearer, a middleman that guarantees both sides, and CME wants that business.",
+        "source": "CME Group press releases; Defense World / MarketBeat",
+        "url": "https://www.cmegroup.com/media-room/press-releases"
+      }
+    ],
+    "metals": [
+      {
+        "title": "Gold and silver sold on the dots",
+        "body": "Spot gold fell ≈1.6% to ≈$3,775 by 06:30 GMT after Wednesday's highest level since Nov 18. Silver fell ≈3.5% to ≈$45.40 (Investing.com has ≈−2.7%). A stronger dollar and two more hikes in the 2027 dots took away support.",
+        "simple": "Gold pays no interest, so when rates rise, holding it costs more relative to bonds. A stronger dollar also makes gold pricier for foreign buyers. Silver usually moves more than gold in both directions because it's a smaller, more industrial market.",
+        "source": "Reuters via Business Recorder / Trading & Investment News",
+        "url": "https://www.tradingandinvestmentnews.co.uk/gold-price-falls-1-6-fed-signals/"
+      },
+      {
+        "title": "Copper firm in London, soft on COMEX",
+        "body": "LME copper closed ≈$12,329/t (+1.31%) with a high of $12,419.5, and SHFE closed at 99,280 yuan. Shanghai spot premiums fell to parity as import cargoes arrived. COMEX is ≈$5.54/lb (−0.6%), and LME is on track for its first annual decline since 2022.",
+        "simple": "Copper is used in wiring, construction and data centers, so its price tracks the global economy, especially China. A premium at 'parity' means Chinese buyers aren't paying extra for immediate supply, a sign demand is only moderate. Higher US rates also weigh on growth expectations.",
+        "source": "SMM (Shanghai Metals Market); Moneyweb",
+        "url": "https://news.metal.com/newscontent/TJFM6JUHD5F65RM7R5KSD6QJ3C3OFLFI2XAFA4A-imported-copper-arrivals-continue-shanghai-spot-premiums-fall-to-parity-smm-copper-morning-meeting-summary"
+      },
+      {
+        "title": "PGMs lag",
+        "body": "Platinum is ≈$1,340/oz and palladium ≈$935/oz per UzDaily, below the ≈$1,380 and ≈$971 prints from a late-week snapshot. These are approximate; we found no wire settle.",
+        "simple": "Platinum and palladium are mostly used in car exhaust catalysts, so they depend on auto production more than on interest rates. Weak car demand and the growth of electric vehicles keep a lid on them even when gold rallies.",
+        "source": "UzDaily; StockMarketWatch",
+        "url": "https://www.uzdaily.uz/en/gold-heads-towards-3800-as-copper-tries-to-recover/"
+      }
+    ]
+  },
+  "banking": [
+    {
+      "title": "BofA: NII growth intact, deal fees soft",
+      "body": "At the Goldman conference, Moynihan guided NII to ≈+8% in 2026 and more than 8% in 2027 on loan and deposit growth and fixed-rate asset repricing, with 200–300bp of operating leverage. Q4 IB fees are seen ≈−10% y/y and sales & trading (≈$4.5B) flat to +1–2%.",
+        "simple": "NII (net interest income) is what a bank earns on loans minus what it pays on deposits. Higher rates let BofA reinvest old low-yield bonds at better rates, which drives the growth. Fewer deals mean lower investment-banking fees, but that's only about a fifth of its earnings.",
+        "source": "MarketBeat via TradingView / Yahoo Finance",
+        "url": "https://www.tradingview.com/news/marketbeat:a9d5bb972094b:0-bank-of-america-sees-8-net-interest-income-growth-in-2026-faster-gains-in-2027/"
+      },
+      {
+        "title": "Nscale pauses $45B Anthropic campus over financing",
+        "body": "Nscale is winding down work on its West Virginia 'Monarch' site, more than a third of its contracted capacity, because full financing isn't secured. It expects to close in Q1 2027. It also delayed a ≈$35B IPO and dropped its $1.65B Anyscale acquisition in favor of a partnership.",
+        "simple": "Huge AI data centers are funded mostly with borrowed money arranged by banks and private lenders. When that money gets harder to raise, which is likelier as rates climb, projects stall. That's a warning sign for lenders and for chip and cloud companies counting on the build-out.",
+        "source": "Yahoo Finance; Investing.com; WSJ via Reuters press digest",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/neocloud-stocks-fall-hours-nscale-060531425.html"
+      },
+      {
+        "title": "Advent/Bain near £8.79B GKN owner buyout",
+        "body": "Melrose, owner of GKN Aerospace, is expected to recommend an £8.79B offer from Advent and Bain Capital if the consortium makes a formal bid. It's a large sponsor-backed take-private that will need sizable acquisition financing.",
+        "simple": "A take-private is when private-equity firms buy a public company, usually with a lot of borrowed money. Deals like this generate fees for the banks that arrange and sell the loans and bonds. They're a key source of revenue for leveraged-finance desks.",
+        "source": "WSJ via Reuters press digest (Boursorama)",
+        "url": "https://boursorama.com/bourse/actualites/resume-de-presse-wall-street-journal-10-decembre-e740229cb953dcd2d47ee3a95fd9278b"
+      },
+      {
+        "title": "Community bank consolidation keeps ticking",
+        "body": "ODNB Financial's merger closed Dec 8, and the combined company, National Capital Bancorp, began trading on Nasdaq as NACB on Dec 9. Capital Bancorp/Peoples Bancorp filed an amended S-4 on Dec 9 for its pending deal. Outside banking, Ensign Group agreed to buy 38 Texas nursing facilities for $1.06B.",
+        "simple": "Small banks merge to spread fixed costs, such as technology and compliance, over a bigger base and to compete for deposits. Regulators have been approving deals faster. For a junior banker, small-bank M&A is a steady source of advisory work.",
+        "source": "SEC filings",
+        "url": "https://www.sec.gov/Archives/edgar/data/1947463/000110465926135582/tm2631321d2_ex99-1.htm"
+      }
+    ],
+  "sources": {
+    "cnbc": [
+      {
+        "title": "Broadcom beats; AI chip sales +245%",
+        "body": "FQ4 revenue was $35.44B vs $34.88B expected, and adjusted EPS $3.91 vs $3.81. AI semiconductor revenue was $22.3B (63% of the total). Q1 revenue guidance is ≈$38.7B with ≈$26B of it AI, gross margin is guided down to ≈71%, the buyback is $20B and the dividend +11% to $0.72. The stock rose ≈4% after hours but was lower by morning.",
+        "simple": "Broadcom designs custom AI chips for the big tech companies. Its sales are more than doubling, but those AI chips earn thinner profit margins. Investors are also nervous that AI projects can't get financed, so even a strong report didn't hold its gains.",
+        "source": "CNBC; Yahoo Finance earnings live",
+        "url": "https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html"
+      },
+      {
+        "title": "Huang forfeited up to $189M and now takes a $1 salary",
+        "body": "Nvidia said Huang resigned Nov 11 for violating its code of conduct and conflict-of-interest policy, then was reinstated ≈11 days later. He takes a $1 base salary with no cash incentive or equity awards through FY2028, versus a $2M base set in March.",
+        "simple": "Nvidia's CEO briefly stepped down after breaking company rules and came back on the condition that he give up almost all his pay. A board does this to show it is punishing misconduct without losing a leader investors see as essential.",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/10/nvidia-huang-pay-cut.html"
+      },
+      {
+        "title": "Yields steady after the hike as CPI looms",
+        "body": "The 10Y was flat at 4.943% and the 30Y unchanged at 5.313% early Thursday, after falling Wednesday on the Fed decision. Traders are watching whether cheaper gasoline drags November inflation lower.",
+        "simple": "A Treasury yield is the interest the government pays to borrow. Yields fell after the Fed hiked because investors think the hikes will slow growth and inflation over time. Today's inflation number will show whether that bet is right.",
+        "source": "CNBC",
+        "url": "https://cnbc.com/2026/12/10/treasury-yields-bonds-fed.html"
+      },
+      {
+        "title": "Adobe beats but sinks on backlog",
+        "body": "FQ4 revenue was $6.87B (+11%) and non-GAAP EPS $6.38, both above estimates. RPO grew only 4% and cRPO 5%, so shares fell ≈6% after hours to ≈$195, near the $190.12 52-week low, on new CEO Chakravarthy's first outlook.",
+        "simple": "RPO (remaining performance obligations) is revenue customers have signed up for but not yet paid, a forward indicator for software companies. Slow growth there suggests customers are signing fewer or smaller contracts, possibly because AI tools threaten Adobe's products.",
+        "source": "Investing.com; Yahoo Finance",
+        "url": "https://uk.investing.com/news/stock-market-news/earnings-call-transcript-adobe-beats-q4-2026-estimates-but-stock-falls-93CH-5028563"
+      }
+    ],
+    "wsj": [
+      {
+        "title": "Nvidia cuts Huang's pay to $1",
+        "body": "WSJ's lead business item covers the pay reset after Huang's November resignation over rule violations. He gave up ≈$189M in unvested stock.",
+        "simple": "This is the same story CNBC covered: the board is making Nvidia's CEO pay a large personal price for misconduct. Governance problems at the world's most valuable chipmaker matter because so many funds own it.",
+        "source": "WSJ via Reuters press digest (MarketScreener)",
+        "url": "https://www.marketscreener.com/news/press-digest-wall-street-journal-december-10-ce7850dbdf8bf02d"
+      },
+      {
+        "title": "Nscale drops $1.65B Anyscale deal",
+        "body": "UK neocloud Nscale abandoned its planned $1.65B purchase of AI software startup Anyscale for a joint-service partnership. It came the same day as its $45B Anthropic site pause and IPO delay.",
+        "simple": "Companies switch from buying to partnering when they want to save cash. Paired with the data-center pause, it suggests Nscale is short of funding, a sign the money behind AI infrastructure is getting tighter.",
+        "source": "WSJ via Reuters press digest (MarketScreener)",
+        "url": "https://www.marketscreener.com/news/press-digest-wall-street-journal-december-10-ce7850dbdf8bf02d"
+      },
+      {
+        "title": "Melrose set to back £8.79B Advent/Bain offer",
+        "body": "The GKN Aerospace owner is expected to recommend the private-equity consortium's offer if it is made formally.",
+        "simple": "If the board recommends the price, shareholders are likely to accept and the deal will probably happen. Aerospace suppliers are attractive buyout targets because jet demand is strong and contracts are long-term.",
+        "source": "WSJ via Reuters press digest (Boursorama)",
+        "url": "https://boursorama.com/bourse/actualites/resume-de-presse-wall-street-journal-10-decembre-e740229cb953dcd2d47ee3a95fd9278b"
+      },
+      {
+        "title": "USDA opens antitrust probe of JBS and National Beef",
+        "body": "The USDA launched a broad investigation into whether JBS and National Beef (majority-owned by MBRF) comply with the century-old Packers and Stockyards Act protecting farmers.",
+        "simple": "A few big meatpackers buy most US cattle, which gives them power over what ranchers are paid. The government is checking whether they abused that power. Findings could lead to fines or rules that change beef prices.",
+        "source": "WSJ via Reuters press digest (Boursorama)",
+        "url": "https://boursorama.com/bourse/actualites/resume-de-presse-wall-street-journal-10-decembre-e740229cb953dcd2d47ee3a95fd9278b"
+      }
+    ],
+    "tribune": [
+      {
+        "title": "Fitch cuts Chicago two notches to BBB−",
+        "body": "Fitch downgraded the city's GO rating from BBB+ to BBB− (stable), one notch above junk. It cited reliance on one-time fixes in the 2027 budget, friction between the mayor and council, and finance-team turnover. S&P has Chicago on watch with a decision due within 90 days.",
+        "simple": "A credit rating tells bond investors how likely a borrower is to repay. One more cut would make Chicago 'junk', forcing some funds to sell its bonds and raising what taxpayers pay to borrow. That's also a business opportunity for the banks that underwrite and trade municipal debt.",
+        "source": "Fox 32 Chicago; Yahoo News (Tribune paywalled)",
+        "url": "https://www.fox32chicago.com/news/chicago-credit-rating-drops-junk-bond"
+      },
+      {
+        "title": "CME posts a record November and launches Treasury clearing",
+        "body": "CME's November ADV was 39.5M contracts (+19% y/y), a November record. CME Securities Clearing cleared its first trade ahead of the federal central-clearing mandate. Ex-dividend is Dec 11 ($1.30, payable Dec 30).",
+        "simple": "Chicago's biggest exchange is profiting from rate uncertainty because nervous investors hedge more. Its new clearing business positions it to take part in a market-wide rule change for how Treasury trades are settled.",
+        "source": "CME Group press releases",
+        "url": "https://www.cmegroup.com/media-room/press-releases"
+      },
+      {
+        "title": "Analysts lift CME targets on the rates outlook",
+        "body": "JPMorgan moved CME from Underweight to Overweight with a $367 target. RBC raised its target to $330 from $302 (Sector Perform), and UBS is at $310 (Neutral). The stock is ≈$322–329.",
+        "simple": "Analysts think a Fed that keeps hiking means more rate volatility, which drives more trading in CME's interest-rate futures. CME is a direct way to invest in market turbulence.",
+        "source": "Defense World / MarketBeat",
+        "url": "https://www.defenseworld.net/2026/12/09/cme-group-nasdaqcme-stock-price-target-raised-at-royal-bank-of-canada.html"
+      }
+    ],
+    "nyt": [
+      {
+        "title": "Nvidia's 10-Q flags new risks",
+        "body": "The delayed 10-Q, filed Dec 9, cites Megaspeed 17 times (0 in July). It discloses a grand-jury subpoena, warns that export fines over Taiwan deliveries could be material, lists 8 shareholder suits and adds losing Huang as a risk factor.",
+        "simple": "A 10-Q is the quarterly report US public companies must file. Nvidia's version reveals investigations into whether its chips reached China improperly. Big fines or a leadership change could hit a stock that makes up a large share of most index funds.",
+        "source": "NYT headline via 15minutenews; details from Yahoo Finance / StockAnalysis",
+        "url": "https://stockanalysis.com/news/nvidia-10-q-grand-jury-subpoena-export-fines/"
+      },
+      {
+        "title": "Shutdown clock: House passes stopgap to March 19",
+        "body": "The House passed a bipartisan stopgap 344-74. The Senate's broader package failed 45-50, and Thune has moved to vote on the House bill before funding expires at midnight Friday. A roughly one-week patch is the fallback.",
+        "simple": "Congress must pass funding or parts of the government close. A shutdown would delay economic data the Fed and traders rely on and could disrupt Treasury bill issuance. Markets usually shrug off short shutdowns, but long ones hurt growth.",
+        "source": "The Hill; NBC News (NYT paywalled)",
+        "url": "https://thehill.com/homenews/house/6269240-house-passes-bipartisan-stopgap-measure/"
+      },
+      {
+        "title": "Neocloud stocks hit by AI funding strain",
+        "body": "CoreWeave, Nebius, Iren and Applied Digital fell ≈0.5–1.7% early, and Nasdaq-100 futures were down as much as ≈2.1% at one point after the Nscale pause. Oracle moved less than 1%.",
+        "simple": "'Neoclouds' are newer companies that rent out AI computing power, often financed with heavy debt. When one big project can't get funded, investors worry about the rest of the sector's ability to borrow.",
+        "source": "Investing.com; GazeWire",
+        "url": "https://www.investing.com/news/stock-market-news/neocloud-stocks-fall-afterhours-as-nscale-delays-45-bln-anthropic-project-5078184"
+      }
+    ]
+  },
+  "talking_points": [
+    {
+      "topic": "Hiking into a flattening curve",
+      "point": "The Fed added a second hike and dots for two more, yet 2s10s is at its flattest in two years with the 10Y below 5%. The market is pricing the hikes as growth-negative and pulling forward the eventual peak. For a commercial bank, that's why BofA leans on fixed-rate asset repricing for its ≈8% NII growth rather than on the curve. Ask how a desk would position for a bear-flattener versus a bull-steepener after a soft core CPI."
+    },
+    {
+      "topic": "Asymmetric hedging in SOFR",
+      "point": "January is ≈75% priced and the Dec27 SOFR future implies ≈4.78%, but ≈270K SOFR options have been bought as cheap call spreads on a pivot to cuts. It's a good example of using options to hedge tail risk where futures express the base case. It also explains CME's record 39.5M November ADV and why the Treasury clearing mandate matters for futures/cash basis activity."
+    },
+    {
+      "topic": "Metals in a hiking cycle",
+      "point": "Gold fell 1.6% on the dots, and copper is headed for its first annual loss since 2022 even with tight Shanghai fundamentals. That shows real yields and the dollar dominate central-bank buying and physical tightness in the short run. A question to raise with a metals desk: does BOJ normalization (1.5% on Dec 18, USD/JPY ≈161) weaken the dollar enough to turn gold before the Fed stops?"
+    }
+  ],
+  "caveats": "WSJ items come from the Reuters press digest. We found no NYT digest, so that bucket uses other outlets' coverage of NYT-type stories. We couldn't access Tribune content, so that bucket uses Chicago TV and CME releases. Futures, metals and oil levels are pre-market and vary across outlets (ranges shown). We found no confirmed DXY, Russell 2000 or KBW bank index print. Some details (SOFR positioning, PGM prices) come from secondary sources.",
+  "updates": []
+}
