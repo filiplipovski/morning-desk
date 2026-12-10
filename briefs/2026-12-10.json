@@ -11,97 +11,104 @@
     "Metals are taking the hawkish dots badly. Spot gold is ≈$3,775 (−1.6%) after Wednesday's 3-week high, and silver is ≈$45.4–45.7 (−2.7% to −3.5%). LME copper closed ≈$12,329/t (+1.3%) as Shanghai spot premiums sat at parity on arriving imports, but it is still headed for its first annual decline since 2022.",
     "Banks and Chicago: Moynihan guided BofA NII to +8% in 2026 and more than 8% in 2027, with Q4 IB fees ≈−10% y/y and trading flat to +2%. Nvidia filed its delayed 10-Q, which names Megaspeed 17 times, lists 8 shareholder suits and flags possible material export fines; Huang now takes a $1 salary. The Senate must clear the House stopgap (funding through Mar 19) by midnight Friday. In Chicago, Fitch's BBB− cut is still the story; CME goes ex-dividend ($1.30) Friday."
   ],
-  "markets_asof": "≈8:48 AM CT (indices, yields, gold); silver, copper, oil and DXY are pre-CPI quotes",
+  "markets_asof": "≈12:15 PM CT (indices ≈11:15 AM CT); copper, oil from undated snapshots",
   "markets": [
     {
       "label": "Dow",
-      "value": "≈50,158",
-      "change": "−1.14%",
+      "value": "≈49,531",
+      "change": "≈−2.4%",
       "dir": "down",
-      "note": "Opened −568 pts"
+      "note": "−1,204 pts at ≈12:15 PM ET"
     },
     {
       "label": "S&P 500",
-      "value": "≈7,231",
-      "change": "−0.37%",
+      "value": "≈7,110",
+      "change": "≈−2%",
       "dir": "down",
       "note": "Level derived from Wed close 7,258"
     },
     {
       "label": "Nasdaq Comp",
-      "value": "≈24,085",
-      "change": "+0.09%",
-      "dir": "up",
-      "note": "Recovered pre-market losses"
+      "value": "—",
+      "change": "≈−2%",
+      "dir": "down",
+      "note": "Nvidia −3.5–4.4% on 10-Q probes"
+    },
+    {
+      "label": "KBW Bank",
+      "value": "—",
+      "change": "up to −1.7%",
+      "dir": "down",
+      "note": ">20% off Aug peak: bear market if it holds"
     },
     {
       "label": "UST 2Y",
-      "value": "4.834%",
-      "change": "+5.4bp",
+      "value": "≈4.82%",
+      "change": "+3bp",
       "dir": "up",
-      "note": "Post-CPI"
+      "note": "Bloomberg; off post-CPI high 4.834%"
     },
     {
       "label": "UST 10Y",
-      "value": "4.977%",
+      "value": "4.981%",
       "change": "+4bp",
-      "dir": "up"
+      "dir": "up",
+      "note": "CNBC"
     },
     {
       "label": "UST 30Y",
-      "value": "—",
-      "change": "—",
-      "dir": "flat",
-      "note": "No post-CPI print found; pre-mkt 5.313%. Auction 12 PM CT"
+      "value": "5.338%",
+      "change": "+3bp",
+      "dir": "up",
+      "note": "Auction 5.300%, 1.1bp tail"
     },
     {
       "label": "Fed funds",
       "value": "4.00–4.25%",
       "change": "Jan hike ≈80%",
       "dir": "up",
-      "note": "From ≈74% Wed"
+      "note": "Post-CPI read; no fresh midday print"
     },
     {
-      "label": "Gold (fut)",
-      "value": "≈$3,795",
-      "change": "−0.18%",
+      "label": "Gold (spot)",
+      "value": "≈$3,785",
+      "change": "≈−1.2% to −1.8%",
       "dir": "down",
-      "note": "Recovered from overnight lows"
+      "note": "Off Wed 3-wk high $3,853"
     },
     {
       "label": "Silver (spot)",
-      "value": "≈$45.7",
+      "value": "≈$45.70",
       "change": "≈−2.8%",
-      "dir": "down",
-      "note": "Pre-CPI"
+      "dir": "down"
     },
     {
       "label": "Copper (COMEX)",
-      "value": "≈$5.62/lb",
+      "value": "≈$5.56/lb",
       "change": "—",
-      "dir": "flat",
-      "note": "Pre-CPI; failed at $5.70"
+      "dir": "down",
+      "note": "Undated snapshot"
     },
     {
       "label": "WTI",
-      "value": "≈$82.3",
+      "value": "≈$81.3",
       "change": "—",
-      "dir": "flat",
-      "note": "Pre-CPI"
+      "dir": "down",
+      "note": "Undated snapshot"
     },
     {
       "label": "Brent",
-      "value": "≈$90.0",
+      "value": "≈$89.0",
       "change": "—",
-      "dir": "flat",
-      "note": "Pre-CPI"
+      "dir": "down",
+      "note": "Undated snapshot"
     },
     {
       "label": "DXY",
-      "value": "≈104.5–104.6",
+      "value": "≈104.8–105.0",
       "change": "—",
-      "dir": "flat",
-      "note": "Pre-CPI; reports say it firmed after"
+      "dir": "up",
+      "note": "Firmed after CPI"
     }
   ],
   "calendar": [
@@ -395,6 +402,61 @@
   "caveats": "WSJ items come from the Reuters press digest. We found no NYT digest, so that bucket uses other outlets' coverage of NYT-type stories. We couldn't access Tribune content, so that bucket uses Chicago TV and CME releases. Futures, metals and oil levels are pre-market and vary across outlets (ranges shown). We found no confirmed DXY, Russell 2000 or KBW bank index print. Some details (SOFR positioning, PGM prices) come from secondary sources.",
   "updates": [
     {
+      "at": "2026-12-10T18:16:58Z",
+      "label": "Midday",
+      "headline": "The sell-off broadened. The Dow is down ≈1,200 points (≈−2.4%) and the S&P and Nasdaq ≈−2%, as Nvidia's 10-Q disclosed federal probes, bank stocks moved toward a bear market, and the 30Y reopening tailed 1.1bp at 5.300%.",
+      "points": [
+        "30Y reopening ($22B): high yield 5.300% vs 5.289% WI, a 1.1bp tail (Nov 0.4bp; six-auction average ≈−0.2bp). Bid-to-cover 2.57x, above average. Indirects 70.78%, directs 21.09%, dealers 8.13%. Demand was fine but buyers wanted a concession. It cleared ≈14bp below November's 5.441%.",
+        "Rates: the 10Y is ≈4.98% (+4bp, CNBC) and the 30Y ≈5.34% (+3bp). Bloomberg has the 2Y at ≈4.82% (+3bp), so the front end gave back part of the post-CPI jump and 2s10s is ≈15–16bp. No fresh FedWatch print found; the last read was January +25bp ≈80%.",
+        "Equities: as of ≈12:15 PM ET the Dow was −1,204 (≈−2.4%) at ≈49,531, and the S&P 500 and Nasdaq were ≈−2% each. Nvidia's delayed 10-Q says the SEC, DOJ and Commerce are probing export-control compliance, Megaspeed and Jensen Huang's conduct. Shares fell ≈3.5–4.4% ahead of Huang's classified House Intelligence hearing. The morning thesis that tech was stabilizing (Nasdaq positive at 8:48) is now wrong.",
+        "Banks: the KBW Bank Index fell as much as 1.7% and is now more than 20% below its mid-August peak, so a close here would put it in a bear market (Bloomberg). Goldman and Morgan Stanley were the weakest of the big six, and the regional bank index was down up to 1.5%. No bank M&A was announced today that I could find.",
+        "Metals/FX: spot gold ≈$3,780–3,788 (−1.2% to −1.8%), down from Wednesday's three-week high of $3,853. Silver ≈$45.70 (−2.8%), platinum ≈$1,367 (−2.1%). DXY ≈104.8–105.0 after firming on CPI. Undated quotes put copper ≈$5.56, WTI ≈$81.3 and Brent ≈$89.0. Still ahead: the Senate vote on the House stopgap (funding ends Friday night; timing may slip), and Costco after the close."
+      ],
+      "simple": "A Treasury auction is how the government borrows by selling bonds to investors. A 'tail' means the government had to offer slightly more interest than traders expected to sell everything, which signals buyers are wary of locking up money for 30 years while the Fed is still raising rates. Stocks fell hard for three reasons: higher rates, worries that AI data centers can't get financed, and news that federal agencies are investigating Nvidia. Bank stocks have dropped about 20% from their summer high because higher rates raise their funding costs and the risk that borrowers default.",
+      "sources": [
+        {
+          "name": "StockNow.ai (Newsquawk)",
+          "url": "https://stocknow.ai/en/breaking-news/ceptjaerj64mswjtjomdx7c1/us-sells-usd-22bln-of-30-year-bonds-tail-1-1bps"
+        },
+        {
+          "name": "Helious",
+          "url": "https://helious.io/news/auc-912810UY2-2026-12-10/30-year-bond-auction-in-line"
+        },
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/10/treasury-yields-bonds-fed.html"
+        },
+        {
+          "name": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-10/treasuries-slip-as-cpi-data-backs-the-case-for-more-fed-hikes"
+        },
+        {
+          "name": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-10/big-us-bank-stocks-on-track-for-bear-market-after-cpi-fed-hike"
+        },
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/10/nvidia-10-q-jensen-huang-investigations.html"
+        },
+        {
+          "name": "Stocktwits",
+          "url": "https://stocktwits.com/news-articles/markets/equity/dow-sinks-over-1-200-points-as-ai-trade-unravels-rate-hike-concerns-hurt-sentiment-musk-says-debt-crisis-already-here/cN5NJMnR9Ub"
+        },
+        {
+          "name": "FXStreet",
+          "url": "https://fxstreet.com/news/gold-slides-as-fed-signals-more-rate-hikes-in-2027-us-cpi-looms-202612101104"
+        },
+        {
+          "name": "FXEmpire",
+          "url": "https://fxempire.com/forecasts/article/november-cpi-falls-0-1-as-core-inflation-cools-gold-drops-and-dollar-rises-1651252"
+        },
+        {
+          "name": "The Hill",
+          "url": "https://thehill.com/homenews/senate/6271842-senate-set-vote-shutdown/"
+        }
+      ]
+    },
+    {
       "at": "2026-12-10T15:16:41Z",
       "label": "Post-open",
       "headline": "November CPI landed in line (headline −0.1% m/m, 3.7% y/y; core +0.2% m/m, 2.9% y/y), but the front end sold off anyway: 2Y +5bp to ≈4.83%, January hike odds ≈80%, and the Dow opened −1.1%.",
@@ -430,5 +492,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-10T15:16:41Z"
+  "updatedAt": "2026-12-10T18:16:58Z"
 }
