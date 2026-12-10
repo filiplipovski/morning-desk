@@ -11,104 +11,101 @@
     "Metals are taking the hawkish dots badly. Spot gold is ≈$3,775 (−1.6%) after Wednesday's 3-week high, and silver is ≈$45.4–45.7 (−2.7% to −3.5%). LME copper closed ≈$12,329/t (+1.3%) as Shanghai spot premiums sat at parity on arriving imports, but it is still headed for its first annual decline since 2022.",
     "Banks and Chicago: Moynihan guided BofA NII to +8% in 2026 and more than 8% in 2027, with Q4 IB fees ≈−10% y/y and trading flat to +2%. Nvidia filed its delayed 10-Q, which names Megaspeed 17 times, lists 8 shareholder suits and flags possible material export fines; Huang now takes a $1 salary. The Senate must clear the House stopgap (funding through Mar 19) by midnight Friday. In Chicago, Fitch's BBB− cut is still the story; CME goes ex-dividend ($1.30) Friday."
   ],
-  "markets_asof": "≈12:15 PM CT (indices ≈11:15 AM CT); copper, oil from undated snapshots",
+  "markets_asof": "Thu close (3:00 PM CT); 2Y and silver from midday",
   "markets": [
     {
       "label": "Dow",
-      "value": "≈49,531",
-      "change": "≈−2.4%",
+      "value": "≈49,150",
+      "change": "−3.1% (≈−1,586)",
       "dir": "down",
-      "note": "−1,204 pts at ≈12:15 PM ET"
+      "note": "Worst day since Nov 5"
     },
     {
       "label": "S&P 500",
-      "value": "≈7,110",
-      "change": "≈−2%",
+      "value": "≈7,047",
+      "change": "−2.9%",
       "dir": "down",
-      "note": "Level derived from Wed close 7,258"
+      "note": "Level derived from Wed close 7,258.07"
     },
     {
       "label": "Nasdaq Comp",
-      "value": "—",
-      "change": "≈−2%",
+      "value": "≈23,340",
+      "change": "−3.0%",
       "dir": "down",
-      "note": "Nvidia −3.5–4.4% on 10-Q probes"
+      "note": "Level derived; Nvidia ≈−5% to 2026 low"
+    },
+    {
+      "label": "Russell 2000",
+      "value": "2,653.02",
+      "change": "−2.99%",
+      "dir": "down"
     },
     {
       "label": "KBW Bank",
       "value": "—",
-      "change": "up to −1.7%",
+      "change": "as much as −2.6%",
       "dir": "down",
-      "note": ">20% off Aug peak: bear market if it holds"
+      "note": ">20% below Aug peak: bear market"
     },
     {
       "label": "UST 2Y",
-      "value": "≈4.82%",
-      "change": "+3bp",
-      "dir": "up",
-      "note": "Bloomberg; off post-CPI high 4.834%"
+      "value": "—",
+      "change": "—",
+      "dir": "flat",
+      "note": "No close found; midday ≈4.82%"
     },
     {
       "label": "UST 10Y",
-      "value": "4.981%",
-      "change": "+4bp",
-      "dir": "up",
-      "note": "CNBC"
+      "value": "≈4.92%",
+      "change": "≈−1 to −2bp",
+      "dir": "down",
+      "note": "Haven bid; CNBC 4.917%"
     },
     {
       "label": "UST 30Y",
-      "value": "5.338%",
-      "change": "+3bp",
-      "dir": "up",
-      "note": "Auction 5.300%, 1.1bp tail"
+      "value": "≈5.30%",
+      "change": "—",
+      "dir": "down",
+      "note": "Back to 5.300% auction stop"
     },
     {
       "label": "Fed funds",
       "value": "4.00–4.25%",
       "change": "Jan hike ≈80%",
-      "dir": "up",
-      "note": "Post-CPI read; no fresh midday print"
+      "dir": "up"
     },
     {
-      "label": "Gold (spot)",
-      "value": "≈$3,785",
-      "change": "≈−1.2% to −1.8%",
+      "label": "Gold (Feb fut)",
+      "value": "$3,745.80",
+      "change": "−1.47%",
       "dir": "down",
-      "note": "Off Wed 3-wk high $3,853"
+      "note": "Settle, −$56.00"
     },
     {
       "label": "Silver (spot)",
       "value": "≈$45.70",
       "change": "≈−2.8%",
-      "dir": "down"
-    },
-    {
-      "label": "Copper (COMEX)",
-      "value": "≈$5.56/lb",
-      "change": "—",
       "dir": "down",
-      "note": "Undated snapshot"
+      "note": "Midday read; no close found"
     },
     {
       "label": "WTI",
-      "value": "≈$81.3",
-      "change": "—",
-      "dir": "down",
-      "note": "Undated snapshot"
+      "value": "≈$81.91",
+      "change": "−0.10",
+      "dir": "down"
     },
     {
       "label": "Brent",
-      "value": "≈$89.0",
+      "value": "≈$90.18",
       "change": "—",
-      "dir": "down",
-      "note": "Undated snapshot"
+      "dir": "flat"
     },
     {
       "label": "DXY",
-      "value": "≈104.8–105.0",
-      "change": "—",
+      "value": "≈105.5",
+      "change": "+0.9%",
       "dir": "up",
-      "note": "Firmed after CPI"
+      "note": "21-month high"
     }
   ],
   "calendar": [
@@ -402,6 +399,49 @@
   "caveats": "WSJ items come from the Reuters press digest. We found no NYT digest, so that bucket uses other outlets' coverage of NYT-type stories. We couldn't access Tribune content, so that bucket uses Chicago TV and CME releases. Futures, metals and oil levels are pre-market and vary across outlets (ranges shown). We found no confirmed DXY, Russell 2000 or KBW bank index print. Some details (SOFR positioning, PGM prices) come from secondary sources.",
   "updates": [
     {
+      "at": "2026-12-10T21:17:14Z",
+      "label": "Close",
+      "headline": "The sell-off deepened into the close. The Dow fell ≈1,586 points (−3.1%), its worst day since Nov 5, the S&P lost 2.9% and the Nasdaq 3.0%, while haven buying pulled the 10Y back to ≈4.92% and the dollar hit a 21-month high.",
+      "points": [
+        "Equities closed at the lows: Dow −3.1% (≈49,150), S&P 500 −2.9% (≈7,047), Nasdaq −3.0% (≈23,340), Russell 2000 −2.99% to 2,653.02. Nvidia fell ≈5% to a new 2026 low after its 10-Q disclosed SEC, DOJ and Commerce probes. The losses roughly doubled from −1.2% at the 9:48 AM CT open and −2.4% at midday.",
+        "Rates: the long end rallied as money moved into Treasuries for safety. The 10Y is ≈4.92–4.93% (CNBC: 4.917%, −2bp; Yahoo: −0.8bp) after ≈4.98% at midday, and the 30Y is ≈5.30%, back at the 5.300% auction stop. No 2Y close was found (midday ≈4.82%). The rally came even with January hike odds ≈80%. Correction to the midday update: yields finished slightly lower, not +4bp.",
+        "Banks: the KBW Bank Index fell as much as 2.6% and is more than 20% below its mid-August peak, so a close at these levels puts it in a bear market. The KBW Regional index fell as much as 1.9%.",
+        "Metals/FX/oil: February gold settled −$56.00 (−1.47%) at $3,745.80, below the morning's ≈$3,775. DXY +0.9% to ≈105.5, a 21-month high. WTI was ≈$81.91 (−0.10) and Brent ≈$90.18. Stocks, precious metals and crypto fell together, and the dollar and long Treasuries were the havens.",
+        "Tomorrow (Fri Dec 11): the Senate's vote on the House-passed stopgap (funding through Mar 19) slipped to Friday. It needs 60 votes, and funding lapses at 11:59 PM ET. It's also CME's ex-dividend date ($1.30). Costco reports after today's close, with the call at 4 PM CT."
+      ],
+      "simple": "Stocks fell about 3% across the board, the biggest drop in five weeks. Investors are worried that rates will keep rising and that the AI data-center boom is running short of financing. When stocks fall this hard, investors often buy long-term government bonds for safety, which pushes their yields (the interest they pay) down. That's why the 10-year yield dipped even though traders still expect the Fed to raise rates in January. Bank stocks are now down about 20% from their summer high, the usual definition of a 'bear market,' because higher rates raise what banks pay for deposits and the risk that borrowers can't repay.",
+      "sources": [
+        {
+          "name": "CNBC (live blog)",
+          "url": "https://www.cnbc.com/2026/12/09/stock-market-today-live-updates.html"
+        },
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/10/treasury-yields-bonds-fed.html"
+        },
+        {
+          "name": "Investrade",
+          "url": "https://investrade.com/market-review-december-10-2026/"
+        },
+        {
+          "name": "Yahoo Finance (live)",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-cpi-report-weighs-on-dow-nasdaq-sinks-with-jensen-huangs-congressional-hearing-in-focus-161819073.html"
+        },
+        {
+          "name": "TipRanks",
+          "url": "https://www.tipranks.com/news/u-s-stocks-plunge-on-concerns-about-the-ai-trade-and-rising-interest-rates"
+        },
+        {
+          "name": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-10/big-us-bank-stocks-on-track-for-bear-market-after-cpi-fed-hike"
+        },
+        {
+          "name": "The Hill",
+          "url": "https://thehill.com/homenews/senate/6271842-senate-set-vote-shutdown/"
+        }
+      ]
+    },
+    {
       "at": "2026-12-10T18:16:58Z",
       "label": "Midday",
       "headline": "The sell-off broadened. The Dow is down ≈1,200 points (≈−2.4%) and the S&P and Nasdaq ≈−2%, as Nvidia's 10-Q disclosed federal probes, bank stocks moved toward a bear market, and the 30Y reopening tailed 1.1bp at 5.300%.",
@@ -492,5 +532,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-10T18:16:58Z"
+  "updatedAt": "2026-12-10T21:17:14Z"
 }
