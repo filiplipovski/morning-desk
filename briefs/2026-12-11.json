@@ -11,28 +11,28 @@
     "Metals are heading for a weekly loss. Spot gold is ≈$3,666 (−0.4%), down ≈3.3% this week after the hawkish dots. Silver quotes are scattered at ≈$42.5–45. LME 3M copper fell 2.1% Thursday to ≈$12,102/t on the dollar and rate fears.",
     "Washington risk runs into the weekend. The Senate votes today on the House-passed stopgap (344–74 in the House; funds most agencies through Mar 19). Funding lapses at 11:59 PM ET, and if it needs Saturday to clear there would be a brief technical lapse. Fed speakers today are Goolsbee (a 2027 voter) and possibly Barkin in the morning, and Waller and Cook in the afternoon. Waller argued for a 50bp hike before the meeting but reportedly did not dissent."
   ],
-  "markets_asof": "≈9:00–9:20 AM CT (early cash session; ranges where sources differ)",
+  "markets_asof": "≈10:30 AM–12:15 PM CT (mixed intraday snapshots; ranges where sources differ)",
   "markets": [
     {
       "label": "S&P 500",
-      "value": "—",
-      "change": "≈0.0%",
-      "dir": "flat",
-      "note": "Just below flat at the open; Thu close ≈7,047 (−2.9%)"
+      "value": "≈7,097–7,121",
+      "change": "≈+0.7% to +1.1%",
+      "dir": "up",
+      "note": "Still ≈−3% w/w"
     },
     {
       "label": "Nasdaq Comp",
-      "value": "≈23,430",
-      "change": "≈+0.2% to +0.4%",
+      "value": "≈23,695",
+      "change": "≈+1.5%",
       "dir": "up",
-      "note": "Chips trying to rebound"
+      "note": "SOX ≈+4%; Micron, Meta lead"
     },
     {
       "label": "Dow",
-      "value": "≈49,100–49,220",
-      "change": "≈−0.1% to +0.15%",
-      "dir": "flat",
-      "note": "Sources conflict on the open"
+      "value": "≈49,500",
+      "change": "≈+0.5% to +0.7%",
+      "dir": "up",
+      "note": "Lagging the tech bounce"
     },
     {
       "label": "Russell 2000",
@@ -44,65 +44,65 @@
     {
       "label": "KBW Bank",
       "value": "—",
-      "change": "≈−3% Thu",
+      "change": "—",
       "dir": "down",
-      "note": "Thu; >21% below Aug peak = bear market; no fresh Fri quote"
+      "note": "9-month low, >21% off peak (Yahoo); no fresh Fri quote"
     },
     {
       "label": "UST 2Y",
       "value": "≈4.71%",
       "change": "≈−6bp",
       "dir": "down",
-      "note": "Haven bid despite hawkish Goolsbee"
+      "note": "Post-open read; no fresh midday quote"
     },
     {
       "label": "UST 10Y",
-      "value": "≈4.87–4.89%",
-      "change": "≈−4bp",
+      "value": "≈4.80–4.89%",
+      "change": "≈−4bp or more",
       "dir": "down",
-      "note": "CNBC 4.887%"
+      "note": "One intraday print <4.8% (CoinDesk)"
     },
     {
       "label": "UST 30Y",
       "value": "—",
       "change": "—",
       "dir": "flat",
-      "note": "Thu reopening stopped at 5.300%; no fresh Fri quote"
+      "note": "No fresh Fri quote"
     },
     {
       "label": "Fed funds",
       "value": "4.00–4.25%",
       "change": "+25bp Wed",
       "dir": "up",
-      "note": "Jan 27 hike odds ≈77% (FedWatch)"
+      "note": "Jan hike odds ≈69% (Reuters/FedWatch), was ≈77%"
     },
     {
       "label": "WTI",
-      "value": "≈$77.2–78.6",
-      "change": "≈−4% to −5%",
+      "value": "≈$76.3–77.4",
+      "change": "≈−5.5% to −6.8%",
       "dir": "down",
-      "note": "4-month low"
+      "note": "Lowest since August"
     },
     {
       "label": "Brent",
-      "value": "≈$84.8–86.9",
-      "change": "≈−4% to −5%",
+      "value": "≈$84.0–85.1",
+      "change": "≈−5.7% to −7%",
       "dir": "down",
-      "note": "Briefly below $85, a first since August"
+      "note": "Below $85 for the first time since August"
     },
     {
       "label": "Gold (spot)",
-      "value": "≈$3,650–3,666",
-      "change": "≈−0.4% to −0.8%",
+      "value": "≈$3,648",
+      "change": "−0.9%",
       "dir": "down",
-      "note": "≈−3.7% w/w; lowest since Dec 4"
+      "note": "Lowest since Dec 4; −3.7% w/w"
     },
     {
       "label": "Silver (spot)",
       "value": "≈$42.5–43.0",
       "change": "—",
       "dir": "down",
-      "note": "PGMs also heading for weekly losses"
+      "note": "Post-open read; no fresh quote"
     },
     {
       "label": "Copper (LME 3M)",
@@ -113,10 +113,10 @@
     },
     {
       "label": "DXY",
-      "value": "≈105.6",
-      "change": "≈+0.7% w/w",
-      "dir": "up",
-      "note": "Near 21-month high; on track for a 7th straight weekly gain"
+      "value": "≈105.1–105.6",
+      "change": "≈−0.5% to flat",
+      "dir": "down",
+      "note": "Still on track for a 7th weekly gain; USD/JPY ≈161.6"
     }
   ],
   "calendar": [
@@ -403,6 +403,57 @@
   "caveats": "We couldn't fetch CNBC or Investing.com pages directly from this session; all figures come from search snippets of those and other outlets. WSJ items come from the Reuters press digest via MarketScreener. We found no NYT digest, so that bucket uses AP, The Hill and Yahoo coverage of the same stories. We found no Tribune content; the Chicago bucket uses the Sun-Times, Streetsblog and CME. Futures, silver, 2Y and oil vary across sources and times (ranges shown). We found no KBW index level or DXY change on the day. PGM prices are from Dec 8. The SR3Z7-implied rate is our own arithmetic. Consensus for next week's data wasn't found.",
   "updates": [
     {
+      "at": "2026-12-11T18:17:02Z",
+      "label": "Midday",
+      "headline": "The flat open became a tech-led bounce: Nasdaq ≈+1.5% and semis ≈+4%. Oil's slide deepened to ≈−6–7% (Brent ≈$84–85), and January hike odds eased toward ≈69% even as the 10Y holds ≈4.8–4.9%.",
+      "points": [
+        "Stocks: at 11:34 AM ET the Nasdaq Comp was ≈23,695 (+1.55%), S&P ≈7,121 (+1.06%) and Dow ≈49,500 (≈+0.7%). The Philly semis index was ≈+4%, Micron +5–7% on a new AI-auto chip, and Meta ≈+5%. Nvidia is only +0.3% to +1.5% after Thursday's −5.5%. The S&P and Dow are still ≈−3% on the week. GameStop is −10% to −15% on dilution.",
+        "Oil: the post-open drop of −4% to −5% has stretched to ≈−5.5% to −7%. Brent is ≈$84–85 and WTI ≈$76.3–77.4, both August lows. Airlines are up ≈8–10%+ (UAL, LUV, DAL) and energy is the laggard. The morning brief's Brent ≈$86 is now stale.",
+        "Rates: the 10Y is ≈4.8–4.9%, with one intraday print below 4.8%, so the haven bid is holding even as stocks bounce. Reuters cites CME FedWatch at ≈69% for a January hike, against ≈77% at the post-open, though readings vary by timestamp. Cheaper oil is taking some edge off Goolsbee's hawkishness. No fresh 2Y or 30Y quote yet.",
+        "FX and metals: DXY is ≈105.1–105.6 (one wire has it −0.5% on the day) but still headed for a 7th straight weekly gain, with USD/JPY ≈161.5–161.7. Gold is ≈$3,648 (−0.9%), its lowest since Dec 4 and −3.7% w/w, so a softer dollar isn't helping it. No fresh silver or copper prints.",
+        "Still ahead: the Senate cleared cloture 85–14 on the House CR (through Mar 19), and final passage must come before 10:59 PM CT. Waller and Cook speak at 1 PM CT. Banks are not confirmed to be bouncing: Yahoo says the KBW index hit a 9-month low and 8 of the 10 largest US banks are in bear markets."
+      ],
+      "simple": "Stocks have turned up, led by chipmakers, because falling oil prices calm fears about inflation (prices rising across the economy). Oil is sliding because a new Israeli government and a US House vote both make a wider war with Iran look less likely, which is good news for airlines and bad for energy companies. Traders now see a slightly smaller chance that the Fed raises rates again in January, but they are still buying safe US government bonds, and gold keeps falling because the US dollar remains strong.",
+      "sources": [
+        {
+          "name": "The Motley Fool (midday)",
+          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/11/stock-market-midday-dec-11-tech-shares-rebound-slightly-micron-climbs/"
+        },
+        {
+          "name": "Korea Times/AFP",
+          "url": "https://www.koreatimes.co.kr/world/20261212/wall-st-bounces-back-as-oil-price-slump-powers-ai-recovery"
+        },
+        {
+          "name": "FinScans (Brent)",
+          "url": "https://finscans.com/news/2026/12/11/brent-crude-slides-7-to-84-as-middle-east-war-risk-premiums"
+        },
+        {
+          "name": "Oilprice.com",
+          "url": "https://oilprice.com/Energy/Energy-General/Oil-Prices-Slide-7-as-Peace-Hopes-Outrun-Gulf-Risks.html"
+        },
+        {
+          "name": "CoinDesk live (10Y, Goolsbee)",
+          "url": "https://www.coindesk.com/markets/2026/12/11/live-news-oil-slides-4-as-bitcoin-trades-around-usd48-000"
+        },
+        {
+          "name": "CNBC/Reuters (gold)",
+          "url": "https://www.cnbc.com/2026/12/11/gold-heads-for-weekly-loss-on-firm-dollar-fed-tightening-outlook.html"
+        },
+        {
+          "name": "FXStreet (dollar)",
+          "url": "https://www.fxstreet.com/news/us-dollar-rally-takes-a-breather-after-hitting-21-month-high-202612111206"
+        },
+        {
+          "name": "NPR (Senate CR)",
+          "url": "https://www.npr.org/2026/12/11/nx-s1-6071977/government-funding-shutdown-deadline-senate-vote"
+        },
+        {
+          "name": "Yahoo Finance live (banks)",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-11-dow-sp-500-nasdaq-091820304.html"
+        }
+      ]
+    },
+    {
       "at": "2026-12-11T15:17:04Z",
       "label": "Post-open",
       "headline": "The open is flat and mixed after Thursday's rout. Bonds are doing the work: the 2Y is down ≈6bp to ≈4.71% even though Goolsbee says the Fed may already be late on inflation.",
@@ -442,5 +493,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-11T15:17:04Z"
+  "updatedAt": "2026-12-11T18:17:02Z"
 }
