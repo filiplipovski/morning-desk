@@ -11,112 +11,105 @@
     "Metals are heading for a weekly loss. Spot gold is ≈$3,666 (−0.4%), down ≈3.3% this week after the hawkish dots. Silver quotes are scattered at ≈$42.5–45. LME 3M copper fell 2.1% Thursday to ≈$12,102/t on the dollar and rate fears.",
     "Washington risk runs into the weekend. The Senate votes today on the House-passed stopgap (344–74 in the House; funds most agencies through Mar 19). Funding lapses at 11:59 PM ET, and if it needs Saturday to clear there would be a brief technical lapse. Fed speakers today are Goolsbee (a 2027 voter) and possibly Barkin in the morning, and Waller and Cook in the afternoon. Waller argued for a 50bp hike before the meeting but reportedly did not dissent."
   ],
-  "markets_asof": "≈10:30 AM–12:15 PM CT (mixed intraday snapshots; ranges where sources differ)",
+  "markets_asof": "Fri close (stocks/yields 3:00–4:00 PM CT; commodities late-session, single-source where noted)",
   "markets": [
     {
       "label": "S&P 500",
-      "value": "≈7,097–7,121",
-      "change": "≈+0.7% to +1.1%",
+      "value": "7,066.17",
+      "change": "+0.28%",
       "dir": "up",
-      "note": "Still ≈−3% w/w"
+      "note": "−3.16% w/w; faded from ≈+1% midday"
     },
     {
       "label": "Nasdaq Comp",
-      "value": "≈23,695",
-      "change": "≈+1.5%",
+      "value": "23,587.96",
+      "change": "+1.09%",
       "dir": "up",
-      "note": "SOX ≈+4%; Micron, Meta lead"
+      "note": "≈−2.5% w/w; chips led"
     },
     {
       "label": "Dow",
-      "value": "≈49,500",
-      "change": "≈+0.5% to +0.7%",
-      "dir": "up",
-      "note": "Lagging the tech bounce"
+      "value": "48,993.88",
+      "change": "−0.31%",
+      "dir": "down",
+      "note": "−154.71 pts; −3.48% w/w"
     },
     {
       "label": "Russell 2000",
-      "value": "2,653.02",
-      "change": "−2.99%",
-      "dir": "down",
-      "note": "Thu close; no fresh Fri quote"
+      "value": "—",
+      "change": "—",
+      "dir": "flat",
+      "note": "No confirmed close; reconstitution effective after today's close"
     },
     {
       "label": "KBW Bank",
       "value": "—",
       "change": "—",
-      "dir": "down",
-      "note": "9-month low, >21% off peak (Yahoo); no fresh Fri quote"
+      "dir": "flat",
+      "note": "No confirmed Fri close; bear market as of Thu"
     },
     {
       "label": "UST 2Y",
-      "value": "≈4.71%",
-      "change": "≈−6bp",
+      "value": "≈4.753%",
+      "change": "−4.3bp w/w",
       "dir": "down",
-      "note": "Post-open read; no fresh midday quote"
+      "note": "Off the ≈4.71% post-open low"
     },
     {
       "label": "UST 10Y",
-      "value": "≈4.80–4.89%",
-      "change": "≈−4bp or more",
+      "value": "≈4.883%",
+      "change": "≈−5bp d/d; −12.9bp w/w",
       "dir": "down",
-      "note": "One intraday print <4.8% (CoinDesk)"
+      "note": "2-week low; 2s10s ≈13bp"
     },
     {
       "label": "UST 30Y",
-      "value": "—",
-      "change": "—",
-      "dir": "flat",
-      "note": "No fresh Fri quote"
+      "value": "≈5.265%",
+      "change": "≈−3bp d/d; −10.3bp w/w",
+      "dir": "down",
+      "note": "Below Thu reopening stop of 5.300%"
     },
     {
       "label": "Fed funds",
       "value": "4.00–4.25%",
       "change": "+25bp Wed",
       "dir": "up",
-      "note": "Jan hike odds ≈69% (Reuters/FedWatch), was ≈77%"
+      "note": "Jan hike odds ≈75% (cited by Waller)"
     },
     {
       "label": "WTI",
-      "value": "≈$76.3–77.4",
-      "change": "≈−5.5% to −6.8%",
+      "value": "≈$77.07",
+      "change": "−3.84%",
       "dir": "down",
-      "note": "Lowest since August"
+      "note": "Settle, single source; intraday low ≈$76.3"
     },
     {
       "label": "Brent",
-      "value": "≈$84.0–85.1",
-      "change": "≈−5.7% to −7%",
+      "value": "≈$84.61",
+      "change": "−4.31%",
       "dir": "down",
-      "note": "Below $85 for the first time since August"
+      "note": "Settle, single source; lowest since August"
     },
     {
       "label": "Gold (spot)",
-      "value": "≈$3,648",
-      "change": "−0.9%",
-      "dir": "down",
-      "note": "Lowest since Dec 4; −3.7% w/w"
+      "value": "≈$3,712–3,727",
+      "change": "≈+0.8% to +1.2%",
+      "dir": "up",
+      "note": "Rebounded from $3,641 low; still down on the week"
     },
     {
       "label": "Silver (spot)",
-      "value": "≈$42.5–43.0",
+      "value": "≈$43.3–44.3",
       "change": "—",
-      "dir": "down",
-      "note": "Post-open read; no fresh quote"
-    },
-    {
-      "label": "Copper (LME 3M)",
-      "value": "≈$12,102/t",
-      "change": "−2.1%",
-      "dir": "down",
-      "note": "Thu 1600 GMT; no fresh Fri quote"
+      "dir": "up",
+      "note": "Modest rebound after Thu's ≈7% slide"
     },
     {
       "label": "DXY",
-      "value": "≈105.1–105.6",
-      "change": "≈−0.5% to flat",
+      "value": "≈105.1–105.3",
+      "change": "≈−0.3% to −0.5%",
       "dir": "down",
-      "note": "Still on track for a 7th weekly gain; USD/JPY ≈161.6"
+      "note": "Still a 7th straight weekly gain; USD/JPY ≈161.2–161.5"
     }
   ],
   "calendar": [
@@ -403,6 +396,61 @@
   "caveats": "We couldn't fetch CNBC or Investing.com pages directly from this session; all figures come from search snippets of those and other outlets. WSJ items come from the Reuters press digest via MarketScreener. We found no NYT digest, so that bucket uses AP, The Hill and Yahoo coverage of the same stories. We found no Tribune content; the Chicago bucket uses the Sun-Times, Streetsblog and CME. Futures, silver, 2Y and oil vary across sources and times (ranges shown). We found no KBW index level or DXY change on the day. PGM prices are from Dec 8. The SR3Z7-implied rate is our own arithmetic. Consensus for next week's data wasn't found.",
   "updates": [
     {
+      "at": "2026-12-11T21:17:27Z",
+      "label": "Close",
+      "headline": "The rally faded into the close. The S&P finished only +0.28% (7,066) and the Dow −0.31%, while bonds kept their bid: the 10Y closed ≈4.88%, down ≈13bp on the week. Oil settled at 4-month lows and gold reversed back above $3,700.",
+      "points": [
+        "Final: S&P 500 7,066.17 (+0.28%; −3.16% w/w), Nasdaq Comp 23,587.96 (+1.09%; ≈−2.5% w/w), Dow 48,993.88 (−154.71, −0.31%; −3.48% w/w). Midday the S&P was up ≈+1% and the Dow ≈+0.7%, so most of the bounce was sold. Only chips and airlines held their gains.",
+        "Rates at the NY close (Longbridge): 2Y ≈4.753% (−4.3bp w/w), 10Y ≈4.883% (−12.9bp w/w), 30Y ≈5.265% (−10.3bp w/w). The 2Y gave back much of its post-open drop to ≈4.71%, and 2s10s flattened to ≈13bp. The 10Y is at a 2-week low. This is a bull flattener led by the long end: the market prices hikes now and slower growth later.",
+        "Fed: Waller (Atlantic Council, Miami) said he backed 25bp rather than 50bp because the dots locked in a January signal, and he cited January hike pricing moving from ≈70% to ≈75%. Core inflation is still ≈3%. The midday update's 'odds easing toward ≈69%' has reversed. Waller and Goolsbee both lean hawkish, yet the front end didn't sell off much.",
+        "Commodities: Brent settled ≈$84.61 (−4.31%) and WTI ≈$77.07 (−3.84%) in one settlement report, which adds an IEA projection of a 2.7 mb/d surplus through 2027 as a driver. Gold reversed from a $3,641 low (lowest since Dec 4) to ≈$3,712–3,727 (+0.8% to +1.2%), so the midday −0.9% is now wrong. It is still down ≈2–3% for the week. Silver ≈$43.3–44.3. DXY ≈105.1–105.3 (−0.3% to −0.5%) but still closes a 7th straight weekly gain. No fresh copper print.",
+        "Still open: the Senate cleared cloture 85–14 on the House CR (through Mar 19), but final passage wasn't confirmed at publication; the shutdown deadline is midnight ET. Russell reconstitution takes effect after today's close (new weights at Monday's open), and no Russell or KBW close was confirmed. Next week: Oracle Mon after the close, PPI, retail sales Wed, ECB/BoE Thu, BOJ Fri."
+      ],
+      "simple": "Stocks started a comeback today but mostly gave it up by the end, so all three big indexes still lost about 2.5–3.5% this week. Bond yields (the interest the government pays to borrow) fell sharply for the week as worried investors bought safe Treasuries, and long-term yields fell more than short-term ones. That pattern means traders expect the Fed to keep raising rates soon and then expect the economy to slow. Oil dropped to its lowest since August on hopes of calmer Middle East tensions and forecasts of too much supply. Gold bounced back today as the dollar slipped, though it still ended the week lower.",
+      "sources": [
+        {
+          "name": "CNBC live (close)",
+          "url": "https://www.cnbc.com/2026/12/10/stock-market-today-live-updates.html"
+        },
+        {
+          "name": "TipRanks (weekly)",
+          "url": "https://www.tipranks.com/news/wall-street-closes-out-losing-week-for-stocks"
+        },
+        {
+          "name": "JBizNews (Nasdaq w/w)",
+          "url": "https://jbiznews.com/nasdaq-rebounds-as-chip-stocks-rally-but-dow-slips/"
+        },
+        {
+          "name": "Longbridge (yields, NY close)",
+          "url": "https://longbridge.com/en/news/308519406"
+        },
+        {
+          "name": "CNBC (Treasuries)",
+          "url": "https://www.cnbc.com/amp/2026/12/11/treasury-yields-bonds-fed.html"
+        },
+        {
+          "name": "IUX (Waller)",
+          "url": "https://www.iux24.com/news/fed-governor-waller-backed-quarter-point-rate-hike-after-seeing-hawkish-2027-projections-20261211/"
+        },
+        {
+          "name": "Finexus (oil settle)",
+          "url": "https://api.finexus.net/api/news/earnings/136509/html"
+        },
+        {
+          "name": "Eurasia Business News (gold)",
+          "url": "https://eurasiabusinessnews.com/2026/12/11/stock-market-today-december-11-wall-street-rebounds-after-the-years-broadest-selloff-gold-at-3726/"
+        },
+        {
+          "name": "Daily Letter (dollar)",
+          "url": "https://dailyletter.us/story/dollar-slips-0-5-percent-105-14-but-heads-seventh-straight-weekly-gain"
+        },
+        {
+          "name": "Government Executive (Senate CR)",
+          "url": "https://www.govexec.com/management/2026/12/stopgap-funding-bill-avert-government-shutdown-clears-early-senate-vote/417736/"
+        }
+      ]
+    },
+    {
       "at": "2026-12-11T18:17:02Z",
       "label": "Midday",
       "headline": "The flat open became a tech-led bounce: Nasdaq ≈+1.5% and semis ≈+4%. Oil's slide deepened to ≈−6–7% (Brent ≈$84–85), and January hike odds eased toward ≈69% even as the 10Y holds ≈4.8–4.9%.",
@@ -493,5 +541,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-11T18:17:02Z"
+  "updatedAt": "2026-12-11T21:17:27Z"
 }
