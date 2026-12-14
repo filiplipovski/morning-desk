@@ -11,105 +11,105 @@
     "Metals: gold ≈$3,685–3,726 (−0.5% to −1.2%) is struggling under a strong dollar, and desks flag $3,700 as the line. Silver fell 2.9% to $42.67 by 5 AM CT. LME copper closed −1.09% at $11,980.5/t on hawkish-Fed positioning. Japan's Tankan large-manufacturer index rose to +27, the best since 1991, all but locking in Friday's BOJ hike to 1.50%. Nikkei +1.9%.",
     "Banks: the KBW Bank Index closed Friday at 150.98, 22.1% below its Aug 14 high, at 9.7x forward earnings versus a ≈12x 10-year average. Tuesday brings all four prudential regulators before Senate Banking and Anthropic's ≈303M-share lockup release (≈2.2% of shares outstanding, ≈a quarter of the float) a week before it joins the Nasdaq-100 on Dec 21."
   ],
-  "markets_asof": "Midday ≈10:30 AM–12:10 PM CT Mon. Index % are from 10:34 AM CT, and Yahoo reports a later turn lower. The 2Y and 30Y are morning prints, and copper and the Russell 2000 are stale. Figures are approximate.",
+  "markets_asof": "Close ≈3:00–3:15 PM CT Mon. Index levels are a 3:55 PM ET print and yields are the NY close (Longbridge). The 30Y and Brent are stale. Commodities are approximate late prints.",
   "markets": [
     {
       "label": "S&P 500",
-      "value": "≈7,072",
-      "change": "+0.09% (10:34 CT)",
-      "dir": "flat",
-      "note": "Fri 7,066.17; reported turning lower ≈12:10 CT"
+      "value": "≈7,007",
+      "change": "−0.83%",
+      "dir": "down",
+      "note": "3:55 PM ET print; Fri 7,066.17"
     },
     {
       "label": "Dow",
-      "value": "≈48,920",
-      "change": "−0.15%",
+      "value": "≈48,602",
+      "change": "−0.80%",
       "dir": "down",
-      "note": "Fri close 48,993.88"
+      "note": "Fri 48,993.88"
     },
     {
       "label": "Nasdaq Comp",
-      "value": "≈23,667",
-      "change": "+0.34%",
-      "dir": "up",
-      "note": "Faded from +0.6–0.8% at the open"
+      "value": "≈23,408",
+      "change": "−0.76% to −1.1%",
+      "dir": "down",
+      "note": "Sources differ; Fri 23,587.96"
     },
     {
       "label": "Russell 2000",
-      "value": "2,646.16",
-      "change": "Fri close",
-      "dir": "flat",
-      "note": "No reliable intraday quote"
+      "value": "≈2,629",
+      "change": "≈−0.65%",
+      "dir": "down",
+      "note": "Intraday snapshot; Fri 2,646.16"
     },
     {
       "label": "UST 2Y",
-      "value": "≈4.75%",
-      "change": "≈flat",
-      "dir": "flat",
-      "note": "investinglive AM print"
+      "value": "4.734%",
+      "change": "−2.5bp",
+      "dir": "down",
+      "note": "NY close (Longbridge)"
     },
     {
       "label": "UST 10Y",
-      "value": "≈4.87%",
-      "change": "−3bp",
+      "value": "4.859%",
+      "change": "−3.4bp",
       "dir": "down",
-      "note": "Reversed the AM backup; 2s10s ≈12bp"
+      "note": "2s10s ≈12.5bp, bull flattener"
     },
     {
       "label": "UST 30Y",
       "value": "≈5.25%",
-      "change": "≈−1bp vs Fri 5.265%",
+      "change": "≈−1bp",
       "dir": "down",
-      "note": "investinglive AM print"
+      "note": "Stale AM print; no close found"
     },
     {
       "label": "Fed funds",
       "value": "4.00–4.25%",
-      "change": "Jan hike ≈80%+",
+      "change": "Jan hike ≈84%",
       "dir": "up",
-      "note": "No new Fed speakers since Musalem"
+      "note": "CME FedWatch per one report"
     },
     {
       "label": "WTI",
-      "value": "≈$78.0",
-      "change": "+1.05%",
+      "value": "≈$77.6",
+      "change": "+0.5%",
       "dir": "up",
-      "note": "Fri $77.20; Hormuz tanker hit"
+      "note": "Fri $77.20; faded from +1%"
     },
     {
       "label": "Brent (Feb)",
-      "value": "≈$85.9",
-      "change": "+1.2%",
+      "value": "≈$85–86",
+      "change": "≈+1%",
       "dir": "up",
-      "note": "Fri settle $84.77"
+      "note": "Midday print; no settle found"
     },
     {
       "label": "Gold (spot)",
-      "value": "≈$3,690–3,710",
-      "change": "≈−0.3% to −0.8%",
+      "value": "≈$3,714",
+      "change": "≈−0.8%",
       "dir": "down",
-      "note": "Below $3,700–3,725 resistance"
+      "note": "Below $3,700–3,725 resistance zone top"
     },
     {
       "label": "Silver (spot)",
-      "value": "≈$42.9–43.0",
-      "change": "≈−2.2%",
+      "value": "≈$42.9",
+      "change": "≈−1.8%",
       "dir": "down",
       "note": "52-wk low $40.93"
     },
     {
       "label": "Copper (Comex)",
-      "value": "≈$5.31/lb",
-      "change": "≈−1.5%",
+      "value": "≈$5.40/lb",
+      "change": "≈−1.2%",
       "dir": "down",
-      "note": "Post-open print; no fresh quote"
+      "note": "Late print, approximate"
     },
     {
       "label": "DXY",
-      "value": "≈105.74",
-      "change": "+0.2%",
+      "value": "≈105.9",
+      "change": "+0.4%",
       "dir": "up",
-      "note": "2026 high"
+      "note": "New 2026 high"
     }
   ],
   "calendar": [
@@ -403,6 +403,49 @@
   "caveats": "WSJ, NYT and Tribune are paywalled, so their stories come from digests and other outlets' coverage (named in each source field), and the WSJ bucket has only two items. The Tribune bucket uses other Chicago outlets. Pre-market levels are from articles, not a terminal, and differ by source and time, so ranges are shown. No reliable Monday quote was found for the 2Y or 30Y (Friday closes shown). SOFR/IORB levels come from a secondary blog. Musalem's time is unconfirmed. Some aggregator sources are AI-generated; key figures were checked against a second source where possible.",
   "updates": [
     {
+      "at": "2026-12-14T21:17:07Z",
+      "label": "Close",
+      "headline": "Stocks lost the open's bounce and closed ≈0.8% lower on all three indexes as AI and chip names sold off. Bonds rallied, with the 10Y ≈−3bp to ≈4.86%. After the bell Oracle beat: revenue $22.1B (+38%) against ≈$21.3B expected and adjusted EPS $2.04 against $1.89.",
+      "points": [
+        "Near-close (Business Upturn, 3:55 PM ET): S&P 500 ≈7,007 (−0.83%), Dow ≈48,602 (−0.80%), Nasdaq Comp ≈23,408 (−0.76%). Yahoo's live blog had the Nasdaq nearer −1.1%. That makes three of the last four sessions red after a −3.2% week. Nvidia fell ≈1.8% and the SOX ≈1.1% on doubts about export licenses and AI financing. The midday 'edging higher' read no longer holds.",
+        "Rates (Longbridge, NY close): 10Y 4.859% (−3.4bp), 2Y 4.734% (−2.5bp), 2s10s ≈12.5bp, still near the two-year low. It was a bull flattener (long yields fell more), with no new Fed speakers. January hike odds ≈84% (CME FedWatch per one report), unchanged in substance from the morning's ≈80–83%. I couldn't access the 13- and 26-week bill auction results.",
+        "Oracle FQ2 FY27 (company release): revenue $22.1B (+38%), cloud $14.3B (+80%), OCI (Oracle's cloud infrastructure business) $10.0B (+146%), non-GAAP EPS $2.04 (GAAP $1.58). It signed $42B of new OCI contracts, including Google and Meta. Q3 EPS guide $2.03–2.11, FY revenue >$90B. Capex of ≈$28.5B exceeded a record $23.1B of operating cash flow, so free cash flow was still negative. Shares rose in early after-hours trading, but I couldn't verify the size of the move. Sources disagree on RPO ($638B vs the $664B cited last quarter), so check the 10-Q.",
+        "Commodities and FX (late prints, approximate): gold ≈$3,714 (−0.8%), silver ≈$42.9 (−1.8%), copper ≈$5.40/lb (−1.2%), WTI ≈$77.6 (+0.5%), DXY ≈105.9 (+0.4%), a fresh 2026 high. The dollar and the hike path are still capping metals.",
+        "Tomorrow: Anthropic's ≈303M-share lockup ends at 5:00 AM CT. November PPI and Empire State come at 7:30 AM (core consensus +0.2% m/m), plus Bowman, Gould and Hill at Senate Banking. A clean Oracle beat lowers the AI-credit risk, but PPI still drives January odds."
+      ],
+      "simple": "Stocks fell about 0.8% today. Investors sold big tech and chip companies over worries that Washington may restrict sales to China and that the AI building boom runs on too much debt. Money moved into government bonds, which pushed their yields (the interest rate the bond pays) down. After the market closed, Oracle reported sales and profit above forecasts and a big jump in its cloud business. That eased some fears, but Oracle is still spending more on data centers than its business brings in. Tomorrow's producer inflation report matters more for whether the Fed raises rates again in January.",
+      "sources": [
+        {
+          "name": "Business Upturn",
+          "url": "https://businessupturn.com/usa/money/us-markets/us-stocks-fall-across-the-board-as-s-p-500-slips-below-7-010/"
+        },
+        {
+          "name": "Yahoo Finance live blog",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-14-dow-sp-500-nasdaq-ai-trade-151411918.html"
+        },
+        {
+          "name": "Longbridge",
+          "url": "https://longbridge.com/en/news/308711052"
+        },
+        {
+          "name": "Oracle via PR Newswire",
+          "url": "https://www.prnewswire.com/news-releases/oracle-announces-strong-q2-results-beating-revenue-guidance-by-nearly-1-billion-302966986.html"
+        },
+        {
+          "name": "Kalkine",
+          "url": "https://kalkine.com/news/announcements/oracle-q2-fy27-cloud-revenue-surges-80-to-143b"
+        },
+        {
+          "name": "Crypto Briefing",
+          "url": "https://cryptobriefing.com/nvidia-shares-fall-ai-concerns-wall-street"
+        },
+        {
+          "name": "Proactive Investors",
+          "url": "https://www.proactiveinvestors.com/companies/news/1103475/ftse-100-miners-tumble-as-gold-silver-and-copper-prices-retreat-1103475.html"
+        }
+      ]
+    },
+    {
       "at": "2026-12-14T18:17:26Z",
       "label": "Midday",
       "headline": "The open's rally has mostly faded: by 10:34 AM CT the S&P was only +0.1% and the Dow −0.15%, and a Yahoo live blog around 12:10 PM CT said the major indexes had turned lower. Meanwhile the 10Y fell ≈3bp to ≈4.87%, as bonds rallied while stocks lost steam heading into Oracle.",
@@ -489,5 +532,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-14T18:17:26Z"
+  "updatedAt": "2026-12-14T21:17:07Z"
 }
