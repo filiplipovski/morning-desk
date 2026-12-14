@@ -11,28 +11,28 @@
     "Metals: gold ≈$3,685–3,726 (−0.5% to −1.2%) is struggling under a strong dollar, and desks flag $3,700 as the line. Silver fell 2.9% to $42.67 by 5 AM CT. LME copper closed −1.09% at $11,980.5/t on hawkish-Fed positioning. Japan's Tankan large-manufacturer index rose to +27, the best since 1991, all but locking in Friday's BOJ hike to 1.50%. Nikkei +1.9%.",
     "Banks: the KBW Bank Index closed Friday at 150.98, 22.1% below its Aug 14 high, at 9.7x forward earnings versus a ≈12x 10-year average. Tuesday brings all four prudential regulators before Senate Banking and Anthropic's ≈303M-share lockup release (≈2.2% of shares outstanding, ≈a quarter of the float) a week before it joins the Nasdaq-100 on Dec 21."
   ],
-  "markets_asof": "Post-open ≈8:40–9:10 AM CT Mon. Sources conflict, so figures are approximate. The 30Y and Russell 2000 are Fri closes.",
+  "markets_asof": "Midday ≈10:30 AM–12:10 PM CT Mon. Index % are from 10:34 AM CT, and Yahoo reports a later turn lower. The 2Y and 30Y are morning prints, and copper and the Russell 2000 are stale. Figures are approximate.",
   "markets": [
     {
       "label": "S&P 500",
-      "value": "≈7,097",
-      "change": "+0.4% to +0.55%",
-      "dir": "up",
-      "note": "Fri close 7,066.17"
+      "value": "≈7,072",
+      "change": "+0.09% (10:34 CT)",
+      "dir": "flat",
+      "note": "Fri 7,066.17; reported turning lower ≈12:10 CT"
     },
     {
       "label": "Dow",
-      "value": "≈48,992–49,010",
-      "change": "≈flat",
-      "dir": "flat",
+      "value": "≈48,920",
+      "change": "−0.15%",
+      "dir": "down",
       "note": "Fri close 48,993.88"
     },
     {
       "label": "Nasdaq Comp",
-      "value": "≈23,733",
-      "change": "+0.6% to +0.8%",
+      "value": "≈23,667",
+      "change": "+0.34%",
       "dir": "up",
-      "note": "Chips and Oracle (+3–4%) lead"
+      "note": "Faded from +0.6–0.8% at the open"
     },
     {
       "label": "Russell 2000",
@@ -43,57 +43,57 @@
     },
     {
       "label": "UST 2Y",
-      "value": "≈4.75–4.79%",
-      "change": "≈flat to +3bp",
+      "value": "≈4.75%",
+      "change": "≈flat",
       "dir": "flat",
-      "note": "Quotes conflict"
+      "note": "investinglive AM print"
     },
     {
       "label": "UST 10Y",
-      "value": "≈4.87–4.91%",
-      "change": "≈flat",
-      "dir": "flat",
-      "note": "2s10s ≈12bp vs 11.2bp 2-yr low"
+      "value": "≈4.87%",
+      "change": "−3bp",
+      "dir": "down",
+      "note": "Reversed the AM backup; 2s10s ≈12bp"
     },
     {
       "label": "UST 30Y",
-      "value": "≈5.265%",
-      "change": "Fri close",
-      "dir": "flat",
-      "note": "No reliable Mon quote"
+      "value": "≈5.25%",
+      "change": "≈−1bp vs Fri 5.265%",
+      "dir": "down",
+      "note": "investinglive AM print"
     },
     {
       "label": "Fed funds",
       "value": "4.00–4.25%",
-      "change": "Jan hike ≈80–85%",
+      "change": "Jan hike ≈80%+",
       "dir": "up",
-      "note": "≈69% a week ago (FXStreet)"
+      "note": "No new Fed speakers since Musalem"
     },
     {
       "label": "WTI",
-      "value": "≈$77–78",
-      "change": "Up vs Fri $77.20",
+      "value": "≈$78.0",
+      "change": "+1.05%",
       "dir": "up",
-      "note": "Tanker hit near Hormuz (UKMTO)"
+      "note": "Fri $77.20; Hormuz tanker hit"
     },
     {
       "label": "Brent (Feb)",
-      "value": "≈$85.3–85.9",
-      "change": "Up ≈+0.6% to +1.2%",
+      "value": "≈$85.9",
+      "change": "+1.2%",
       "dir": "up",
       "note": "Fri settle $84.77"
     },
     {
       "label": "Gold (spot)",
-      "value": "≈$3,705",
-      "change": "−$17 vs Fri",
+      "value": "≈$3,690–3,710",
+      "change": "≈−0.3% to −0.8%",
       "dir": "down",
-      "note": "Fortune, 8:10 AM CT"
+      "note": "Below $3,700–3,725 resistance"
     },
     {
       "label": "Silver (spot)",
-      "value": "≈$42.65–42.81",
-      "change": "−2.2% to −2.7%",
+      "value": "≈$42.9–43.0",
+      "change": "≈−2.2%",
       "dir": "down",
       "note": "52-wk low $40.93"
     },
@@ -102,14 +102,14 @@
       "value": "≈$5.31/lb",
       "change": "≈−1.5%",
       "dir": "down",
-      "note": "Trading Economics"
+      "note": "Post-open print; no fresh quote"
     },
     {
       "label": "DXY",
-      "value": "≈105.7",
-      "change": "Near 21-month high",
+      "value": "≈105.74",
+      "change": "+0.2%",
       "dir": "up",
-      "note": "YTD high 105.78 overnight"
+      "note": "2026 high"
     }
   ],
   "calendar": [
@@ -403,6 +403,49 @@
   "caveats": "WSJ, NYT and Tribune are paywalled, so their stories come from digests and other outlets' coverage (named in each source field), and the WSJ bucket has only two items. The Tribune bucket uses other Chicago outlets. Pre-market levels are from articles, not a terminal, and differ by source and time, so ranges are shown. No reliable Monday quote was found for the 2Y or 30Y (Friday closes shown). SOFR/IORB levels come from a secondary blog. Musalem's time is unconfirmed. Some aggregator sources are AI-generated; key figures were checked against a second source where possible.",
   "updates": [
     {
+      "at": "2026-12-14T18:17:26Z",
+      "label": "Midday",
+      "headline": "The open's rally has mostly faded: by 10:34 AM CT the S&P was only +0.1% and the Dow −0.15%, and a Yahoo live blog around 12:10 PM CT said the major indexes had turned lower. Meanwhile the 10Y fell ≈3bp to ≈4.87%, as bonds rallied while stocks lost steam heading into Oracle.",
+      "points": [
+        "Stocks (Motley Fool via Yahoo Finance, 11:34 AM ET / 10:34 AM CT): S&P 500 +0.09%, Nasdaq Comp +0.34%, Dow −0.15%, down from opening gains of +0.4–0.8%. Yahoo's live blog then reported the indexes turning lower by ≈12:10 PM CT, but I could not verify levels. The drags cited were Washington's push to revoke Nvidia's China and Southeast Asia licenses and reported Meta and Microsoft outages. Oracle was ≈+4.5% into the print.",
+        "Rates: the 10Y is ≈4.87%, −3bp on the day, which reverses the morning's ≈2bp backup. The brief's line that the 10Y was 'giving back a little' of last week's rally no longer holds. The 2Y is ≈4.75% and the 30Y ≈5.25% (investinglive), leaving 2s10s ≈12bp, still near the 11.2bp two-year low. There were no Fed speakers after Musalem, and January hike odds remain ≈80%+ on available reads.",
+        "Bills: I could not find results for the 10:30 AM CT auctions ($95B 13-week, $82B 26-week) in any accessible source. Check TreasuryDirect for tails versus the 4.15% IORB.",
+        "Commodities and FX: gold ≈$3,690–3,710 (Kitco and CNBC prints, ≈−0.3% to −0.8%), still below the $3,700–3,725 resistance zone. Silver ≈$42.9–43.0 (≈−2.2%). WTI ≈$78.0 (+1.05%) and Brent ≈$85.9 (+1.2%); ING says next year's supply glut matters more than the Hormuz tanker attacks. DXY ≈105.74 (+0.2%), still at the 2026 high.",
+        "No new bank M&A or capital-markets news since Civista–Farmers. The thesis is unchanged: Oracle after the close (≈3:05 PM CT, ±15% implied) and PPI at 7:30 AM Tuesday decide the week."
+      ],
+      "simple": "Stocks started the day higher but lost most of those gains by late morning, as worries about chip export limits and tech outages weighed on big tech. Bonds went the other way: the 10-year Treasury yield (the interest rate the government pays to borrow for 10 years, which feeds into mortgage rates) dropped about 0.03 percentage point, meaning bond prices rose. That pattern usually shows investors getting more cautious before a big event, here Oracle's earnings tonight, which serve as a test of whether the money borrowed to build AI data centers will pay off.",
+      "sources": [
+        {
+          "name": "Motley Fool via Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-midday-dec-14-173425426.html"
+        },
+        {
+          "name": "Yahoo Finance live blog",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-14-dow-sp-500-nasdaq-ai-trade-151411918.html"
+        },
+        {
+          "name": "investinglive",
+          "url": "https://investinglive.com/technical-analysis/morning-kickstart-u-s-stocks-extend-their-rebound-as-the-dollar-firms/"
+        },
+        {
+          "name": "Invezz",
+          "url": "https://invezz.com/news/2026/12/14/gold-price-today-slips-0-8-as-key-central-banks-decisions-loom/"
+        },
+        {
+          "name": "CNBC Select",
+          "url": "https://www.cnbc.com/select/the-price-of-gold-today-dec-14-2026/"
+        },
+        {
+          "name": "Zero Hedge",
+          "url": "https://zerohedge.com/markets/nasdaq-futures-flip-red-washington-comes-nvidias-china-licenses-dollar-hits-2026-high-ahead"
+        },
+        {
+          "name": "FinScans",
+          "url": "https://finscans.com/news/2026/12/14/wti-crude-oil-rallies-to-7700-after-tanker-struck-near"
+        }
+      ]
+    },
+    {
       "at": "2026-12-14T15:17:00Z",
       "label": "Post-open",
       "headline": "Stocks opened higher with tech in the lead and Oracle up ≈3–4% into tonight's print, but Musalem's \"a few more rate increases\" kept January hike odds at ≈80%+ and the dollar near its 21-month high.",
@@ -446,5 +489,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-14T15:17:00Z"
+  "updatedAt": "2026-12-14T18:17:26Z"
 }
