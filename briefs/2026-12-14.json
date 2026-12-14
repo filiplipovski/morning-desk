@@ -11,105 +11,105 @@
     "Metals: gold ≈$3,685–3,726 (−0.5% to −1.2%) is struggling under a strong dollar, and desks flag $3,700 as the line. Silver fell 2.9% to $42.67 by 5 AM CT. LME copper closed −1.09% at $11,980.5/t on hawkish-Fed positioning. Japan's Tankan large-manufacturer index rose to +27, the best since 1991, all but locking in Friday's BOJ hike to 1.50%. Nikkei +1.9%.",
     "Banks: the KBW Bank Index closed Friday at 150.98, 22.1% below its Aug 14 high, at 9.7x forward earnings versus a ≈12x 10-year average. Tuesday brings all four prudential regulators before Senate Banking and Anthropic's ≈303M-share lockup release (≈2.2% of shares outstanding, ≈a quarter of the float) a week before it joins the Nasdaq-100 on Dec 21."
   ],
-  "markets_asof": "Pre-market ≈5:00–6:15 AM CT Mon. Futures, 10Y, DXY, oil and metals are overnight quotes and vary by source. Cash indices, the 2Y and the 30Y are Fri Dec 11 closes.",
+  "markets_asof": "Post-open ≈8:40–9:10 AM CT Mon. Sources conflict, so figures are approximate. The 30Y and Russell 2000 are Fri closes.",
   "markets": [
     {
-      "label": "S&P 500 fut",
-      "value": "≈7,110",
-      "change": "+0.4% to +0.8%",
+      "label": "S&P 500",
+      "value": "≈7,097",
+      "change": "+0.4% to +0.55%",
       "dir": "up",
-      "note": "Cash Fri 7,066.17; pared gains on Nvidia export report"
+      "note": "Fri close 7,066.17"
     },
     {
-      "label": "Dow fut",
-      "value": "≈49,330",
-      "change": "+0.4% to +0.7%",
-      "dir": "up",
-      "note": "Cash Fri 48,993.88"
+      "label": "Dow",
+      "value": "≈48,992–49,010",
+      "change": "≈flat",
+      "dir": "flat",
+      "note": "Fri close 48,993.88"
     },
     {
-      "label": "Nasdaq-100 fut",
-      "value": "—",
-      "change": "+0.3% to +0.8%",
+      "label": "Nasdaq Comp",
+      "value": "≈23,733",
+      "change": "+0.6% to +0.8%",
       "dir": "up",
-      "note": "Chips bid in Asia; Oracle after the close"
+      "note": "Chips and Oracle (+3–4%) lead"
     },
     {
       "label": "Russell 2000",
       "value": "2,646.16",
-      "change": "−0.26%",
-      "dir": "down",
-      "note": "Fri close; −4.6% w/w"
+      "change": "Fri close",
+      "dir": "flat",
+      "note": "No reliable intraday quote"
     },
     {
       "label": "UST 2Y",
-      "value": "≈4.753%",
-      "change": "−4.3bp w/w",
+      "value": "≈4.75–4.79%",
+      "change": "≈flat to +3bp",
       "dir": "flat",
-      "note": "Fri close; no reliable Mon quote"
+      "note": "Quotes conflict"
     },
     {
       "label": "UST 10Y",
-      "value": "≈4.90–4.91%",
-      "change": "≈+2bp vs Fri",
-      "dir": "up",
-      "note": "Fri ≈4.883%; 2s10s ≈13bp at Fri close"
+      "value": "≈4.87–4.91%",
+      "change": "≈flat",
+      "dir": "flat",
+      "note": "2s10s ≈12bp vs 11.2bp 2-yr low"
     },
     {
       "label": "UST 30Y",
       "value": "≈5.265%",
-      "change": "−10.3bp w/w",
+      "change": "Fri close",
       "dir": "flat",
-      "note": "Fri close"
+      "note": "No reliable Mon quote"
     },
     {
       "label": "Fed funds",
       "value": "4.00–4.25%",
-      "change": "Jan hike ≈80–83%",
+      "change": "Jan hike ≈80–85%",
       "dir": "up",
-      "note": "Up from ≈73.5–75% Fri (CME FedWatch)"
+      "note": "≈69% a week ago (FXStreet)"
     },
     {
       "label": "WTI",
-      "value": "≈$78.06",
-      "change": "+1.1%",
+      "value": "≈$77–78",
+      "change": "Up vs Fri $77.20",
       "dir": "up",
-      "note": "Range $76.78–78.11; Hormuz/Houthi claims"
+      "note": "Tanker hit near Hormuz (UKMTO)"
     },
     {
       "label": "Brent (Feb)",
-      "value": "≈$84.4–86.0",
-      "change": "Up vs Fri ≈$84.6–84.8",
+      "value": "≈$85.3–85.9",
+      "change": "Up ≈+0.6% to +1.2%",
       "dir": "up",
-      "note": "Jan contract expires today"
+      "note": "Fri settle $84.77"
     },
     {
       "label": "Gold (spot)",
-      "value": "≈$3,685–3,726",
-      "change": "−0.5% to −1.2%",
+      "value": "≈$3,705",
+      "change": "−$17 vs Fri",
       "dir": "down",
-      "note": "Strong dollar; $3,700 is the line"
+      "note": "Fortune, 8:10 AM CT"
     },
     {
       "label": "Silver (spot)",
-      "value": "$42.67",
-      "change": "−2.90%",
+      "value": "≈$42.65–42.81",
+      "change": "−2.2% to −2.7%",
       "dir": "down",
-      "note": "5 AM CT; 52-wk low $40.93"
+      "note": "52-wk low $40.93"
     },
     {
-      "label": "Copper",
-      "value": "LME $11,980.5/t",
-      "change": "−1.09%",
+      "label": "Copper (Comex)",
+      "value": "≈$5.31/lb",
+      "change": "≈−1.5%",
       "dir": "down",
-      "note": "Comex ≈$5.42–5.46/lb"
+      "note": "Trading Economics"
     },
     {
       "label": "DXY",
-      "value": "≈105.73",
-      "change": "New YTD high 105.78",
+      "value": "≈105.7",
+      "change": "Near 21-month high",
       "dir": "up",
-      "note": "21-month high; USD/JPY ≈161.4"
+      "note": "YTD high 105.78 overnight"
     }
   ],
   "calendar": [
@@ -401,5 +401,50 @@
     }
   ],
   "caveats": "WSJ, NYT and Tribune are paywalled, so their stories come from digests and other outlets' coverage (named in each source field), and the WSJ bucket has only two items. The Tribune bucket uses other Chicago outlets. Pre-market levels are from articles, not a terminal, and differ by source and time, so ranges are shown. No reliable Monday quote was found for the 2Y or 30Y (Friday closes shown). SOFR/IORB levels come from a secondary blog. Musalem's time is unconfirmed. Some aggregator sources are AI-generated; key figures were checked against a second source where possible.",
-  "updates": []
+  "updates": [
+    {
+      "at": "2026-12-14T15:17:00Z",
+      "label": "Post-open",
+      "headline": "Stocks opened higher with tech in the lead and Oracle up ≈3–4% into tonight's print, but Musalem's \"a few more rate increases\" kept January hike odds at ≈80%+ and the dollar near its 21-month high.",
+      "points": [
+        "Open (Business Upturn, ≈8:30–8:40 AM CT): S&P 500 7,096.69 (+0.43%), Nasdaq Comp 23,733.26 (+0.62%), Dow 48,992.06 (≈flat). JBizNews had the Nasdaq +0.81% and S&P +0.55% a few minutes later. Oracle is up ≈3–4% before earnings. Anthropic fell ≈2–3.5% pre-market ahead of Tuesday's ≈303M-share unlock, worth ≈$37B at Friday's close.",
+        "Musalem told CNBC (via Reuters) the Fed needs to keep raising rates through the spring, said he sees \"a few more rate increases\" and doesn't see financial conditions hurting growth yet. He gave no explicit January call. FXStreet puts January odds at ≈80–85%, up from ≈69% a week ago. Goldman still expects the next hike in March.",
+        "Rates: quotes conflict. The 2Y is ≈4.75–4.79% and the 10Y ≈4.87–4.91%, leaving 2s10s ≈12bp, close to the 11.2bp two-year low (Tradeweb). The curve is still flattening, so the morning's \"giving back a little\" call on the 10Y may be too strong.",
+        "Commodities: gold ≈$3,705 (Fortune, 8:10 AM CT), still under $3,700–3,725 resistance; silver ≈$42.65–42.81 (−2.2% to −2.9%); Comex copper ≈$5.31/lb (−1.5%). Brent ≈$85.3–85.9 (Fri settle $84.77), WTI ≈$77–78 (Fri $77.20) after a UKMTO-reported projectile hit a tanker leaving Hormuz.",
+        "Deals: Civista (CIVB) is buying Farmers Financial (Milton, KY) for $33.75M cash, adding ≈$253M of deposits and 5 branches; close is targeted for Q2 2027. No new data releases this morning. The 10:30 AM CT bill auctions ($95B 13-wk / $82B 26-wk) are next."
+      ],
+      "simple": "Stocks rose at the open because investors were buying back tech shares after a bad week and positioning for Oracle's results tonight. A Fed official said interest rates likely need to keep rising into spring, and traders now see about a 4-in-5 chance the Fed raises its policy rate again in late January. Expected hikes push up short-term borrowing costs and the dollar. A stronger dollar makes gold and silver, which are priced in dollars, more expensive for foreign buyers, and that is part of why metals are down.",
+      "sources": [
+        {
+          "name": "Business Upturn",
+          "url": "https://businessupturn.com/usa/money/us-markets/us-indices-edge-higher-at-monday-open-as-nasdaq-leads-gains/"
+        },
+        {
+          "name": "JBizNews",
+          "url": "https://jbiznews.com/chip-stocks-lift-nasdaq-as-wall-street-opens-higher"
+        },
+        {
+          "name": "Reuters via WNCY",
+          "url": "https://wncy.com/2026/12/14/feds-musalem-tells-cnbc-that-interest-rates-need-to-rise/"
+        },
+        {
+          "name": "FXStreet",
+          "url": "https://www.fxstreet.com/analysis/us-dollar-sits-near-its-21-month-record-high-with-80-odds-of-a-january-fed-hike-202612141343"
+        },
+        {
+          "name": "Fortune",
+          "url": "https://fortune.com/article/current-price-of-gold-12-14-2026"
+        },
+        {
+          "name": "FXStreet (WTI)",
+          "url": "https://www.fxstreet.com/news/wti-remains-stronger-near-7700-as-ukmto-report-projectile-struck-tanker-exiting-hormuz-202612140228"
+        },
+        {
+          "name": "StockTitan",
+          "url": "https://www.stocktitan.net/news/CIVB/civista-bancshares-inc-and-farmers-financial-corporation-announce-r279ht9we1r3.html"
+        }
+      ]
+    }
+  ],
+  "updatedAt": "2026-12-14T15:17:00Z"
 }
