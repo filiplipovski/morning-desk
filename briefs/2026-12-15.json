@@ -11,55 +11,53 @@
     "Washington risk is concentrated this week. All four prudential regulators testify before Senate Banking at 9:00 AM CT. A bipartisan four-senator letter (Warren, Banks) asks Lutnick to suspend Nvidia's China and Southeast Asia licenses over Megaspeed smuggling claims ahead of his Thursday testimony, and Williams speaks at 12:15 PM CT. Anthropic's ≈303M-share lockup release took effect at 5:00 AM CT, six days before it joins the Nasdaq-100.",
     "The bank bear market is getting worse, not better. The KBW is ≈23% off its Aug 14 high after Monday. On top of the Fed and AI-credit worries, investors are pricing cyber risk: Huntington fell 6.6% to a 52-week low on Dec 11 after hackers claimed a breach, and Principal's 401(k) platform has been down since Dec 3. Small-bank M&A keeps going (Civista–Farmers, Atlanticus–Axiom, Pioneer–Champlain $63M), but the IPO calendar is empty and December may be the first deal-free month since Jan 2016."
   ],
-  "markets_asof": "Post-open ≈8:50 AM CT. Index prints are from 8:48 AM CT. Yields are first post-PPI prints. Metals are from Kitco's 8:06 AM CT board. Oil and DXY are approximate morning prints.",
+  "markets_asof": "Midday ≈10:30 AM–12:15 PM CT. Indices are from 10:31 AM CT. Yields are approximate intraday. Metals are from Kitco's AM report. Oil and DXY are midday prints.",
   "markets": [
     {
       "label": "S&P 500",
-      "value": "6,995.00",
-      "change": "+0.15%",
-      "dir": "up",
-      "note": "8:48 AM CT; futures gain faded"
+      "value": "≈6,969",
+      "change": "≈−0.2%",
+      "dir": "down",
+      "note": "10:31 AM CT"
     },
     {
       "label": "Nasdaq Comp",
-      "value": "23,447.25",
-      "change": "+0.59%",
+      "value": "≈23,405",
+      "change": "≈+0.4%",
       "dir": "up",
-      "note": "Oracle +7.9% at $106.38"
+      "note": "Oracle ≈+10%"
     },
     {
       "label": "Dow",
-      "value": "≈48,395",
-      "change": "−0.22%",
+      "value": "48,103",
+      "change": "−0.82%",
       "dir": "down"
     },
     {
       "label": "UST 2Y",
       "value": "≈4.73%",
       "change": "≈flat",
-      "dir": "flat",
-      "note": "Sources split ±1bp"
+      "dir": "flat"
     },
     {
       "label": "UST 10Y",
       "value": "≈4.87%",
-      "change": "+≈1bp",
+      "change": "+≈1–2bp",
       "dir": "up",
       "note": "Post hot core PPI"
     },
     {
       "label": "UST 30Y",
-      "value": "—",
-      "change": "—",
-      "dir": "flat",
-      "note": "No post-PPI quote found; ≈5.25% pre-market"
+      "value": "≈5.25%",
+      "change": "+≈1bp",
+      "dir": "up"
     },
     {
       "label": "Fed funds",
       "value": "4.00–4.25%",
       "change": "Jan hike ≈85%",
       "dir": "flat",
-      "note": "CME FedWatch, unchanged"
+      "note": "CME FedWatch"
     },
     {
       "label": "Nov PPI",
@@ -70,42 +68,41 @@
     },
     {
       "label": "WTI",
-      "value": "≈$77–78",
-      "change": "≈flat",
-      "dir": "flat",
-      "note": "Near 4-month low"
+      "value": "≈$75.8",
+      "change": "≈−2.2%",
+      "dir": "down",
+      "note": "Midday ET; sources vary"
     },
     {
       "label": "Brent",
-      "value": "≈$83.8",
-      "change": "lowest since early Aug",
+      "value": "≈$83–84",
+      "change": "near Aug low",
       "dir": "down"
     },
     {
       "label": "Gold (spot)",
-      "value": "≈$3,675",
-      "change": "bounce trimmed",
-      "dir": "down",
-      "note": "Kitco 8:06 AM CT"
+      "value": "≈$3,687",
+      "change": "+0.6%",
+      "dir": "up",
+      "note": "Kitco AM"
     },
     {
       "label": "Silver (spot)",
-      "value": "≈$42.4",
-      "change": "≈flat",
-      "dir": "flat",
-      "note": "52-wk low $40.93"
+      "value": "≈$42.5",
+      "change": "+1.7%",
+      "dir": "up",
+      "note": "Kitco AM"
     },
     {
       "label": "COMEX copper",
       "value": "≈$5.24/lb",
       "change": "near 1-yr low",
-      "dir": "down",
-      "note": "LME touched $11,490.5/t overnight"
+      "dir": "down"
     },
     {
       "label": "DXY",
-      "value": "≈105.9",
-      "change": "21-mo high",
+      "value": "≈106",
+      "change": "above 106 first time since Mar 2025",
       "dir": "up"
     }
   ],
@@ -421,6 +418,49 @@
   "caveats": "WebFetch could not reach most finance sites this run (CNBC, Trading Economics, Longbridge, TMGM, Tradingkey), so figures come from search-engine summaries of those pages and may be less precise than usual. WSJ and NYT items come from Magzter, a Reuters press digest and CNBC's citation of the Times. The NYT rare-earths and Mexico items come from a front-page listing that may not be dated today. The Tribune bucket uses WTTW, The Bond Buyer and Crain's (via BrandsNinja). The Fitch cut is from Dec 7, included for budget context. The 2Y is Monday's close and no Tuesday quote was found. PPI consensus is from TipRanks and no Empire State consensus was found. Silver, DXY and oil are approximate overnight prints. The Dec 14 close update understated Monday's decline (it used a 3:55 PM print), so the official closes are used here.",
   "updates": [
     {
+      "at": "2026-12-15T18:16:39Z",
+      "label": "Midday",
+      "headline": "The open's bounce has faded: by 10:30 AM CT the Dow was −0.8% at ≈48,100 and the S&P slightly red at ≈6,969. Oracle (+≈10%) and Anthropic on lockup day (+3.8%) are holding the Nasdaq up ≈0.4%. The 10Y is pinned near 4.87%, January hike odds are ≈85%, and the DXY broke 106 while bitcoin briefly fell to ≈$43.7K.",
+      "points": [
+        "Stocks at 11:31 AM ET / 10:31 AM CT (Motley Fool recap via Yahoo): Dow 48,103 (−0.82%), S&P 500 ≈6,969 (≈−0.2% vs 6,984.58), Nasdaq Comp ≈23,405 (≈+0.4%). Oracle is up ≈10%, extending the +7.9% at the post-open update. The S&P is still below 7,000 and in correction.",
+        "Rates: the 10Y is ≈4.87% (+≈1–2bp; Trading Economics, Kalkine) and the 30Y ≈5.25% (+≈1bp). The hot core PPI (+0.4% vs +0.2%) has been absorbed without a breakout. 2s10s is ≈13–14bp, its narrowest since Dec 2024. CME January hike odds are still ≈85%. No new auction or Fed-odds shift since the post-open update.",
+        "Anthropic (ANT) lockup: ≈303M shares became sellable at 5 AM CT, but the stock was +3.8% at 10:08 AM CT after an intraday all-time high (Motley Fool/Yahoo). A JPMorgan analyst says Amazon (≈1.94B shares) and Google (≈1.77B) are unlikely to sell. Nasdaq-100 inclusion is Dec 21. So far this undercuts the morning worry that the lockup would test AI risk appetite.",
+        "Dollar and crypto: DXY topped 106 for the first time since March 2025 (CoinDesk), up from ≈105.9. Bitcoin fell to ≈$43.7K and has since bounced toward ≈$45.8K. Oil is weaker: one Reuters-based report has WTI −2.2% at $75.81 at midday ET, and Brent is ≈$83–84 (quotes vary by source). Metals are mostly steady: Kitco's AM report had gold $3,687 (+0.6%) and silver $42.53 (+1.7%), and COMEX copper is ≈$5.24/lb, near its one-year low.",
+        "Still pending or unconfirmed: Williams speaks at 12:15 PM CT, right after this update. No December Empire State print or Senate Banking hearing headlines were found in searches. Treat both calendar items as unverified until the close update."
+      ],
+      "simple": "After the morning bounce, stocks slid back as investors digested the inflation surprise: wholesale prices excluding food and energy rose faster than expected. A few big tech names are carrying the Nasdaq. Bond yields (the interest the government pays to borrow) barely moved because traders had already expected the Fed to raise rates in January. The dollar hitting a 21-month high makes US goods pricier abroad and usually weighs on gold, oil and copper, which are all priced in dollars.",
+      "sources": [
+        {
+          "name": "Motley Fool via Yahoo Finance (midday)",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-midday-dec-15-171817553.html"
+        },
+        {
+          "name": "Motley Fool (Anthropic)",
+          "url": "https://www.fool.com/investing/2026/12/15/why-anthropic-stock-was-climbing-again-today/"
+        },
+        {
+          "name": "Trading Economics (10Y)",
+          "url": "https://tradingeconomics.com/united-states/government-bond-yield"
+        },
+        {
+          "name": "Kalkine (10Y after PPI)",
+          "url": "https://kalkine.com/news/general-news/10-year-treasury-yield-edges-up-after-hotter-core-producer-price-data"
+        },
+        {
+          "name": "CoinDesk (DXY, bitcoin)",
+          "url": "https://www.coindesk.com/markets/2026/12/15/bitcoin-slips-below-usd45-000-as-the-dollar-wrecking-ball-rally-continues-china-adds-to-bad-news"
+        },
+        {
+          "name": "Kitco AM report",
+          "url": "https://www.kitco.com/news/article/2026-12-15/gold-and-silver-prices-rebound-despite-hotter-expected-core-ppi-kitco-am"
+        },
+        {
+          "name": "piQ (oil)",
+          "url": "https://piqmarkets.com/story/brent-falls-2-3-to-82-86-as-demand-worries-outweigh-shipping-threats"
+        }
+      ]
+    },
+    {
       "at": "2026-12-15T15:16:57Z",
       "label": "Post-open",
       "headline": "PPI came in split: the headline fell 0.1% (5.7% y/y against 5.9% expected) but core rose 0.4% against 0.2%. The 10Y edged up ≈1bp to ≈4.87%, January hike odds held at ≈85%, and Oracle's +8% is the only thing keeping the Nasdaq green while the Dow slips.",
@@ -464,5 +504,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-15T15:16:57Z"
+  "updatedAt": "2026-12-15T18:16:39Z"
 }
