@@ -11,101 +11,102 @@
     "Washington risk is concentrated this week. All four prudential regulators testify before Senate Banking at 9:00 AM CT. A bipartisan four-senator letter (Warren, Banks) asks Lutnick to suspend Nvidia's China and Southeast Asia licenses over Megaspeed smuggling claims ahead of his Thursday testimony, and Williams speaks at 12:15 PM CT. Anthropic's ≈303M-share lockup release took effect at 5:00 AM CT, six days before it joins the Nasdaq-100.",
     "The bank bear market is getting worse, not better. The KBW is ≈23% off its Aug 14 high after Monday. On top of the Fed and AI-credit worries, investors are pricing cyber risk: Huntington fell 6.6% to a 52-week low on Dec 11 after hackers claimed a breach, and Principal's 401(k) platform has been down since Dec 3. Small-bank M&A keeps going (Civista–Farmers, Atlanticus–Axiom, Pioneer–Champlain $63M), but the IPO calendar is empty and December may be the first deal-free month since Jan 2016."
   ],
-  "markets_asof": "Pre-market ≈6:15 AM CT Tue. Futures and pre-market prints come from news reports (1–6 AM ET). Index levels are Monday's official closes. The 2Y is Monday's NY close. Commodities and FX are approximate overnight prints.",
+  "markets_asof": "Post-open ≈8:50 AM CT. Index prints are from 8:48 AM CT. Yields are first post-PPI prints. Metals are from Kitco's 8:06 AM CT board. Oil and DXY are approximate morning prints.",
   "markets": [
     {
-      "label": "S&P 500 fut",
-      "value": "≈7,104",
-      "change": "+0.5% to +0.7%",
-      "dir": "up",
-      "note": "1:11 AM ET print; Oracle-led"
-    },
-    {
-      "label": "Nasdaq-100 fut",
-      "value": "≈26,443",
-      "change": "+0.5% to +0.7%",
-      "dir": "up"
-    },
-    {
       "label": "S&P 500",
-      "value": "6,984.58",
-      "change": "−1.15%",
-      "dir": "down",
-      "note": "Mon close; first sub-7,000 close since Nov 20"
+      "value": "6,995.00",
+      "change": "+0.15%",
+      "dir": "up",
+      "note": "8:48 AM CT; futures gain faded"
     },
     {
-      "label": "Russell 2000",
-      "value": "≈2,620.6",
-      "change": "−0.97%",
-      "dir": "down",
-      "note": "Mon close; providers differ slightly"
+      "label": "Nasdaq Comp",
+      "value": "23,447.25",
+      "change": "+0.59%",
+      "dir": "up",
+      "note": "Oracle +7.9% at $106.38"
+    },
+    {
+      "label": "Dow",
+      "value": "≈48,395",
+      "change": "−0.22%",
+      "dir": "down"
     },
     {
       "label": "UST 2Y",
-      "value": "4.734%",
-      "change": "−2.5bp",
-      "dir": "down",
-      "note": "Mon NY close; no Tue quote found"
+      "value": "≈4.73%",
+      "change": "≈flat",
+      "dir": "flat",
+      "note": "Sources split ±1bp"
     },
     {
       "label": "UST 10Y",
-      "value": "≈4.863%",
-      "change": "≈flat",
-      "dir": "flat",
-      "note": "Pre-PPI; Mon close 4.859%"
+      "value": "≈4.87%",
+      "change": "+≈1bp",
+      "dir": "up",
+      "note": "Post hot core PPI"
     },
     {
       "label": "UST 30Y",
-      "value": "≈5.249%",
-      "change": "≈flat",
-      "dir": "flat"
+      "value": "—",
+      "change": "—",
+      "dir": "flat",
+      "note": "No post-PPI quote found; ≈5.25% pre-market"
     },
     {
       "label": "Fed funds",
       "value": "4.00–4.25%",
       "change": "Jan hike ≈85%",
+      "dir": "flat",
+      "note": "CME FedWatch, unchanged"
+    },
+    {
+      "label": "Nov PPI",
+      "value": "−0.1% m/m",
+      "change": "core +0.4% vs +0.2%",
       "dir": "up",
-      "note": "CME FedWatch"
+      "note": "y/y 5.7% vs 5.9% est"
     },
     {
       "label": "WTI",
-      "value": "≈$77.0",
+      "value": "≈$77–78",
       "change": "≈flat",
       "dir": "flat",
-      "note": "Near 4-month low; glut vs Hormuz"
+      "note": "Near 4-month low"
     },
     {
       "label": "Brent",
-      "value": "≈$85.3",
-      "change": "+0.7%",
-      "dir": "up"
+      "value": "≈$83.8",
+      "change": "lowest since early Aug",
+      "dir": "down"
     },
     {
       "label": "Gold (spot)",
-      "value": "≈$3,704",
-      "change": "≈flat",
-      "dir": "flat",
-      "note": "Recovered from ≈$3,650 low overnight"
+      "value": "≈$3,675",
+      "change": "bounce trimmed",
+      "dir": "down",
+      "note": "Kitco 8:06 AM CT"
     },
     {
       "label": "Silver (spot)",
-      "value": "≈$42.6",
+      "value": "≈$42.4",
       "change": "≈flat",
       "dir": "flat",
-      "note": "Mon −1.6% to −2.9%; 52-wk low $40.93"
+      "note": "52-wk low $40.93"
     },
     {
-      "label": "LME copper",
-      "value": "≈$11,490/t",
-      "change": "1-yr low",
+      "label": "COMEX copper",
+      "value": "≈$5.24/lb",
+      "change": "near 1-yr low",
       "dir": "down",
-      "note": "SHFE −2.66%; >20% off Sept record"
+      "note": "LME touched $11,490.5/t overnight"
     },
     {
       "label": "DXY",
-      "value": "≈105.5–105.9",
-      "change": "near 21-mo high",
-      "dir": "flat"
+      "value": "≈105.9",
+      "change": "21-mo high",
+      "dir": "up"
     }
   ],
   "calendar": [
@@ -418,5 +419,50 @@
     }
   ],
   "caveats": "WebFetch could not reach most finance sites this run (CNBC, Trading Economics, Longbridge, TMGM, Tradingkey), so figures come from search-engine summaries of those pages and may be less precise than usual. WSJ and NYT items come from Magzter, a Reuters press digest and CNBC's citation of the Times. The NYT rare-earths and Mexico items come from a front-page listing that may not be dated today. The Tribune bucket uses WTTW, The Bond Buyer and Crain's (via BrandsNinja). The Fitch cut is from Dec 7, included for budget context. The 2Y is Monday's close and no Tuesday quote was found. PPI consensus is from TipRanks and no Empire State consensus was found. Silver, DXY and oil are approximate overnight prints. The Dec 14 close update understated Monday's decline (it used a 3:55 PM print), so the official closes are used here.",
-  "updates": []
+  "updates": [
+    {
+      "at": "2026-12-15T15:16:57Z",
+      "label": "Post-open",
+      "headline": "PPI came in split: the headline fell 0.1% (5.7% y/y against 5.9% expected) but core rose 0.4% against 0.2%. The 10Y edged up ≈1bp to ≈4.87%, January hike odds held at ≈85%, and Oracle's +8% is the only thing keeping the Nasdaq green while the Dow slips.",
+      "points": [
+        "November PPI (BLS): headline −0.1% m/m (consensus −0.1% to −0.2%) and 5.7% y/y (consensus 5.9%). Gasoline −15.6% drove more than 80% of the drop and goods fell 1.4%. Core ex food and energy rose +0.4% against +0.2%, and services rose +0.5% (trade +0.8%). October was revised down to +0.1% from +0.3%. Correction to the morning calendar: October y/y was 6.3%, not 6.5%.",
+        "Rates: the 10Y is ≈4.867–4.875% (+≈1bp) per CNBC and FXEmpire. The 2Y is ≈4.73%, with sources split on a ±1bp move. 2s10s is still ≈13bp. CME FedWatch shows January hike odds ≈85%, unchanged from the morning, so the hot core confirms what was already priced rather than adding to it. No post-PPI 30Y quote found.",
+        "Stocks at 8:48 AM CT: S&P 500 6,995.00 (+0.15%), Nasdaq Comp 23,447.25 (+0.59%), Dow ≈48,395 (−104.6, −0.22%). Oracle is +7.9% at $106.38. The futures gain of +0.5–0.7% has mostly faded since the open.",
+        "Commodities: Brent ≈$83.8 is its lowest since early August (IEA sees a ≈2.5M b/d surplus and the Iran premium is fading), and WTI is ≈$77–78. Kitco's 8:06 AM CT board had gold ≈$3,675, silver ≈$42.38 and COMEX copper ≈$5.24/lb. FXEmpire says the hot core trimmed metals' overnight bounce. DXY ≈105.9 is still at a 21-month high.",
+        "Still pending: Senate Banking with Bowman, Gould, Hill and Crews started at 9:00 AM CT, with no headlines yet. Williams speaks at 12:15 PM CT. No December Empire State figure was found as of this update, and no ANT trading data on lockup day yet."
+      ],
+      "simple": "The producer price index (PPI) measures what businesses charge each other. It fell overall only because gasoline got much cheaper. Strip out food and energy and prices rose twice as fast as expected. That is the inflation the Fed cares about, so traders still see about an 85% chance the Fed raises interest rates again in January. Rising rates make loans, mortgages and bank funding more expensive, and they hurt gold, which pays no interest.",
+      "sources": [
+        {
+          "name": "CNBC (PPI)",
+          "url": "https://www.cnbc.com/2026/12/15/wholesale-prices-fell-0point1percent-in-november-but-core-excluding-food-and-energy-rose-0point4percent.html"
+        },
+        {
+          "name": "BLS PPI release",
+          "url": "https://www.bls.gov/news.release/ppi.nr0.htm"
+        },
+        {
+          "name": "CNBC (Treasuries)",
+          "url": "https://www.cnbc.com/2026/12/15/treasury-yields-wholesale-inflation-data.html"
+        },
+        {
+          "name": "FXEmpire",
+          "url": "https://www.fxempire.com/forecasts/article/gold-and-silver-ease-as-hotter-core-ppi-pushes-treasury-yields-higher-1652502"
+        },
+        {
+          "name": "Yahoo Finance live",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-15-dow-sp-500-nasdaq-ppi-bitcoin-135520987.html"
+        },
+        {
+          "name": "Invezz (oil)",
+          "url": "https://invezz.com/news/2026/12/15/oil-price-today-brent-hits-lowest-since-early-august-surplus-fears/"
+        },
+        {
+          "name": "Kitco prices",
+          "url": "https://www.kitco.com/price"
+        }
+      ]
+    }
+  ],
+  "updatedAt": "2026-12-15T15:16:57Z"
 }
