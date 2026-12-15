@@ -1,0 +1,422 @@
+{
+  "date": "2026-12-15",
+  "edition": "Morning edition",
+  "generatedAt": "2026-12-15T12:20:11Z",
+  "headline": "Oracle's beat has futures up ≈0.5–0.7% after Monday's −1.15% fall put the S&P back in a correction, but the macro tape is still hawkish: January hike odds are ≈85%, copper hit a one-year low near $11,490/t and bitcoin fell below $45K. The 7:30 AM PPI decides whether the bounce holds.",
+  "summary": [
+    "Correction to yesterday's close update: Monday was worse than the 3:55 PM print showed. The S&P 500 closed at 6,984.58 (−1.15%), its first close below 7,000 since Nov 20 and back in correction territory per 24/7 Wall St. The Dow closed at 48,499.55 (−494 pts, −1.01%), the Nasdaq Comp at 23,308.75 (−1.18%) and the Russell 2000 at ≈2,620.6 (−0.97%). Nvidia fell ≈3% to a 19-month low, and banks led the selling: the S&P 500 Banks index fell 2.3% and the KBW 1.6%.",
+    "Oracle is the bounce. FQ2 revenue was $22.1B (+38%) and adj. EPS $2.04, both above consensus, but RPO fell to $638B from $664B against ≈$692B expected. Capex was ≈$31B against ≈$19.7B expected, and FCF was −$24.4B. Shares jumped 6–7% after hours, faded to ≈+3% and are ≈+2.9% pre-market. S&P futures were +0.7% (≈7,104) at 1 AM ET and the Nasdaq-100 +0.5–0.7%.",
+    "Rates are flat into PPI. The 10Y is ≈4.863% and the 30Y ≈5.249% (MyAllies), little changed from Monday's 4.859% NY close, after a bull flattener that left 2s10s ≈12.5bp. CME FedWatch puts the January 27 hike odds at ≈85%, up from ≈80–83% Monday morning. PPI consensus is −0.2% m/m and 5.9% y/y (TipRanks), after +0.3% and 6.5% in October. Energy is the drag, so core is the number to watch.",
+    "Cross-asset de-risking: LME copper touched $11,490.5/t, a one-year low and more than 20% below September's $14,694 record, and SHFE fell 2.66%. Bitcoin is below $45K (≈−5%) for the first time in over two years. Gold is ≈$3,704, rebounding from the ≈$3,650 area overnight, while silver is ≈$42.6 near its $40.93 52-week low. The DXY is still near its 21-month high (≈105.5–105.9).",
+    "Washington risk is concentrated this week. All four prudential regulators testify before Senate Banking at 9:00 AM CT. A bipartisan four-senator letter (Warren, Banks) asks Lutnick to suspend Nvidia's China and Southeast Asia licenses over Megaspeed smuggling claims ahead of his Thursday testimony, and Williams speaks at 12:15 PM CT. Anthropic's ≈303M-share lockup release took effect at 5:00 AM CT, six days before it joins the Nasdaq-100.",
+    "The bank bear market is getting worse, not better. The KBW is ≈23% off its Aug 14 high after Monday. On top of the Fed and AI-credit worries, investors are pricing cyber risk: Huntington fell 6.6% to a 52-week low on Dec 11 after hackers claimed a breach, and Principal's 401(k) platform has been down since Dec 3. Small-bank M&A keeps going (Civista–Farmers, Atlanticus–Axiom, Pioneer–Champlain $63M), but the IPO calendar is empty and December may be the first deal-free month since Jan 2016."
+  ],
+  "markets_asof": "Pre-market ≈6:15 AM CT Tue. Futures and pre-market prints come from news reports (1–6 AM ET). Index levels are Monday's official closes. The 2Y is Monday's NY close. Commodities and FX are approximate overnight prints.",
+  "markets": [
+    {
+      "label": "S&P 500 fut",
+      "value": "≈7,104",
+      "change": "+0.5% to +0.7%",
+      "dir": "up",
+      "note": "1:11 AM ET print; Oracle-led"
+    },
+    {
+      "label": "Nasdaq-100 fut",
+      "value": "≈26,443",
+      "change": "+0.5% to +0.7%",
+      "dir": "up"
+    },
+    {
+      "label": "S&P 500",
+      "value": "6,984.58",
+      "change": "−1.15%",
+      "dir": "down",
+      "note": "Mon close; first sub-7,000 close since Nov 20"
+    },
+    {
+      "label": "Russell 2000",
+      "value": "≈2,620.6",
+      "change": "−0.97%",
+      "dir": "down",
+      "note": "Mon close; providers differ slightly"
+    },
+    {
+      "label": "UST 2Y",
+      "value": "4.734%",
+      "change": "−2.5bp",
+      "dir": "down",
+      "note": "Mon NY close; no Tue quote found"
+    },
+    {
+      "label": "UST 10Y",
+      "value": "≈4.863%",
+      "change": "≈flat",
+      "dir": "flat",
+      "note": "Pre-PPI; Mon close 4.859%"
+    },
+    {
+      "label": "UST 30Y",
+      "value": "≈5.249%",
+      "change": "≈flat",
+      "dir": "flat"
+    },
+    {
+      "label": "Fed funds",
+      "value": "4.00–4.25%",
+      "change": "Jan hike ≈85%",
+      "dir": "up",
+      "note": "CME FedWatch"
+    },
+    {
+      "label": "WTI",
+      "value": "≈$77.0",
+      "change": "≈flat",
+      "dir": "flat",
+      "note": "Near 4-month low; glut vs Hormuz"
+    },
+    {
+      "label": "Brent",
+      "value": "≈$85.3",
+      "change": "+0.7%",
+      "dir": "up"
+    },
+    {
+      "label": "Gold (spot)",
+      "value": "≈$3,704",
+      "change": "≈flat",
+      "dir": "flat",
+      "note": "Recovered from ≈$3,650 low overnight"
+    },
+    {
+      "label": "Silver (spot)",
+      "value": "≈$42.6",
+      "change": "≈flat",
+      "dir": "flat",
+      "note": "Mon −1.6% to −2.9%; 52-wk low $40.93"
+    },
+    {
+      "label": "LME copper",
+      "value": "≈$11,490/t",
+      "change": "1-yr low",
+      "dir": "down",
+      "note": "SHFE −2.66%; >20% off Sept record"
+    },
+    {
+      "label": "DXY",
+      "value": "≈105.5–105.9",
+      "change": "near 21-mo high",
+      "dir": "flat"
+    }
+  ],
+  "calendar": [
+    {
+      "time": "5:00 AM (done)",
+      "event": "Anthropic (ANT) first lockup release, ≈303M shares",
+      "consensus": "—",
+      "prior": "IPO $83 on Nov 19",
+      "why": "The largest lockup supply of the year, six days before Nasdaq-100 inclusion forces index buying. How it trades shows how much AI risk appetite is left after bitcoin and Nvidia broke down."
+    },
+    {
+      "time": "7:30 AM",
+      "event": "November PPI (final demand)",
+      "consensus": "−0.2% m/m; 5.9% y/y (headline)",
+      "prior": "+0.3% m/m; 6.5% y/y",
+      "why": "With January ≈85% priced, a hot core print locks the hike in and bear-flattens 2s10s from ≈12.5bp. A soft core is the only route back toward the 70s in hike odds."
+    },
+    {
+      "time": "7:30 AM",
+      "event": "Empire State manufacturing (December)",
+      "consensus": "—",
+      "prior": "—",
+      "why": "The first December factory read. Its prices-paid index feeds the inflation story along with PPI."
+    },
+    {
+      "time": "9:00 AM",
+      "event": "Senate Banking: Oversight of Prudential Regulators (Bowman, Gould, Hill, Crews)",
+      "consensus": "—",
+      "prior": "Basel III endgame finalized Dec 10",
+      "why": "Banks are in a bear market and capital relief has already landed. Watch for comments on cyber incidents (Huntington, Principal), CRE and AI-lending exposure."
+    },
+    {
+      "time": "12:15 PM",
+      "event": "NY Fed President Williams keynote (College of Central Bankers symposium)",
+      "consensus": "—",
+      "prior": "Voted for the Dec 9 hike",
+      "why": "As the FOMC's #3 he can confirm or push back on ≈85% January odds. He may also address reserve-management bill purchases and year-end funding."
+    },
+    {
+      "time": "Wed 7:30 AM",
+      "event": "November retail sales; flash PMIs 8:45 AM",
+      "consensus": "0.0% m/m; control +0.4%",
+      "prior": "+0.2%",
+      "why": "A strong control group confirms the hike path. A weak one feeds the growth scare that has copper at a one-year low."
+    },
+    {
+      "time": "Thu 6:00–7:15 AM",
+      "event": "BoE (6:00), ECB (7:15); Lutnick before Senate Banking; Micron after the close",
+      "consensus": "BoE +25bp to 4.25%; ECB +25bp to 2.75%",
+      "prior": "BoE 4.00%; ECB deposit 2.50%",
+      "why": "Synchronized hikes test the dollar's 21-month high. Lutnick faces the senators' demand to suspend Nvidia licenses."
+    },
+    {
+      "time": "Fri (Thu night CT)",
+      "event": "BOJ decision; quarterly triple witching",
+      "consensus": "+25bp to 1.50%",
+      "prior": "1.25%",
+      "why": "USD/JPY ≈161 is near the 162–164 zone where Japan may intervene. Triple witching (stock and index futures and options all expiring the same day) could add volatility to an S&P already in correction."
+    },
+    {
+      "time": "Jan 26–27, 2027",
+      "event": "Next FOMC",
+      "consensus": "Hike odds ≈85% (CME FedWatch)",
+      "prior": "+25bp to 4.00–4.25% (Dec 9)",
+      "why": "Odds have risen ≈10pts since Friday. PPI and retail sales this week either confirm the move or start to pull it back."
+    }
+  ],
+  "desk": {
+    "rates": [
+      {
+        "title": "10Y pins ≈4.86% into PPI with January ≈85% priced",
+        "body": "Treasuries are flat pre-data: 10Y ≈4.863%, 30Y ≈5.249%, after Monday's bull flattener (10Y −3.4bp, 2Y −2.5bp) left 2s10s ≈12.5bp, near the 11.2bp two-year low. CME FedWatch has ≈85% on a 25bp January hike.",
+        "simple": "A flattening curve means short-term yields (driven by expected Fed moves) are staying high while long-term yields (driven by growth worries) fall. Markets are betting the Fed keeps raising rates even as the economy slows, which squeezes banks that borrow short and lend long.",
+        "source": "MyAllies News",
+        "url": "https://news.apps.myallies.com/article/655077/treasury-yields-stabilize-ahead-of-november-producer-price-index-data"
+      },
+      {
+        "title": "PPI consensus: energy-led drop, core is what matters",
+        "body": "Headline November PPI is expected at −0.2% m/m and 5.9% y/y (TipRanks), after +0.3% and 6.5% in October. Lower energy is the main drag, so a firm core in the +0.2–0.3% range would read as underlying pipeline inflation still running hot.",
+        "simple": "PPI (the producer price index) measures prices businesses charge each other, so it often shows up later in consumer prices. If gasoline is doing all the cooling while everything else rises, the Fed will look past the headline number and keep hiking.",
+        "source": "TipRanks",
+        "url": "https://www.tipranks.com/news/oracle-earnings-lift-u-s-stock-futures-ahead-of-november-ppi-report"
+      },
+      {
+        "title": "Global hike week: ECB, BoE, BoJ all expected to tighten",
+        "body": "Every economist surveyed sees the ECB lifting the deposit rate 25bp to 2.75% Thursday. The BoJ is expected to go to 1.50% Friday (53 of 54 in one poll) with USD/JPY ≈161.4. The DXY sits near 105.5, a 21-month high, after seven straight weekly gains. The euro is ≈$1.078, near a 20-month low.",
+        "simple": "When other central banks raise rates too, their currencies can strengthen against the dollar, because the extra interest pulls money in. The euro is more than half of the dollar index, so the ECB decision matters most for whether the dollar's rally, which is weighing on gold and copper, finally stalls.",
+        "source": "IndexBox / Reuters reporting",
+        "url": "https://www.indexbox.io/blog/dollar-holds-near-21-month-high-as-central-bank-decisions-loom/"
+      },
+      {
+        "title": "Funding: tax date plus coupon settlement tests a thin system",
+        "body": "Today combines the Dec 15 corporate tax date with ≈$119B of coupon settlement, with reserves ≈$2.91T. SOFR printed at the 4.15% IORB on Dec 10. The NY Fed's new reserve-management bill purchases (reported at ≈$10B, with some estimates near $40B a month) are meant to cap year-end spikes. One desk view sees SOFR–IORB ≤+10bp on Dec 31.",
+        "simple": "SOFR is the overnight rate banks pay to borrow cash against Treasuries. When companies pay taxes and investors pay for new bonds on the same day, cash drains out of the banking system and that rate can jump. The Fed is buying short-term bills to put cash back in so the plumbing doesn't seize up at year-end.",
+        "source": "Au79 Macro Research (Substack)",
+        "url": "https://martyau79.substack.com/p/10dec2026-traditional-markets-and"
+      }
+    ],
+    "derivatives": [
+      {
+        "title": "SOFR futures volume +27% y/y as hike path gets repriced",
+        "body": "CME's November stats show SOFR futures ADV of 4.8M contracts/day (+27% y/y) and total ADV a record 39.5M (+19%), with Treasury futures and options at 14.2M. Three-month SOFR traded 4.76M contracts on Dec 11.",
+        "simple": "SOFR futures let traders bet on, or hedge, where short-term rates will be in coming months. Heavy volume means banks, funds and companies are scrambling to protect themselves as the Fed shifts from cutting to hiking, and that is direct revenue for CME's Chicago trading floors and clearinghouse.",
+        "source": "Stock Titan (CME release)",
+        "url": "https://www.stocktitan.net/news/CME/cme-group-hits-record-november-adv-of-39-5-million-contracts-up-19-zu87xotvnshq.html"
+      },
+      {
+        "title": "CME FX records: EUR/USD futures and FX Spot+ peak into central-bank week",
+        "body": "EUR/USD futures traded a record 1,202,849 contracts (≈$164B notional) on Dec 9, and FX Spot+ hit a record $13.6B on Dec 10. FX futures and options OI reached an all-time high of 4,620,685 contracts on Dec 3.",
+        "simple": "Open interest (contracts still outstanding) at a record means investors are holding large currency bets, not just trading in and out. With four central banks moving in nine days and the dollar at a 21-month high, companies and funds are hedging currency risk at record levels.",
+        "source": "6ix / CME Group",
+        "url": "https://6ix.com/news/cme-group-sets-single-day-volume-records-in-fx-spot-and-eurusd-futures"
+      },
+      {
+        "title": "Oracle vol: ±15% implied, ≈+3% delivered",
+        "body": "Options had priced ≈15% for Oracle's print, the largest since 2011. The stock spiked 6–7% after hours, settled ≈+3% and is ≈+2.9% pre-market from a $98.63 close. CDS above 400bp going in now has to absorb capex of ≈$31B and FCF of −$24.4B.",
+        "simple": "Implied volatility is the size of move the options market prices in. When the actual move is much smaller, people who sold options win, and those who bought them as insurance lose. The credit market (CDS, insurance against Oracle defaulting) cares less about the beat than about the cash burn, which is still growing.",
+        "source": "Yahoo Finance live blog",
+        "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-15-dow-sp-500-nasdaq-093033322.html"
+      },
+      {
+        "title": "Equity vol elevated into triple witching",
+        "body": "The VIX closed at 27.10 (+20.2%) on Dec 10, its highest since Nov 25, as the S&P fell 2.91%. Crypto-linked reports put it near 25 during Monday's slide. Friday's quarterly expiry lands in a market already in correction.",
+        "simple": "The VIX measures how much protection against S&P 500 swings costs. Above 20 means investors are paying up for insurance. Big quarterly expirations can push prices around as dealers adjust their hedges, so Friday could be choppy.",
+        "source": "TheStreet Pro",
+        "url": "https://pro.thestreet.com/market-commentary/thursdays-charts-the-sp-500-flips-to-a-macd-go-short-as-the-vix-jumps-26"
+      }
+    ],
+    "metals": [
+      {
+        "title": "Copper breaks to a one-year low on AI doubts, Fed and dollar",
+        "body": "Three-month LME copper touched $11,490.5/t, the lowest since December 2025 and more than 20% below September's $14,694 record. SHFE's most-active contract fell 2.66% to 89,200 yuan. Some Chinese funds rotated from aluminum longs into copper shorts after an LME aluminum squeeze.",
+        "simple": "Copper goes into wiring, power grids and data centers, so its price is a read on global growth and on the AI build-out. A 20%+ drop is a bear market. It says traders expect less construction and less AI spending, made worse by a strong dollar that makes copper pricier for buyers abroad.",
+        "source": "The National",
+        "url": "https://thenationalnews.com/business/markets/2026/12/15/copper-falls-to-lowest-in-a-year-as-tech-sell-off-and-rate-fears-weigh"
+      },
+      {
+        "title": "Gold holds ≈$3,700 line after overnight test of $3,650",
+        "body": "Spot gold slid toward $3,650 overnight on hawkish-Fed positioning, then recovered to ≈$3,704 ahead of PPI. On Monday spot fell 0.6% to $3,706 and COMEX futures 0.8% to $3,713. Reuters' Wang Tao sees support at $3,639, and Zaner's Peter Grant sees a $3,600–3,900 year-end range.",
+        "simple": "Gold pays no interest, so when the Fed raises rates and the dollar strengthens, holding gold costs more and it tends to fall. It is holding up only because some investors still want a safe haven while stocks and bitcoin slide.",
+        "source": "FXStreet",
+        "url": "https://www.fxstreet.com/news/gold-slumps-to-near-3-650-on-hawkish-fed-stance-us-ppi-data-looms-202612142326"
+      },
+      {
+        "title": "Silver underperforms gold as industrial demand fears bite",
+        "body": "Spot silver fell to $42.67 (−2.9%) early Monday and traded as low as ≈$41.97 (−4.2%) intraday before ending near $42.6. That is ≈$1.7 above its $40.93 52-week low, and it fell more than 5% to $44.5 on Dec 11.",
+        "simple": "Silver is half precious metal and half industrial metal (solar panels, electronics). When growth fears rise alongside rate-hike fears, it gets hit from both sides. That is why it falls more than gold on days like these.",
+        "source": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/markets/commodities/articles/silver-price-today-silver-falls-110954868.html"
+      }
+    ]
+  },
+  "banking": [
+    {
+      "title": "KBW bear market deepens; banks led Monday's sell-off",
+      "body": "The S&P 500 Banks index fell 2.3% and the KBW Bank Index 1.6% on Monday, leaving the KBW ≈23% below its Aug 14 record. The index closed Friday at 150.98, and Capital One, Goldman and BofA are 30–34% off their peaks. Last week's 6% drop was its steepest of the year.",
+      "simple": "A bear market is a 20%+ fall from a peak. Investors are selling banks because Fed hikes on top of a flat yield curve squeeze lending margins, slow loan demand and could expose bad loans, especially to AI-related and commercial real estate borrowers.",
+      "source": "Longbridge",
+      "url": "https://longbridge.com/en/news/308765147"
+    },
+    {
+      "title": "Cyber risk becomes a bank-stock factor: Huntington, Principal",
+      "body": "Huntington fell 6.6% to a 52-week low on Dec 11 after a hacking group claimed more than 1TB of data. The bank says it sees no impact on operations or accounts. Principal Financial's customer systems have been offline since Dec 3, freezing 401(k) transactions, and AmEx imposed a plan blackout.",
+      "simple": "A blackout means employees can't move or withdraw their retirement money until systems come back. For banks, a hack means more than a cleanup bill: regulators, customers and investors start asking about operational risk, which can mean higher capital and lower valuations.",
+      "source": "ThinkAdvisor",
+      "url": "https://thinkadvisor.com/2026/12/11/huntington-bancshares-stock-slides-after-reported-hack/"
+    },
+    {
+      "title": "Small-bank M&A keeps going despite the sell-off",
+      "body": "Civista agreed Dec 14 to buy Farmers Financial (Farmers Bank of Milton, KY) for cash. Atlanticus signed an all-stock deal for Axiom Bank (needs Fed and OCC approval) on Dec 11. Pioneer–Champlain was announced Dec 9 at $63.0M, and regulators cleared First Hawaiian–TriCo.",
+      "simple": "Small banks merge to spread tech, compliance and cyber costs over a bigger balance sheet. The pace hasn't slowed even as bank stocks fall, because faster approvals under the current regulators make deals easier to close.",
+      "source": "SEC 8-K (Civista)",
+      "url": "https://www.sec.gov/Archives/edgar/data/944745/000119312526495910/civb-20261214.htm"
+    },
+    {
+      "title": "IPO window shut: December may be first deal-free month since 2016",
+      "body": "No IPO pricings are scheduled this week. Weiss notes December could be the first completely quiet month since January 2016, with American Barrick Gold and Core Specialty on file for 2027. Anthropic's ≈303M-share lockup release hits today.",
+      "simple": "Companies go public when stock prices are high and stable. With the S&P in a correction and volatility high, issuers wait. ECM bankers (who run stock sales) have a thin fee month but a loaded pipeline for 2027.",
+      "source": "Weiss Ratings",
+      "url": "https://weissratings.com/en/weiss-ratings-daily/ipo-market-2027-outlook-why-the-pipeline-is-loaded-after-a-quiet-december"
+    },
+    {
+      "title": "Regulators face Senate Banking today",
+      "body": "Bowman (Fed VC for Supervision), Gould (OCC), Hill (FDIC) and Crews (NCUA) testify at 10:00 AM ET (9:00 CT) in Dirksen 538, days after the Basel III endgame was finalized.",
+      "simple": "These four agencies write and enforce the rules for US banks and credit unions. With banks in a bear market and capital rules just eased, senators will press on whether the looser rules leave banks exposed if the economy turns.",
+      "source": "Senate Banking Committee",
+      "url": "https://www.banking.senate.gov/hearings/oversight-of-prudential-regulators"
+    }
+  ],
+  "sources": {
+    "cnbc": [
+      {
+        "title": "Futures rise as investors await wholesale inflation",
+        "body": "CNBC's live blog had Dow futures +0.79% and S&P futures +0.88% at one point overnight, led by Oracle's beat, with November PPI due at 8:30 ET. Oracle was ≈+2.9% pre-market.",
+        "simple": "Futures trade before the market opens and show where stocks are likely to start. Investors are betting Oracle's numbers mean the AI spending boom is still producing real revenue, at least for now.",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/14/stock-market-today-live-updates.html"
+      },
+      {
+        "title": "Monday: financials and tech drag Dow ≈500 points",
+        "body": "CNBC's Monday coverage had the Dow down nearly 500 points intraday as financials and tech sold off. The S&P closed −1.15% at 6,984.58, its first finish below 7,000 since Nov 20.",
+        "simple": "Two of the market's biggest sectors, banks and technology, fell together. That usually signals worry about the whole economy, not just one industry.",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/13/stock-market-today-live-updates.html"
+      },
+      {
+        "title": "NYT: US officials helped reassure Nvidia's board (cited by CNBC)",
+        "body": "CNBC's blog cited a Times report that senior US officials helped reassure Nvidia's board amid the export-license fight. Nvidia fell ≈3% to a 19-month low Monday.",
+        "simple": "Nvidia sells the chips behind most AI systems. If Washington cancels its licenses to sell into China and Southeast Asia, it loses revenue, and the whole AI trade, which has carried the stock market, takes a hit.",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/14/stock-market-today-live-updates.html"
+      }
+    ],
+    "wsj": [
+      {
+        "title": "SoftBank sold a data-center firm over Megaspeed links",
+        "body": "The Journal reports SoftBank bought and then sold a data-center company because of concern about ties to a former Megaspeed executive. Megaspeed is the Singapore firm at the center of the Nvidia smuggling allegations that senators cite.",
+        "simple": "Megaspeed is accused of helping advanced US chips reach China despite export bans. Big investors are now distancing themselves from anything linked to it, which shows how seriously markets are taking the risk of a crackdown.",
+        "source": "WSJ via Magzter",
+        "url": "https://www.magzter.com/stories/newspaper/The-Wall-Street-Journal/SOFTBANK-SOLD-FIRM-FEARING-TIE-TO-HUANG-SCANDAL"
+      },
+      {
+        "title": "US weighs raising China travel warning over detained Americans",
+        "body": "The administration is considering raising the State Department's China risk warning to pressure Beijing to release imprisoned Americans. This comes as Trump and Xi met around the G20.",
+        "simple": "A higher travel warning is a diplomatic pressure tool, but it can chill business travel and deals. Copper and chip traders watch any US–China friction because China is the biggest buyer of metals and a key chip market.",
+        "source": "WSJ via Magzter",
+        "url": "https://www.magzter.com/stories/newspaper/The-Wall-Street-Journal/US-PUSHES-CHINA-FOR-PRISONER-RELEASES"
+      },
+      {
+        "title": "BP to sell North Sea business; PepsiCo board weighs CEO change",
+        "body": "The Reuters press digest of the Journal lists BP agreeing to sell its North Sea business. A separate Journal report says PepsiCo's board is considering replacements for CEO Ramon Laguarta.",
+        "simple": "Oil majors are selling older, high-cost fields to focus capital elsewhere, and deals like this create work for energy M&A and lending desks. A CEO change at a consumer giant usually comes with strategy shifts that move debt and equity markets.",
+        "source": "Reuters PRESS DIGEST (MarketScreener)",
+        "url": "https://www.marketscreener.com/news/press-digest-wall-street-journal-december-14-ce7850d9df8af725"
+      },
+      {
+        "title": "StubHub tightens refund rules after World Cup complaints",
+        "body": "The Journal reports StubHub is rewriting customer refund rules after a wave of World Cup buyers said they never got tickets.",
+        "simple": "StubHub is a recently listed company, and tighter refund rules shift risk from the platform to buyers. Regulators and investors watch these moves for signs of rising fraud or chargeback costs.",
+        "source": "WSJ via Magzter",
+        "url": "https://www.magzter.com/stories/newspaper/The-Wall-Street-Journal/STUBHUB-IS-REWRITING-ITS-RULES-FOR-CUSTOMERS-WHO-SEEK-A-REFUND"
+      }
+    ],
+    "tribune": [
+      {
+        "title": "Johnson drops corporate head tax to restart stalled budget talks",
+        "body": "Mayor Johnson abandoned the $25-per-employee monthly tax on firms with 125+ workers (≈$100M a year) to unlock votes on his $17.6B 2027 budget, with under three weeks to the deadline.",
+        "simple": "A head tax charges companies for each employee they have in the city. Chicago-HQ employers fought it hard. Dropping it makes a budget deal likelier, which matters because the rating agencies want a balanced budget on time.",
+        "source": "WTTW",
+        "url": "https://news.wttw.com/node/55608"
+      },
+      {
+        "title": "Fitch cuts Chicago two notches to BBB-, one step above junk",
+        "body": "Fitch lowered Chicago's GO and issuer ratings to BBB- from BBB+ on Dec 7, its second cut this year, citing a sizable structural imbalance. The stable outlook assumes an on-time 2027 budget. S&P has the city at BBB on CreditWatch negative.",
+        "simple": "A credit rating is a grade on how likely a borrower is to repay. One more cut would make Chicago's debt 'junk', meaning higher borrowing costs for the city and forced selling by funds that can only own investment-grade bonds.",
+        "source": "The Bond Buyer",
+        "url": "https://www.bondbuyer.com/news/chicago-gets-two-notch-fitch-downgrade-to-bbb-minus"
+      },
+      {
+        "title": "Adams Street more than doubles its global fund haul",
+        "body": "Chicago private-markets firm Adams Street raised $1.1B for its global fund, more than double last year's total, per Crain's.",
+        "simple": "Private-equity fund-of-funds firms pool money from pensions and endowments to invest across many private funds. Raising more in a tough market means big investors still want private-market exposure, and that capital eventually flows into LBO financing that banks help arrange.",
+        "source": "Crain's Chicago Business (via BrandsNinja)",
+        "url": "https://www.brandsninja.com/brands/chicagobusiness/f6fbbcea-cda6-4e16-9a57-3b3638ab6114"
+      },
+      {
+        "title": "Lender forecloses on River North hotel",
+        "body": "Crain's reports a lender has seized a River North hotel. Separately, a Mag Mile luxury condo sold at auction for less than $3.37M, below what it cost unfinished in 2000.",
+        "simple": "Foreclosure means the borrower couldn't pay and the lender took the property. These are the commercial real estate losses that make investors nervous about regional bank balance sheets.",
+        "source": "Crain's Chicago Business (via BrandsNinja)",
+        "url": "https://www.brandsninja.com/brands/chicagobusiness/9a6fd964-bd4d-4b18-b61f-69aaa7ba29e1"
+      }
+    ],
+    "nyt": [
+      {
+        "title": "Senior US officials helped reassure Nvidia's board",
+        "body": "The Times reported Monday that senior administration officials helped reassure Nvidia's board amid scrutiny of its export licenses. Four senators are separately demanding Lutnick suspend them before his Thursday testimony.",
+        "simple": "Nvidia is caught between an administration that has been friendly and a bipartisan group in Congress that wants it punished over alleged chip smuggling. Which side wins decides whether a big chunk of Nvidia's sales survives.",
+        "source": "NYT via CNBC live blog",
+        "url": "https://www.cnbc.com/2026/12/14/stock-market-today-live-updates.html"
+      },
+      {
+        "title": "Rare-earth shortages raise stakes for Trump–Xi talks",
+        "body": "A Times piece says shortages of Chinese rare earths have pushed some metal prices outside China far above domestic Chinese prices, raising stakes for Trump's meeting with Xi around the G20.",
+        "simple": "Rare earths are metals used in magnets for EVs, wind turbines and missiles, and China controls most of the supply. When China restricts exports, prices elsewhere jump, which gives Beijing leverage in trade talks.",
+        "source": "NYT (front-page listing via PressReader)",
+        "url": "https://eeditionnytimes.pressreader.com/the-new-york-times"
+      },
+      {
+        "title": "US pressure on Asia could open a door for Mexico",
+        "body": "The Times argues US trade and tech pressure on Asian suppliers could make Mexico the winner as companies move production closer to the US.",
+        "simple": "'Nearshoring' means moving factories closer to the customer. More production in Mexico means more cross-border lending, trade finance and FX hedging, all business for commercial banks.",
+        "source": "NYT (front-page listing via PressReader)",
+        "url": "https://eeditionnytimes.pressreader.com/the-new-york-times"
+      }
+    ]
+  },
+  "talking_points": [
+    {
+      "topic": "Oracle: equity beat, credit miss",
+      "point": "Oracle beat on revenue ($22.1B, +38%) and EPS ($2.04), but RPO fell to $638B against ≈$692B expected, capex was ≈$31B and FCF −$24.4B. The stock gave back half its after-hours pop, and options priced ±15% but got ≈3%. For a DCM or credit desk: does a hyperscaler burning $24B a quarter keep funding in IG bonds, or does it shift to private credit and project-finance SPVs, and what does that do to the data-center loan books at banks?"
+    },
+    {
+      "topic": "Copper's 20% drawdown as a macro signal",
+      "point": "LME copper hit $11,490/t, more than 20% below September's $14,694 record, while gold holds ≈$3,700. The copper/gold ratio is collapsing even with the 10Y ≈4.86% and the Fed hiking, which is usually a growth-scare signal that argues for lower long yields. Ask a metals or rates trader: do they trust copper's growth signal over the Fed's 85% January pricing, and how are Chinese funds' short copper / long aluminum positions affecting the CME–LME spread?"
+    },
+    {
+      "topic": "Banks: rate-hike margin vs operational risk",
+      "point": "The KBW is ≈23% off its high, and cyber is now a new factor: Huntington −6.6% on a claimed breach, Principal's 401(k) platform down since Dec 3. Ask a commercial banker: in a 4.00–4.25% funds rate with 2s10s ≈12.5bp, is NIM (the gap between what a bank earns on loans and pays on deposits) helped or hurt by a January hike, and how much has cyber and operational risk started to show up in deposit flows and treasury-management client conversations?"
+    }
+  ],
+  "caveats": "WebFetch could not reach most finance sites this run (CNBC, Trading Economics, Longbridge, TMGM, Tradingkey), so figures come from search-engine summaries of those pages and may be less precise than usual. WSJ and NYT items come from Magzter, a Reuters press digest and CNBC's citation of the Times. The NYT rare-earths and Mexico items come from a front-page listing that may not be dated today. The Tribune bucket uses WTTW, The Bond Buyer and Crain's (via BrandsNinja). The Fitch cut is from Dec 7, included for budget context. The 2Y is Monday's close and no Tuesday quote was found. PPI consensus is from TipRanks and no Empire State consensus was found. Silver, DXY and oil are approximate overnight prints. The Dec 14 close update understated Monday's decline (it used a 3:55 PM print), so the official closes are used here.",
+  "updates": []
+}
