@@ -11,99 +11,115 @@
     "Washington risk is concentrated this week. All four prudential regulators testify before Senate Banking at 9:00 AM CT. A bipartisan four-senator letter (Warren, Banks) asks Lutnick to suspend Nvidia's China and Southeast Asia licenses over Megaspeed smuggling claims ahead of his Thursday testimony, and Williams speaks at 12:15 PM CT. Anthropic's ≈303M-share lockup release took effect at 5:00 AM CT, six days before it joins the Nasdaq-100.",
     "The bank bear market is getting worse, not better. The KBW is ≈23% off its Aug 14 high after Monday. On top of the Fed and AI-credit worries, investors are pricing cyber risk: Huntington fell 6.6% to a 52-week low on Dec 11 after hackers claimed a breach, and Principal's 401(k) platform has been down since Dec 3. Small-bank M&A keeps going (Civista–Farmers, Atlanticus–Axiom, Pioneer–Champlain $63M), but the IPO calendar is empty and December may be the first deal-free month since Jan 2016."
   ],
-  "markets_asof": "Midday ≈10:30 AM–12:15 PM CT. Indices are from 10:31 AM CT. Yields are approximate intraday. Metals are from Kitco's AM report. Oil and DXY are midday prints.",
+  "markets_asof": "Close/late afternoon, 3:15 PM CT. Index closes conflict across sources, shown as ranges. Oil is the settlement. Gold, bitcoin and copper are ≈2 PM ET quotes. No verified 2Y/10Y/30Y close: the 2Y/10Y/30Y tiles show the post-PPI intraday levels and the 5Y the post-Williams move.",
   "markets": [
     {
       "label": "S&P 500",
-      "value": "≈6,969",
-      "change": "≈−0.2%",
+      "value": "≈6,893–6,935",
+      "change": "≈−0.7% to −1.3%",
       "dir": "down",
-      "note": "10:31 AM CT"
-    },
-    {
-      "label": "Nasdaq Comp",
-      "value": "≈23,405",
-      "change": "≈+0.4%",
-      "dir": "up",
-      "note": "Oracle ≈+10%"
+      "note": "Sources conflict"
     },
     {
       "label": "Dow",
-      "value": "48,103",
-      "change": "−0.82%",
+      "value": "≈47,713–47,860",
+      "change": "≈−640 to −786 pts",
+      "dir": "down",
+      "note": "2026 gain erased"
+    },
+    {
+      "label": "Nasdaq Comp",
+      "value": "—",
+      "change": "lower; briefly −YTD",
+      "dir": "down",
+      "note": "Oracle ≈+10%"
+    },
+    {
+      "label": "Nvidia",
+      "value": "<$120 intraday low",
+      "change": "2026 low",
       "dir": "down"
     },
     {
       "label": "UST 2Y",
-      "value": "≈4.73%",
-      "change": "≈flat",
-      "dir": "flat"
+      "value": "≈4.74%",
+      "change": "≈+1bp (post-PPI)",
+      "dir": "flat",
+      "note": "No verified close"
+    },
+    {
+      "label": "UST 5Y",
+      "value": "≈4.66%",
+      "change": "≈−5bp",
+      "dir": "down",
+      "note": "After Williams"
     },
     {
       "label": "UST 10Y",
       "value": "≈4.87%",
-      "change": "+≈1–2bp",
-      "dir": "up",
-      "note": "Post hot core PPI"
+      "change": "≈flat",
+      "dir": "flat",
+      "note": "Intraday; no verified close"
     },
     {
       "label": "UST 30Y",
       "value": "≈5.25%",
-      "change": "+≈1bp",
-      "dir": "up"
+      "change": "≈flat",
+      "dir": "flat",
+      "note": "Intraday; no verified close"
     },
     {
       "label": "Fed funds",
       "value": "4.00–4.25%",
-      "change": "Jan hike ≈85%",
+      "change": "Jan hike ≈83%",
       "dir": "flat",
-      "note": "CME FedWatch"
-    },
-    {
-      "label": "Nov PPI",
-      "value": "−0.1% m/m",
-      "change": "core +0.4% vs +0.2%",
-      "dir": "up",
-      "note": "y/y 5.7% vs 5.9% est"
+      "note": "LSEG; March fully priced"
     },
     {
       "label": "WTI",
-      "value": "≈$75.8",
-      "change": "≈−2.2%",
+      "value": "$76.08",
+      "change": "−$1.44",
       "dir": "down",
-      "note": "Midday ET; sources vary"
+      "note": "Settle"
     },
     {
       "label": "Brent",
-      "value": "≈$83–84",
-      "change": "near Aug low",
-      "dir": "down"
+      "value": "$83.17",
+      "change": "−$1.61",
+      "dir": "down",
+      "note": "Settle; 4-month low"
     },
     {
       "label": "Gold (spot)",
-      "value": "≈$3,687",
-      "change": "+0.6%",
+      "value": "≈$3,675",
+      "change": "≈+0.3%",
       "dir": "up",
-      "note": "Kitco AM"
+      "note": "Kitco 2:06 PM ET"
     },
     {
       "label": "Silver (spot)",
-      "value": "≈$42.5",
-      "change": "+1.7%",
-      "dir": "up",
-      "note": "Kitco AM"
+      "value": "≈$42.5–42.8",
+      "change": "≈+1%",
+      "dir": "up"
     },
     {
       "label": "COMEX copper",
-      "value": "≈$5.24/lb",
+      "value": "≈$5.27/lb",
       "change": "near 1-yr low",
       "dir": "down"
     },
     {
       "label": "DXY",
       "value": "≈106",
-      "change": "above 106 first time since Mar 2025",
+      "change": "21-month high",
       "dir": "up"
+    },
+    {
+      "label": "Bitcoin",
+      "value": "≈$45.7K",
+      "change": "−2.6%",
+      "dir": "down",
+      "note": "Kitco 2:04 PM ET"
     }
   ],
   "calendar": [
@@ -418,6 +434,53 @@
   "caveats": "WebFetch could not reach most finance sites this run (CNBC, Trading Economics, Longbridge, TMGM, Tradingkey), so figures come from search-engine summaries of those pages and may be less precise than usual. WSJ and NYT items come from Magzter, a Reuters press digest and CNBC's citation of the Times. The NYT rare-earths and Mexico items come from a front-page listing that may not be dated today. The Tribune bucket uses WTTW, The Bond Buyer and Crain's (via BrandsNinja). The Fitch cut is from Dec 7, included for budget context. The 2Y is Monday's close and no Tuesday quote was found. PPI consensus is from TipRanks and no Empire State consensus was found. Silver, DXY and oil are approximate overnight prints. The Dec 14 close update understated Monday's decline (it used a 3:55 PM print), so the official closes are used here.",
   "updates": [
     {
+      "at": "2026-12-15T21:17:27Z",
+      "label": "Close",
+      "headline": "The Oracle bounce turned into a third straight down day. The Dow fell ≈640–790 pts (≈−1.3% to −1.6%) and wiped out its 2026 gain, and Nvidia hit a 2026 low just under $120. Williams then said more hikes will \"likely be appropriate next year\", yet the 5Y fell ≈5bp: the market reads tighter policy now as slower growth later.",
+      "points": [
+        "Stocks: reports disagree. Mid-afternoon wires had the Dow −640 pts (−1.3%) and the S&P 500 ≈−0.7%. A late Yahoo snapshot shows the Dow at 47,713.51 (≈−786, −1.6%) and the S&P at 6,893.46 (≈−1.3%), and CNBC's headline says 'nearly 800'. Treat these as a range until a verified close. The S&P is still below 7,000 and in correction. The Nasdaq briefly went negative YTD despite Oracle at ≈+10–11%. Nvidia's intraday low was just under $120, more than 50% off its record.",
+        "Fed: Williams' prepared remarks (GIC symposium) said some further tightening is likely appropriate next year. He called inflation much too high, named AI-related demand as a persistent price driver, sees ≈2.5% inflation in 2027 and doesn't see 2% until 2029. LSEG has January hike odds at ≈83%, with March fully priced. That is roughly in line with the morning's ≈85%, so the speech confirms the path rather than adding to it.",
+        "Rates: the 5Y fell ≈5bp to ≈4.66% after Williams (per FinancialMarkets.com), against the post-PPI uptick that had the 10Y at ≈4.875% and the 2Y at ≈4.74%. No verified 2Y/10Y/30Y close was found. Direction: the belly and long end rallied while the front end stayed pinned by hike pricing, so the curve likely flattened further from ≈13bp 2s10s.",
+        "Commodities: oil settled lower, with WTI $76.08 (−$1.44) and Brent $83.17 (−$1.61), a new four-month low on the IEA's ≈2.5M b/d 2027 surplus. Kitco at 2:06 PM ET had gold at ≈$3,675 (≈+0.3% vs Monday's $3,666). Silver is ≈$42.5–42.8, and COMEX copper ≈$5.27/lb is still near its one-year low. Bitcoin is ≈$45.7K (−2.6%) and the DXY ≈106, holding its 21-month high.",
+        "Calendar check: no coverage found of the Senate Banking prudential-regulator hearing (Bowman/Gould/Hill/Crews) or the December Empire State print, so treat both as unverified. Tomorrow: November retail sales at 7:30 AM CT (consensus 0.0%, control +0.4%) and flash PMIs at 8:45 AM CT. Then BoE/ECB on Thursday, Micron on Thursday after the close, and BOJ plus triple witching on Friday."
+      ],
+      "simple": "Stocks fell for a third day. Investors worried both about the Fed raising interest rates again and about the giant AI chip trade (Nvidia) cracking. The New York Fed's president, one of the three most powerful Fed officials, said more rate hikes are likely in 2027. Yet medium-term bond yields (the interest the government pays to borrow) actually fell, because investors think higher rates now will slow the economy later and pull rates down then. Cheaper oil helps drivers and eases inflation a bit, but it also signals weaker global demand.",
+      "sources": [
+        {
+          "name": "CNBC (Williams)",
+          "url": "https://www.cnbc.com/2026/12/15/rate-hikes-ai-new-york-fed-williams.html"
+        },
+        {
+          "name": "Investing.com / Reuters (Williams)",
+          "url": "https://www.investing.com/news/economy-news/feds-williams-says-some-further-tightening-of-us-monetary-policy-likely-5088058"
+        },
+        {
+          "name": "FinancialMarkets.com (5Y)",
+          "url": "https://www.financialmarkets.com/article/the-new-york-feds-williams-says-more-tightening-is-likely-next-year-five-year-yi"
+        },
+        {
+          "name": "Quartz (Dow −640, Nvidia)",
+          "url": "https://qz.com/dow-drops-640-points-nvidia-new-low-121526"
+        },
+        {
+          "name": "Yahoo Finance live blog",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-slips-sp-500-and-nasdaq-pare-gains-as-oracle-stock-rises-bitcoin-drops-154553516.html"
+        },
+        {
+          "name": "CNBC live updates",
+          "url": "https://www.cnbc.com/2026/12/14/stock-market-today-live-updates.html"
+        },
+        {
+          "name": "Oil settlement (GlobalEye24)",
+          "url": "https://globaleye24.com/news/oil-settles-lower-as-brent-drops-to-83-17-5565"
+        },
+        {
+          "name": "Kitco prices",
+          "url": "https://www.kitco.com/price"
+        }
+      ]
+    },
+    {
       "at": "2026-12-15T18:16:39Z",
       "label": "Midday",
       "headline": "The open's bounce has faded: by 10:30 AM CT the Dow was −0.8% at ≈48,100 and the S&P slightly red at ≈6,969. Oracle (+≈10%) and Anthropic on lockup day (+3.8%) are holding the Nasdaq up ≈0.4%. The 10Y is pinned near 4.87%, January hike odds are ≈85%, and the DXY broke 106 while bitcoin briefly fell to ≈$43.7K.",
@@ -504,5 +567,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-15T18:16:39Z"
+  "updatedAt": "2026-12-15T21:17:27Z"
 }
