@@ -11,55 +11,56 @@
     "Metals split: spot gold ≈$3,686 (−0.5%) and silver ≈$42.35 (−1.1%) are giving ground to a DXY ≈106 at a 21-month high. LME copper hit $11,490.50/t on Tuesday, a one-year low and >20% below September's $14,694 record, before steadying ≈$11,670.",
     "Central bank gauntlet: UK CPI came in at 3.6% vs 3.7% expected, trimming BoE hike odds to ≈74% for Thursday. The ECB is also Thursday, and the BOJ on Friday is ≈fully priced for +25bp to 1.50% with USD/JPY ≈162. Friday is also quarterly triple witching."
   ],
-  "markets_asof": "≈8:45 AM CT (just after open); metals/FX approximate",
+  "markets_asof": "≈10:30–11:15 AM CT; ranges where sources conflict",
   "markets": [
     {
       "label": "S&P 500",
-      "value": "≈6,894",
-      "change": "≈flat",
-      "dir": "flat",
-      "note": "Early trade"
+      "value": "≈6,926",
+      "change": "≈+0.5%",
+      "dir": "up",
+      "note": "≈10:30 AM CT"
     },
     {
       "label": "Dow",
-      "value": "≈47,533",
-      "change": "≈−0.4%",
+      "value": "≈47,647",
+      "change": "≈−0.1%",
       "dir": "down",
-      "note": "Eyeing 6th straight loss"
+      "note": "Still eyeing 6th straight loss"
     },
     {
       "label": "Nasdaq Comp",
-      "value": "≈23,197",
-      "change": "≈+0.4%",
+      "value": "≈23,338",
+      "change": "≈+1.0%",
       "dir": "up",
-      "note": "Chips/memory lead"
+      "note": "MU +6–7% on Apple deal"
     },
     {
       "label": "Russell 2000",
-      "value": "—",
-      "change": "—",
+      "value": "≈2,581",
+      "change": "≈flat",
       "dir": "flat",
-      "note": "Not found intraday"
+      "note": "Early print; prior close 2,585.55"
     },
     {
       "label": "NVDA",
-      "value": "≈$121.50",
-      "change": "≈+1.9%",
-      "dir": "up",
-      "note": "Pre-mkt was ≈+6%; AMD +3.5%"
+      "value": "—",
+      "change": "—",
+      "dir": "flat",
+      "note": "Midday print not found"
     },
     {
       "label": "UST 2Y",
-      "value": "≈4.69%",
-      "change": "≈flat",
-      "dir": "flat"
+      "value": "≈4.65–4.69%",
+      "change": "≈flat to −3bp",
+      "dir": "flat",
+      "note": "Sources conflict"
     },
     {
       "label": "UST 10Y",
       "value": "≈4.87%",
-      "change": "≈+3bp",
+      "change": "≈+3–4bp",
       "dir": "up",
-      "note": "2s10s ≈18bp"
+      "note": "2s10s ≈18–22bp"
     },
     {
       "label": "UST 30Y",
@@ -71,42 +72,51 @@
     {
       "label": "Fed funds",
       "value": "4.00–4.25%",
-      "change": "Jan hike ≈82% pre-data",
+      "change": "Jan hike ≈82.7%",
       "dir": "flat",
-      "note": "Post-data odds not found"
+      "note": "FedWatch via Reuters; single source"
+    },
+    {
+      "label": "17-wk bill",
+      "value": "4.365%",
+      "change": "3.14x cover",
+      "dir": "up",
+      "note": "vs 4.335% / 2.83x Dec 9"
     },
     {
       "label": "WTI / Brent",
-      "value": "≈$76.75 / ≈$84",
-      "change": "≈+0.9% / ≈+1%",
+      "value": "≈$77.70–78.00 / ≈$85.25–85.50",
+      "change": "≈+2–3%",
       "dir": "up",
-      "note": "Off 4-month lows"
+      "note": "EIA draw + tanker attacks"
     },
     {
       "label": "Gold (spot)",
-      "value": "≈$3,670–3,695",
-      "change": "sources conflict",
-      "dir": "flat"
+      "value": "≈$3,640–3,645",
+      "change": "≈−1.6%",
+      "dir": "down",
+      "note": "Firm dollar"
     },
     {
       "label": "Silver (spot)",
-      "value": "≈$41.9–42.9",
-      "change": "sources conflict",
-      "dir": "flat"
+      "value": "≈$42.1–42.2",
+      "change": "≈−0.5% to −1.5%",
+      "dir": "down",
+      "note": "Range vs $42.84 or $42.35 prior close; sources conflict"
     },
     {
       "label": "LME copper",
-      "value": "≈$11,674/t",
+      "value": "≈$11,670/t",
       "change": "≈flat",
       "dir": "flat",
-      "note": "Shanghai delivery delays"
+      "note": "Above 1-yr low $11,479.5"
     },
     {
       "label": "DXY",
-      "value": "≈105.8–106.1",
-      "change": "≈+0.2%",
-      "dir": "up",
-      "note": "Near 21-month high"
+      "value": "—",
+      "change": "—",
+      "dir": "flat",
+      "note": "Near 21-month high; midday level not found"
     }
   ],
   "calendar": [
@@ -386,6 +396,57 @@
   "caveats": "WSJ, NYT and the Tribune were not directly accessible, and direct page fetches were blocked this run, so all figures come from search-result snippets and secondary outlets (named per story). Treasury levels are late-session Tuesday readings, not official closes. Futures, gold, silver, copper and DXY are early-morning snapshots, and sources conflict on LME copper and Lennar consensus. Flash-PMI consensus and bitcoin were not found. The KBW losing-streak length differs by source (11 vs 12 sessions).",
   "updates": [
     {
+      "at": "2026-12-16T18:16:41Z",
+      "label": "Midday",
+      "headline": "Stocks recovered to a tech-led gain (Nasdaq ≈+1%, S&P ≈+0.5%) as Micron jumped on an $8.5B Apple deal, while oil rallied ≈2–3% on a surprise crude draw and new Gulf tanker attacks; a strong 17-week bill auction and a cautious Bowman left Fed pricing unchanged.",
+      "points": [
+        "Stocks (≈11:30 AM ET): Nasdaq ≈23,338 (+1.0%), S&P ≈6,926 (+0.5%), Dow ≈47,647 (−0.14%). The split open turned into a tech rebound. Micron is +6–7% after Apple committed ≈$8.5B to buy memory from its Virginia fab, a day before MU earnings (options price an ≈8.5–9% move). The Russell 2000 was ≈flat early, after Tuesday's 2,585.55 close (−1.34%).",
+        "Oil reversed the morning's thesis. EIA crude stocks fell 2.07M bbl vs an ≈+0.5M build expected, and drones hit tankers in the Gulf (Iraqi SOMO cargoes per Al Jazeera). WTI is ≈$77.70–78.00 (+2.1–2.8%) and Brent ≈$85.25–85.50 (+2.5–2.8%), off Tuesday's four-month-low settles ($76.08/$83.17). The 'surplus lowers breakevens' angle from the calendar is on hold today.",
+        "Rates: the 2Y is ≈4.65–4.69% and the 10Y ≈4.87% (+3–4bp), so 2s10s is ≈18–22bp, a mild bear-steepening after the soft PMIs. The 17-week bill auction was strong: 4.365% high rate (vs 4.335% Dec 9), 3.14x bid-to-cover (vs 2.83x), and indirects took 64.2%. That is solid front-end demand even with a January hike priced.",
+        "Bowman (Yale CEO Summit) backed the December hike and called inflation persistent. She wants to see how past hikes work through financial conditions before moving again, flagged energy and AI-capex as swing factors, and wouldn't discuss cuts. The market barely moved, and January hike odds are still ≈82.7% (FedWatch via Reuters, single source).",
+        "Metals are weaker. Gold fell to ≈$3,640–3,645 (≈−1.6%, Kitco −$59 at 9:24 AM ET) and silver to ≈$42.1–42.2 as the dollar holds near a 21-month high. That corrects the morning tile's ≈$3,670–3,695 range. LME copper is ≈$11,670/t, steady after Tuesday's one-year low."
+      ],
+      "simple": "Tech stocks bounced back, led by Micron, a memory-chip maker, after Apple agreed to buy about $8.5 billion of its chips. Oil prices rose because U.S. crude stockpiles unexpectedly shrank and more tankers were attacked near the Persian Gulf, which reminds traders that supply can still be disrupted. Investors also lined up to buy four-month Treasury bills (short-term government IOUs) at a strong auction, while a Fed official repeated that inflation is stubborn without promising more hikes. That left expectations for a January rate increase about where they were.",
+      "sources": [
+        {
+          "name": "Around Prague (index levels)",
+          "url": "https://aroundprague.cz/en/news/us/stock-market-today-nasdaq-rises-1-and-s-p-500-gains-0-5-as-dow-slips-66-points"
+        },
+        {
+          "name": "Yahoo Finance (Micron/Apple, options)",
+          "url": "https://finance.yahoo.com/markets/options/articles/mu-stock-soars-apple-deal-153726675.html"
+        },
+        {
+          "name": "Euronext/Reuters (oil)",
+          "url": "https://live.euronext.com/en/financial-news/oil-prices-rise-more-2-us-crude-stock-draw-middle-east-tanker-attacks"
+        },
+        {
+          "name": "Investing.com (EIA)",
+          "url": "https://www.investing.com/news/economic-indicators/crude-oil-inventories-drop-sharply-defying-forecasts-93CH-5090510"
+        },
+        {
+          "name": "Newsquawk (17-week bill)",
+          "url": "https://www.newsquawk.com/headlines/us-sells-17-week-bills-at-high-rate-4365-bc-314x"
+        },
+        {
+          "name": "Helious (auction detail)",
+          "url": "https://helious.io/news/auc-912797XS1-2026-12-16/17-week-4-month-bill-auction-strong"
+        },
+        {
+          "name": "Investing.com (Bowman)",
+          "url": "https://www.investing.com/news/economy-news/feds-bowman-backs-last-rate-hike-wont-commit-to-future-cuts-5090462"
+        },
+        {
+          "name": "CNBC Select (gold)",
+          "url": "https://www.cnbc.com/select/the-price-of-gold-today-dec-16-2026/"
+        },
+        {
+          "name": "Kitco (gold)",
+          "url": "https://www.kitco.com/charts/gold"
+        }
+      ]
+    },
+    {
       "at": "2026-12-16T15:16:31Z",
       "label": "Post-open",
       "headline": "Mixed data: the retail-sales control group beat (+0.7% vs +0.4%) but December flash PMIs missed badly (composite 51.3 vs 53.7 prior) while input costs rose, and the pre-market bounce faded to a split open.",
@@ -425,5 +486,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-16T15:16:31Z"
+  "updatedAt": "2026-12-16T18:16:41Z"
 }
