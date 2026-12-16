@@ -1,0 +1,391 @@
+{
+  "date": "2026-12-16",
+  "edition": "Morning edition",
+  "generatedAt": "2026-12-16T12:19:31Z",
+  "headline": "Futures are bouncing (Nasdaq-100 ≈+1%, S&P ≈+0.5–0.7%) on reports Nvidia may backstop Nscale's stalled data center, after the Dow's fifth straight loss erased its 2026 gain. With January hike odds ≈82% and 2s10s squeezed to ≈15bp, the 7:30 AM retail-sales print (consensus 0.0%, control +0.4%) decides whether the bounce holds.",
+  "summary": [
+    "Tuesday's damage: the Dow fell 786 pts (−1.62%) to 47,713.51, its fifth straight loss, wiping out its 2026 gain. The S&P 500 fell 1.30% to 6,893.46, its lowest close since April 13 and −6.1% for December. The Nasdaq fell 0.87% to 23,106.43 and is negative for the year. Core PPI at +0.4% vs +0.2% consensus and Nvidia's halt of China-compliant chip shipments did the damage, and Oracle's ≈+10% couldn't offset it.",
+    "Rates: the front end rallied late. The 2Y ended ≈4.69% (−2bp), the 10Y ≈4.84% and the 30Y ≈5.24% (+1bp), leaving 2s10s at ≈15bp, the flattest in about two years. Williams said more tightening is 'likely appropriate' in 2027, and markets price a January hike at ≈82% from 4.00–4.25%. That is a curve pricing hikes now and slower growth later.",
+    "Today: November retail sales at 7:30 AM CT (headline 0.0% vs +0.2% prior; control +0.4% vs +0.6%; ex-autos −0.1%), then flash PMIs at 8:45 AM. A hot control group pushes January odds toward 90% and flattens 2s10s further. A miss feeds the growth scare already in copper and bank stocks.",
+    "Banks are in a bear market: the KBW Bank Index closed at 146.16 (−1.6%), ≈25% below its August high, at 9.7x forward earnings. BofA hit a 52-week low near $44 amid investor questions over Moynihan. The market is betting that AI-data-center credit, cyber incidents (Huntington) and weaker mortgage volumes outweigh the margin benefit of higher rates.",
+    "Metals split: spot gold ≈$3,686 (−0.5%) and silver ≈$42.35 (−1.1%) are giving ground to a DXY ≈106 at a 21-month high. LME copper hit $11,490.50/t on Tuesday, a one-year low and >20% below September's $14,694 record, before steadying ≈$11,670.",
+    "Central bank gauntlet: UK CPI came in at 3.6% vs 3.7% expected, trimming BoE hike odds to ≈74% for Thursday. The ECB is also Thursday, and the BOJ on Friday is ≈fully priced for +25bp to 1.50% with USD/JPY ≈162. Friday is also quarterly triple witching."
+  ],
+  "markets_asof": "Tue close; futures, metals and FX pre-market ≈5:30 AM CT",
+  "markets": [
+    {
+      "label": "S&P 500",
+      "value": "6,893.46",
+      "change": "−91.12 (−1.30%)",
+      "dir": "down",
+      "note": "Lowest close since Apr 13"
+    },
+    {
+      "label": "Dow",
+      "value": "47,713.51",
+      "change": "−786.04 (−1.62%)",
+      "dir": "down",
+      "note": "5th straight loss; 2026 gain erased"
+    },
+    {
+      "label": "Nasdaq Comp",
+      "value": "23,106.43",
+      "change": "−202.32 (−0.87%)",
+      "dir": "down",
+      "note": "Negative YTD"
+    },
+    {
+      "label": "Russell 2000",
+      "value": "≈2,585.6",
+      "change": "≈−1.3%",
+      "dir": "down",
+      "note": "Sources differ slightly"
+    },
+    {
+      "label": "S&P futures",
+      "value": "—",
+      "change": "≈+0.5% to +0.7%",
+      "dir": "up",
+      "note": "Nasdaq-100 fut ≈+1%; NVDA ≈+6% pre-mkt"
+    },
+    {
+      "label": "UST 2Y",
+      "value": "≈4.69%",
+      "change": "≈−2bp",
+      "dir": "down",
+      "note": "Late NY Tue"
+    },
+    {
+      "label": "UST 10Y",
+      "value": "≈4.84%",
+      "change": "≈flat",
+      "dir": "flat",
+      "note": "2s10s ≈15bp"
+    },
+    {
+      "label": "UST 30Y",
+      "value": "≈5.24%",
+      "change": "≈+1bp",
+      "dir": "up",
+      "note": "Late NY Tue"
+    },
+    {
+      "label": "Fed funds",
+      "value": "4.00–4.25%",
+      "change": "Jan hike ≈82%",
+      "dir": "flat",
+      "note": "FOMC Jan 26–27"
+    },
+    {
+      "label": "WTI / Brent",
+      "value": "$76.08 / $83.17",
+      "change": "−$1.44 / −$1.61",
+      "dir": "down",
+      "note": "Tue settle; Brent 4-month low"
+    },
+    {
+      "label": "Gold (spot)",
+      "value": "≈$3,686",
+      "change": "≈−0.5%",
+      "dir": "down",
+      "note": "Asia session"
+    },
+    {
+      "label": "Silver (spot)",
+      "value": "≈$42.35",
+      "change": "≈−1.1%",
+      "dir": "down",
+      "note": "Pt ≈$1,298, Pd ≈$889"
+    },
+    {
+      "label": "LME copper",
+      "value": "≈$11,670/t",
+      "change": "≈+0.4%",
+      "dir": "up",
+      "note": "Tue low $11,490.50; sources conflict"
+    },
+    {
+      "label": "DXY",
+      "value": "≈106.0",
+      "change": "≈+0.2%",
+      "dir": "up",
+      "note": "21-month high; USD/JPY ≈162"
+    }
+  ],
+  "calendar": [
+    {
+      "time": "1:00 AM (done)",
+      "event": "UK CPI (November)",
+      "consensus": "3.7% y/y",
+      "prior": "3.6%",
+      "why": "Came in at 3.6% with core 2.8%, a downside miss. BoE hike odds for Thursday were trimmed to ≈74%, which leans against the dollar's rally only at the margin."
+    },
+    {
+      "time": "Pre-open",
+      "event": "Earnings: Jabil (JBL), Toro (TTC), ABM",
+      "consensus": "—",
+      "prior": "—",
+      "why": "Jabil is an AI-server supply-chain read after Nvidia's China halt and the Oracle beat."
+    },
+    {
+      "time": "7:30 AM",
+      "event": "November retail sales",
+      "consensus": "0.0% m/m; control +0.4%; ex-autos −0.1%",
+      "prior": "+0.2%; control +0.6%; ex-autos +0.6%",
+      "why": "The control group feeds GDP directly. A beat on top of Tuesday's hot core PPI (+0.4%) cements January and bear-flattens the curve. A miss supports the 'hike into slowdown' trade in the belly."
+    },
+    {
+      "time": "8:45 AM",
+      "event": "S&P Global flash PMIs (December)",
+      "consensus": "—",
+      "prior": "—",
+      "why": "First December read on activity and prices paid. Watch the services price index after Goolsbee flagged services inflation."
+    },
+    {
+      "time": "9:30 AM",
+      "event": "EIA weekly crude inventories",
+      "consensus": "—",
+      "prior": "—",
+      "why": "Brent is at a four-month low on the IEA's 2027 surplus call. A big build extends the move and lowers breakevens."
+    },
+    {
+      "time": "10:30 AM",
+      "event": "17-week bill auction (≈$75B)",
+      "consensus": "—",
+      "prior": "4.335% high rate; 2.83x bid-to-cover (Dec 9)",
+      "why": "With bills ≈4.3% and January hike priced, the stop shows how much front-end demand is absorbing year-end supply."
+    },
+    {
+      "time": "TBA",
+      "event": "Fed Vice Chair for Supervision Bowman (Yale CEO Summit)",
+      "consensus": "—",
+      "prior": "—",
+      "why": "The day's main Fed voice after Williams. With banks in a bear market, comments on capital, cyber risk or AI-lending exposure matter as much as rates. Timing unconfirmed."
+    },
+    {
+      "time": "After close",
+      "event": "Earnings: Lennar (LEN), MillerKnoll (MLKN)",
+      "consensus": "LEN EPS ≈$1.29–1.44 (sources conflict)",
+      "prior": "—",
+      "why": "Lennar is the cleanest read on how ≈7% mortgage rates and hike pricing hit housing margins and incentives."
+    },
+    {
+      "time": "Thu",
+      "event": "BoE (6:00 AM), ECB (7:15 AM); Micron after the close",
+      "consensus": "BoE +25bp to 4.25% (≈74% priced); ECB +25bp to 2.75%",
+      "prior": "BoE 4.00%; ECB deposit 2.50%",
+      "why": "Synchronized hikes test the DXY at 106. Micron is the next AI-memory read after Nvidia's slide."
+    },
+    {
+      "time": "Fri (Thu night CT)",
+      "event": "BOJ decision; quarterly triple witching",
+      "consensus": "+25bp to 1.50%",
+      "prior": "1.25%",
+      "why": "USD/JPY ≈162 is near intervention territory. Expiries hit an S&P already −6.1% for December."
+    },
+    {
+      "time": "Jan 26–27, 2027",
+      "event": "Next FOMC",
+      "consensus": "Hike ≈82%",
+      "prior": "+25bp to 4.00–4.25% (Dec 9)",
+      "why": "Retail sales today and next week's PCE decide whether odds go to ~100% or roll back toward the 70s."
+    }
+  ],
+  "desk": {
+    "rates": [
+      {
+        "title": "Curve flattest in ~2 years as Fed tightens into a growth scare",
+        "body": "Late Tuesday the 2Y was ≈4.69% (−2bp), the 10Y ≈4.84% and the 30Y ≈5.24%, putting 2s10s at ≈15bp vs ≈71bp earlier in the cycle. Hot core PPI (+0.4% vs +0.2%) lifted the front end in the morning, but Williams' 'more tightening next year' pulled the belly lower into the close.",
+        "simple": "The yield curve compares what the government pays to borrow for 2 years vs 10 years. When the gap shrinks (a 'flattening'), investors expect the Fed's rate hikes to slow the economy and eventually force rates back down. That squeezes banks, which borrow short and lend long, and is often read as a recession warning.",
+        "source": "Political.org; Longbridge/Reuters data",
+        "url": "https://political.org/2026/12/15/treasury-yield-curve-flattens-to-two-year-low-as-fed-hikes-leave-investors-unsure-what-bond-market-is-signaling/"
+      },
+      {
+        "title": "Williams: more hikes 'likely appropriate' in 2027; January ≈82% priced",
+        "body": "The NY Fed president called inflation much too high, cited AI-related demand as a persistent price driver and sees ≈2.5% inflation in 2027, with 2% not reached until 2029. Goolsbee (a 2027 voter) said electronics inflation is running 15% vs −4% a year ago. Markets price ≈82% odds of a January hike from 4.00–4.25%, with March fully priced.",
+        "simple": "The Fed raises its benchmark rate (the rate banks charge each other overnight) to cool inflation. Two senior officials are saying the job isn't finished, partly because the AI building boom is pushing up prices for chips and electronics. That makes loans, mortgages and credit cards more expensive into 2027.",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/15/rate-hikes-ai-new-york-fed-williams.html"
+      },
+      {
+        "title": "Global yields diverge: Bunds near 4-month lows, JGBs dip before BOJ",
+        "body": "The Bund 10Y is ≈3.11–3.12%, near its lowest since August, and the JGB 10Y fell 4.5bp to ≈2.525% even as the BOJ is ≈fully priced to hike to 1.50% on Friday. UK CPI held at 3.6% (vs 3.7% expected), trimming BoE hike odds to ≈74%.",
+        "simple": "Several central banks are raising rates at the same time, but long-term bond yields abroad are falling because investors are buying safe government debt during the stock selloff. If foreign yields fall while US yields stay high, the dollar tends to strengthen, which is what's happening now.",
+        "source": "Investing.com; Euronext/Reuters (UK CPI)",
+        "url": "https://www.investing.com/news/forex-news/global-bonds-catch-breath-ahead-of-central-bank-gauntlet-5084684"
+      }
+    ],
+    "derivatives": [
+      {
+        "title": "CME's Eris SOFR swap futures top 1M contracts in open interest",
+        "body": "OI hit a record 1,014,283 contracts (≈$100B notional) on Dec 11, beating the ≈707K March record. Single-day volume set a record 452,680 (≈$45B) on Dec 8. OI rose 11% m/m in November, helped by margin offsets against other CME rate futures.",
+        "simple": "A swap future is an exchange-traded contract that copies an interest-rate swap (trading fixed payments for floating ones), letting funds hedge rate risk without a bilateral bank contract. Open interest (contracts still outstanding) passing one million shows big investors moving rate hedging onto CME as rate volatility rises, which is good for CME's fee revenue.",
+        "source": "Investing News / CME release",
+        "url": "https://investingnews.com/cme-group-reports-record-open-interest-and-single-day-volume-in-eris-sofr-swap-futures/"
+      },
+      {
+        "title": "SOFR options: big money is betting the hikes reverse in 2027–28",
+        "body": "Positions totaling ≈270K SOFR option contracts (≈$40M premium) have been built mainly in mid-curve call spreads, which pay if rates fall. One scenario has June 2028 SOFR at 96.75 (≈3.25%) generating >$100M. The 96.50 strike holds the most OI across Dec-26, Mar-27 and Jun-27 expiries.",
+        "simple": "SOFR (the benchmark overnight rate for dollar loans) futures are priced as 100 minus the expected rate, so a call option profits if rates drop. Traders are paying for cheap bets that the Fed hikes now, breaks something, then cuts hard. It's the options version of the flattening curve.",
+        "source": "Futu News (Bloomberg-sourced)",
+        "url": "https://news.futunn.com/en/post/1006193077/will-the-federal-reserve-begin-cutting-interest-rates-by-the"
+      },
+      {
+        "title": "Anthropic lockup passes quietly; CME lists ANT single-stock futures Dec 21",
+        "body": "≈303M shares unlocked Tuesday, yet ANT rose as much as 7% to a record (≈+3.8% at 11 AM ET) on 79M shares vs 234M average volume. JPMorgan flags up to 7.1B more shares unlocking around the FY26 and May 2027 reports. CME lists Anthropic stock futures effective Dec 21, just before Friday's triple witching.",
+        "simple": "A lockup stops early investors from selling right after an IPO. When it ends, the stock often falls on new supply, but here it didn't, which suggests buyers still want AI exposure. New CME futures will let traders hedge or bet on the stock with leverage.",
+        "source": "Investing.com; CME notices",
+        "url": "https://www.investing.com/news/stock-market-news/anthropic-shares-fall-in-extended-trade-as-big-lockup-expiry-looms-5084250"
+      }
+    ],
+    "metals": [
+      {
+        "title": "Gold, silver, PGMs slip as dollar hits 21-month high",
+        "body": "Spot gold fell 0.5% to ≈$3,686 in Asia, silver −1.1% to ≈$42.35, platinum −0.7% to ≈$1,298 and palladium −0.6% to ≈$889, with the DXY at ≈106 and January hike odds ≈82%. Gold is still near $3,700 despite a US 10Y near 4.84%, which means safe-haven and central-bank demand is offsetting the rate headwind.",
+        "simple": "Gold pays no interest, so when rates and the dollar rise it usually gets less attractive. Gold priced in dollars also gets more expensive for foreign buyers when the dollar rises. The small size of today's drop shows buyers are still using gold as insurance against market stress.",
+        "source": "Investing.com",
+        "url": "https://www.investing.com/news/commodities-news/gold-prices-slip-as-dollar-strengthens-on-fed-hike-expectations-5088837"
+      },
+      {
+        "title": "Copper at a one-year low: AI capex doubts plus China restocking stall",
+        "body": "LME 3M copper hit $11,490.50/t Tuesday, down >20% from September's $14,694 record, before SMM had it closing ≈$11,670.5 (+0.4%). SHFE stocks rose 34% w/w to 40,060t, and the Yangshan premium is $420/t vs November's $500 record. A recommended phased 15% US duty on refined copper from Jan 1 is still undecided.",
+        "simple": "Copper goes into wiring, power grids and data centers, so its price tracks expected industrial and AI-buildout demand. A >20% drop (a bear market) says traders now expect less building, especially if AI spending slows. Rising Chinese warehouse stocks mean the biggest buyer has enough for now.",
+        "source": "The National; SMM",
+        "url": "https://thenationalnews.com/business/markets/2026/12/15/copper-falls-to-lowest-in-a-year-as-tech-sell-off-and-rate-fears-weigh"
+      }
+    ]
+  },
+  "banking": [
+    {
+      "title": "KBW Bank Index in a bear market: −25% from August, 9.7x forward P/E",
+      "body": "BKX closed at 146.16 (−1.6%) on Tuesday, −11.5% in December alone, and all 10 of the largest US banks are in bear markets (COF −36%, BAC and GS ≈−33% from highs). Regional ETF KRE closed at $60.24 on an 11–12 session losing streak. Analysts cite AI data-center credit exposure, cyber risk and weak mortgage originations.",
+      "simple": "A bear market is a 20%+ fall from a peak. Higher rates usually help banks earn more on loans, but investors now fear borrowers like AI data-center developers may not repay and that a slowing economy will raise loan losses. At 9.7x expected earnings, bank stocks are as cheap as during the 2025 tariff panic.",
+      "source": "Invezz; Tilt",
+      "url": "https://invezz.com/news/2026/12/13/kbw-bank-etf-heres-why-us-bank-stocks-have-entered-a-bear-market/"
+    },
+    {
+      "title": "BofA hits 52-week low as investors question Moynihan",
+      "body": "BAC touched $43.95 on Tuesday, −20% YTD. Reuters ties the underperformance to lost investment-banking share, slower wealth-asset growth and costly regulatory scrutiny a year after its investor-day targets. The WSJ reported Dec 4 that some institutional holders are debating whether the CEO should step down.",
+      "simple": "Bank of America is the second-biggest US bank. Its stock is lagging rivals like JPMorgan because it's winning fewer deal-advisory mandates and growing its wealth business more slowly. Investor pressure on a CEO often comes before strategy changes, cost cuts or a succession announcement.",
+      "source": "TheStreet; Unusual Whales",
+      "url": "https://www.thestreet.com/investing/bank-of-america-ceo-faces-harsh-reality-after-17-percent-stock-slump"
+    },
+    {
+      "title": "Nvidia in talks to guarantee loans for Nscale's stalled $45B-contract data center",
+      "body": "The NYT reports Nvidia is discussing a financial guarantee so Nscale can borrow to restart its West Virginia campus, which is tied to an ≈$45B Anthropic contract and was ramped down Dec 9–10 on financing delays. Bloomberg says the talks have run longer than expected with no deal. NVDA was ≈+6% pre-market after Tuesday's −3.5%.",
+      "simple": "Data centers are often built with borrowed money, and lenders want a strong company to promise repayment if the builder can't. Nvidia stepping in would show AI projects now need the chipmaker's balance sheet to get bank financing. That is the credit worry hitting bank stocks.",
+      "source": "NYT via Seeking Alpha; MarketScreener (Bloomberg)",
+      "url": "https://seekingalpha.com/news/4682159-nvidia-in-talks-with-nscale-on-financing-its-west-virginia-data-center---nyt"
+    },
+    {
+      "title": "Small-bank M&A keeps ticking: Pioneer–Champlain, Civista–Farmers, Citizens–Enterprise SC",
+      "body": "Pioneer Bancorp ($2.6B assets) is paying $63M cash for $503M-asset Champlain Bank (NY), closing mid-2027. Civista signed an all-cash deal for Farmers Financial (KY), and Citizens is buying $539M-asset Enterprise Bank of South Carolina. North Easton Savings and StonehamBank (MA) plan a mutual holding company combination.",
+      "simple": "Small banks merge to share technology, compliance and cyber-security costs that are hard to carry alone. Cash deals let the buyer avoid issuing stock when its share price is down. This is the bread-and-butter M&A that commercial-bank advisory teams work on.",
+      "source": "ABA Banking Journal",
+      "url": "https://bankingjournal.aba.com/2026/12/bank-acquisitions-mergers-announced-in-six-states/"
+    },
+    {
+      "title": "Goldman weighs ≥10% cut to junior IB hiring, including its 2028 summer class",
+      "body": "Bloomberg reports Goldman executives have discussed cutting annual junior investment-banking recruitment by at least 10% as AI tools from Anthropic, OpenAI, Microsoft and Alphabet take over analyst work. Commentators expect peers to follow.",
+      "simple": "Junior bankers spend much of their time building models and slides, which AI can now draft. If the biggest banks hire fewer analysts and interns, competition for each seat rises, and markets and commercial banking roles may hold up better than pure advisory.",
+      "source": "GuruFocus (Bloomberg-sourced)",
+      "url": "https://www.gurufocus.com/news/9252768/goldman-sachs-latest-ai-move-could-reshape-wall-street"
+    }
+  ],
+  "sources": {
+    "cnbc": [
+      {
+        "title": "Nvidia halts China shipments of export-compliant AI chips",
+        "body": "Reuters (via CNBC) says Nvidia told Chinese customers it is pausing the L20, RTX Pro 5000 and RTX Pro 6000D and cancelled small December RTX Pro 5500 shipments. One report puts up to $35B of China revenue at risk. NVDA fell ≈3.5% to a 52-week low just under $120.",
+        "simple": "Nvidia had designed weaker chips that US export rules allow it to sell to China. Pausing even those, amid bipartisan scrutiny of chips being diverted to China, cuts off a big revenue source. Because Nvidia is the largest weight in the major indexes, its fall drags everyone's index funds.",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/15/nvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-sources-say.html"
+      },
+      {
+        "title": "Williams says further tightening likely next year",
+        "body": "The NY Fed president said some further tightening will likely be appropriate in 2027, called inflation much too high and flagged AI demand as a persistent driver. The 5Y fell ≈5bp after the remarks as markets priced slower growth ahead.",
+        "simple": "As the Fed's #3 official, Williams usually signals where the committee is heading. Saying more hikes are coming makes borrowing costlier, and bond traders responded by betting those hikes will eventually slow the economy.",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/15/rate-hikes-ai-new-york-fed-williams.html"
+      },
+      {
+        "title": "Movers: Oracle beat, Cloudflare's $8.6B AI deal, Trimble's $2.2B divestiture",
+        "body": "Oracle rose ≈10% on better-than-expected results. Cloudflare jumped on a seven-year AI contract worth more than $8.6B. Trimble rose ≈2% after hours after agreeing to sell its transportation and logistics unit for $2.2B. Comcast rose 2.4% on a JPMorgan upgrade before its mid-2027 split, and Pfizer barely moved (+0.3%) on weak 2027 guidance.",
+        "simple": "Single-company news drove big moves even as the market fell. AI cloud winners like Oracle and Cloudflare are being rewarded for signed contracts, while companies like Trimble are selling non-core units to focus their business, which generates M&A fees for banks.",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/15/stocks-moving-the-most-today-live-updates.html"
+      }
+    ],
+    "wsj": [
+      {
+        "title": "BofA investors debate Moynihan's future",
+        "body": "The WSJ reported that several institutional investors, along with current and former executives, have privately asked whether Moynihan should step down. Shares are ≈−17–20% YTD and at a 52-week low.",
+        "simple": "When big shareholders question a CEO, boards feel pressure to show a plan or a succession timeline. For BofA it centers on whether its cautious strategy cost it ground to JPMorgan.",
+        "source": "TheStreet (citing WSJ)",
+        "url": "https://www.thestreet.com/investing/bank-of-america-ceo-faces-harsh-reality-after-17-percent-stock-slump"
+      },
+      {
+        "title": "Berkshire's Business Wire replaces its CEO under Abel",
+        "body": "Per the WSJ (Dec 14), Business Wire is replacing its CEO of nearly 10 years, one of the first Berkshire Hathaway subsidiary leadership changes since Greg Abel took over from Buffett.",
+        "simple": "Berkshire is a conglomerate that owns dozens of businesses. A new boss at the top changing subsidiary managers signals a more hands-on style than Buffett's famously light touch.",
+        "source": "FourWeekMBA (citing WSJ)",
+        "url": "https://fourweekmba.com/ai-berkshires-business-wire-replaces-ceo-of-nearly-10-years/"
+      },
+      {
+        "title": "PepsiCo board weighs replacing CEO Laguarta",
+        "body": "The WSJ reported Dec 12 that PepsiCo's board is weighing successors to CEO Ramon Laguarta. PepsiCo said its board routinely discusses succession.",
+        "simple": "A possible CEO change at a $200B consumer-staples giant usually follows activist or shareholder pressure over sales growth, and can lead to restructuring or asset sales.",
+        "source": "Business Today (citing WSJ)",
+        "url": "https://www.businesstoday.in/latest/corporate/story/pepsico-employees-getting-uncomfortable-as-ceo-ramon-laguartas-wife-attends-company-meetings-573697-2026-12-16"
+      }
+    ],
+    "tribune": [
+      {
+        "title": "Chicago Fed's Goolsbee: inflation 'at best stalled', backs hikes",
+        "body": "At the Chicago Fed's Economic Outlook Symposium (Dec 11), Goolsbee said services inflation is 'borderline disturbing' and electronics inflation is 15% vs −4% a year ago due to AI buildout. He backed the Dec 9 hike to 4.00–4.25% and warned a steeper path may be needed. He votes in 2027.",
+        "simple": "Goolsbee had been one of the Fed's more patient voices on rates, so his turn hawkish (favoring higher rates) matters. He'll have a formal vote next year, which makes his views more market-moving.",
+        "source": "Chicago Fed; Yahoo Finance coverage",
+        "url": "https://www.chicagofed.org/publications/speeches/2026/dec-11-chicago-economic-outlook-symposium"
+      },
+      {
+        "title": "CME Group tells clients of pricing changes (SER 9884)",
+        "body": "Chicago-based CME disclosed in an 8-K that it communicated pricing changes via Special Executive Report 9884 on Dec 14. Details weren't in coverage. CME reports Q4 results Feb 3, 2027.",
+        "simple": "CME makes money from fees on every futures trade. With record rate-hedging volumes, even small fee changes move its revenue, and big trading clients watch them closely.",
+        "source": "Chicago City Wire",
+        "url": "https://chicagocitywire.com/chicago-based-cme-group-tells-clients-of-pricing-changes-in-special-executive-report"
+      },
+      {
+        "title": "Chicago deal sheet: Focus Healthcare closes $850M senior-housing fund",
+        "body": "Chicago's Focus Healthcare Partners closed its third senior-housing fund at $850M, its largest, more than double the $370M raised for fund II. Circana (Chicago) reported US retail dollars +1.7% and units −0.8% in the four weeks to Nov 28.",
+        "simple": "Private funds are still raising money for real estate tied to aging demographics even as commercial property elsewhere struggles. Circana's data show shoppers spending more dollars on fewer items, meaning higher prices are carrying sales.",
+        "source": "Bisnow Chicago",
+        "url": "https://www.bisnow.com/news/chicago/deal-sheet/the-chicago-deal-sheet-dec-15-26"
+      }
+    ],
+    "nyt": [
+      {
+        "title": "Nvidia in talks to backstop Nscale's West Virginia data center",
+        "body": "The NYT reported Nvidia is discussing a financial guarantee so Nscale can secure loans to resume construction of a campus tied to an ≈$45B Anthropic contract, after work was ramped down Dec 9–10.",
+        "simple": "This shows how AI infrastructure gets funded: if lenders balk, chipmakers may have to vouch for their customers. That props up demand for Nvidia's chips but puts more risk on Nvidia itself.",
+        "source": "Seeking Alpha (citing NYT)",
+        "url": "https://seekingalpha.com/news/4682159-nvidia-in-talks-with-nscale-on-financing-its-west-virginia-data-center---nyt"
+      }
+    ]
+  },
+  "talking_points": [
+    {
+      "topic": "Hiking into a flat curve",
+      "point": "The Fed has hiked to 4.00–4.25% with January ≈82% priced, yet 2s10s is only ≈15bp and the 5Y rallied ≈5bp on Williams' hawkish speech. The market is pricing a policy error: hikes now, cuts in 2027–28. That is visible in ≈270K SOFR mid-curve call spreads. Ask a rates desk how they'd express it: 2s10s flattener vs mid-curve receivers, and the carry cost of each."
+    },
+    {
+      "topic": "Why banks are falling despite higher rates",
+      "point": "Textbook says higher rates widen net interest margins, but BKX is −25% from August at 9.7x forward EPS. A flat curve caps NIM upside, and the market is pricing credit risk in AI data-center loans (see Nscale needing an Nvidia guarantee), cyber incidents and weak mortgage volume. Good commercial-banking question: how are lenders structuring data-center construction loans, and who holds the completion risk?"
+    },
+    {
+      "topic": "Gold vs copper and the futurization of rates",
+      "point": "Gold is holding ≈$3,690 with a 21-month-high dollar and a 4.84% 10Y, while copper is >20% off its high on AI-capex doubts. That gap shows haven and central-bank demand beating real yields. Pair it with CME's record 1M+ Eris SOFR swap futures OI: clients are moving rate hedges from bilateral swaps to futures for margin efficiency, a structural tailwind for CME volumes into 2027."
+    }
+  ],
+  "caveats": "WSJ, NYT and the Tribune were not directly accessible, and direct page fetches were blocked this run, so all figures come from search-result snippets and secondary outlets (named per story). Treasury levels are late-session Tuesday readings, not official closes. Futures, gold, silver, copper and DXY are early-morning snapshots, and sources conflict on LME copper and Lennar consensus. Flash-PMI consensus and bitcoin were not found. The KBW losing-streak length differs by source (11 vs 12 sessions).",
+  "updates": []
+}
