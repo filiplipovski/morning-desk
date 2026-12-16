@@ -11,105 +11,102 @@
     "Metals split: spot gold ≈$3,686 (−0.5%) and silver ≈$42.35 (−1.1%) are giving ground to a DXY ≈106 at a 21-month high. LME copper hit $11,490.50/t on Tuesday, a one-year low and >20% below September's $14,694 record, before steadying ≈$11,670.",
     "Central bank gauntlet: UK CPI came in at 3.6% vs 3.7% expected, trimming BoE hike odds to ≈74% for Thursday. The ECB is also Thursday, and the BOJ on Friday is ≈fully priced for +25bp to 1.50% with USD/JPY ≈162. Friday is also quarterly triple witching."
   ],
-  "markets_asof": "Tue close; futures, metals and FX pre-market ≈5:30 AM CT",
+  "markets_asof": "≈8:45 AM CT (just after open); metals/FX approximate",
   "markets": [
     {
       "label": "S&P 500",
-      "value": "6,893.46",
-      "change": "−91.12 (−1.30%)",
-      "dir": "down",
-      "note": "Lowest close since Apr 13"
+      "value": "≈6,894",
+      "change": "≈flat",
+      "dir": "flat",
+      "note": "Early trade"
     },
     {
       "label": "Dow",
-      "value": "47,713.51",
-      "change": "−786.04 (−1.62%)",
+      "value": "≈47,533",
+      "change": "≈−0.4%",
       "dir": "down",
-      "note": "5th straight loss; 2026 gain erased"
+      "note": "Eyeing 6th straight loss"
     },
     {
       "label": "Nasdaq Comp",
-      "value": "23,106.43",
-      "change": "−202.32 (−0.87%)",
-      "dir": "down",
-      "note": "Negative YTD"
+      "value": "≈23,197",
+      "change": "≈+0.4%",
+      "dir": "up",
+      "note": "Chips/memory lead"
     },
     {
       "label": "Russell 2000",
-      "value": "≈2,585.6",
-      "change": "≈−1.3%",
-      "dir": "down",
-      "note": "Sources differ slightly"
+      "value": "—",
+      "change": "—",
+      "dir": "flat",
+      "note": "Not found intraday"
     },
     {
-      "label": "S&P futures",
-      "value": "—",
-      "change": "≈+0.5% to +0.7%",
+      "label": "NVDA",
+      "value": "≈$121.50",
+      "change": "≈+1.9%",
       "dir": "up",
-      "note": "Nasdaq-100 fut ≈+1%; NVDA ≈+6% pre-mkt"
+      "note": "Pre-mkt was ≈+6%; AMD +3.5%"
     },
     {
       "label": "UST 2Y",
       "value": "≈4.69%",
-      "change": "≈−2bp",
-      "dir": "down",
-      "note": "Late NY Tue"
+      "change": "≈flat",
+      "dir": "flat"
     },
     {
       "label": "UST 10Y",
-      "value": "≈4.84%",
-      "change": "≈flat",
-      "dir": "flat",
-      "note": "2s10s ≈15bp"
+      "value": "≈4.87%",
+      "change": "≈+3bp",
+      "dir": "up",
+      "note": "2s10s ≈18bp"
     },
     {
       "label": "UST 30Y",
-      "value": "≈5.24%",
-      "change": "≈+1bp",
-      "dir": "up",
-      "note": "Late NY Tue"
+      "value": "—",
+      "change": "—",
+      "dir": "flat",
+      "note": "Not found intraday"
     },
     {
       "label": "Fed funds",
       "value": "4.00–4.25%",
-      "change": "Jan hike ≈82%",
+      "change": "Jan hike ≈82% pre-data",
       "dir": "flat",
-      "note": "FOMC Jan 26–27"
+      "note": "Post-data odds not found"
     },
     {
       "label": "WTI / Brent",
-      "value": "$76.08 / $83.17",
-      "change": "−$1.44 / −$1.61",
-      "dir": "down",
-      "note": "Tue settle; Brent 4-month low"
+      "value": "≈$76.75 / ≈$84",
+      "change": "≈+0.9% / ≈+1%",
+      "dir": "up",
+      "note": "Off 4-month lows"
     },
     {
       "label": "Gold (spot)",
-      "value": "≈$3,686",
-      "change": "≈−0.5%",
-      "dir": "down",
-      "note": "Asia session"
+      "value": "≈$3,670–3,695",
+      "change": "sources conflict",
+      "dir": "flat"
     },
     {
       "label": "Silver (spot)",
-      "value": "≈$42.35",
-      "change": "≈−1.1%",
-      "dir": "down",
-      "note": "Pt ≈$1,298, Pd ≈$889"
+      "value": "≈$41.9–42.9",
+      "change": "sources conflict",
+      "dir": "flat"
     },
     {
       "label": "LME copper",
-      "value": "≈$11,670/t",
-      "change": "≈+0.4%",
-      "dir": "up",
-      "note": "Tue low $11,490.50; sources conflict"
+      "value": "≈$11,674/t",
+      "change": "≈flat",
+      "dir": "flat",
+      "note": "Shanghai delivery delays"
     },
     {
       "label": "DXY",
-      "value": "≈106.0",
+      "value": "≈105.8–106.1",
       "change": "≈+0.2%",
       "dir": "up",
-      "note": "21-month high; USD/JPY ≈162"
+      "note": "Near 21-month high"
     }
   ],
   "calendar": [
@@ -387,5 +384,46 @@
     }
   ],
   "caveats": "WSJ, NYT and the Tribune were not directly accessible, and direct page fetches were blocked this run, so all figures come from search-result snippets and secondary outlets (named per story). Treasury levels are late-session Tuesday readings, not official closes. Futures, gold, silver, copper and DXY are early-morning snapshots, and sources conflict on LME copper and Lennar consensus. Flash-PMI consensus and bitcoin were not found. The KBW losing-streak length differs by source (11 vs 12 sessions).",
-  "updates": []
+  "updates": [
+    {
+      "at": "2026-12-16T15:16:31Z",
+      "label": "Post-open",
+      "headline": "Mixed data: the retail-sales control group beat (+0.7% vs +0.4%) but December flash PMIs missed badly (composite 51.3 vs 53.7 prior) while input costs rose, and the pre-market bounce faded to a split open.",
+      "points": [
+        "Retail sales were flat (0.0%, in line) at $748.7B as gas-station sales fell 5.3%. The control group rose +0.7% vs +0.4% consensus, its biggest gain since August, and is +6.1% y/y. Sources disagree on October's control revision (one says 0.6%→0.4%).",
+        "Flash PMIs missed: composite 51.3 (prior 53.7), services 51.7 vs ≈54.5 expected, manufacturing 52.2 vs 54.0. S&P Global says the data point to ≈1% annualized GDP while input-cost inflation picked up. That is a stagflationary mix and supports the morning's 'hike into slowdown' read.",
+        "Rates: the 2Y is ≈4.69%, flat on the day, and the 10Y is ≈4.87% (≈+3bp), so 2s10s widened slightly to ≈18bp. We couldn't find post-data January hike odds (≈82% pre-data).",
+        "Stocks split at the open: Nasdaq ≈+0.4% (≈23,197), S&P ≈flat (≈6,894), Dow ≈−0.4% (≈47,533, on track for a 6th straight loss). NVDA is ≈+1.9% at ≈$121.50, well below its ≈+6% pre-market gain. AMD is +3.5% and ORCL +4.1%.",
+        "Commodities: WTI ≈$76.75 (+0.9%) and Brent ≈$84 (+1%) are bouncing off four-month lows. Gold ≈$3,670–3,695 (sources conflict), DXY ≈105.8–106.1. EIA crude inventories at 9:30 AM and the 17-week bill auction at 10:30 AM are still ahead."
+      ],
+      "simple": "Two reports pointed in opposite directions. Shoppers spent more than expected on everyday goods, which is the part of retail sales that feeds GDP (the total size of the economy). But surveys of purchasing managers (PMIs, where readings above 50 mean growth) show businesses slowing sharply while their costs rise. Slowing growth plus sticky inflation is the worst combination for the Fed. It argues for higher rates even as the economy cools, which is why long-term yields edged up and the stock rebound lost steam.",
+      "sources": [
+        {
+          "name": "Breitbart (Census data)",
+          "url": "https://www.breitbart.com/economy/2026/12/16/retail-sales-november-2026/"
+        },
+        {
+          "name": "RSM Real Economy",
+          "url": "https://realeconomy.rsmus.com/retail-sales-flat-but-core-spending-stronger-than-expected/"
+        },
+        {
+          "name": "InvestingLive (flash PMI)",
+          "url": "https://investinglive.com/news/us-december-s-p-global-flash-services-pmi-51-7-vs-54-4-expected/"
+        },
+        {
+          "name": "MLQ.ai (open)",
+          "url": "https://mlq.ai/news/nasdaq-rises-04-at-the-open-on-chip-gains-as-the-dow-slips-04/"
+        },
+        {
+          "name": "Yahoo Finance live",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sinks-sp-500-and-nasdaq-drift-higher-as-nvidia-stock-rebounds-144013819.html"
+        },
+        {
+          "name": "SP Angel via Share-Talk (metals/oil)",
+          "url": "https://www.share-talk.com/sp-angel-todays-market-view-wednesday-16th-december-2026/"
+        }
+      ]
+    }
+  ],
+  "updatedAt": "2026-12-16T15:16:31Z"
 }
