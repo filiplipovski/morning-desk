@@ -11,112 +11,104 @@
     "Metals split: spot gold ≈$3,686 (−0.5%) and silver ≈$42.35 (−1.1%) are giving ground to a DXY ≈106 at a 21-month high. LME copper hit $11,490.50/t on Tuesday, a one-year low and >20% below September's $14,694 record, before steadying ≈$11,670.",
     "Central bank gauntlet: UK CPI came in at 3.6% vs 3.7% expected, trimming BoE hike odds to ≈74% for Thursday. The ECB is also Thursday, and the BOJ on Friday is ≈fully priced for +25bp to 1.50% with USD/JPY ≈162. Friday is also quarterly triple witching."
   ],
-  "markets_asof": "≈10:30–11:15 AM CT; ranges where sources conflict",
+  "markets_asof": "Wed close (≈3:00 PM CT); yields/metals approximate, oil intraday",
   "markets": [
     {
       "label": "S&P 500",
-      "value": "≈6,926",
-      "change": "≈+0.5%",
+      "value": "6,974.08",
+      "change": "+1.17%",
       "dir": "up",
-      "note": "≈10:30 AM CT"
+      "note": "Chips led"
     },
     {
       "label": "Dow",
-      "value": "≈47,647",
-      "change": "≈−0.1%",
-      "dir": "down",
-      "note": "Still eyeing 6th straight loss"
+      "value": "47,916.42",
+      "change": "+202.91 (+0.43%)",
+      "dir": "up",
+      "note": "Snapped 5-day slide"
     },
     {
       "label": "Nasdaq Comp",
-      "value": "≈23,338",
-      "change": "≈+1.0%",
+      "value": "23,448.50",
+      "change": "+1.48%",
       "dir": "up",
-      "note": "MU +6–7% on Apple deal"
+      "note": "MU ≈+6% on Apple deal"
     },
     {
       "label": "Russell 2000",
-      "value": "≈2,581",
-      "change": "≈flat",
-      "dir": "flat",
-      "note": "Early print; prior close 2,585.55"
-    },
-    {
-      "label": "NVDA",
       "value": "—",
       "change": "—",
       "dir": "flat",
-      "note": "Midday print not found"
+      "note": "Close not found; prior 2,585.55"
     },
     {
       "label": "UST 2Y",
-      "value": "≈4.65–4.69%",
-      "change": "≈flat to −3bp",
+      "value": "≈4.69–4.72%",
+      "change": "≈flat to +3bp",
       "dir": "flat",
       "note": "Sources conflict"
     },
     {
       "label": "UST 10Y",
-      "value": "≈4.87%",
-      "change": "≈+3–4bp",
+      "value": "≈4.85–4.90%",
+      "change": "≈+1–6bp",
       "dir": "up",
-      "note": "2s10s ≈18–22bp"
+      "note": "AP 4.85% midday; TE 4.90% late"
     },
     {
       "label": "UST 30Y",
-      "value": "—",
-      "change": "—",
-      "dir": "flat",
-      "note": "Not found intraday"
+      "value": "≈5.24–5.31%",
+      "change": "≈flat to +7bp",
+      "dir": "up",
+      "note": "Single late source (TE)"
     },
     {
       "label": "Fed funds",
       "value": "4.00–4.25%",
-      "change": "Jan hike ≈82.7%",
+      "change": "Jan hike ≈70–83%",
       "dir": "flat",
-      "note": "FedWatch via Reuters; single source"
-    },
-    {
-      "label": "17-wk bill",
-      "value": "4.365%",
-      "change": "3.14x cover",
-      "dir": "up",
-      "note": "vs 4.335% / 2.83x Dec 9"
+      "note": "No fresh close read"
     },
     {
       "label": "WTI / Brent",
-      "value": "≈$77.70–78.00 / ≈$85.25–85.50",
-      "change": "≈+2–3%",
+      "value": "≈$78.1 / ≈$85.5",
+      "change": "≈+2.6% / +2.8%",
       "dir": "up",
-      "note": "EIA draw + tanker attacks"
+      "note": "Intraday; settle not found"
     },
     {
       "label": "Gold (spot)",
-      "value": "≈$3,640–3,645",
-      "change": "≈−1.6%",
+      "value": "≈$3,652",
+      "change": "−1.36%",
       "dir": "down",
-      "note": "Firm dollar"
+      "note": "FXStreet"
     },
     {
-      "label": "Silver (spot)",
-      "value": "≈$42.1–42.2",
-      "change": "≈−0.5% to −1.5%",
+      "label": "Silver",
+      "value": "≈$42.2",
+      "change": "≈−1% to −2.6%",
       "dir": "down",
-      "note": "Range vs $42.84 or $42.35 prior close; sources conflict"
+      "note": "Spot vs futures basis differs"
+    },
+    {
+      "label": "Platinum",
+      "value": "≈$1,303",
+      "change": "−0.8%",
+      "dir": "down"
     },
     {
       "label": "LME copper",
-      "value": "≈$11,670/t",
-      "change": "≈flat",
-      "dir": "flat",
-      "note": "Above 1-yr low $11,479.5"
+      "value": "≈$11,721/t",
+      "change": "+0.6%",
+      "dir": "up",
+      "note": "COMEX ≈$5.34/lb"
     },
     {
       "label": "DXY",
-      "value": "—",
-      "change": "—",
-      "dir": "flat",
-      "note": "Near 21-month high; midday level not found"
+      "value": "≈106.3",
+      "change": "21-month high",
+      "dir": "up",
+      "note": "Intraday high 106.29"
     }
   ],
   "calendar": [
@@ -396,6 +388,61 @@
   "caveats": "WSJ, NYT and the Tribune were not directly accessible, and direct page fetches were blocked this run, so all figures come from search-result snippets and secondary outlets (named per story). Treasury levels are late-session Tuesday readings, not official closes. Futures, gold, silver, copper and DXY are early-morning snapshots, and sources conflict on LME copper and Lennar consensus. Flash-PMI consensus and bitcoin were not found. The KBW losing-streak length differs by source (11 vs 12 sessions).",
   "updates": [
     {
+      "at": "2026-12-16T21:17:18Z",
+      "label": "Close",
+      "headline": "The bounce held and broadened. The S&P 500 closed +1.17% at 6,974.08 and the Nasdaq +1.48% on chips, and the Dow's +203 snapped its five-day slide. Long yields rose into the close (10Y ≈4.85–4.90%) as oil and PMI input costs offset the growth miss, while gold sank ≈1.4% against a DXY at a 21-month high.",
+      "points": [
+        "Final: S&P 500 6,974.08 (+1.17%), Nasdaq 23,448.50 (+1.48%), Dow 47,916.42 (+202.91, +0.43%) (CNBC). That reverses the midday read that the Dow was heading for a sixth straight loss. Micron (+≈6%, Apple memory deal) and Nvidia led. Apple slipped ≈1% to ≈$324.5 (Benzinga). We couldn't find a Russell 2000 close.",
+        "Rates bear-steepened. AP had the 10Y at 4.85% vs 4.84% Tuesday at midday, and Trading Economics' end-of-day page shows 10Y 4.90% (+6bp), 2Y ≈4.72% and 30Y ≈5.31%. Treat those as approximate because it's a single source. Drivers: oil +2–3%, the PMI's faster input-cost inflation, and supply-heavy risk-on flows. 2s10s is ≈18bp, off Tuesday's ≈15bp two-year flat. Jan hike odds were last seen at ≈82.7% (Reuters/FedWatch); weekly previews cite 70–75%, and we couldn't find a fresh close read.",
+        "Metals: spot gold ≈$3,652 (−1.36%, FXStreet) as DXY printed 106.29, a fresh 21-month high. Silver ≈$42.2 (Comex futures ≈−2.6% vs a $43.33 prior settle), platinum ≈$1,303 (−0.8%). Copper was the outlier: LME ≈$11,721/t (+0.6%), COMEX ≈$5.34/lb, a second day off Tuesday's one-year low.",
+        "Oil: Brent ≈$85.5 and WTI ≈$78.1 intraday (+2.8%, +2.6%) after the 2.07M bbl EIA draw and Gulf tanker attacks. We couldn't find a settlement. Lennar (consensus EPS ≈$1.42–1.44, revenue ≈$8.71–8.77B) reports after the close, and the stock fell ≈3% into the print.",
+        "Thursday's lineup (CT): BoE 6:00 AM (+25bp to 4.25% expected), ECB 7:15 AM (+25bp to 2.75%). At 7:30 AM come jobless claims (195K vs 193K prior), Philly Fed (consensus ≈10–12, sources conflict, vs 6.3 prior; watch prices paid), housing starts and import prices, then pending home sales at 9:00 AM. Micron and Nike report after the close. The BOJ decides Thursday night CT."
+      ],
+      "simple": "Stocks had their best day in weeks. Chipmakers led after Micron, a memory-chip company, won a big Apple order, and the Dow ended a five-day losing streak. Long-term Treasury yields (the interest the government pays to borrow for 10–30 years) moved up because pricier oil and rising business costs hint that inflation may not cool soon. That keeps pressure on mortgage and loan rates even as the economy slows. Gold fell because a strong dollar makes it more expensive for foreign buyers and because higher rates make non-interest-paying gold less attractive. Copper, which tracks factory demand, kept recovering from a one-year low.",
+      "sources": [
+        {
+          "name": "CNBC (closing levels)",
+          "url": "https://www.cnbc.com/2026/12/15/stock-market-today-live-updates.html"
+        },
+        {
+          "name": "Anchorage Daily News/AP (yields midday)",
+          "url": "https://www.adn.com/business-economy/2026/12/16/wall-street-wobbles-in-mixed-trading-a-day-after-the-dow-lost-all-of-its-gain-for-2026/"
+        },
+        {
+          "name": "Trading Economics (yields)",
+          "url": "https://tradingeconomics.com/united-states/government-bond-yield"
+        },
+        {
+          "name": "GV Wire/Reuters (long yields up)",
+          "url": "https://gvwire.com/2026/12/16/us-stocks-inch-higher-with-tech-longer-dated-us-treasury-yields-up/"
+        },
+        {
+          "name": "FXStreet (gold, DXY)",
+          "url": "https://www.fxstreet.com/news/gold-slips-over-1-as-us-dollar-hits-fresh-21-month-high-202612161100"
+        },
+        {
+          "name": "Investing.com India (copper, silver, platinum)",
+          "url": "https://in.investing.com/news/commodities-news/gold-falls-as-dollar-hovers-near-21month-high-amid-further-fed-tightening-bets-5755682"
+        },
+        {
+          "name": "FinanceFeeds (oil)",
+          "url": "https://financefeeds.com/oil-price-today-brent-85-wednesday-rebounds-after-surprise-us-stock-draw-bull-90-bear-82/"
+        },
+        {
+          "name": "Benzinga (Apple/Micron)",
+          "url": "https://benzinga.com/trading-ideas/movers/26/12/64209847/apple-stock-falls-despite-micron-memory-deal"
+        },
+        {
+          "name": "Investing.com (Lennar preview)",
+          "url": "https://www.investing.com/news/earnings/lennar-earnings-in-focus-as-housing-market-tests-homebuilders-limits-93CH-5090350"
+        },
+        {
+          "name": "Gotrade (Thursday calendar)",
+          "url": "https://www.heygotrade.com/en/news/weekly-economic-outlook-2026-12-14/"
+        }
+      ]
+    },
+    {
       "at": "2026-12-16T18:16:41Z",
       "label": "Midday",
       "headline": "Stocks recovered to a tech-led gain (Nasdaq ≈+1%, S&P ≈+0.5%) as Micron jumped on an $8.5B Apple deal, while oil rallied ≈2–3% on a surprise crude draw and new Gulf tanker attacks; a strong 17-week bill auction and a cautious Bowman left Fed pricing unchanged.",
@@ -486,5 +533,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-16T18:16:41Z"
+  "updatedAt": "2026-12-16T21:17:18Z"
 }
