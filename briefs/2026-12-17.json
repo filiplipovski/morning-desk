@@ -11,105 +11,105 @@
     "Metals bounce off the lows. Spot gold fell ≈2.3% to ≈$3,621 Wednesday, a two-week low, and is back to ≈$3,676–3,683. Silver is ≈$43.2 (+1.5%). LME copper is ≈$11,695 after Tuesday's 12-month low of $11,490.50, with US warehouse stocks at ≈823,000 t weighing on it.",
     "Corporate tape: Lennar fell ≈8–10% after hours on adjusted EPS of $0.79 vs $1.43 and revenue of $7.65B (−14% y/y). It guided FY27 deliveries to ≈70,000 vs 77,670, and its CEO said the market has 'materially deteriorated.' That's a housing and consumer-credit warning for banks already in a bear market (KBW −24.6% from August peak as of Dec 15). Lutnick testifies on Nvidia chip leakage at 8:00 AM CT, and Micron (Bloomberg consensus EPS $38.38, revenue $62.16B) and Nike report after the close."
   ],
-  "markets_asof": "Pre-market ≈6:15 AM CT (indices/yields/copper = Wed close unless noted)",
+  "markets_asof": "Post-open ≈8:45–9:15 AM CT (snapshots; sources differ)",
   "markets": [
     {
-      "label": "S&P 500 fut",
-      "value": "—",
-      "change": "≈+0.9% to +1.25%",
+      "label": "S&P 500",
+      "value": "≈7,055",
+      "change": "+1.17%",
       "dir": "up",
-      "note": "Cash closed 6,974.08 (+1.17%)"
+      "note": "At open (Reuters)"
     },
     {
-      "label": "Nasdaq-100 fut",
-      "value": "—",
-      "change": "≈+1.4% to +1.9%",
+      "label": "Nasdaq Comp",
+      "value": "≈23,881",
+      "change": "+1.85%",
       "dir": "up",
-      "note": "Comp closed 23,448.50 (+1.48%)"
+      "note": "At open; chips lead"
     },
     {
-      "label": "Dow fut",
+      "label": "Dow",
       "value": "—",
-      "change": "≈+0.3% to +0.6%",
+      "change": "+0.65%",
       "dir": "up",
-      "note": "Cash closed 47,916.42 (+0.43%)"
+      "note": "At open"
     },
     {
       "label": "Russell 2000",
       "value": "2,606.77",
-      "change": "+0.82%",
-      "dir": "up",
-      "note": "Wed close"
+      "change": "—",
+      "dir": "flat",
+      "note": "Wed close; not refreshed"
     },
     {
       "label": "UST 2Y",
-      "value": "≈4.68–4.71%",
-      "change": "≈flat",
-      "dir": "flat",
-      "note": "Wed close; sources differ"
+      "value": "≈4.746%",
+      "change": "+3bp",
+      "dir": "up",
+      "note": "CNBC, early session"
     },
     {
       "label": "UST 10Y",
-      "value": "≈4.87–4.90%",
-      "change": "≈+3 to +6bp",
+      "value": "≈4.943%",
+      "change": "+5bp",
       "dir": "up",
-      "note": "Reuters 4.871%; TE 4.90%"
+      "note": "CNBC, early session"
     },
     {
       "label": "UST 30Y",
-      "value": "≈5.29–5.30%",
-      "change": "≈+5bp",
-      "dir": "up",
-      "note": "2s10s ≈19bp"
+      "value": "—",
+      "change": "—",
+      "dir": "flat",
+      "note": "Not confirmed; Wed ≈5.29–5.30%"
     },
     {
       "label": "Fed funds",
       "value": "4.00–4.25%",
-      "change": "Jan 27 hike ≈80–83%",
+      "change": "Jan hike odds —",
       "dir": "flat",
-      "note": "CME FedWatch"
+      "note": "Morning ≈80–83%; not refreshed"
     },
     {
       "label": "WTI / Brent",
-      "value": "≈$79.9 / ≈$87.8–88.1",
-      "change": "≈+1.9% / +1.8%",
+      "value": "≈$79–80+ / ≈$88.9",
+      "change": "≈+3%",
       "dir": "up",
-      "note": "Wed settles $78.34 / $86.18"
+      "note": "Sources differ"
     },
     {
       "label": "Gold (spot)",
-      "value": "≈$3,676–3,683",
-      "change": "rebound",
+      "value": "≈$3,682–3,700",
+      "change": "+0.7% to +1.4%",
       "dir": "up",
-      "note": "Wed low ≈$3,621 (2-wk low)"
+      "note": "Weaker dollar"
     },
     {
       "label": "Silver (spot)",
-      "value": "$43.19",
-      "change": "+1.51%",
+      "value": "≈$43.31",
+      "change": "+2%",
       "dir": "up",
-      "note": "6:00 AM ET"
+      "note": "3-day high ≈$43.5"
     },
     {
       "label": "LME copper",
-      "value": "≈$11,695/t",
-      "change": "+0.8%",
+      "value": ">$12,000/t",
+      "change": "up",
       "dir": "up",
-      "note": "Wed; Tue low $11,490.50"
+      "note": "Single source; off 1-yr low"
     },
     {
-      "label": "DXY",
-      "value": "≈106.25",
-      "change": "off 21-mo high",
+      "label": "Dollar",
+      "value": "—",
+      "change": "BBDXY −0.3%",
       "dir": "down",
-      "note": "Wed high ≈106.59"
+      "note": "After BoE hold"
     },
     {
-      "label": "VIX",
-      "value": "23.77",
-      "change": "−6.4%",
+      "label": "GBP/USD",
+      "value": "≈1.2745",
+      "change": "≈−0.1%",
       "dir": "down",
-      "note": "Wed close"
+      "note": "Dipped to ≈1.2715 on BoE hold"
     }
   ],
   "calendar": [
@@ -415,5 +415,54 @@
     }
   ],
   "caveats": "WebFetch was blocked for every news site this run, so all figures come from search-result summaries of the cited outlets and should be read as approximate. Pre-market futures moves vary by timestamp, so ranges are shown. Treasury closes differ between Reuters (10Y 4.871%) and Trading Economics (4.90%). The BoE decision (6:00 AM CT) was not confirmed at publish time. WSJ and NYT items are from Reuters press digests, headline feeds and other outlets' coverage; Chicago items use Crain's headline alerts and the Daily Herald, since no Tribune business story could be retrieved. No Thursday copper, platinum or KBW index figures were found.",
-  "updates": []
+  "updates": [
+    {
+      "at": "2026-12-17T15:17:00Z",
+      "label": "Post-open",
+      "headline": "The BoE surprised with a 5-4 hold while the ECB hiked to 2.75%, and US data split (claims 181K vs 195K, Philly Fed 2.3 vs ≈12, starts 1.191M vs ≈1.25M) — yields still rose (10Y ≈4.94%) and chips led a ≈1.2% S&P open.",
+      "points": [
+        "Correction to the morning brief: the BoE did NOT hike. It held Bank Rate at 4.00% on a 5-4 vote (four wanted 4.25%) despite ≈80% hike pricing, citing softer energy prices; it flagged February as possible. Cable dipped ≈$1.2780→1.2715 and settled ≈$1.2745. The ECB hiked as expected, deposit rate 2.50%→2.75% (third hike this year), with Lagarde calling the energy shock 'more persistent.'",
+        "7:30 AM data: initial claims 181K vs ≈195K (prior revised 195K); 4-wk avg 187K is the lowest since June 1969; continuing ≈1.683M. Philly Fed 2.3 vs ≈12 (prior 6.3), but new orders +22 pts to 21.5, prices paid 51.3 (from 58.2) and prices received halved to 23.2. Housing starts −7.1% to 1.191M vs ≈1.25–1.26M; single-family 786K (lowest since May 2020); permits −8.2% to 1.191M.",
+        "Rates (CNBC, early session): 10Y ≈4.943% (+5bp), 2Y ≈4.746% (+3bp) — mild bear steepening as the hot labor read and oil outweigh weak housing and softer Philly Fed prices. 30Y and updated FedWatch January odds not confirmed; morning's ≈80–83% hike pricing likely firm given claims.",
+        "Stocks open higher on chips (Reuters): S&P ≈7,055 (+1.17%), Nasdaq ≈23,881 (+1.85%), Dow +0.65%. Bloomberg dollar index −0.3% after the BoE hold. Gold ≈$3,682–3,700 (+0.7–1.4%), silver ≈$43.3 (+2%), LME copper reported back above $12,000/t (single source). Brent ≈$88.9, WTI ≈$79–80+ (sources differ).",
+        "Still ahead: Lutnick hearing (8:00 AM; no substantive readout found yet), pending home sales 9:00 AM, Micron/Nike after the close, BOJ tonight."
+      ],
+      "simple": "The Bank of England chose not to raise interest rates even though traders were betting it would, while the European Central Bank did raise them. In the US, very few people filed for unemployment (a sign the job market is tight), but homebuilding and a Philadelphia-area factory survey came in weak. A tight job market makes the Fed more likely to raise rates in January, so Treasury yields (the interest the US government pays to borrow) ticked up — which keeps mortgage and loan costs high, the very thing hurting housing.",
+      "sources": [
+        {
+          "name": "Mortgage Solutions (BoE)",
+          "url": "https://www.mortgagesolutions.co.uk/mortgage-news/2026/12/17/bank-of-england-narrowly-votes-to-hold-base-rate/"
+        },
+        {
+          "name": "AP via News4Jax (ECB)",
+          "url": "https://www.news4jax.com/business/2026/12/17/european-central-bank-raises-rates-by-a-quarter-point-to-contain-inflation-from-iran-war/"
+        },
+        {
+          "name": "FXStreet (claims)",
+          "url": "https://www.fxstreet.com/news/united-states-weekly-initial-jobless-claims-decline-to-181k-vs-194k-expected-202612171333"
+        },
+        {
+          "name": "Philadelphia Fed",
+          "url": "https://www.philadelphiafed.org/surveys-and-data/regional-economic-analysis/mbos-2026-12"
+        },
+        {
+          "name": "Reuters via WNCY (housing starts)",
+          "url": "https://wncy.com/2026/12/17/us-single-family-housing-starts-dive-to-6-1-2-year-low-in-november/"
+        },
+        {
+          "name": "CNBC (Treasuries)",
+          "url": "https://www.cnbc.com/2026/12/17/treasury-yields-bonds-fed.html"
+        },
+        {
+          "name": "Reuters via Investing.com (open)",
+          "url": "https://www.investing.com/news/stock-market-news/wall-st-opens-higher-on-chips-boost-lutnick-testimony-in-focus-5092970"
+        },
+        {
+          "name": "investingLive (FX/metals)",
+          "url": "https://investinglive.com/news/investinglive-european-session-wrap-boe-surprises-with-a-hold-stocks-surge-as-dollar-retreats/"
+        }
+      ]
+    }
+  ],
+  "updatedAt": "2026-12-17T15:17:00Z"
 }
