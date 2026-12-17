@@ -11,91 +11,91 @@
     "Metals bounce off the lows. Spot gold fell ≈2.3% to ≈$3,621 Wednesday, a two-week low, and is back to ≈$3,676–3,683. Silver is ≈$43.2 (+1.5%). LME copper is ≈$11,695 after Tuesday's 12-month low of $11,490.50, with US warehouse stocks at ≈823,000 t weighing on it.",
     "Corporate tape: Lennar fell ≈8–10% after hours on adjusted EPS of $0.79 vs $1.43 and revenue of $7.65B (−14% y/y). It guided FY27 deliveries to ≈70,000 vs 77,670, and its CEO said the market has 'materially deteriorated.' That's a housing and consumer-credit warning for banks already in a bear market (KBW −24.6% from August peak as of Dec 15). Lutnick testifies on Nvidia chip leakage at 8:00 AM CT, and Micron (Bloomberg consensus EPS $38.38, revenue $62.16B) and Nike report after the close."
   ],
-  "markets_asof": "12:16 PM CT (midday)",
+  "markets_asof": "Close 3:15 PM CT (commodities ≈8:50 AM CT snapshot)",
   "markets": [
     {
       "label": "S&P 500",
-      "value": "≈7,167",
-      "change": "+2.77%",
+      "value": "≈7,174–7,190",
+      "change": "≈+2.9–3.1%",
       "dir": "up",
-      "note": "Midday (The Fly)"
+      "note": "Best day since Nov; sources differ"
     },
     {
       "label": "Nasdaq Comp",
-      "value": "≈24,305",
-      "change": "+3.65%",
+      "value": "≈24,350+",
+      "change": "≈+4%",
       "dir": "up",
-      "note": "SOX ≈+5.6%; NVDA ≈+10%"
+      "note": "NVDA ≈+10%; SOX ≈+6%"
     },
     {
       "label": "Dow",
-      "value": "≈48,826",
-      "change": "+1.90%",
+      "value": "≈48,867",
+      "change": "≈+2.0%",
       "dir": "up",
-      "note": "+910 pts"
+      "note": "+≈950 pts (Benzinga)"
     },
     {
       "label": "Russell 2000",
-      "value": "—",
-      "change": "—",
-      "dir": "flat",
-      "note": "Not confirmed intraday"
+      "value": "≈2,643",
+      "change": "≈+1.4%",
+      "dir": "up",
+      "note": "Late intraday; lagged megacaps"
     },
     {
       "label": "UST 2Y",
-      "value": "≈4.74–4.76%",
+      "value": "≈4.75%",
       "change": "+3bp",
       "dir": "up",
-      "note": "Sources differ"
+      "note": "Last confirmed reading"
     },
     {
       "label": "UST 10Y",
-      "value": "≈4.94–4.98%",
-      "change": "+4 to +8bp",
+      "value": "≈4.975%",
+      "change": "+8bp",
       "dir": "up",
-      "note": "Sources differ"
+      "note": "CNBC; session high area"
     },
     {
       "label": "UST 30Y",
-      "value": "—",
+      "value": "≈5.37%",
       "change": "—",
-      "dir": "flat",
-      "note": "Not confirmed"
+      "dir": "up",
+      "note": "Single source"
     },
     {
       "label": "Fed funds",
       "value": "4.00–4.25%",
-      "change": "Jan hike ≈80–83%",
+      "change": "Jan hike ≈80%+",
       "dir": "flat",
-      "note": "Mar ≈56%; Hammack hawkish"
+      "note": "Hammack: 'a few more' 2027 hikes"
     },
     {
       "label": "WTI / Brent",
-      "value": "— / ≈$88.9",
-      "change": "—",
-      "dir": "flat",
-      "note": "Not refreshed since open; Wed settle $78.34 / $86.18"
+      "value": "≈$81.3 / ≈$88.9",
+      "change": "+3.7% / +3.2%",
+      "dir": "up",
+      "note": "Morning snapshot, not settles"
     },
     {
-      "label": "Gold (spot)",
-      "value": "≈$3,650–3,700",
-      "change": "up",
+      "label": "Gold (COMEX)",
+      "value": "≈$3,692",
+      "change": "+1.5%",
       "dir": "up",
-      "note": "Kitco; capped by Fed talk"
+      "note": "Morning snapshot"
     },
     {
-      "label": "Silver (spot)",
-      "value": "≈$43.25",
-      "change": "+2.05%",
+      "label": "Silver (COMEX)",
+      "value": "≈$43.6",
+      "change": "+4.4%",
       "dir": "up",
-      "note": "FXStreet"
+      "note": "Morning snapshot"
     },
     {
-      "label": "LME copper",
-      "value": "≈$11,957/t",
-      "change": "+2.7%",
+      "label": "Copper (COMEX)",
+      "value": "≈$5.44/lb",
+      "change": "+2.8%",
       "dir": "up",
-      "note": "ADMIS; COMEX ≈$5.44/lb"
+      "note": "LME ≈$11,957/t midday"
     },
     {
       "label": "Dollar",
@@ -105,11 +105,11 @@
       "note": "After BoE hold"
     },
     {
-      "label": "Pending home sales",
-      "value": "62.7",
-      "change": "−0.6% m/m",
-      "dir": "down",
-      "note": "Record low; −18.8% y/y"
+      "label": "Micron FQ1",
+      "value": "$63.61B rev",
+      "change": "EPS $39.93",
+      "dir": "up",
+      "note": "Beat; FQ2 guide $68B ±1.5B"
     }
   ],
   "calendar": [
@@ -417,6 +417,53 @@
   "caveats": "WebFetch was blocked for every news site this run, so all figures come from search-result summaries of the cited outlets and should be read as approximate. Pre-market futures moves vary by timestamp, so ranges are shown. Treasury closes differ between Reuters (10Y 4.871%) and Trading Economics (4.90%). The BoE decision (6:00 AM CT) was not confirmed at publish time. WSJ and NYT items are from Reuters press digests, headline feeds and other outlets' coverage; Chicago items use Crain's headline alerts and the Daily Herald, since no Tribune business story could be retrieved. No Thursday copper, platinum or KBW index figures were found.",
   "updates": [
     {
+      "at": "2026-12-17T21:16:48Z",
+      "label": "Close",
+      "headline": "Stocks closed near the day's highs (S&P ≈+2.9–3.1%, Nasdaq ≈+4%, best day since November) while the 10Y rose ≈8bp to ≈4.975%, and Micron then beat with $63.6B revenue and a $68B guide. Equities and rates are pricing two different stories going into BOJ and triple witching.",
+      "points": [
+        "Close (Benzinga, Yahoo Finance; final prints not fully confirmed): S&P 500 ≈7,174–7,190 (≈+2.9–3.1%, from 6,974), Dow ≈48,867 (+≈950 pts, ≈+2%), Nasdaq ≈+4% (≈24,350+). Nvidia finished ≈+10%, still about half its October high. The Russell 2000 lagged at ≈+1.4% intraday (2,643), so this was a megacap/semis squeeze, not a broad reflation trade. One CNBC TV18 tally shows smaller gains (S&P +1.4%) and conflicts with the others.",
+        "Rates finished at the day's worst: 10Y ≈4.975% (+8bp, CNBC), 30Y ≈5.37%, 2Y last confirmed ≈4.75% (+3bp). That is bear steepening on 181K claims, Hammack's 'a few more' 2027 hikes, the ECB hike and oil, despite record-low pending home sales and 6½-year-low single-family starts. Jan hike odds stay ≈80%+ (not re-confirmed after the close).",
+        "Commodities (no settles found; ≈9:50 AM ET COMEX snapshot): WTI ≈$81.3 (+3.7%), Brent ≈$88.9 (+3.2%), gold ≈$3,692 (+1.5%), silver ≈$43.6 (+4.4%), copper ≈$5.44/lb (+2.8%). The dollar stayed softer after the BoE hold. Correction: the morning brief's WTI/Brent tile used Wednesday's settles, and crude has since gained ≈$3.",
+        "Micron FQ1'27 (company release via StockTitan): revenue $63.61B vs ≈$62.3B consensus, non-GAAP EPS $39.93 vs ≈$38.50, FQ2 revenue guide $68.0B ±$1.5B (Street had been near ≈$61.5B for FQ1). After-hours reaction not yet confirmed. Nike reports at ≈3:15 PM CT; consensus EPS ≈$0.37–0.39 on revenue ≈$11.1B (−≈10.6% y/y).",
+        "Tomorrow (Fri Dec 18): BOJ decision overnight (+25bp to 1.50% expected), final UMich sentiment 9:00 AM CT (prelim 55.7), current account, Carnival/Darden earnings, quarterly triple witching. No Fed speakers were found. PCE is Wed Dec 23."
+      ],
+      "simple": "Stock prices jumped about 3% today, mostly because computer-chip companies like Nvidia rallied after Washington signaled it won't block more chip sales to China. Bond investors, though, pushed long-term interest rates higher because jobs remain plentiful and a Fed official says rates must rise more next year. That leaves stocks betting on tech profits while bonds bet on tighter money, and one of the two is likely wrong. Micron, a memory-chip maker, reported sales above forecasts after the close, which supports the tech side.",
+      "sources": [
+        {
+          "name": "Benzinga (close)",
+          "url": "https://www.benzinga.com/markets/equities/26/12/64265499/stock-market-today-nvidia-trump-china-chips-sp500-best-day"
+        },
+        {
+          "name": "Yahoo Finance (live)",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html"
+        },
+        {
+          "name": "CNBC (Treasuries)",
+          "url": "https://www.cnbc.com/2026/12/17/treasury-yields-bonds-fed.html"
+        },
+        {
+          "name": "TLDR Daily News (30Y)",
+          "url": "https://tldrdailynews.com/news/business/economy/us-treasury-yields-climb-for-second-day-amid-oil-spike-and-fed-hike-expectations-9qltfwahel"
+        },
+        {
+          "name": "StockTitan (Micron release)",
+          "url": "https://www.stocktitan.net/news/MU/micron-technology-inc-reports-record-results-for-the-first-quarter-qjlfmydl3gzl.html"
+        },
+        {
+          "name": "COMEX Live (commodities snapshot)",
+          "url": "https://comexlive.org/"
+        },
+        {
+          "name": "Zacks (Wed closes)",
+          "url": "https://www.zacks.com/stock/news/3046878/stock-market-news-for-dec-17-2026"
+        },
+        {
+          "name": "Investing.com (Fri calendar)",
+          "url": "https://uk.investing.com/news/stock-market-news/consumer-sentiment-and-current-account-data-headline-fridays-us-economic-slate-93CH-5042566"
+        }
+      ]
+    },
+    {
       "at": "2026-12-17T18:16:40Z",
       "label": "Midday",
       "headline": "The chip rebound has turned into a broad rally (S&P ≈+2.8%, Nasdaq ≈+3.7%, Nvidia ≈+10%) even as Cleveland Fed's Hammack calls for 'a few more' 2027 hikes and pending home sales hit a record low, so stocks are ignoring the hawkish rates backdrop for now.",
@@ -511,5 +558,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-17T18:16:40Z"
+  "updatedAt": "2026-12-17T21:16:48Z"
 }
