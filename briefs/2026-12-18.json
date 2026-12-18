@@ -11,105 +11,105 @@
     "Commodities: WTI settled +4.05% at $81.51 on tanker strikes, and Brent is ≈$88.9. Gold is ≈$3,672 (−0.6%), heading for a second weekly loss and down ≈15% YTD as hike bets and a DXY near 105.8 outweigh central-bank buying. COMEX copper is ≈$5.34/lb, near its $5.22 52-week low.",
     "Today: no top-tier data. Final UMich sentiment (9:00 AM CT) and the inflation-expectation components are the only macro print. Most of the risk is in the plumbing: quarterly triple witching plus the S&P/Nasdaq-100 rebalance at the close. Next up: PCE on Wed Dec 23 and the FOMC on Jan 26–27."
   ],
-  "markets_asof": "Post-open ≈8:45 AM CT (opening prints; some tiles noted as earlier quotes)",
+  "markets_asof": "≈11:10 AM CT (midday prints; some tiles are earlier quotes, noted)",
   "markets": [
     {
       "label": "S&P 500",
-      "value": "≈7,197",
-      "change": "≈flat",
-      "dir": "flat",
-      "note": "Opening print; Thu close 7,196.60"
+      "value": "7,311.83",
+      "change": "+1.60%",
+      "dir": "up",
+      "note": "11:07 AM CT"
     },
     {
       "label": "Nasdaq Comp",
-      "value": "≈24,370",
-      "change": "≈−0.2%",
-      "dir": "down",
-      "note": "Micron ≈−7.6% drags"
+      "value": "24,794.18",
+      "change": "+1.53%",
+      "dir": "up",
+      "note": "Micron ≈−7.7% absorbed"
     },
     {
       "label": "Dow",
-      "value": "49,158.93",
-      "change": "+0.38%",
+      "value": "49,815.58",
+      "change": "+1.72%",
       "dir": "up",
-      "note": "+185 pts at the open"
+      "note": "≈185 pts from 50K"
     },
     {
       "label": "Russell 2000",
-      "value": "2,667.86",
-      "change": "—",
-      "dir": "flat",
-      "note": "Thu close; no fresh quote"
+      "value": "≈2,680–2,693",
+      "change": "≈+0.5–0.9%",
+      "dir": "up",
+      "note": "Early-session quotes only"
     },
     {
       "label": "UST 2Y",
-      "value": "≈4.80%",
-      "change": "flat",
+      "value": "≈4.81%",
+      "change": "—",
       "dir": "flat",
-      "note": "CNBC morning"
+      "note": "Thu close; no fresh midday quote"
     },
     {
       "label": "UST 10Y",
-      "value": "≈4.97–4.98%",
-      "change": "≈+1bp",
+      "value": "≈4.98%",
+      "change": "≈−1bp",
       "dir": "flat",
-      "note": "Holding under 5%"
+      "note": "Investing.com; Thu 4.99%"
     },
     {
       "label": "UST 30Y",
-      "value": "≈5.37%",
-      "change": "flat",
+      "value": "≈5.38%",
+      "change": "—",
       "dir": "flat",
-      "note": "CNBC morning"
+      "note": "Thu close; no fresh midday quote"
     },
     {
       "label": "Fed funds",
       "value": "4.00–4.25%",
       "change": "Jan hike ≈87%",
       "dir": "flat",
-      "note": "UMich expectations eased"
+      "note": "Last FedWatch read; not refreshed"
     },
     {
       "label": "WTI",
-      "value": "$81.51",
-      "change": "+4.05%",
+      "value": "≈$82.05",
+      "change": "+0.7%",
       "dir": "up",
-      "note": "Thu settle; no fresh quote found"
+      "note": "Gulf tanker attacks"
     },
     {
       "label": "Brent",
-      "value": "≈$88.9",
-      "change": "—",
-      "dir": "flat",
-      "note": "Overnight quote"
+      "value": "≈$90.56",
+      "change": "+1.0%",
+      "dir": "up",
+      "note": "Back above $90"
     },
     {
       "label": "Gold (spot)",
-      "value": "≈$3,651",
-      "change": "≈−1.2%",
+      "value": "≈$3,650",
+      "change": "≈−1.4%",
       "dir": "down",
-      "note": "Range $3,643–3,712"
+      "note": "2nd weekly loss on track"
     },
     {
       "label": "Silver (spot)",
-      "value": "≈$42.5",
-      "change": "−2.4%",
+      "value": "≈$42.74",
+      "change": "≈−1.4–1.9%",
       "dir": "down",
-      "note": "Day's underperformer"
+      "note": "Kitco 11:37 AM CT"
     },
     {
       "label": "Copper (LME 3M)",
       "value": "≈$11,965/t",
       "change": "—",
       "dir": "down",
-      "note": "Range $11,925–12,078"
+      "note": "Early quote; not refreshed"
     },
     {
       "label": "Dollar index",
       "value": "≈105.8",
       "change": "—",
       "dir": "up",
-      "note": "Firm; not refreshed since pre-market"
+      "note": "Firm; not refreshed"
     }
   ],
   "calendar": [
@@ -389,6 +389,45 @@
   "caveats": "WSJ, NYT and the Chicago Tribune were not directly accessible. Stories in those buckets are drawn from CNBC, Crain's, Bloomberg headlines and digests covering the same news, and every outlet used is named. Direct page fetches were blocked this run, so all figures come from search snapshots. Treasury, gold, silver, copper, Brent and DXY levels are approximate overnight quotes, not settles. FedWatch odds come from a secondary source. The record options-expiry notional is an unverified estimate. Index closes are confirmed across 3+ outlets.",
   "updates": [
     {
+      "at": "2026-12-18T18:16:50Z",
+      "label": "Midday",
+      "headline": "The dip got bought: by 11 AM CT the S&P was +1.6% above 7,300 and the Dow was within ≈185 points of 50,000, even with Micron ≈−8% and the 10Y pinned at ≈4.98%. Bonds and metals still aren't joining the equity rally.",
+      "points": [
+        "Indices at ≈11:07 AM CT: Dow 49,815.58 (+1.72%), S&P 500 7,311.83 (+1.60%), Nasdaq 24,794.18 (+1.53%), with ≈92% of S&P names higher (TheStreet). That's a reversal from the flat/down open. Software and megacaps are absorbing Micron's ≈−7.7% (≈$788–794). The morning's 'Thursday rally gets tested' thesis was tested, and it held.",
+        "Rates aren't moving: 10Y ≈4.98% (Investing.com/CNBC), versus Thursday's close of 4.99% (2Y 4.81%, 30Y 5.38%). Equities rallying while yields hold near 5% means the market is pricing growth, not Fed relief. No fresh FedWatch print was found. Last reading: Jan hike ≈87%.",
+        "Metals are still offered: spot gold ≈$3,650 (−1.4%, per USAGOLD), on track for a second weekly loss despite a reported 76% surge in Indian physical imports. Silver ≈$42.74 (Kitco, 11:37 AM CT), down ≈1.4–1.9%.",
+        "Oil reversed overnight weakness: WTI ≈$82.05 (+0.7%) and Brent ≈$90.56 (+1.0%) after four tanker incidents in the Gulf (UKMTO). That's ≈+7% over two sessions from Monday's four-month lows, and it keeps the inflation-expectations side of the hike case alive.",
+        "No bank M&A or major deal headlines found today. Still ahead: the ≈$7.6T triple-witching and S&P/Nasdaq-100 rebalance close at 3:00 PM CT. A heavy MOC auction could exaggerate the last-hour moves."
+      ],
+      "simple": "Stocks shook off a bad report from Micron (a big memory-chip maker) and rose more than 1.5%, as buyers moved into other tech and most of the market. But the 10-year Treasury yield (the interest the government pays to borrow for 10 years, which sets mortgage and loan rates) stayed near 5%, so borrowing isn't getting any cheaper. Gold is falling because high yields and a strong dollar make a metal that pays no interest less attractive. Oil is rising on attacks on tankers, which could keep inflation, and the Fed's rate-hike plans, on the table.",
+      "sources": [
+        {
+          "name": "Motley Fool (midday indices)",
+          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/18/stock-market-midday-dec-18-market-rise-makes-santa-rally-seem-possible-blackberry-soars-14/"
+        },
+        {
+          "name": "RuntimeWire (S&P +1.6%, Micron)",
+          "url": "https://runtimewire.com/article/s-p-500-jumps-1-6-as-ai-stocks-shrug-off-micron-s-7-7-slide"
+        },
+        {
+          "name": "CEO Economy (Thu yields)",
+          "url": "https://ceoeconomy.com/article/markets-wrap-2026-12-17"
+        },
+        {
+          "name": "USAGOLD (gold)",
+          "url": "https://www.usagold.com/daily-precious-metals-market-report-december-18-2026/"
+        },
+        {
+          "name": "Kitco (silver)",
+          "url": "https://www.kitco.com/charts/silver"
+        },
+        {
+          "name": "Arbiterz (oil)",
+          "url": "https://arbiterz.com/oil-prices-today-brent-reaches-90-56-wti-climbs-to-82-05"
+        }
+      ]
+    },
+    {
       "at": "2026-12-18T15:16:42Z",
       "label": "Post-open",
       "headline": "Rotation, not a reversal: the Dow opened +0.4% while Micron fell ≈8% and dragged the Nasdaq, and a softer UMich inflation read gave bonds a little relief as the 10Y holds just under 5%.",
@@ -428,5 +467,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-18T15:16:42Z"
+  "updatedAt": "2026-12-18T18:16:50Z"
 }
