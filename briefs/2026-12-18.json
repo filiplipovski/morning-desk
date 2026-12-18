@@ -11,28 +11,28 @@
     "Commodities: WTI settled +4.05% at $81.51 on tanker strikes, and Brent is ≈$88.9. Gold is ≈$3,672 (−0.6%), heading for a second weekly loss and down ≈15% YTD as hike bets and a DXY near 105.8 outweigh central-bank buying. COMEX copper is ≈$5.34/lb, near its $5.22 52-week low.",
     "Today: no top-tier data. Final UMich sentiment (9:00 AM CT) and the inflation-expectation components are the only macro print. Most of the risk is in the plumbing: quarterly triple witching plus the S&P/Nasdaq-100 rebalance at the close. Next up: PCE on Wed Dec 23 and the FOMC on Jan 26–27."
   ],
-  "markets_asof": "≈11:10 AM CT (midday prints; some tiles are earlier quotes, noted)",
+  "markets_asof": "≈3:15 PM CT (late-session prints; final close not yet published — some tiles are earlier quotes, noted)",
   "markets": [
     {
       "label": "S&P 500",
-      "value": "7,311.83",
-      "change": "+1.60%",
+      "value": "7,292.94",
+      "change": "+1.34%",
       "dir": "up",
-      "note": "11:07 AM CT"
+      "note": "Late Reuters print; not final"
     },
     {
       "label": "Nasdaq Comp",
-      "value": "24,794.18",
-      "change": "+1.53%",
+      "value": "24,798.46",
+      "change": "+1.55%",
       "dir": "up",
-      "note": "Micron ≈−7.7% absorbed"
+      "note": "Late print; MU ≈−6.4%"
     },
     {
       "label": "Dow",
-      "value": "49,815.58",
-      "change": "+1.72%",
+      "value": "49,605.84",
+      "change": "+1.29%",
       "dir": "up",
-      "note": "≈185 pts from 50K"
+      "note": "Faded from 49,815 midday"
     },
     {
       "label": "Russell 2000",
@@ -50,10 +50,10 @@
     },
     {
       "label": "UST 10Y",
-      "value": "≈4.98%",
-      "change": "≈−1bp",
+      "value": "≈4.97%",
+      "change": "≈−2bp",
       "dir": "flat",
-      "note": "Investing.com; Thu 4.99%"
+      "note": "CNBC; Thu 4.99%"
     },
     {
       "label": "UST 30Y",
@@ -65,9 +65,9 @@
     {
       "label": "Fed funds",
       "value": "4.00–4.25%",
-      "change": "Jan hike ≈87%",
+      "change": "Jan hike ≈80–86%",
       "dir": "flat",
-      "note": "Last FedWatch read; not refreshed"
+      "note": "FedWatch/Kalshi range"
     },
     {
       "label": "WTI",
@@ -85,17 +85,17 @@
     },
     {
       "label": "Gold (spot)",
-      "value": "≈$3,650",
-      "change": "≈−1.4%",
+      "value": "≈$3,651",
+      "change": "≈−1.65%",
       "dir": "down",
-      "note": "2nd weekly loss on track"
+      "note": "≈−2% on week"
     },
     {
       "label": "Silver (spot)",
-      "value": "≈$42.74",
+      "value": "≈$42.5–42.7",
       "change": "≈−1.4–1.9%",
       "dir": "down",
-      "note": "Kitco 11:37 AM CT"
+      "note": "Not refreshed after midday"
     },
     {
       "label": "Copper (LME 3M)",
@@ -389,6 +389,45 @@
   "caveats": "WSJ, NYT and the Chicago Tribune were not directly accessible. Stories in those buckets are drawn from CNBC, Crain's, Bloomberg headlines and digests covering the same news, and every outlet used is named. Direct page fetches were blocked this run, so all figures come from search snapshots. Treasury, gold, silver, copper, Brent and DXY levels are approximate overnight quotes, not settles. FedWatch odds come from a secondary source. The record options-expiry notional is an unverified estimate. Index closes are confirmed across 3+ outlets.",
   "updates": [
     {
+      "at": "2026-12-18T21:16:40Z",
+      "label": "Close",
+      "headline": "Final closing prints weren't published yet when this ran at 3:15 PM CT. The last afternoon read (Reuters) had the Dow +1.3% at 49,606: the 50,000 test faded from midday, but all three indexes were set for weekly gains. Bonds and gold ended the week on the defensive.",
+      "points": [
+        "Latest index print found (Reuters via Investing.com, afternoon, before the final close): Dow 49,605.84 (+631.88, +1.29%), S&P 500 7,292.94 (+1.34%), Nasdaq 24,798.46 (+1.55%). That's below the ≈11 AM highs (Dow 49,815, ≈185 pts from 50K). The Dow and S&P were on track for their first weekly gain in three weeks. Micron finished the day ≈−6.4% after trading near −8%, and Nvidia was +1%.",
+        "Triple witching and the S&P/Nasdaq-100 rebalance (≈$7.6T notional, per Citi estimates) cleared at the 3:00 PM CT close. No final volume or MOC imbalance numbers were found yet. The morning thesis that Thursday's rally would get tested held: the open sagged, the dip was bought, and the market faded a bit into the expiry.",
+        "Rates finished the week close to 5%: the 10Y was ≈4.97% (CNBC, unchanged on the day) versus 4.99% on Thursday. Odds of a January hike are ≈80–86% depending on the source (FedWatch ≈80% Thursday, Kalshi 85%). No Fed speakers, auctions or late-day surprises.",
+        "Gold was ≈$3,651 (−1.65% on the day per FinanceFeeds, ≈−2% on the week). That's a second straight weekly loss, driven by the dollar near a 21-month high, the BOJ hike and Fed hike pricing. Silver was ≈$42.5–42.7. No late copper or oil settles found. Oil's last read was WTI ≈$82 and Brent ≈$90.5 on the Gulf tanker attacks.",
+        "Next week (holiday-thinned): Nov PCE on Wed Dec 23 is the last big inflation print before the Jan 26–27 FOMC. Markets are open Thursday with an early bond close, closed Dec 25. No bank M&A or major deal headlines today."
+      ],
+      "simple": "Stocks ended a choppy week higher. Investors kept buying big tech even though Micron, a memory-chip maker, fell after a weaker-than-hoped outlook. Friday was also 'triple witching': the quarterly day when huge numbers of options and futures contracts expire at once. That can make the last hour of trading jumpy. Bond yields (the interest rate the government pays to borrow) stayed near 5% because traders expect the Fed to raise rates again in January. High rates make gold, which pays no interest, less attractive, so gold had a second losing week.",
+      "sources": [
+        {
+          "name": "Reuters via Investing.com (afternoon indices)",
+          "url": "https://ca.investing.com/news/stock-market-news/equities-climb-in-broad-rally-but-micron-warning-weighs-on-semis-5021552"
+        },
+        {
+          "name": "CNBC (Treasuries)",
+          "url": "https://cnbc.com/2026/12/18/treasury-yields-bonds-fed.html"
+        },
+        {
+          "name": "FinanceFeeds (gold)",
+          "url": "https://financefeeds.com/gold-price-today-spot-gold-falls-1-65-to-3651-as-boj-lifts-rates-to-1-5/"
+        },
+        {
+          "name": "Yahoo Finance (gold weekly)",
+          "url": "https://finance.yahoo.com/markets/commodities/articles/gold-slides-second-week-global-200340164.html"
+        },
+        {
+          "name": "Coinpaper (witching notional)",
+          "url": "https://coinpaper.com/40733/stock-market-today-s-and-p-500-and-nasdaq-rise-ahead-of-7-6-trillion-triple-witching"
+        },
+        {
+          "name": "Rio Times (Fed odds)",
+          "url": "https://riotimesonline.com/fed-january-hike-odds-82-5-percent-december-17"
+        }
+      ]
+    },
+    {
       "at": "2026-12-18T18:16:50Z",
       "label": "Midday",
       "headline": "The dip got bought: by 11 AM CT the S&P was +1.6% above 7,300 and the Dow was within ≈185 points of 50,000, even with Micron ≈−8% and the 10Y pinned at ≈4.98%. Bonds and metals still aren't joining the equity rally.",
@@ -467,5 +506,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-18T18:16:50Z"
+  "updatedAt": "2026-12-18T21:16:40Z"
 }
