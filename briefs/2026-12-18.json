@@ -11,84 +11,422 @@
     "Commodities: WTI settled +4.05% at $81.51 on tanker strikes, and Brent is ≈$88.9. Gold is ≈$3,672 (−0.6%), heading for a second weekly loss and down ≈15% YTD as hike bets and a DXY near 105.8 outweigh central-bank buying. COMEX copper is ≈$5.34/lb, near its $5.22 52-week low.",
     "Today: no top-tier data. Final UMich sentiment (9:00 AM CT) and the inflation-expectation components are the only macro print. Most of the risk is in the plumbing: quarterly triple witching plus the S&P/Nasdaq-100 rebalance at the close. Next up: PCE on Wed Dec 23 and the FOMC on Jan 26–27."
   ],
-  "markets_asof": "Pre-market ≈6:15 AM CT (indices = Thu close; futures noted)",
+  "markets_asof": "Post-open ≈8:45 AM CT (opening prints; some tiles noted as earlier quotes)",
   "markets": [
-    {"label": "S&P 500", "value": "7,196.60", "change": "+3.19%", "dir": "up", "note": "Thu close; futures ≈−0.2% pre-mkt"},
-    {"label": "Nasdaq Comp", "value": "24,420.18", "change": "+4.14%", "dir": "up", "note": "Thu close; NQ futures ≈−0.5%"},
-    {"label": "Dow", "value": "48,973.79", "change": "+2.21%", "dir": "up", "note": "+1,057 pts Thu"},
-    {"label": "Russell 2000", "value": "2,667.86", "change": "+2.34%", "dir": "up", "note": "Thu close"},
-    {"label": "UST 2Y", "value": "≈4.80%", "change": "flat", "dir": "flat", "note": "+≈8–10bp Thu (CNBC)"},
-    {"label": "UST 10Y", "value": "≈4.97%", "change": "flat", "dir": "flat", "note": "+≈8–10bp Thu; under 5%"},
-    {"label": "UST 30Y", "value": "≈5.37%", "change": "flat", "dir": "flat", "note": "+≈8bp Thu"},
-    {"label": "Fed funds", "value": "4.00–4.25%", "change": "Jan hike ≈87%", "dir": "flat", "note": "FedWatch via secondary source"},
-    {"label": "WTI", "value": "$81.51", "change": "+4.05%", "dir": "up", "note": "Thu settle; ≈$80.1 overnight"},
-    {"label": "Brent", "value": "≈$88.9", "change": "—", "dir": "up", "note": "Overnight quote"},
-    {"label": "Gold (spot)", "value": "≈$3,672", "change": "−0.6%", "dir": "down", "note": "2nd weekly loss; ≈−15% YTD"},
-    {"label": "Silver (spot)", "value": "≈$43.1", "change": "—", "dir": "flat", "note": "Platinum ≈$1,332"},
-    {"label": "Copper (COMEX)", "value": "≈$5.34/lb", "change": "≈−0.1%", "dir": "down", "note": "52-wk low $5.22"},
-    {"label": "Dollar index", "value": "≈105.8", "change": "—", "dir": "flat", "note": "USD/JPY ≈161.4 post-BOJ"}
+    {
+      "label": "S&P 500",
+      "value": "≈7,197",
+      "change": "≈flat",
+      "dir": "flat",
+      "note": "Opening print; Thu close 7,196.60"
+    },
+    {
+      "label": "Nasdaq Comp",
+      "value": "≈24,370",
+      "change": "≈−0.2%",
+      "dir": "down",
+      "note": "Micron ≈−7.6% drags"
+    },
+    {
+      "label": "Dow",
+      "value": "49,158.93",
+      "change": "+0.38%",
+      "dir": "up",
+      "note": "+185 pts at the open"
+    },
+    {
+      "label": "Russell 2000",
+      "value": "2,667.86",
+      "change": "—",
+      "dir": "flat",
+      "note": "Thu close; no fresh quote"
+    },
+    {
+      "label": "UST 2Y",
+      "value": "≈4.80%",
+      "change": "flat",
+      "dir": "flat",
+      "note": "CNBC morning"
+    },
+    {
+      "label": "UST 10Y",
+      "value": "≈4.97–4.98%",
+      "change": "≈+1bp",
+      "dir": "flat",
+      "note": "Holding under 5%"
+    },
+    {
+      "label": "UST 30Y",
+      "value": "≈5.37%",
+      "change": "flat",
+      "dir": "flat",
+      "note": "CNBC morning"
+    },
+    {
+      "label": "Fed funds",
+      "value": "4.00–4.25%",
+      "change": "Jan hike ≈87%",
+      "dir": "flat",
+      "note": "UMich expectations eased"
+    },
+    {
+      "label": "WTI",
+      "value": "$81.51",
+      "change": "+4.05%",
+      "dir": "up",
+      "note": "Thu settle; no fresh quote found"
+    },
+    {
+      "label": "Brent",
+      "value": "≈$88.9",
+      "change": "—",
+      "dir": "flat",
+      "note": "Overnight quote"
+    },
+    {
+      "label": "Gold (spot)",
+      "value": "≈$3,651",
+      "change": "≈−1.2%",
+      "dir": "down",
+      "note": "Range $3,643–3,712"
+    },
+    {
+      "label": "Silver (spot)",
+      "value": "≈$42.5",
+      "change": "−2.4%",
+      "dir": "down",
+      "note": "Day's underperformer"
+    },
+    {
+      "label": "Copper (LME 3M)",
+      "value": "≈$11,965/t",
+      "change": "—",
+      "dir": "down",
+      "note": "Range $11,925–12,078"
+    },
+    {
+      "label": "Dollar index",
+      "value": "≈105.8",
+      "change": "—",
+      "dir": "up",
+      "note": "Firm; not refreshed since pre-market"
+    }
   ],
   "calendar": [
-    {"time": "Overnight", "event": "Bank of Japan decision (done)", "consensus": "+25bp to 1.50%", "prior": "1.25%", "why": "Delivered 7-2. Ueda gave no preset path and the yen gave back its gains (USD/JPY ≈161.4). Summary of Opinions is due Dec 28 and is the next read on a January move."},
-    {"time": "Pre-market", "event": "Earnings: Accenture, Carnival, Darden", "consensus": "—", "prior": "—", "why": "Accenture is up pre-market. It's a read on corporate IT and AI-services spend after Micron's guide disappointed. Carnival and Darden are consumer discretionary checks after Nike's miss."},
-    {"time": "7:30 AM", "event": "Q3 current account", "consensus": "—", "prior": "—", "why": "Low market impact. It's relevant to the 'who funds the deficit' debate as foreign official demand for USTs is questioned."},
-    {"time": "9:00 AM", "event": "UMich consumer sentiment (Dec final) + inflation expectations", "consensus": "—", "prior": "55.7 (Dec prelim)", "why": "The only macro print today. A rise in 1-yr or 5–10-yr inflation expectations would reinforce the ≈87% January hike pricing and hurt the long end."},
-    {"time": "9:00 AM", "event": "Conference Board leading index (Nov)", "consensus": "—", "prior": "—", "why": "Growth check. GDPNow is already down to 1.47% for Q4, so a weak LEI would feed the stagflation story."},
-    {"time": "Close (3:00 PM)", "event": "Quarterly triple witching + S&P 500 / Nasdaq-100 rebalance", "consensus": "Record ≈$7.6–7.8T notional (unverified estimates)", "prior": "—", "why": "Dealer gamma unwinds after a 3% index day can add to intraday moves. Expect very heavy closing-auction volume and some noise in Treasury/ES futures rolls."},
-    {"time": "—", "event": "Fed speakers", "consensus": "None found", "prior": "—", "why": "Quiet Fed calendar, so price action comes from flows, oil and Japan."},
-    {"time": "Wed Dec 23 / Jan 26–27", "event": "PCE (Nov) / next FOMC", "consensus": "Jan hike ≈87% (FedWatch)", "prior": "4.00–4.25% after Dec hike", "why": "PCE is the last major inflation print before the January meeting. The dots already imply two more hikes in 2027."}
+    {
+      "time": "Overnight",
+      "event": "Bank of Japan decision (done)",
+      "consensus": "+25bp to 1.50%",
+      "prior": "1.25%",
+      "why": "Delivered 7-2. Ueda gave no preset path and the yen gave back its gains (USD/JPY ≈161.4). Summary of Opinions is due Dec 28 and is the next read on a January move."
+    },
+    {
+      "time": "Pre-market",
+      "event": "Earnings: Accenture, Carnival, Darden",
+      "consensus": "—",
+      "prior": "—",
+      "why": "Accenture is up pre-market. It's a read on corporate IT and AI-services spend after Micron's guide disappointed. Carnival and Darden are consumer discretionary checks after Nike's miss."
+    },
+    {
+      "time": "7:30 AM",
+      "event": "Q3 current account",
+      "consensus": "—",
+      "prior": "—",
+      "why": "Low market impact. It's relevant to the 'who funds the deficit' debate as foreign official demand for USTs is questioned."
+    },
+    {
+      "time": "9:00 AM",
+      "event": "UMich consumer sentiment (Dec final) + inflation expectations",
+      "consensus": "—",
+      "prior": "55.7 (Dec prelim)",
+      "why": "The only macro print today. A rise in 1-yr or 5–10-yr inflation expectations would reinforce the ≈87% January hike pricing and hurt the long end."
+    },
+    {
+      "time": "9:00 AM",
+      "event": "Conference Board leading index (Nov)",
+      "consensus": "—",
+      "prior": "—",
+      "why": "Growth check. GDPNow is already down to 1.47% for Q4, so a weak LEI would feed the stagflation story."
+    },
+    {
+      "time": "Close (3:00 PM)",
+      "event": "Quarterly triple witching + S&P 500 / Nasdaq-100 rebalance",
+      "consensus": "Record ≈$7.6–7.8T notional (unverified estimates)",
+      "prior": "—",
+      "why": "Dealer gamma unwinds after a 3% index day can add to intraday moves. Expect very heavy closing-auction volume and some noise in Treasury/ES futures rolls."
+    },
+    {
+      "time": "—",
+      "event": "Fed speakers",
+      "consensus": "None found",
+      "prior": "—",
+      "why": "Quiet Fed calendar, so price action comes from flows, oil and Japan."
+    },
+    {
+      "time": "Wed Dec 23 / Jan 26–27",
+      "event": "PCE (Nov) / next FOMC",
+      "consensus": "Jan hike ≈87% (FedWatch)",
+      "prior": "4.00–4.25% after Dec hike",
+      "why": "PCE is the last major inflation print before the January meeting. The dots already imply two more hikes in 2027."
+    }
   ],
   "desk": {
     "rates": [
-      {"title": "Bear steepener holds; 10Y parks just under 5%", "body": "The 10Y rose ≈8–10bp Thursday and is ≈4.97% this morning, with the 2Y ≈4.80% and the 30Y ≈5.37% (CNBC). Drivers were 181K claims, WTI +4% and an equity rally that loosened financial conditions. It happened despite GDPNow falling to 1.47% and single-family starts at 786K, the lowest since May 2020.", "simple": "A Treasury yield is the interest the US government pays to borrow, and it sets the floor for mortgage and loan rates. Yields rose because jobs are plentiful and oil is jumping, both of which push inflation up and make the Fed likelier to raise rates. When long-term yields climb even as growth slows, borrowing gets more expensive just as the economy is weakening, which is a bad mix for homebuyers and banks' loan books.", "source": "CNBC; Daily Economics (Substack)", "url": "https://www.cnbc.com/2026/12/18/treasury-yields-bonds-fed.html"},
-      {"title": "BOJ hikes to 1.50%, the highest since 1995", "body": "The vote was 7-2, with Asada and Sato dissenting. Ueda said decisions are meeting-by-meeting and that FX moves have a bigger effect on inflation now, and he flagged a future re-estimate of the neutral rate. The 10Y JGB is ≈2.70%, and Japan is reported to be weighing ≈¥40T of new FY27 bonds.", "simple": "Japan's central bank raised its interest rate for the fourth time this year because prices there are rising faster and a weak yen makes imports pricier. Higher Japanese yields give Japanese investors, who are among the biggest foreign holders of US government bonds, a reason to keep money at home. That can push US long-term rates up even when nothing changes in the US.", "source": "CNBC; Longbridge; EBC", "url": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html"},
-      {"title": "Policy divergence in Europe: ECB hikes, BoE blinks", "body": "The ECB raised rates 25bp Thursday (main refi 2.90%, deposit 2.75%). The BoE surprised with a 5-4 hold at 4.00%, with Bailey casting the deciding vote, though Breeden called a February hike possible and the MPC now sees UK CPI peaking ≈4% in mid-2027.", "simple": "Europe's central bank raised rates as expected, while the Bank of England unexpectedly paused by a single vote. When central banks split like this, currencies and bond yields move as money chases the higher rate. The surprise pause in London is one reason the dollar eased off its recent highs this week.", "source": "FXEmpire; Yahoo Finance; Newshub", "url": "https://www.newshub.co.uk/economy/2026/12/17/bank-of-england-holds-rates-at-4-by-a-single-vote/"}
+      {
+        "title": "Bear steepener holds; 10Y parks just under 5%",
+        "body": "The 10Y rose ≈8–10bp Thursday and is ≈4.97% this morning, with the 2Y ≈4.80% and the 30Y ≈5.37% (CNBC). Drivers were 181K claims, WTI +4% and an equity rally that loosened financial conditions. It happened despite GDPNow falling to 1.47% and single-family starts at 786K, the lowest since May 2020.",
+        "simple": "A Treasury yield is the interest the US government pays to borrow, and it sets the floor for mortgage and loan rates. Yields rose because jobs are plentiful and oil is jumping, both of which push inflation up and make the Fed likelier to raise rates. When long-term yields climb even as growth slows, borrowing gets more expensive just as the economy is weakening, which is a bad mix for homebuyers and banks' loan books.",
+        "source": "CNBC; Daily Economics (Substack)",
+        "url": "https://www.cnbc.com/2026/12/18/treasury-yields-bonds-fed.html"
+      },
+      {
+        "title": "BOJ hikes to 1.50%, the highest since 1995",
+        "body": "The vote was 7-2, with Asada and Sato dissenting. Ueda said decisions are meeting-by-meeting and that FX moves have a bigger effect on inflation now, and he flagged a future re-estimate of the neutral rate. The 10Y JGB is ≈2.70%, and Japan is reported to be weighing ≈¥40T of new FY27 bonds.",
+        "simple": "Japan's central bank raised its interest rate for the fourth time this year because prices there are rising faster and a weak yen makes imports pricier. Higher Japanese yields give Japanese investors, who are among the biggest foreign holders of US government bonds, a reason to keep money at home. That can push US long-term rates up even when nothing changes in the US.",
+        "source": "CNBC; Longbridge; EBC",
+        "url": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html"
+      },
+      {
+        "title": "Policy divergence in Europe: ECB hikes, BoE blinks",
+        "body": "The ECB raised rates 25bp Thursday (main refi 2.90%, deposit 2.75%). The BoE surprised with a 5-4 hold at 4.00%, with Bailey casting the deciding vote, though Breeden called a February hike possible and the MPC now sees UK CPI peaking ≈4% in mid-2027.",
+        "simple": "Europe's central bank raised rates as expected, while the Bank of England unexpectedly paused by a single vote. When central banks split like this, currencies and bond yields move as money chases the higher rate. The surprise pause in London is one reason the dollar eased off its recent highs this week.",
+        "source": "FXEmpire; Yahoo Finance; Newshub",
+        "url": "https://www.newshub.co.uk/economy/2026/12/17/bank-of-england-holds-rates-at-4-by-a-single-vote/"
+      }
     ],
     "derivatives": [
-      {"title": "Fed futures: January hike ≈87%, March ≈96%", "body": "After Thursday's data, CME FedWatch-implied odds of a 25bp hike on Jan 27 rose 6.9pp to ≈87.3%, and odds of a range above 4.00–4.25% by March 17 are ≈95.8% (secondary-source readout). With the January SOFR fixings close to a done deal, the debate shifts to how many 2027 hikes the March/June SOFR strip should price.", "simple": "Fed funds futures are contracts whose prices reveal what traders think the Fed's rate will be on a future date. Right now they say a January hike is close to certain. When a move is this fully priced, the risk is lopsided: a soft inflation print could quickly knock those odds down and send short-term yields lower.", "source": "Daily Economics (Substack), citing CME FedWatch", "url": "https://dailyeconomics.substack.com/p/import-prices-jump-as-housing-starts"},
-      {"title": "Record triple witching into a 3% rally", "body": "Estimates put today's expiring notional at a record ≈$7.6–7.8T (unverified, and the sources disagree), coinciding with quarterly index rebalances. One report cites Goldman data showing CTA equity positioning near levels seen at prior market lows, which leaves room for systematic buying.", "simple": "On 'triple witching' days, stock-index futures, index options and single-stock options all expire at once. Big expiries force dealers who hedged those contracts to buy or sell shares quickly, which can exaggerate moves near the close. After a huge up-day, that unwinding can make prices jumpy in either direction.", "source": "Global Eye 24", "url": "https://globaleye24.com/news/record-7-8-trillion-of-options-expire-on-final-triple-witching-of-2026-5914"},
-      {"title": "NYMEX fines Merrill Lynch Commodities over position limits", "body": "A NYMEX panel found that Merrill Lynch Commodities exceeded intraday position limits and fined it $40,000 under a no-admit settlement effective Thursday. CME separately filed an 8-K about client pricing changes (SER No. 9884), with no details disclosed in the filing.", "simple": "Exchanges cap how many contracts one firm can hold so no one can corner a market. Breaking those caps, even briefly within a day, brings fines. The amount here is small, but it shows CME's compliance arm enforcing limits in energy futures at a time when oil is volatile.", "source": "ad-hoc-news; Chicago City Wire", "url": "https://chicagocitywire.com/chicago-based-cme-group-tells-clients-of-pricing-changes-in-special-executive-report"}
+      {
+        "title": "Fed futures: January hike ≈87%, March ≈96%",
+        "body": "After Thursday's data, CME FedWatch-implied odds of a 25bp hike on Jan 27 rose 6.9pp to ≈87.3%, and odds of a range above 4.00–4.25% by March 17 are ≈95.8% (secondary-source readout). With the January SOFR fixings close to a done deal, the debate shifts to how many 2027 hikes the March/June SOFR strip should price.",
+        "simple": "Fed funds futures are contracts whose prices reveal what traders think the Fed's rate will be on a future date. Right now they say a January hike is close to certain. When a move is this fully priced, the risk is lopsided: a soft inflation print could quickly knock those odds down and send short-term yields lower.",
+        "source": "Daily Economics (Substack), citing CME FedWatch",
+        "url": "https://dailyeconomics.substack.com/p/import-prices-jump-as-housing-starts"
+      },
+      {
+        "title": "Record triple witching into a 3% rally",
+        "body": "Estimates put today's expiring notional at a record ≈$7.6–7.8T (unverified, and the sources disagree), coinciding with quarterly index rebalances. One report cites Goldman data showing CTA equity positioning near levels seen at prior market lows, which leaves room for systematic buying.",
+        "simple": "On 'triple witching' days, stock-index futures, index options and single-stock options all expire at once. Big expiries force dealers who hedged those contracts to buy or sell shares quickly, which can exaggerate moves near the close. After a huge up-day, that unwinding can make prices jumpy in either direction.",
+        "source": "Global Eye 24",
+        "url": "https://globaleye24.com/news/record-7-8-trillion-of-options-expire-on-final-triple-witching-of-2026-5914"
+      },
+      {
+        "title": "NYMEX fines Merrill Lynch Commodities over position limits",
+        "body": "A NYMEX panel found that Merrill Lynch Commodities exceeded intraday position limits and fined it $40,000 under a no-admit settlement effective Thursday. CME separately filed an 8-K about client pricing changes (SER No. 9884), with no details disclosed in the filing.",
+        "simple": "Exchanges cap how many contracts one firm can hold so no one can corner a market. Breaking those caps, even briefly within a day, brings fines. The amount here is small, but it shows CME's compliance arm enforcing limits in energy futures at a time when oil is volatile.",
+        "source": "ad-hoc-news; Chicago City Wire",
+        "url": "https://chicagocitywire.com/chicago-based-cme-group-tells-clients-of-pricing-changes-in-special-executive-report"
+      }
     ],
     "metals": [
-      {"title": "Gold heads for a second weekly loss", "body": "Spot gold is ≈$3,672 (−0.6%) Friday. It's down ≈15% YTD and on course for its weakest year since 2013 as Fed-hike bets and a DXY near 105.8 dominate. Central banks bought 675t in Jan–Sep (+6% y/y), and the PBoC added 640K oz in November, which acts as a floor, not a driver.", "simple": "Gold pays no interest, so when interest rates rise, investors can earn more elsewhere and gold looks less attractive. A strong dollar also makes gold pricier for buyers abroad. Central banks keep buying it as a reserve asset, which keeps prices from collapsing but hasn't been enough to push them up.", "source": "FXStreet; Investing.com analysis", "url": "https://fxstreet.com/news/gold-heads-for-second-straight-weekly-loss-amid-hawkish-fed-outlook-202612181107"},
-      {"title": "Silver and platinum steady while gold drags", "body": "Spot silver is ≈$43.1 and platinum ≈$1,332 (+0.4% Thursday). Silver's industrial share means Thursday's risk-on chip rally helped it more than gold, but rising real yields cap both.", "simple": "Silver and platinum are used both as investments and in factories (solar panels, electronics, car exhaust systems). When stocks and industry look healthier they hold up better than gold. Higher real yields (interest rates after inflation) still weigh on all precious metals.", "source": "Yahoo Finance; MetalCharts", "url": "https://metalcharts.org/metals"},
-      {"title": "Copper hugs its 52-week low on China data", "body": "COMEX copper is ≈$5.34/lb, near the $5.22 52-week low, after Chinese factory data missed and Shanghai exchange inventories rose. LME 3M briefly traded back above $12,000/t this week as it bounced off a one-year low.", "simple": "Copper is used in wiring, construction and power grids, so its price tracks global industrial demand, and China buys about half the world's supply. Weak Chinese factory numbers and stockpiles piling up in warehouses mean less demand. That pushes the price toward its lowest in a year.", "source": "Investing.com analysis; Business Recorder", "url": "https://uk.investing.com/analysis/gold-demand-holds-firm-as-central-banks-buy-into-the-price-collapse-200629687"}
+      {
+        "title": "Gold heads for a second weekly loss",
+        "body": "Spot gold is ≈$3,672 (−0.6%) Friday. It's down ≈15% YTD and on course for its weakest year since 2013 as Fed-hike bets and a DXY near 105.8 dominate. Central banks bought 675t in Jan–Sep (+6% y/y), and the PBoC added 640K oz in November, which acts as a floor, not a driver.",
+        "simple": "Gold pays no interest, so when interest rates rise, investors can earn more elsewhere and gold looks less attractive. A strong dollar also makes gold pricier for buyers abroad. Central banks keep buying it as a reserve asset, which keeps prices from collapsing but hasn't been enough to push them up.",
+        "source": "FXStreet; Investing.com analysis",
+        "url": "https://fxstreet.com/news/gold-heads-for-second-straight-weekly-loss-amid-hawkish-fed-outlook-202612181107"
+      },
+      {
+        "title": "Silver and platinum steady while gold drags",
+        "body": "Spot silver is ≈$43.1 and platinum ≈$1,332 (+0.4% Thursday). Silver's industrial share means Thursday's risk-on chip rally helped it more than gold, but rising real yields cap both.",
+        "simple": "Silver and platinum are used both as investments and in factories (solar panels, electronics, car exhaust systems). When stocks and industry look healthier they hold up better than gold. Higher real yields (interest rates after inflation) still weigh on all precious metals.",
+        "source": "Yahoo Finance; MetalCharts",
+        "url": "https://metalcharts.org/metals"
+      },
+      {
+        "title": "Copper hugs its 52-week low on China data",
+        "body": "COMEX copper is ≈$5.34/lb, near the $5.22 52-week low, after Chinese factory data missed and Shanghai exchange inventories rose. LME 3M briefly traded back above $12,000/t this week as it bounced off a one-year low.",
+        "simple": "Copper is used in wiring, construction and power grids, so its price tracks global industrial demand, and China buys about half the world's supply. Weak Chinese factory numbers and stockpiles piling up in warehouses mean less demand. That pushes the price toward its lowest in a year.",
+        "source": "Investing.com analysis; Business Recorder",
+        "url": "https://uk.investing.com/analysis/gold-demand-holds-firm-as-central-banks-buy-into-the-price-collapse-200629687"
+      }
     ]
   },
   "banking": [
-    {"title": "Private credit faces a $107B refinancing wall in 2027", "body": "About $107B of US middle-market private credit matures in 2027, and ≈$8B of it is owed by borrowers KBRA rates CCC+/CCC. Because the loans float over SOFR, each Fed hike raises their interest bills immediately.", "simple": "Private credit is lending by investment funds, not banks, usually to mid-sized companies, at rates that move with the Fed's. As rates rise, weaker borrowers struggle to pay or refinance, and defaults can climb. Banks are exposed too, because they lend to those funds.", "source": "PrimeXBT / Crypto Briefing (summarizing CNBC)", "url": "https://primexbt.com/news/us-private-credit-faces-107-billion-refinancing-test-in-2027-as-rates-climb/"},
-      {"title": "LBO pipeline down ≈⅓ since September despite a ≈$5T M&A year", "body": "Bloomberg reports JPMorgan data showing the US leveraged-buyout pipeline has shrunk by about a third since September, even as 2026 M&A volume nears ≈$5T on AI-driven megadeals. Higher rates are pricing private equity out of leveraged deals.", "simple": "A leveraged buyout is when a private-equity firm buys a company using mostly borrowed money. With rates high, that debt is expensive, so fewer of these deals pencil out. Big strategic mergers paid with cash or stock keep going, but bank fees from leveraged lending are drying up.", "source": "Bloomberg", "url": "https://www.bloomberg.com/news/articles/2026-12-17/buyout-bankers-limp-toward-2027-with-forecasts-fading-for-lbos"},
-      {"title": "Small-bank M&A keeps grinding: Civista buys Farmers Financial", "body": "Civista Bancshares agreed to buy Farmers Financial (The Farmers Bank of Milton, KY) in an all-cash deal (8-K, Dec 14). The ABA's weekly roundup also lists Pioneer–Champlain, Citizens–Enterprise Bank of SC and Circle I–First National Bank of Stanton, all set to close in 2027.", "simple": "Small community banks keep merging because scale helps them cover rising technology and compliance costs. Paying in cash, not stock, makes sense when your own share price is depressed. Bank stocks have fallen sharply this autumn, and these deals are the industry consolidating while it's cheap to do so.", "source": "SEC 8-K; ABA Banking Journal", "url": "https://bankingjournal.aba.com/2026/12/bank-acquisitions-mergers-announced-in-six-states/"},
-      {"title": "Schwab's thinkorswim suffers an outage on a 3% rally day", "body": "CNBC reported that Charles Schwab's thinkorswim platform went down Thursday during the market's biggest up-day since November. It's an operational-risk headline heading into a record expiry Friday.", "simple": "Thinkorswim is a popular trading app for active retail investors. An outage on a busy day can stop customers from trading and leave them with losses, which draws complaints and regulator attention. Reliability is a competitive issue for brokers.", "source": "CNBC", "url": "https://www.cnbc.com/finance/"}
-    ],
+    {
+      "title": "Private credit faces a $107B refinancing wall in 2027",
+      "body": "About $107B of US middle-market private credit matures in 2027, and ≈$8B of it is owed by borrowers KBRA rates CCC+/CCC. Because the loans float over SOFR, each Fed hike raises their interest bills immediately.",
+      "simple": "Private credit is lending by investment funds, not banks, usually to mid-sized companies, at rates that move with the Fed's. As rates rise, weaker borrowers struggle to pay or refinance, and defaults can climb. Banks are exposed too, because they lend to those funds.",
+      "source": "PrimeXBT / Crypto Briefing (summarizing CNBC)",
+      "url": "https://primexbt.com/news/us-private-credit-faces-107-billion-refinancing-test-in-2027-as-rates-climb/"
+    },
+    {
+      "title": "LBO pipeline down ≈⅓ since September despite a ≈$5T M&A year",
+      "body": "Bloomberg reports JPMorgan data showing the US leveraged-buyout pipeline has shrunk by about a third since September, even as 2026 M&A volume nears ≈$5T on AI-driven megadeals. Higher rates are pricing private equity out of leveraged deals.",
+      "simple": "A leveraged buyout is when a private-equity firm buys a company using mostly borrowed money. With rates high, that debt is expensive, so fewer of these deals pencil out. Big strategic mergers paid with cash or stock keep going, but bank fees from leveraged lending are drying up.",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-17/buyout-bankers-limp-toward-2027-with-forecasts-fading-for-lbos"
+    },
+    {
+      "title": "Small-bank M&A keeps grinding: Civista buys Farmers Financial",
+      "body": "Civista Bancshares agreed to buy Farmers Financial (The Farmers Bank of Milton, KY) in an all-cash deal (8-K, Dec 14). The ABA's weekly roundup also lists Pioneer–Champlain, Citizens–Enterprise Bank of SC and Circle I–First National Bank of Stanton, all set to close in 2027.",
+      "simple": "Small community banks keep merging because scale helps them cover rising technology and compliance costs. Paying in cash, not stock, makes sense when your own share price is depressed. Bank stocks have fallen sharply this autumn, and these deals are the industry consolidating while it's cheap to do so.",
+      "source": "SEC 8-K; ABA Banking Journal",
+      "url": "https://bankingjournal.aba.com/2026/12/bank-acquisitions-mergers-announced-in-six-states/"
+    },
+    {
+      "title": "Schwab's thinkorswim suffers an outage on a 3% rally day",
+      "body": "CNBC reported that Charles Schwab's thinkorswim platform went down Thursday during the market's biggest up-day since November. It's an operational-risk headline heading into a record expiry Friday.",
+      "simple": "Thinkorswim is a popular trading app for active retail investors. An outage on a busy day can stop customers from trading and leave them with losses, which draws complaints and regulator attention. Reliability is a competitive issue for brokers.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/finance/"
+    }
+  ],
   "sources": {
     "cnbc": [
-      {"title": "Nasdaq-100 futures slide on Micron's post-earnings drop", "body": "S&P futures ≈−0.2% and Nasdaq-100 ≈−0.6% overnight after Micron's FQ2 guide of $68B ±1.5B failed to clear whisper numbers, and the stock fell from a $859.81 close.", "simple": "Futures let investors trade the stock market before it opens. Micron's results were huge, but investors had expected even more, so the stock fell after hours and dragged tech futures down. It's a reminder that stocks move on how results compare to expectations, not on whether they're good.", "source": "CNBC", "url": "https://www.cnbc.com/2026/12/17/stock-market-today-live-updates.html"},
-      {"title": "Japan raises rates to fresh 31-year high", "body": "The BOJ lifted its policy rate to 1.50% as core inflation hit a one-year high. The vote was 7-2.", "simple": "Japan spent decades near zero interest rates and is now steadily raising them because inflation has returned. Each hike makes Japanese bonds more attractive to Japanese savers. That matters for US borrowing costs because Japan is a major buyer of US debt.", "source": "CNBC", "url": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html"},
-      {"title": "Lutnick spars with senators over Nvidia chip leakage", "body": "In more than 3 hours before Senate Banking, Lutnick said Commerce had licensed 127,000 Nvidia chips to China for social-media/e-commerce use and expects a former Megaspeed executive to be indicted soon. Warren, who will chair the committee in January, attacked the rollback of export controls.", "simple": "The Commerce Secretary was questioned about how advanced US AI chips ended up in China despite export rules. He blamed others and pointed to a pending criminal case. The politics matter because Nvidia's China sales drove Thursday's rally, and tighter rules could reverse it.", "source": "CNBC", "url": "https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-live-updates.html"},
-      {"title": "Nike misses as Greater China sales drop 29%", "body": "FQ2 revenue fell 11% to $11.02B and adjusted EPS was $0.37 vs $0.39 expected. Nike reaffirmed FY27 guidance for a high-single-digit revenue decline and EPS of $1.15–1.35. Shares fell to $33.27 after hours from $34.01.", "simple": "Nike's sales shrank in every major region, especially China, where local brands and a weak consumer are eating its share. Missing on both revenue and profit signals a turnaround that is still not working. It's also a read on how tariffs and slower spending are hitting big consumer brands.", "source": "CNBC; Kalkine", "url": "https://kalkine.com/news/consumer/nike-earnings-miss-on-revenue-and-profit-as-greater-china-sales-fall"}
+      {
+        "title": "Nasdaq-100 futures slide on Micron's post-earnings drop",
+        "body": "S&P futures ≈−0.2% and Nasdaq-100 ≈−0.6% overnight after Micron's FQ2 guide of $68B ±1.5B failed to clear whisper numbers, and the stock fell from a $859.81 close.",
+        "simple": "Futures let investors trade the stock market before it opens. Micron's results were huge, but investors had expected even more, so the stock fell after hours and dragged tech futures down. It's a reminder that stocks move on how results compare to expectations, not on whether they're good.",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/17/stock-market-today-live-updates.html"
+      },
+      {
+        "title": "Japan raises rates to fresh 31-year high",
+        "body": "The BOJ lifted its policy rate to 1.50% as core inflation hit a one-year high. The vote was 7-2.",
+        "simple": "Japan spent decades near zero interest rates and is now steadily raising them because inflation has returned. Each hike makes Japanese bonds more attractive to Japanese savers. That matters for US borrowing costs because Japan is a major buyer of US debt.",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html"
+      },
+      {
+        "title": "Lutnick spars with senators over Nvidia chip leakage",
+        "body": "In more than 3 hours before Senate Banking, Lutnick said Commerce had licensed 127,000 Nvidia chips to China for social-media/e-commerce use and expects a former Megaspeed executive to be indicted soon. Warren, who will chair the committee in January, attacked the rollback of export controls.",
+        "simple": "The Commerce Secretary was questioned about how advanced US AI chips ended up in China despite export rules. He blamed others and pointed to a pending criminal case. The politics matter because Nvidia's China sales drove Thursday's rally, and tighter rules could reverse it.",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-live-updates.html"
+      },
+      {
+        "title": "Nike misses as Greater China sales drop 29%",
+        "body": "FQ2 revenue fell 11% to $11.02B and adjusted EPS was $0.37 vs $0.39 expected. Nike reaffirmed FY27 guidance for a high-single-digit revenue decline and EPS of $1.15–1.35. Shares fell to $33.27 after hours from $34.01.",
+        "simple": "Nike's sales shrank in every major region, especially China, where local brands and a weak consumer are eating its share. Missing on both revenue and profit signals a turnaround that is still not working. It's also a read on how tariffs and slower spending are hitting big consumer brands.",
+        "source": "CNBC; Kalkine",
+        "url": "https://kalkine.com/news/consumer/nike-earnings-miss-on-revenue-and-profit-as-greater-china-sales-fall"
+      }
     ],
     "wsj": [
-      {"title": "Micron's record quarter and $36B buyback still sell off", "body": "FQ1 revenue was $63.61B (+366% y/y) and EPS $39.93 (+737%). FQ2 guide: $68B ±1.5B revenue and $43.50 ±1 EPS, both above LSEG consensus ($67.64B / $42.11). The buyback authorization rose $36B to $52B remaining. Shares fell ≈6–8% after hours.", "simple": "Micron makes memory chips that AI data centers need, and demand has exploded. Its forecast topped the published average estimate but not the most bullish expectations, and the stock had already run up. A buyback, where the company repurchases its own shares, usually supports the price, but investors focused on whether memory prices are near a peak.", "source": "CNBC Investing Club; CoinCentral; TradingKey (WSJ paywalled)", "url": "https://www.cnbc.com/investingclub/2026/12/17/micron-earnings-q1-2027-stock-reaction.html"},
-      {"title": "Congress sends Chinese-vehicle ban to Trump", "body": "Congress passed a bill banning Chinese-made vehicles from the US market and sent it to the president. The same day, Stellantis shares rebounded after it 'firmly denied' plans for a capital raise.", "simple": "Lawmakers want to keep cheap Chinese electric cars, and the data their software collects, out of the US. That protects Detroit automakers from price competition but keeps car prices higher for buyers. It adds to the list of US–China trade frictions markets have to price.", "source": "CNBC (WSJ paywalled)", "url": "https://www.cnbc.com/us-news/"},
-      {"title": "FDA approves Novo's next-gen obesity shot Glemway", "body": "The FDA cleared Novo Nordisk's next-generation obesity injection, Glemway, adding a new competitor in the GLP-1 market against Lilly.", "simple": "GLP-1 drugs are weight-loss injections that have become one of the biggest businesses in medicine. A new approved product gives Novo a fresh weapon after losing ground to Eli Lilly. More competition can eventually lower prices for patients and insurers.", "source": "CNBC (WSJ paywalled)", "url": "https://www.cnbc.com/business/"}
+      {
+        "title": "Micron's record quarter and $36B buyback still sell off",
+        "body": "FQ1 revenue was $63.61B (+366% y/y) and EPS $39.93 (+737%). FQ2 guide: $68B ±1.5B revenue and $43.50 ±1 EPS, both above LSEG consensus ($67.64B / $42.11). The buyback authorization rose $36B to $52B remaining. Shares fell ≈6–8% after hours.",
+        "simple": "Micron makes memory chips that AI data centers need, and demand has exploded. Its forecast topped the published average estimate but not the most bullish expectations, and the stock had already run up. A buyback, where the company repurchases its own shares, usually supports the price, but investors focused on whether memory prices are near a peak.",
+        "source": "CNBC Investing Club; CoinCentral; TradingKey (WSJ paywalled)",
+        "url": "https://www.cnbc.com/investingclub/2026/12/17/micron-earnings-q1-2027-stock-reaction.html"
+      },
+      {
+        "title": "Congress sends Chinese-vehicle ban to Trump",
+        "body": "Congress passed a bill banning Chinese-made vehicles from the US market and sent it to the president. The same day, Stellantis shares rebounded after it 'firmly denied' plans for a capital raise.",
+        "simple": "Lawmakers want to keep cheap Chinese electric cars, and the data their software collects, out of the US. That protects Detroit automakers from price competition but keeps car prices higher for buyers. It adds to the list of US–China trade frictions markets have to price.",
+        "source": "CNBC (WSJ paywalled)",
+        "url": "https://www.cnbc.com/us-news/"
+      },
+      {
+        "title": "FDA approves Novo's next-gen obesity shot Glemway",
+        "body": "The FDA cleared Novo Nordisk's next-generation obesity injection, Glemway, adding a new competitor in the GLP-1 market against Lilly.",
+        "simple": "GLP-1 drugs are weight-loss injections that have become one of the biggest businesses in medicine. A new approved product gives Novo a fresh weapon after losing ground to Eli Lilly. More competition can eventually lower prices for patients and insurers.",
+        "source": "CNBC (WSJ paywalled)",
+        "url": "https://www.cnbc.com/business/"
+      }
     ],
     "tribune": [
-      {"title": "Chicago home prices up 11% in November while the US is flat", "body": "Crain's reports Chicago-area home prices jumped 11% y/y in November, outpacing a flat national market for months despite mortgage rates tied to a 10Y near 5%.", "simple": "Chicago homes remain cheap relative to the coasts, and few listings are coming to market, so buyers keep bidding prices up. Nationally prices have stalled because high mortgage rates choke demand. For Illinois banks, rising local home values make mortgage and home-equity books safer.", "source": "Crain's Chicago Business (Tribune paywalled)", "url": "https://www.brandsninja.com/brands/chicagobusiness/622e9abf-3821-4c54-ac67-b2d4cb84c9cc"},
-      {"title": "Another HQ exit: Veradigm moves to Raleigh", "body": "Health-IT firm Veradigm is moving its headquarters from Chicago to Raleigh as part of a turnaround that includes a 14% workforce cut. Separately, Kraft Heinz is adding 300+ jobs in Illinois.", "simple": "Companies leaving Chicago is a long-running worry for the city's tax base and office market. Veradigm is restructuring to cut costs and picked a cheaper, growing tech hub. Kraft Heinz's hiring is a partial offset, but the net headlines keep pressure on Chicago's corporate image.", "source": "Crain's Chicago Business (Tribune paywalled)", "url": "https://www.brandsninja.com/brands/chicagobusiness/abb7d926-1868-4257-8ae3-5bfcef2504c7"},
-      {"title": "CME Group: pricing changes, a NYMEX fine and FX records", "body": "CME filed an 8-K flagging client pricing changes (SER No. 9884). NYMEX fined Merrill Lynch Commodities $40,000 for exceeding intraday position limits. CME's newsroom also reports new single-day volume records in FX Spot+ and EUR/USD futures. Q4 earnings are due Feb 3, 2027.", "simple": "CME is the Chicago exchange where most US interest-rate, metals and energy futures trade. Fee changes affect what traders pay and how much CME earns. Record FX volumes show that central-bank divergence (Fed and ECB hiking, BoE pausing, BOJ hiking) is driving hedging, and that is good for CME's revenue.", "source": "Chicago City Wire; ad-hoc-news; CME Group", "url": "https://www.cmegroup.com/media-room/press-releases"}
+      {
+        "title": "Chicago home prices up 11% in November while the US is flat",
+        "body": "Crain's reports Chicago-area home prices jumped 11% y/y in November, outpacing a flat national market for months despite mortgage rates tied to a 10Y near 5%.",
+        "simple": "Chicago homes remain cheap relative to the coasts, and few listings are coming to market, so buyers keep bidding prices up. Nationally prices have stalled because high mortgage rates choke demand. For Illinois banks, rising local home values make mortgage and home-equity books safer.",
+        "source": "Crain's Chicago Business (Tribune paywalled)",
+        "url": "https://www.brandsninja.com/brands/chicagobusiness/622e9abf-3821-4c54-ac67-b2d4cb84c9cc"
+      },
+      {
+        "title": "Another HQ exit: Veradigm moves to Raleigh",
+        "body": "Health-IT firm Veradigm is moving its headquarters from Chicago to Raleigh as part of a turnaround that includes a 14% workforce cut. Separately, Kraft Heinz is adding 300+ jobs in Illinois.",
+        "simple": "Companies leaving Chicago is a long-running worry for the city's tax base and office market. Veradigm is restructuring to cut costs and picked a cheaper, growing tech hub. Kraft Heinz's hiring is a partial offset, but the net headlines keep pressure on Chicago's corporate image.",
+        "source": "Crain's Chicago Business (Tribune paywalled)",
+        "url": "https://www.brandsninja.com/brands/chicagobusiness/abb7d926-1868-4257-8ae3-5bfcef2504c7"
+      },
+      {
+        "title": "CME Group: pricing changes, a NYMEX fine and FX records",
+        "body": "CME filed an 8-K flagging client pricing changes (SER No. 9884). NYMEX fined Merrill Lynch Commodities $40,000 for exceeding intraday position limits. CME's newsroom also reports new single-day volume records in FX Spot+ and EUR/USD futures. Q4 earnings are due Feb 3, 2027.",
+        "simple": "CME is the Chicago exchange where most US interest-rate, metals and energy futures trade. Fee changes affect what traders pay and how much CME earns. Record FX volumes show that central-bank divergence (Fed and ECB hiking, BoE pausing, BOJ hiking) is driving hedging, and that is good for CME's revenue.",
+        "source": "Chicago City Wire; ad-hoc-news; CME Group",
+        "url": "https://www.cmegroup.com/media-room/press-releases"
+      }
     ],
     "nyt": [
-      {"title": "Fed hike odds jump as data run hot and housing cracks", "body": "Claims fell to 181K from 195K and import prices rose, while single-family starts hit 786K (lowest since May 2020) and GDPNow slid to 1.47%. Markets now price ≈87% odds of a January hike.", "simple": "The job market is still tight, which keeps inflation pressure alive, but higher rates are clearly hurting home building. The Fed is choosing to fight inflation even as parts of the economy slow. That raises the risk the Fed overdoes it and tips the economy into a downturn.", "source": "Daily Economics (Substack) (NYT paywalled)", "url": "https://dailyeconomics.substack.com/p/import-prices-jump-as-housing-starts"},
-      {"title": "Cyberattacks disrupt state unemployment claims and payments", "body": "CNBC reported that cyberattacks disrupted unemployment claims processing and benefit payments. That may also distort the weekly claims data the Fed is leaning on.", "simple": "State unemployment systems process jobless benefits, and the weekly count of new claims is a key labor-market gauge. If hackers knock systems offline, people don't get paid and the data can be artificially low. That's a reason to be careful reading the very low 181K claims figure.", "source": "CNBC (NYT paywalled)", "url": "https://www.cnbc.com/us-news/"},
-      {"title": "Congress overrides Trump veto on Epstein files bill", "body": "Congress overrode the president's veto of the Epstein files bill. The Times' Dec 17 business digest led with a Trump veto. Overrides are rare, and this one signals weaker White House leverage heading into January's new Congress.", "simple": "A veto override takes two-thirds of both chambers, so it's a sign the president's own party is willing to break with him. That matters for markets because policy on tariffs, chips and spending depends on how much control the White House has over Congress next year.", "source": "CNBC; MarketScreener (NYT digest)", "url": "https://www.marketscreener.com/news/press-digest-new-york-times-business-news-december-17-ce7850dcde8cf323"}
+      {
+        "title": "Fed hike odds jump as data run hot and housing cracks",
+        "body": "Claims fell to 181K from 195K and import prices rose, while single-family starts hit 786K (lowest since May 2020) and GDPNow slid to 1.47%. Markets now price ≈87% odds of a January hike.",
+        "simple": "The job market is still tight, which keeps inflation pressure alive, but higher rates are clearly hurting home building. The Fed is choosing to fight inflation even as parts of the economy slow. That raises the risk the Fed overdoes it and tips the economy into a downturn.",
+        "source": "Daily Economics (Substack) (NYT paywalled)",
+        "url": "https://dailyeconomics.substack.com/p/import-prices-jump-as-housing-starts"
+      },
+      {
+        "title": "Cyberattacks disrupt state unemployment claims and payments",
+        "body": "CNBC reported that cyberattacks disrupted unemployment claims processing and benefit payments. That may also distort the weekly claims data the Fed is leaning on.",
+        "simple": "State unemployment systems process jobless benefits, and the weekly count of new claims is a key labor-market gauge. If hackers knock systems offline, people don't get paid and the data can be artificially low. That's a reason to be careful reading the very low 181K claims figure.",
+        "source": "CNBC (NYT paywalled)",
+        "url": "https://www.cnbc.com/us-news/"
+      },
+      {
+        "title": "Congress overrides Trump veto on Epstein files bill",
+        "body": "Congress overrode the president's veto of the Epstein files bill. The Times' Dec 17 business digest led with a Trump veto. Overrides are rare, and this one signals weaker White House leverage heading into January's new Congress.",
+        "simple": "A veto override takes two-thirds of both chambers, so it's a sign the president's own party is willing to break with him. That matters for markets because policy on tariffs, chips and spending depends on how much control the White House has over Congress next year.",
+        "source": "CNBC; MarketScreener (NYT digest)",
+        "url": "https://www.marketscreener.com/news/press-digest-new-york-times-business-news-december-17-ce7850dcde8cf323"
+      }
     ]
   },
   "talking_points": [
-    {"topic": "Equities vs rates divergence", "point": "Thursday the S&P rose 3.2% while the 10Y rose ≈10bp to ≈4.97–5.0%, so stocks priced AI earnings while bonds priced ≈87% odds of a January hike and two more in 2027. I'd ask a rates desk whether the long end is now pricing term premium (Japanese supply, ≈¥40T of new JGBs, oil) more than the Fed path, because 2s10s steepening to ≈17bp with the front end anchored at ≈4.80% says term premium."},
-    {"topic": "BOJ normalization and UST demand", "point": "The BOJ at 1.50% with a 10Y JGB ≈2.70% narrows the hedged pickup Japanese lifers get from USTs. With USD/JPY ≈161 near intervention territory, a hawkish January BOJ plus MoF intervention would be a two-way risk for the 10Y. It's the cross-market link I'd watch in 2027."},
-    {"topic": "Gold's worst year since 2013", "point": "Gold is down ≈15% YTD near $3,670 even though central banks bought 675t in Jan–Sep (+6% y/y). That's the real-yield and dollar channel beating official demand. If the Fed's hiking cycle ends in 2027 or a cut gets priced (some SOFR call structures have bet on that), gold is the asymmetric long, and silver at ≈$43 carries the extra industrial beta."}
+    {
+      "topic": "Equities vs rates divergence",
+      "point": "Thursday the S&P rose 3.2% while the 10Y rose ≈10bp to ≈4.97–5.0%, so stocks priced AI earnings while bonds priced ≈87% odds of a January hike and two more in 2027. I'd ask a rates desk whether the long end is now pricing term premium (Japanese supply, ≈¥40T of new JGBs, oil) more than the Fed path, because 2s10s steepening to ≈17bp with the front end anchored at ≈4.80% says term premium."
+    },
+    {
+      "topic": "BOJ normalization and UST demand",
+      "point": "The BOJ at 1.50% with a 10Y JGB ≈2.70% narrows the hedged pickup Japanese lifers get from USTs. With USD/JPY ≈161 near intervention territory, a hawkish January BOJ plus MoF intervention would be a two-way risk for the 10Y. It's the cross-market link I'd watch in 2027."
+    },
+    {
+      "topic": "Gold's worst year since 2013",
+      "point": "Gold is down ≈15% YTD near $3,670 even though central banks bought 675t in Jan–Sep (+6% y/y). That's the real-yield and dollar channel beating official demand. If the Fed's hiking cycle ends in 2027 or a cut gets priced (some SOFR call structures have bet on that), gold is the asymmetric long, and silver at ≈$43 carries the extra industrial beta."
+    }
   ],
   "caveats": "WSJ, NYT and the Chicago Tribune were not directly accessible. Stories in those buckets are drawn from CNBC, Crain's, Bloomberg headlines and digests covering the same news, and every outlet used is named. Direct page fetches were blocked this run, so all figures come from search snapshots. Treasury, gold, silver, copper, Brent and DXY levels are approximate overnight quotes, not settles. FedWatch odds come from a secondary source. The record options-expiry notional is an unverified estimate. Index closes are confirmed across 3+ outlets.",
-  "updates": []
+  "updates": [
+    {
+      "at": "2026-12-18T15:16:42Z",
+      "label": "Post-open",
+      "headline": "Rotation, not a reversal: the Dow opened +0.4% while Micron fell ≈8% and dragged the Nasdaq, and a softer UMich inflation read gave bonds a little relief as the 10Y holds just under 5%.",
+      "points": [
+        "Open: Dow +185 pts (+0.38%) to 49,158.93, S&P ≈flat, Nasdaq ≈−0.2%. Micron ≈$794 (−7.6%) after Wells Fargo cut it to Neutral. Nvidia ≈$136.5 (−0.9%) is holding most of Thursday's 11.75% jump. Accenture is up after a William Blair upgrade to Outperform.",
+        "UMich final December: 56.4, above the 55.7 prelim/consensus and up from 51.5 in November. 1-yr inflation expectations fell to 3.5% (from 3.7%) and 5–10-yr to 3.2% (from 3.3%). That's a mild dovish offset to the ≈87% January hike pricing, but it's one soft-data print.",
+        "Rates: 10Y ≈4.97–4.98% (CNBC/Yahoo), 2Y ≈4.80%, 30Y ≈5.37%. Yields are flat after two days of increases, and 2s10s is still ≈17bp. No Fed speakers and no coupon auctions today.",
+        "Metals are weaker on the firm dollar: spot gold ≈$3,651 (pre-open range $3,643–3,712), silver ≈$42.5 (−2.4%, the day's underperformer), LME copper ≈$11,965/t. The morning's ‘second weekly loss’ call for gold still holds.",
+        "Still ahead: record ≈$7.6T triple witching plus the S&P/Nasdaq-100 rebalance in the 3:00 PM CT close. Expect a heavy closing auction, especially in semis."
+      ],
+      "simple": "Investors are moving money out of chip stocks like Micron, whose sales forecast was good but not as good as hoped, and into the rest of the market. That's why the Dow is up while the tech-heavy Nasdaq slips. A consumer survey showed Americans expect a bit less inflation (rising prices) next year. That slightly eases pressure on the Fed to raise interest rates in January, which helps keep bond yields (the interest rate the government pays to borrow) from breaking above 5%.",
+      "sources": [
+        {
+          "name": "JBizNews (open levels)",
+          "url": "https://jbiznews.com/dow-opens-185-points-higher-micron-drags-nasdaq/"
+        },
+        {
+          "name": "Bloomingbit (UMich final)",
+          "url": "https://en.bloomingbit.io/feed/news/126903"
+        },
+        {
+          "name": "CNBC (Treasuries)",
+          "url": "https://www.cnbc.com/2026/12/18/treasury-yields-bonds-fed.html"
+        },
+        {
+          "name": "FXStreet (silver)",
+          "url": "https://fxstreet.com/news/silver-price-today-silver-falls-according-to-fxstreet-data-202612180930"
+        },
+        {
+          "name": "Newsquawk (metals)",
+          "url": "https://www.newsquawk.com/headlines/daily-us-opening-news---18th-december-2026"
+        },
+        {
+          "name": "Benzinga (Micron, witching)",
+          "url": "https://www.benzinga.com/markets/equities/26/12/64248331/micron-earnings-quadruple-witching-volatility-friday-ackman"
+        }
+      ]
+    }
+  ],
+  "updatedAt": "2026-12-18T15:16:42Z"
 }
