@@ -1,0 +1,425 @@
+{
+  "date": "2026-12-20",
+  "edition": "Weekend edition",
+  "generatedAt": "2026-12-20T12:18:24Z",
+  "headline": "Going into a four-day holiday week, the market is split: stocks rallied 3.3% as if the Fed is near its peak, while the 10Y at ≈4.98%, a ≈80% January hike price and a ≈21-month-high dollar all say it isn't. Wednesday's November core PCE (≈3.3% y/y expected) decides which side is right.",
+  "summary": [
+    "Week recap, equities: the S&P 500 closed Friday at 7,301.33 (+1.46% on the day, +3.3% on the week), the Nasdaq at 24,888.18 (+5.5% on the week) and the Dow at 49,574.63 (+1.2%). The VIX fell to ≈17.4. Micron dropped ≈6% on a cautious guide (export controls, China, data-center rules). Anthropic rose ≈12.8% to a market value above $2T before joining the Nasdaq-100 at Monday's open.",
+    "Week recap, rates: bonds didn't join the rally. The 10Y rose ≈8bp on the week to ≈4.98%, the 2Y sits at ≈4.81% and the 30Y at ≈5.37%. Williams (demand-driven inflation), Goolsbee (AI capex 'overheating') and Musalem/Hammack ('a few more' hikes) all leaned hawkish. Fed funds is 4.00–4.25% after the Dec 9 hike, and January odds are ≈78–87% depending on the gauge.",
+    "Week recap, metals: gold posted a second weekly loss. Feb COMEX settled $3,677.90 (−1.8% w/w) and spot was ≈$3,657 (−2.0%). March silver settled $43.14 (−1.3% Friday, ≈−2% w/w). March COMEX copper was ≈flat at ≈$5.45/lb. The dollar near a 21-month high and a hiking Fed beat out PBOC buying (25th straight month, ≈20t in November) and the Hormuz risk.",
+    "Week recap, banking: the KBW Bank Index is in a bear market, ≈22% off its Aug 14 record after a record 12-day losing streak, at ≈9.7x forward earnings versus a ≈12x 10-year average. The causes: the hike cycle, a flatter front end, AI-linked credit worries and the WSJ report on AI-driven cyberattacks. Small-bank M&A keeps going (Byline–FNBC $66.5M; Texas Heritage–First Capital).",
+    "Plumbing to watch: SEC mandatory central clearing for cash Treasury trades starts Dec 31 (repo follows Jun 30, 2027), just as year-end balance-sheet constraints peak. CME launched CME Securities Clearing on Dec 7 to compete with FICC. A messy turn would show up as SOFR printing above IORB and heavy Standing Repo Facility use.",
+    "Week ahead (markets shut Fri Dec 25, early close Thu Dec 24): Conference Board confidence Tue; Q3 GDP, durables, November PCE and new home sales Wed. Reuters' poll sees core PCE at 3.3% y/y. A ≥0.3% m/m print would effectively lock in January and push the curve to price a March follow-up. A soft print would revive the 'Fed hawkishness has peaked' trade and could start a Santa rally (S&P has averaged +1.2% in the seven-day window since 1950)."
+  ],
+  "markets_asof": "Fri Dec 18 close (weekend: no trading; CME Globex reopens Sun 5:00 PM CT)",
+  "markets": [
+    {
+      "label": "S&P 500",
+      "value": "7,301.33",
+      "change": "+1.46%",
+      "dir": "up",
+      "note": "Week +3.3%"
+    },
+    {
+      "label": "Dow",
+      "value": "49,574.63",
+      "change": "+1.23%",
+      "dir": "up",
+      "note": "+600.84; week +1.2%"
+    },
+    {
+      "label": "Nasdaq Comp",
+      "value": "24,888.18",
+      "change": "+1.92%",
+      "dir": "up",
+      "note": "+468.00; week +5.5%"
+    },
+    {
+      "label": "Russell 2000",
+      "value": "2,687.17",
+      "change": "+0.72%",
+      "dir": "up",
+      "note": "Week +1.5%"
+    },
+    {
+      "label": "VIX",
+      "value": "≈17.4",
+      "change": "lower",
+      "dir": "down",
+      "note": "Record triple witching cleared quietly"
+    },
+    {
+      "label": "UST 2Y",
+      "value": "≈4.81%",
+      "change": "≈flat",
+      "dir": "flat"
+    },
+    {
+      "label": "UST 10Y",
+      "value": "≈4.98%",
+      "change": "≈−1bp",
+      "dir": "flat",
+      "note": "≈+8bp on the week"
+    },
+    {
+      "label": "UST 30Y",
+      "value": "≈5.37%",
+      "change": "≈flat",
+      "dir": "flat",
+      "note": "2s10s ≈17bp"
+    },
+    {
+      "label": "Fed funds",
+      "value": "4.00–4.25%",
+      "change": "Jan hike ≈78–87%",
+      "dir": "flat",
+      "note": "FOMC Jan 26–27"
+    },
+    {
+      "label": "WTI (Feb)",
+      "value": "$80.69",
+      "change": "−$0.22",
+      "dir": "down",
+      "note": "Week ≈+5%"
+    },
+    {
+      "label": "Brent",
+      "value": "$90.01",
+      "change": "+0.4%",
+      "dir": "up",
+      "note": "Front month; week ≈+5–6% on Hormuz tanker strikes"
+    },
+    {
+      "label": "Gold (Feb)",
+      "value": "$3,677.90",
+      "change": "≈−1.4%",
+      "dir": "down",
+      "note": "Week −1.8%; spot ≈$3,657"
+    },
+    {
+      "label": "Silver (Mar)",
+      "value": "$43.14",
+      "change": "−1.33%",
+      "dir": "down",
+      "note": "Spot ≈$42.88; week ≈−2.1%"
+    },
+    {
+      "label": "Copper (COMEX Mar)",
+      "value": "≈$5.45/lb",
+      "change": "≈flat",
+      "dir": "flat",
+      "note": "Week −0.3%; LME ≈$11,920/t"
+    },
+    {
+      "label": "Dollar index",
+      "value": "≈106.0",
+      "change": "≈−0.4%",
+      "dir": "down",
+      "note": "Near 21-month high"
+    }
+  ],
+  "calendar": [
+    {
+      "time": "Mon pre-open",
+      "event": "Anthropic (ANT) enters Nasdaq-100; Jan WTI expiry; Chicago Fed National Activity Index (Nov, 7:30 AM, date unconfirmed)",
+      "consensus": "—",
+      "prior": "—",
+      "why": "Index funds tracking the Nasdaq-100 must buy ANT at Friday's close/Monday's open, and other members get trimmed to make room. The expiring Jan WTI contract can make front-month oil prints noisy."
+    },
+    {
+      "time": "Tue pre-market",
+      "event": "Paychex FQ2 earnings",
+      "consensus": "EPS $1.28; revenue $1.62B",
+      "prior": "EPS $1.26 (year-ago)",
+      "why": "Paychex runs payroll for small businesses, so its client hiring and pay data is a real-time read on the labor market the Fed is trying to cool."
+    },
+    {
+      "time": "Tue 9:00 AM",
+      "event": "Conference Board consumer confidence (Dec)",
+      "consensus": "≈101.6–101.9",
+      "prior": "103.3",
+      "why": "Watch the inflation-expectations and labor-differential components. UMich already showed 1-yr expectations falling to 3.5%."
+    },
+    {
+      "time": "Tue after close",
+      "event": "KB Home earnings",
+      "consensus": "—",
+      "prior": "—",
+      "why": "After Lennar's miss and single-family starts at a post-2020 low, this is the next read on housing with mortgage rates tied to a ≈5% 10Y."
+    },
+    {
+      "time": "Wed 7:30 AM",
+      "event": "Nov personal income & PCE prices",
+      "consensus": "Core ≈+0.2–0.25% m/m; ≈3.3–3.4% y/y",
+      "prior": "Core 3.3% y/y (Oct)",
+      "why": "The Fed's preferred gauge and the last big inflation print before Jan 26–27. A 3.4% y/y core would be a three-year high and cement the hike."
+    },
+    {
+      "time": "Wed 7:30 AM",
+      "event": "Q3 GDP (latest estimate) + Nov durable goods",
+      "consensus": "GDP ≈4.3% SAAR; durables −0.5% to +0.1%",
+      "prior": "GDP 4.3%; durables +0.2%",
+      "why": "Backward-looking growth is strong; durables ex-transport shows whether business capex outside AI is holding up."
+    },
+    {
+      "time": "Wed 9:00 AM",
+      "event": "New home sales (Nov)",
+      "consensus": "660K",
+      "prior": "701K",
+      "why": "A sharp drop would fit the housing-credit cracks banks are flagging."
+    },
+    {
+      "time": "Wed–Thu",
+      "event": "Treasury announces 2Y/5Y/7Y note sizes (auctions ≈Dec 28–29)",
+      "consensus": "Expected $69B / $70B / $44B (unchanged)",
+      "prior": "$69B / $70B / $44B",
+      "why": "Holiday-week auctions with thin dealer balance sheets can tail. Any size increase would add to long-end supply worries."
+    },
+    {
+      "time": "Thu 7:30 AM",
+      "event": "Initial jobless claims; NYSE closes 12:00 PM CT, bonds early close",
+      "consensus": "—",
+      "prior": "181K",
+      "why": "Claims are near cycle lows, which is the labor-market tightness behind the hike case. Thin liquidity into Christmas can exaggerate moves."
+    },
+    {
+      "time": "Fri",
+      "event": "Christmas: US markets closed",
+      "consensus": "—",
+      "prior": "—",
+      "why": "Year-end funding (SOFR vs IORB, Standing Repo Facility use) becomes the focus into Dec 31."
+    },
+    {
+      "time": "Next FOMC",
+      "event": "Jan 26–27, 2027",
+      "consensus": "+25bp to 4.25–4.50% (≈80–87% priced)",
+      "prior": "4.00–4.25%",
+      "why": "17 of 18 officials see at least 50bp more in 2027 (median ≈4.6%), so the debate is pace, not direction."
+    }
+  ],
+  "desk": {
+    "rates": [
+      {
+        "title": "Bonds refused to rally with stocks: 10Y ≈4.98%, +8bp on the week",
+        "body": "Equities gained 3.3% while the 10Y rose ≈8bp to ≈4.98% and the 30Y held ≈5.37%; 2s10s is ≈17bp. Firmer oil (Brent ≈+5% w/w) and the risk-on tone pushed yields up, with no help from data.",
+        "simple": "A Treasury yield is the interest the US government pays to borrow; it rises when investors sell bonds. Normally a big stock rally on 'the Fed may be near done' hopes would pull long rates down too, but here investors kept demanding more to lend for 10–30 years. That keeps mortgages and corporate borrowing expensive even while stocks look cheerful.",
+        "source": "Longbridge / Stocktwits",
+        "url": "https://longbridge.com/en/news/309227716"
+      },
+      {
+        "title": "Fed speakers: inflation is now about demand, so policy must tighten",
+        "body": "Williams said demand, not supply, now drives inflation and more tightening is needed. Goolsbee called AI data-center spending a source of 'overheating'. Musalem expects 'a few more' hikes. Officials see at least two 2027 hikes; Fed funds is 4.00–4.25% after a 12-0 vote on Dec 9.",
+        "simple": "Supply-driven inflation (like an oil shock) tends to fade by itself. Demand-driven inflation, from too much spending chasing too few goods, is what rate hikes are designed to fix. When Fed officials switch their diagnosis from supply to demand, they are telling you hikes will continue, which matters for anyone with a floating-rate loan.",
+        "source": "CNBC via Yahoo Finance",
+        "url": "https://finance.yahoo.com/economy/policy/articles/feds-williams-says-demand-driven-151921453.html"
+      },
+      {
+        "title": "PCE is the swing factor for the January meeting",
+        "body": "Reuters' poll sees core PCE at 3.3% y/y for November (Wed 7:30 AM CT); a 3.4% print would be a three-year high. January hike odds are ≈80% (LSEG) to ≈78% (FedWatch, post-CPI).",
+        "simple": "PCE (personal consumption expenditures) prices are the inflation gauge the Fed targets at 2%. At 3.3%, inflation is far above target, which is why markets expect another rate hike next month. A hotter number would push expected rates higher, and a cooler one would give bonds and stocks room to rally.",
+        "source": "Reuters via Kitco",
+        "url": "https://www.kitco.com/news/off-the-wire/2026-12-18/wall-st-week-ahead-inflation-data-headlines-holiday-shortened-week"
+      },
+      {
+        "title": "Global tightening: BOJ, ECB hike; Colombia surprises",
+        "body": "The BOJ moved to its highest policy rate in ≈31 years and the ECB hiked after a surprise BoE hold. Colombia raised to 12.5% versus 12.25% expected; Brazil held its Selic at 13.75%.",
+        "simple": "When other central banks raise rates, their bonds become more attractive versus US Treasuries, so foreign buyers (especially Japanese ones) have less reason to buy US debt. That missing demand is one reason US long-term yields stay high even when US data softens.",
+        "source": "CNBC economy page",
+        "url": "https://www.cnbc.com/economy/"
+      }
+    ],
+    "derivatives": [
+      {
+        "title": "Treasury clearing mandate goes live Dec 31 for cash trades",
+        "body": "Cash Treasury trades must be centrally cleared from Dec 31, 2026; repo follows Jun 30, 2027. OFR estimates repo clearing could add >$500B/day to SOFR volume with only a small rate effect. CME launched CME Securities Clearing on Dec 7 to compete with FICC.",
+        "simple": "Central clearing means a clearinghouse stands between buyer and seller and guarantees the trade if one side fails, much like CME already does for futures. The SEC is forcing this on the Treasury market to reduce crash risk. For CME it's a new business line; for banks it means new margin costs right at year-end.",
+        "source": "OFR blog",
+        "url": "https://www.financialresearch.gov/the-ofr-blog/2026/10/20/how-treasury-clearing-rule-repo-affect-sofr/"
+      },
+      {
+        "title": "Positioning: hedge funds add to 10Y futures shorts",
+        "body": "The latest CFTC data (week to Dec 8) showed hedge funds sharply increased net shorts in 10Y T-note futures and trimmed SOFR shorts, while asset managers cut SOFR net longs.",
+        "simple": "A 'short' is a bet that prices fall (yields rise). Much of the hedge-fund short is the basis trade: short futures against owning cash bonds to earn a small spread, financed in repo. If year-end funding gets expensive, that trade can unwind fast and jolt Treasury prices.",
+        "source": "Longbridge (CFTC COT)",
+        "url": "https://longbridge.com/en/news/308521235"
+      },
+      {
+        "title": "Record triple witching passes without a close disruption",
+        "body": "Roughly $7.6–8.3T of options notional expired Friday; the VIX fell to ≈17.4 and the S&P rose 1.46%. Micron (−6.2%) and Nike (−6.7%) were the single-stock damage.",
+        "simple": "Triple witching is the quarterly day when stock options, index options and futures all expire together. Dealers who hedged those contracts have to unwind, which can whip prices around. A calm expiry with volatility falling suggests hedges were reset without forced selling, which clears the way for thin holiday trading.",
+        "source": "Reuters via Free Malaysia Today",
+        "url": "https://www.freemalaysiatoday.com/category/business/2026/12/19/stocks-close-higher-for-third-day-but-micron-weighs-on-chip-rally"
+      }
+    ],
+    "metals": [
+      {
+        "title": "Gold's second weekly loss: Feb settles $3,677.90",
+        "body": "Feb COMEX gold fell 1.76% on the week and spot ≈2% to ≈$3,657. The dollar near a 21-month high and January hike bets dominated, even with Brent +5% on tanker attacks.",
+        "simple": "Gold pays no interest, so when US rates and the dollar rise, holding it costs more in lost interest and it becomes pricier for foreign buyers. This week those forces beat gold's role as a war hedge. It's the classic pattern in a Fed hiking cycle.",
+        "source": "The Edge (weekly commodities summary)",
+        "url": "https://edgeconsultancykw.com/weekly-commodities-summary-19-december-2026/"
+      },
+      {
+        "title": "PBOC buys gold for a 25th straight month",
+        "body": "China's central bank added ≈20t (≈640k oz) in November, taking reported reserves to ≈2,455t and ≈149t YTD, the most since 2023. Monthly buying slowed from ≈830k oz in October.",
+        "simple": "Central banks buy gold to hold reserves that no other government can freeze, unlike dollars. China buying on price dips gives gold a steady buyer underneath, so the sell-off has limits. A slowdown in its buying would remove that cushion.",
+        "source": "IndexBox",
+        "url": "https://www.indexbox.io/blog/china-extends-central-bank-gold-buying-streak-to-25-months-as-pboc-adds-20-tonnes-in-november/"
+      },
+      {
+        "title": "Silver and copper: silver down ≈2%, copper flat",
+        "body": "March silver settled $43.14 (−1.33% Friday; spot −2.1% w/w). March COMEX copper settled $5.45/lb (−0.26% w/w). China's November copper imports hit ≈503kt (+17% y/y, highest since Dec 2024) as a domestic squeeze opened the import arbitrage.",
+        "simple": "Silver behaves like a more volatile gold, so it fell with it. Copper goes into wiring, construction and data centers, so its price tracks the economy, especially China's. Strong Chinese imports usually support prices, but local stockpiles are also building, so copper is stuck near its lows.",
+        "source": "Bloomberg",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-08/china-copper-imports-jumped-in-november-as-arbitrage-window-open"
+      }
+    ]
+  },
+  "banking": [
+    {
+      "title": "KBW Bank Index: ≈22% off its peak after a record 12-day slide",
+      "body": "The index closed ≈22.1% below its Aug 14 record, with 8 of its 11 largest members down ≥20%. It now trades at ≈9.7x forward earnings versus a ≈12x 10-year average; bank bear markets have historically lasted a median ≈55 trading days.",
+      "simple": "A bear market is a 20%+ drop from a high. Investors fear Fed hikes will raise funding costs and loan losses (especially from AI-related lending and cyber risk) faster than banks earn on loans. At under 10x earnings, banks are cheap, so the question is whether credit losses actually show up.",
+      "source": "Stock Analysis",
+      "url": "https://stockanalysis.com/news/bank-stocks-bear-market-record-losing-streak/"
+    },
+    {
+      "title": "Anthropic tops $2T, joins Nasdaq-100 Monday",
+      "body": "Anthropic rose ≈12% Friday to close above $2T in market value on its last day before entering the Nasdaq-100. Index funds bought at Friday's close, and other members get trimmed.",
+      "simple": "Funds that copy an index have to buy any company added to it, whatever the price. An addition this big forces money out of the other 100 stocks. For capital-markets desks it's a big trading event and proof that this year's mega-IPO market is producing index-sized companies.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/18/stocks-moving-the-most-today-live-updates.html"
+    },
+    {
+      "title": "Community bank M&A keeps going",
+      "body": "Texas Heritage National Bank agreed to buy two-branch First Capital Bank (Quanah, TX) on Dec 18; a Minnesota credit union is buying First National Bank of Proctor (all cash, closing Q3 2027); Byline is buying FNBC for $66.5M.",
+      "simple": "Small banks merge to spread compliance and technology costs over more customers. Deals continuing even in a bank-stock bear market show that scale matters more than ever. Credit unions buying banks is a growing, controversial trend because credit unions pay no federal income tax.",
+      "source": "FF News",
+      "url": "https://ffnews.com/news/texas-heritage-national-bank-and-first-capital-bank-announce-agreement-for-acqui-cdfae5f8"
+    },
+    {
+      "title": "Corporate M&A: AppLovin–Criteo, Verizon deals",
+      "body": "AppLovin proposed a $1.5B all-cash bid for Criteo (Dec 16); Verizon agreed to buy Fidium for ≈$6.5B and $1.5B of mid-band spectrum from Array.",
+      "simple": "Mid-size strategic deals are still getting done despite 5% long rates, mostly paid in cash rather than borrowed money. That keeps M&A advisory fees flowing to investment banks even as their stocks fall.",
+      "source": "TeleGeography",
+      "url": "https://resources.telegeography.com/mergers-acquisitions-december-2026"
+    }
+  ],
+  "sources": {
+    "cnbc": [
+      {
+        "title": "Dow +600, Nasdaq +1.9% cap a three-day rebound",
+        "body": "Friday's rally took the S&P to 7,301 (+3.3% w/w). Anthropic crossed $2T and cyber stocks rallied on the bank-attack report.",
+        "simple": "A three-day rally erased two losing weeks, driven by tech and AI names. It came despite hawkish Fed talk, so stocks and bonds are telling different stories.",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/18/stocks-moving-the-most-today-live-updates.html"
+      },
+      {
+        "title": "Micron's guide eases AI fears, but skeptics remain",
+        "body": "Micron guided to revenue almost tripling y/y this quarter, but flagged export controls and China weakness; shares fell ≈6% Friday. The stock is still up >180% for the year after a ≈24% quarterly drop.",
+        "simple": "Micron makes memory chips used in AI servers, so its outlook is a read on whether the AI spending boom continues. Strong numbers paired with China and regulation warnings left investors split.",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/18/micron-closes-2026-on-reassuring-note-for-ai-buildout-skeptics-remain.html"
+      },
+      {
+        "title": "Goolsbee: AI build-out is a 'dangerous' inflation threat",
+        "body": "The Chicago Fed president said inflation is shifting toward demand-driven 'overheating' from data-center spending, but wouldn't commit on January.",
+        "simple": "Even the Fed's more dovish (rate-cut-leaning) members now see AI spending as a reason to keep rates high. That makes a January hike more likely.",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html"
+      }
+    ],
+    "wsj": [
+      {
+        "title": "Banks rattled by AI-agent cyberattacks",
+        "body": "WSJ reported that big US banks face AI-driven cyberattacks, likely state-backed (China cited), adding a new risk factor to a sector already in a bear market.",
+        "simple": "Hackers using AI agents can probe systems far faster than humans. For banks that means higher security spending and possible losses, which investors subtract from expected profits.",
+        "source": "The Next Web (citing WSJ)",
+        "url": "https://thenextweb.com/news/ai-cyberattacks-us-banks-china-state-actors-wsj"
+      },
+      {
+        "title": "US population growth stalls at 0.15%",
+        "body": "Census data reported by WSJ: 342.3M people on Jun 30, up just ≈508K (0.15%), with more people leaving than arriving in the year.",
+        "simple": "Fewer workers means slower potential growth and a tighter labor market, which keeps wage pressure and inflation stickier. That fits the Fed's hawkish lean.",
+        "source": "Magzter (WSJ print)",
+        "url": "https://magzter.com/stories/newspaper/The-Wall-Street-Journal/POPULATION-GROWTH-STALLS-CENSUS-SAYS"
+      },
+      {
+        "title": "Chinese AI encryption claim stirs fears",
+        "body": "A WSJ piece (Dec 18) covered a Chinese researcher's claim of an AI breakthrough against encryption; only the headline was verifiable.",
+        "simple": "Banks and markets rely on encryption to secure payments. Even an unproven claim adds to the cyber-risk story weighing on bank stocks.",
+        "source": "Money Talks News (WSJ roundup)",
+        "url": "https://www.moneytalksnews.com/money-in-a-minute-for-the-week-ending-dec/"
+      }
+    ],
+    "tribune": [
+      {
+        "title": "Byline to buy FNBC Bank & Trust for $66.5M",
+        "body": "The Chicago-based Byline Bancorp is buying FNBC Bank & Trust, adding local deposits.",
+        "simple": "Local banks buy smaller rivals to gather cheap deposits, which have become more valuable as rates rise.",
+        "source": "Crain's Chicago Business (Tribune paywalled)",
+        "url": "https://www.brandsninja.com/brands/chicagobusiness/88912371-0145-4f79-8f38-62c457c8023b"
+      },
+      {
+        "title": "CME launches Treasury clearing house before mandate",
+        "body": "CME Group opened CME Securities Clearing on Dec 7, ahead of the Dec 31 cash-Treasury clearing mandate; it also flagged client pricing changes in an 8-K on Dec 14. Q4 results come Feb 3.",
+        "simple": "This is Chicago's exchange going after a regulatory windfall: a share of clearing for the world's largest bond market, which FICC has had to itself until now.",
+        "source": "PR Newswire (CME Group)",
+        "url": "https://www.prnewswire.com/news-releases/cme-group-launches-cme-securities-clearing-ahead-of-central-clearing-mandate-for-us-treasury-market-302959456.html"
+      },
+      {
+        "title": "Kraft Heinz adds 300+ Illinois jobs",
+        "body": "Kraft Heinz is expanding in Chicago and Glenview despite its planned break-up.",
+        "simple": "A Chicago-HQ consumer giant adding local jobs is a rare positive for Illinois employment as the Bears weigh a move to Indiana.",
+        "source": "Crain's Chicago Business",
+        "url": "https://www.brandsninja.com/brands/chicagobusiness/0cef44d0-d69b-4e48-bc6b-76d6fde9ba1f"
+      },
+      {
+        "title": "Chicago cannabis stocks hit by DEA ruling",
+        "body": "Cresco, Green Thumb and Verano fell after a DEA judge recommended keeping marijuana in Schedule I.",
+        "simple": "Schedule I blocks normal tax deductions and much bank lending for cannabis companies. The ruling keeps these Chicago-based firms shut out of mainstream finance.",
+        "source": "Crain's Chicago Business",
+        "url": "https://www.brandsninja.com/brands/chicagobusiness/48431842-5fbb-457a-97a7-ffb0f62640f3"
+      }
+    ],
+    "nyt": [
+      {
+        "title": "Fed hikes again, signals two more in 2027",
+        "body": "NYT on the Dec 9 decision: a second hike in three months to 4.00–4.25%, with officials penciling in at least two more next year.",
+        "simple": "The Fed is raising rates to cool an economy it thinks is overheating. That means pricier loans for households and businesses well into 2027.",
+        "source": "Dailynews.us (aggregating NYT)",
+        "url": "https://dailynews.us/heres-the-newest-the-new-york-times-dn/"
+      },
+      {
+        "title": "US presses Cuba; regional risk rises",
+        "body": "NYT reported Washington offered senior Cuban officials exile in Turkey under the threat of possible military action; Havana dismissed it, and Cuba's economy is buckling under pressure.",
+        "simple": "Another geopolitical flashpoint near the US adds to the risk premium markets already carry for the Iran conflict. It's a minor driver for oil and the dollar, not a market mover yet.",
+        "source": "PolitiFact (citing NYT)",
+        "url": "https://politifact.com/article/2026/dec/18/cuba-trump-us-invasion-military-intervention/"
+      },
+      {
+        "title": "New York City cracks down on Amazon deliveries",
+        "body": "NYT covered NYC rules targeting Amazon's delivery operations, which could raise last-mile costs.",
+        "simple": "Big cities regulating delivery vans and warehouses can raise e-commerce costs, a small but real pressure on prices.",
+        "source": "RealClearPolitics (linking NYT)",
+        "url": "https://www.realclearpolitics.com/markets/links/new-yorks-crackdown-on-amazon-could-be-seismic-2026-12-18"
+      }
+    ]
+  },
+  "talking_points": [
+    {
+      "topic": "Year-end plumbing meets the Treasury clearing mandate",
+      "point": "Cash Treasury clearing becomes mandatory Dec 31, the same day bank balance sheets are tightest. I'd watch SOFR versus IORB and Standing Repo Facility take-up. CME's new CME Securities Clearing (launched Dec 7) is a direct shot at FICC's monopoly, and cross-margining with Treasury futures is the pitch to clients."
+    },
+    {
+      "topic": "Stocks and bonds disagree about the Fed",
+      "point": "The S&P rallied 3.3% this week while the 10Y rose 8bp to ≈4.98% and January hike odds held ≈80%. Either equities are pricing a peak the Fed hasn't signaled, or the long end is pricing term premium (global hikes from the BOJ/ECB, supply). Wednesday's PCE at a consensus 3.3% core is the referee."
+    },
+    {
+      "topic": "Gold: weak price, strong official bid",
+      "point": "Gold fell for a second week to ≈$3,660 as the DXY sat near 106, yet the PBOC bought for a 25th month (≈20t in November, 149t YTD). Short term, real yields and the dollar drive price; over the long run, central banks set a floor. That's why dips get bought even in a hiking cycle."
+    }
+  ],
+  "caveats": "Weekend: market tiles are Friday Dec 18 closes; Sunday futures open after this brief. WSJ, NYT and Tribune were not directly accessible, and most direct page fetches were blocked this run, so figures come from search snapshots and outlets citing them (named on each story). Chicago items come from Crain's. Treasury yields are approximate secondary-source closes. Gold and silver show futures settlements, with spot in notes. Brent's front-month close is from Friday's reporting; March Brent settled ≈$87.80. January odds vary by gauge (FedWatch ≈78% post-CPI, LSEG ≈80%, others up to 87%). No weekend Fed speakers or new deals were found. The week-ahead calendar is carried over from Saturday's brief; check BEA/Census for times and consensus.",
+  "updates": []
+}
