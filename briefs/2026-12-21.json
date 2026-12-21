@@ -1,0 +1,417 @@
+{
+  "date": "2026-12-21",
+  "edition": "Morning edition",
+  "generatedAt": "2026-12-21T12:18:32Z",
+  "headline": "The holiday week opens quietly. Futures are up ≈0.5%, the 10Y is pinned at ≈4.98% and January hike odds are ≈83%, while Trump's call for a 300bp cut has moved nothing. Everything waits for Wednesday's core PCE (≈0.2% m/m, ≈3.3% y/y expected).",
+  "summary": [
+    "Pre-market: S&P futures are ≈+0.46%, Nasdaq-100 futures ≈+0.66% and Dow futures ≈+0.21% (CNBC), extending Friday's rally (S&P 7,301.33, +3.3% last week). Asia was firm: the Nikkei rose 1.58% to 61,438.76. The Stoxx 600 is ≈+0.4%.",
+    "Rates are frozen. The 2Y is ≈4.81%, 10Y ≈4.98% and 30Y ≈5.375% (CNBC, 2 AM ET), all within a basis point of Friday. FedWatch has ≈83% odds of a 25bp hike to 4.25–4.50% on Jan 27. Trump posted Sunday that a 3-point cut would yield ≈$20T over 10 years. Front-end pricing ignored it, and a Fed that just hiked has every reason not to look political.",
+    "Anthropic (ANT) joins the Nasdaq-100 before the open, replacing CoreWeave. GM, Hilton, Kimberly-Clark and Medline also come in; Alnylam, DexCom, Microchip and Old Dominion go out. JPMorgan estimated ≈$12B of index demand, which was largely front-run on Friday (+12.8%). ANT is ≈−2% pre-market. This is a classic 'buy the rumor, sell the inclusion' setup.",
+    "Oil carries the inflation risk. Brent touched $90.84 before slipping back under $90, and WTI is ≈$80.7–81.2. The cause: new projectile strikes on two ships in Hormuz and Houthi attacks on Saudi Jazan. Rubio says flows are ≈80% restored but the war isn't close to over. Energy is the input that could make January's hike a series rather than a single move.",
+    "Metals are bouncing after two losing weeks. Feb gold is +0.41% at ≈$3,690, silver is flat at ≈$42.7, March copper is +0.3% at ≈$5.49/lb and platinum is ≈$1,331. With the DXY ≈106 after eight straight weekly gains and the 10Y near 5%, the $3,700 gold level is the line to watch.",
+    "Funding: the turn-of-year repo (Dec 31–Jan 2) is quoted ≈4.34%, 9bp over the top of the fed funds range. SOFR printed 4.17% on Dec 17. The NY Fed is buying $10B of Treasuries through mid-January, and the cash-Treasury clearing mandate takes effect Dec 31. The worry is a messy year-end, not a calm one."
+  ],
+  "markets_asof": "Pre-market ≈6:00 AM CT Mon Dec 21 (futures/overnight; Russell = Fri close)",
+  "markets": [
+    {
+      "label": "S&P 500 fut (Mar)",
+      "value": "≈7,382",
+      "change": "+0.1% to +0.46%",
+      "dir": "up",
+      "note": "Cash Fri close 7,301.33; % differs by snapshot time"
+    },
+    {
+      "label": "Nasdaq-100 fut",
+      "value": "—",
+      "change": "+0.66%",
+      "dir": "up",
+      "note": "ANT added before open"
+    },
+    {
+      "label": "Dow fut",
+      "value": "—",
+      "change": "+0.21%",
+      "dir": "up",
+      "note": "Cash Fri close 49,574.63"
+    },
+    {
+      "label": "Russell 2000",
+      "value": "2,687.17",
+      "change": "+0.72%",
+      "dir": "up",
+      "note": "Fri close"
+    },
+    {
+      "label": "UST 2Y",
+      "value": "≈4.81%",
+      "change": "<−1bp",
+      "dir": "flat"
+    },
+    {
+      "label": "UST 10Y",
+      "value": "≈4.98%",
+      "change": "<+1bp",
+      "dir": "flat",
+      "note": "Up ≈10bp last week"
+    },
+    {
+      "label": "UST 30Y",
+      "value": "≈5.375%",
+      "change": "≈flat",
+      "dir": "flat",
+      "note": "2s10s ≈17bp"
+    },
+    {
+      "label": "Fed funds",
+      "value": "4.00–4.25%",
+      "change": "Jan hike ≈83%",
+      "dir": "flat",
+      "note": "FOMC Jan 26–27"
+    },
+    {
+      "label": "WTI",
+      "value": "≈$80.7–81.2",
+      "change": "≈flat to +0.7%",
+      "dir": "up",
+      "note": "High $81.47 overnight"
+    },
+    {
+      "label": "Brent",
+      "value": "≈$89.4–90.6",
+      "change": "≈flat",
+      "dir": "flat",
+      "note": "Range $89.38–90.84; Hormuz strikes"
+    },
+    {
+      "label": "Gold (Feb)",
+      "value": "$3,690.05",
+      "change": "+0.41%",
+      "dir": "up",
+      "note": "Spot ≈$3,646–3,660"
+    },
+    {
+      "label": "Silver (spot)",
+      "value": "≈$42.71",
+      "change": "≈flat",
+      "dir": "flat",
+      "note": "Gold/silver ratio ≈85.4"
+    },
+    {
+      "label": "Copper (COMEX)",
+      "value": "$5.486/lb",
+      "change": "+0.30%",
+      "dir": "up"
+    },
+    {
+      "label": "Platinum",
+      "value": "≈$1,331",
+      "change": "small gain",
+      "dir": "up",
+      "note": "Palladium ≈$928"
+    },
+    {
+      "label": "Dollar index",
+      "value": "≈106.0–106.3",
+      "change": "≈flat",
+      "dir": "flat",
+      "note": "8 straight weekly gains; ≈21-mo high"
+    },
+    {
+      "label": "Nikkei 225",
+      "value": "61,438.76",
+      "change": "+1.58%",
+      "dir": "up",
+      "note": "Tech-led"
+    }
+  ],
+  "calendar": [
+    {
+      "time": "Before open",
+      "event": "Nasdaq-100 reconstitution effective: Anthropic, GM, Hilton, Kimberly-Clark, Medline in; CoreWeave, Alnylam, DexCom, Microchip, Old Dominion out",
+      "consensus": "≈$12B ANT index demand (JPM)",
+      "prior": "—",
+      "why": "Index funds have to own the new names. Most buying happened at Friday's close, so watch whether ANT and the deleted names mean-revert today."
+    },
+    {
+      "time": "7:30 AM",
+      "event": "Chicago Fed National Activity Index (Nov)",
+      "consensus": "—",
+      "prior": "Oct ≈−0.06 (Advisor Perspectives)",
+      "why": "An 85-indicator read on whether growth is above trend (>0). A positive print supports the Fed's 'strong economy' case for hiking. The Chicago Fed's separate business survey rose to +17 in November."
+    },
+    {
+      "time": "10:30 AM",
+      "event": "13- and 26-week T-bill auctions",
+      "consensus": "—",
+      "prior": "—",
+      "why": "Bill demand going into year-end shows how much cash is looking for a home while dealer balance sheets are constrained."
+    },
+    {
+      "time": "Tue 9:00 AM",
+      "event": "Conference Board consumer confidence (Dec)",
+      "consensus": "≈101.6–101.9",
+      "prior": "103.3",
+      "why": "Watch the 12-month inflation-expectations line. A rise would back the January hike."
+    },
+    {
+      "time": "Wed 7:30 AM",
+      "event": "Nov personal income & PCE prices; Q3 GDP; Nov durable goods",
+      "consensus": "Core PCE ≈+0.2% m/m, ≈3.3% y/y; GDP ≈4.3%",
+      "prior": "Core 3.3% y/y",
+      "why": "The Fed's preferred inflation gauge and the last big print before Jan 27. A 0.3% core reading likely pushes March hike odds up too."
+    },
+    {
+      "time": "Wed 9:00 AM",
+      "event": "New home sales (Nov)",
+      "consensus": "660K",
+      "prior": "701K",
+      "why": "Shows whether mortgage rates tied to a ≈5% 10Y are breaking housing demand."
+    },
+    {
+      "time": "Thu 7:30 AM / 12:00 PM",
+      "event": "Jobless claims; NYSE and bond market early close",
+      "consensus": "—",
+      "prior": "181K",
+      "why": "Claims near cycle lows are the labor-market case for hiking. Liquidity will be thin."
+    },
+    {
+      "time": "Fri",
+      "event": "Christmas: US markets closed",
+      "consensus": "—",
+      "prior": "—",
+      "why": "Next Monday-Tuesday brings the 2Y/5Y/7Y supply (≈$69B/$70B/$44B) into the clearing-mandate start on Dec 31."
+    },
+    {
+      "time": "Next FOMC",
+      "event": "Jan 26–27, 2027",
+      "consensus": "+25bp to 4.25–4.50% (≈83% priced)",
+      "prior": "4.00–4.25%",
+      "why": "Officials have signaled more tightening in 2027. The question is the pace, not the direction."
+    }
+  ],
+  "desk": {
+    "rates": [
+      {
+        "title": "Curve flat-lines ahead of PCE",
+        "body": "The 2Y (≈4.81%), 10Y (≈4.98%) and 30Y (≈5.375%) all moved less than 1bp overnight, leaving 2s10s ≈17bp after a ≈10bp backup in the 10Y last week. Consensus sees core PCE at ≈0.2% m/m and ≈3.3% y/y on Wednesday.",
+        "simple": "A Treasury yield is what the government pays to borrow, and a 'bp' (basis point) is 0.01%. Traders aren't moving until Wednesday's inflation report, because that number largely settles whether the Fed raises rates again in January. A 10-year yield near 5% keeps mortgage and business-loan rates high for everyone.",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html"
+      },
+      {
+        "title": "Trump's 300bp-cut demand meets an 83% hike price",
+        "body": "Trump posted Sunday that cutting rates 3 points would be worth ≈$20T over 10 years. Fed funds futures still give ≈83% odds of a hike to 4.25–4.50% on Jan 27. This is his second public push since the Dec 6 'giant cut' post, which came days before the Dec 9 hike.",
+        "simple": "The President wants much lower rates. The Fed, which sets them independently, is going the other way to fight inflation. Markets are betting the Fed ignores the pressure. If investors began to think the Fed would give in, long-term yields could actually rise on fears of future inflation.",
+        "source": "Benzinga / NBC News",
+        "url": "https://www.benzinga.com/news/politics/26/12/64328160/trump-says-us-could-make-20-trillion-over-10-years-if-fed-cuts-rates-by-3-points-serious-money"
+      },
+      {
+        "title": "Japan keeps upward pressure on global long ends",
+        "body": "JGB 10Y yields have been reported in a ≈2.5–2.7% range as markets price further BOJ tightening from a policy rate near 1.5% (the highest since the mid-1990s), and the 30Y JGB is ≈3.95%.",
+        "simple": "Japanese investors are among the biggest buyers of US bonds. When yields at home climb, they have less reason to buy Treasuries. That missing demand helps keep US long-term rates high even before counting anything the Fed does.",
+        "source": "Finimize",
+        "url": "https://finimize.com/content/jgb-yields-rose-as-markets-priced-in-another-boj-hike"
+      }
+    ],
+    "derivatives": [
+      {
+        "title": "Year-end repo turn priced 9bp over the range",
+        "body": "Turn-of-year repo (Dec 31–Jan 2) is quoted ≈4.34% versus a 4.00–4.25% target range, with SOFR at 4.17% on Dec 17. The NY Fed is buying $10B of Treasuries from mid-December to mid-January as a buffer, and the debt ceiling is expected to bind in early 2027.",
+        "simple": "Repo is overnight borrowing backed by Treasuries, and SOFR is its benchmark rate. Banks shrink their balance sheets at year-end for regulatory snapshots, so short-term cash gets pricier. If the spike gets out of hand it spills into SOFR futures and swaps, and that is a P&L event for rates desks.",
+        "source": "Reuters via Yahoo Finance",
+        "url": "https://finance.yahoo.com/economy/policy/articles/us-funding-markets-face-modest-110305612.html"
+      },
+      {
+        "title": "Hedge funds add to Treasury futures shorts",
+        "body": "CFTC data for the week to Dec 8 showed leveraged funds significantly adding net shorts in 10Y and long-bond futures, while asset managers cut SOFR futures longs. Treasury's TBAC deck put leveraged net shorts at ≈$0.7T, with hedge-fund repo borrowing up $1.9T since end-2022.",
+        "simple": "Most of these 'shorts' are not outright bets. They are one leg of the basis trade: buy the bond, sell the future, borrow in repo to fund it, and earn the small gap. It is a big, leveraged trade that depends on cheap repo, so a disorderly year-end could force some of it to unwind.",
+        "source": "Longbridge / US Treasury",
+        "url": "https://longbridge.com/en/news/308521235"
+      },
+      {
+        "title": "CME heads into the clearing mandate with record volume",
+        "body": "CME posted record November ADV of 39.5M contracts (+19% y/y). CME Securities Clearing cleared its first trade on Dec 7, ahead of the Dec 31 cash-Treasury clearing mandate. Q4 results come Feb 3, 2027.",
+        "simple": "A clearinghouse stands between buyer and seller so one firm's failure doesn't spread. New SEC rules force more Treasury trades through one. CME is pitching cheaper margin when clients clear bonds and Treasury futures together, which competes with FICC, the incumbent.",
+        "source": "CME Group",
+        "url": "https://www.cmegroup.com/media-room/press-releases"
+      }
+    ],
+    "metals": [
+      {
+        "title": "Gold bounces off two-week slide, $3,700 is the line",
+        "body": "Feb gold rose 0.41% to $3,690.05 in early Asia after falling ≈2% last week. Spot ended last week near $3,656, and copper futures rose 0.30% to $5.4863/lb.",
+        "simple": "Gold pays no interest, so it gets less attractive when bond yields and the dollar rise, and both have been rising. Some buyers stepped back in before the holiday. Without a softer inflation number, the rally probably stalls near $3,700.",
+        "source": "Proactive Investors",
+        "url": "https://www.proactiveinvestors.com/companies/news/1103871/gold-rebounds-towards-us-3-700-as-silver-and-copper-join-recovery-1103871.html"
+      },
+      {
+        "title": "Central banks still set the floor",
+        "body": "The PBOC has bought for 25 straight months, including ≈20t in November. That is the main structural bid under gold while the Fed hikes and the DXY sits ≈106.",
+        "simple": "China's central bank keeps adding gold to diversify away from dollars, and other central banks are doing the same. That steady buying tends to absorb dips, so gold has fallen less than you'd expect given the rate hikes.",
+        "source": "Pepperstone / FXEmpire",
+        "url": "https://pepperstone.com/en/insights/market-analysis/commodities/gold-outlook-rate-hike-expectations-weigh-3700-key-battleground"
+      },
+      {
+        "title": "Silver and PGMs drift",
+        "body": "Silver is ≈$42.7, essentially flat, with the gold/silver ratio ≈85.4. Platinum is ≈$1,331 and palladium ≈$928, versus $1,323 and $921 at JM's Dec 18 New York fix.",
+        "simple": "Silver is part precious metal and part industrial input (solar, electronics), so it trades like a more volatile gold. A high gold/silver ratio means silver is cheap relative to gold. Platinum and palladium track car-catalyst demand more than interest rates.",
+        "source": "FXStreet via TMGM / Johnson Matthey",
+        "url": "https://tmgm.com/en-eu/analysis/market-news/article/silver-price-today-silver-broadly-unchanged-according-to-fxstreet-data-202612210935"
+      }
+    ]
+  },
+  "banking": [
+    {
+      "title": "Investors question BofA's Moynihan",
+      "body": "WSJ reported that some investors and executives are asking whether CEO Brian Moynihan, 67, should step down. BAC is up only ≈7% over five years, far behind JPMorgan. The board backs him, and he says the bank is 'hitting all the targets' and will keep buying back stock.",
+      "simple": "Bank of America is the second-largest US bank. Shareholders are frustrated that its stock has barely moved while rivals soared, partly because it locked in low-yield bonds before rates rose. A CEO change at a megabank would be a major event for Wall Street hiring and strategy.",
+      "source": "WSJ via Investing.com",
+      "url": "https://ca.investing.com/news/company-news/bank-of-america-investors-question-moynihans-future-as-ceo--wsj-4997136"
+    },
+    {
+      "title": "Fed's 4–3 capital rewrite: a tailwind with political risk",
+      "body": "The Fed board voted 4–3 on Dec 10 to finalize lower capital requirements, cutting them ≈4% for the largest banks, with bigger cuts for smaller ones. The three Biden appointees dissented. The rules take effect Jan 1, 2028, and GSIB-surcharge relief was left out.",
+      "simple": "Capital is the cushion of shareholder money a bank must hold against losses. Lower requirements free up money for lending and buybacks. The narrow party-line vote means a future Fed could reverse the rules.",
+      "source": "Reuters via Yahoo Finance",
+      "url": "https://finance.yahoo.com/economy/policy/articles/divided-fed-board-votes-4-185015624.html"
+    },
+    {
+      "title": "Small-bank M&A keeps rolling",
+      "body": "Texas Heritage National Bank agreed to buy First Capital Bank, creating a combined lender with over $1B of assets. Earlier this month Civista–Farmers Financial (KY), Pioneer–Champlain (NY), Circle I–FNB Stanton (TX) and Atlanticus–Axiom (FL, all-stock) were announced.",
+      "simple": "Small banks merge to spread the rising costs of technology, compliance and cyber defense over a bigger balance sheet. Faster regulatory approvals have opened the door. For commercial-banking recruits, this is where the deal flow is.",
+      "source": "FF News / ABA Banking Journal",
+      "url": "https://ffnews.com/news/texas-heritage-national-bank-and-first-capital-bank-announce-agreement-for-acqui-cdfae5f8"
+    },
+    {
+      "title": "Bank stocks enter the holiday deep in a bear market",
+      "body": "The KBW Bank Index sits ≈22% below its Aug 14 record at ≈9.7x forward earnings versus a ≈12x 10-year average. Moynihan flagged rising AI and cyber spending on Dec 20.",
+      "simple": "Bank stocks have fallen hard because rate hikes raise funding costs and worries about bad loans and AI-driven cyberattacks have grown. They are now cheap by historical standards, which is a value argument if the economy holds up.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/why-bank-america-bac-spending-042147947.html"
+    }
+  ],
+  "sources": {
+    "cnbc": [
+      {
+        "title": "Futures extend three-day rally into holiday week",
+        "body": "S&P futures are ≈+0.46%, Nasdaq-100 ≈+0.66% and Dow ≈+0.21%, with Jan-hike odds ≈83%. The Stoxx 600 is ≈+0.4%.",
+        "simple": "Stock futures trade overnight and preview the open. Investors are carrying last week's rally into a short week, betting the AI boom outweighs a Fed that keeps raising rates.",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/20/stock-market-today-live-updates.html"
+      },
+      {
+        "title": "Treasury yields hold steady as holiday-shortened week begins",
+        "body": "The 10Y is ≈4.981%, 30Y ≈5.375% and 2Y ≈4.809% at 2 AM ET, with Wednesday's PCE the only real catalyst.",
+        "simple": "Bonds are in wait-and-see mode. The inflation number decides how much more the Fed raises rates, and that feeds straight into borrowing costs.",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html"
+      },
+      {
+        "title": "Rubio: US not close to ending Iran war as Hormuz attacks continue",
+        "body": "Projectiles hit a bulk carrier and a tanker. Rubio says ≈20–30 energy vessels transit nightly and flows are ≈80% restored, a figure independent ship-tracking disputes.",
+        "simple": "The Strait of Hormuz carries about a fifth of the world's oil. Ongoing attacks keep a risk premium in fuel prices, which feeds inflation and makes the Fed's job harder.",
+        "source": "CNBC / BusinessToday",
+        "url": "https://www.businesstoday.in/world/story/rubio-says-strait-of-hormuz-oil-flows-are-80-back-leaving-only-iranian-crude-blocked-574567-2026-12-20"
+      },
+      {
+        "title": "Asia climbs on tech; Nikkei +1.58%",
+        "body": "The Nikkei closed at 61,438.76 and most Asian markets rose, led by technology names.",
+        "simple": "Asian markets open first, so their mood sets the tone. Tech strength there signals the AI trade is still on.",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/"
+      }
+    ],
+    "wsj": [
+      {
+        "title": "BofA investors question Moynihan's future",
+        "body": "The report says some investors and executives want succession clarity. Co-presidents DeMare and Athanasia and CFO Borthwick are named as potential successors, and the board says it fully supports Moynihan.",
+        "simple": "When a big bank's stock lags for years, investors push for new leadership. That pressure can lead to strategy changes such as more lending, more buybacks or acquisitions.",
+        "source": "WSJ via Investing.com",
+        "url": "https://ca.investing.com/news/company-news/bank-of-america-investors-question-moynihans-future-as-ceo--wsj-4997136"
+      },
+      {
+        "title": "PepsiCo board weighs replacing CEO Laguarta",
+        "body": "The WSJ reports the board is considering successors amid weak US sales.",
+        "simple": "When a consumer giant's sales stall, boards often change leaders. It also signals that US consumers are trading down on snacks and drinks.",
+        "source": "WSJ via DailyDigest",
+        "url": "https://dailydigest.com/business/the-wall-street-journal/"
+      },
+      {
+        "title": "OpenAI product revenue misses goal by 42%",
+        "body": "A WSJ report says OpenAI's product revenue fell well short of its internal target.",
+        "simple": "It is a reminder that AI spending is running far ahead of AI revenue. If that gap persists, it matters for the bank lending and bond deals funding the data-center build-out.",
+        "source": "WSJ via DailyDigest",
+        "url": "https://dailydigest.com/business/the-wall-street-journal/"
+      }
+    ],
+    "tribune": [
+      {
+        "title": "Chicago Fed activity index due this morning",
+        "body": "The November CFNAI is out at 7:30 AM CT. Separately, the Chicago Fed's own business survey activity index rose to +17 in November from +10.",
+        "simple": "The Chicago Fed combines 85 economic indicators into one number: above zero means the economy is growing faster than normal. Strong readings support the case for more rate hikes.",
+        "source": "Chicago Fed",
+        "url": "https://www.chicagofed.org/publications/cfsec/2026/november2026"
+      },
+      {
+        "title": "CME announces Feb 3 Q4 date; client pricing changes filed",
+        "body": "CME will report Q4 and full-year 2026 results before the open on Feb 3, 2027, after record November ADV of 39.5M contracts. An 8-K on Dec 14 flagged pricing changes in Special Executive Report 9884.",
+        "simple": "CME, Chicago's biggest exchange operator, earns a fee on each futures contract traded. Volatile rates and record hedging activity are boosting its revenue.",
+        "source": "Chicago City Wire / PR Newswire",
+        "url": "https://chicagocitywire.com/chicago-based-cme-group-tells-clients-of-pricing-changes-in-special-executive-report"
+      },
+      {
+        "title": "Veradigm moves HQ from Chicago to Raleigh",
+        "body": "The health-IT company is relocating as part of a turnaround that includes a 14% workforce cut.",
+        "simple": "Chicago keeps losing corporate headquarters, and with them high-paying jobs and office demand.",
+        "source": "Crain's Chicago Business",
+        "url": "https://www.brandsninja.com/brands/chicagobusiness/abb7d926-1868-4257-8ae3-5bfcef2504c7"
+      },
+      {
+        "title": "Kraft Heinz adds 300+ Illinois jobs",
+        "body": "The expansion covers Chicago and Glenview even as the company pursues a breakup.",
+        "simple": "A rare piece of good jobs news for the Chicago area from a hometown company.",
+        "source": "Crain's Chicago Business",
+        "url": "https://www.brandsninja.com/brands/chicagobusiness/0cef44d0-d69b-4e48-bc6b-76d6fde9ba1f"
+      }
+    ],
+    "nyt": [
+      {
+        "title": "Fed's split vote on bank rules shows Trump's imprint",
+        "body": "A 4–3 vote finalized capital relief, with Warsh and the Trump appointees in the majority. The NYT framed it as evidence of the White House's growing influence over the Fed.",
+        "simple": "The Fed used to try for consensus on bank rules. A party-line vote suggests policy now swings with whoever controls the board.",
+        "source": "NYT via business-news digest",
+        "url": "https://github.com/srinikhil-07/business-news-digest/issues/48"
+      },
+      {
+        "title": "US adds dozens of companies to trade blacklist",
+        "body": "Commerce added dozens of firms to its entity list, restricting their access to US technology.",
+        "simple": "Blacklisting cuts companies off from US chips and software. It escalates the tech fight with China and can hit sales at US exporters.",
+        "source": "NYT via business-news digest",
+        "url": "https://github.com/srinikhil-07/business-news-digest/issues/48"
+      },
+      {
+        "title": "FAA weighs AI for some air-traffic duties",
+        "body": "The FAA is studying AI tools to help with parts of air-traffic control amid staffing shortfalls.",
+        "simple": "A test case for AI in safety-critical public jobs, and a sign of how far automation spending is spreading beyond tech companies.",
+        "source": "NYT via business-news digest",
+        "url": "https://github.com/srinikhil-07/business-news-digest/issues/48"
+      }
+    ]
+  },
+  "talking_points": [
+    {
+      "topic": "Repo turn vs the clearing mandate",
+      "point": "Turn-of-year repo is quoted ≈4.34%, 9bp above the top of the range, the same week mandatory cash-Treasury clearing starts. With leveraged funds ≈$0.7T net short futures in the basis trade and repo borrowing up $1.9T since 2022, I'd watch SOFR vs IORB and SRF usage on Dec 31. CME Securities Clearing's cross-margin pitch is aimed at exactly these clients."
+    },
+    {
+      "topic": "Political pressure and term premium",
+      "point": "Trump wants 300bp of cuts while futures price ≈83% odds of a January hike. The front end is ignoring him, but the risk shows up in the long end: if markets start doubting Fed independence, term premium rises and the 30Y (≈5.375%) can sell off even as the front end rallies. That's a steepener case."
+    },
+    {
+      "topic": "Gold in a hiking cycle",
+      "point": "Feb gold is ≈$3,690 with the DXY ≈106 and the 10Y ≈4.98%, so real yields are the headwind. The PBOC's 25 straight months of buying (≈20t in November) explains why dips stop around $3,650. For a metals desk, Wednesday's PCE is the catalyst: a soft core print could take $3,700 quickly."
+    }
+  ],
+  "caveats": "Most direct page fetches (CNBC, Benzinga and others) were blocked this run, so figures come from search snapshots of those outlets and are named on each story. Futures % changes vary by snapshot time (S&P +0.1% to +0.46%). Yields are CNBC's 2 AM ET levels. Gold is Feb futures; silver and platinum are spot. The DXY level differs between sources (106.0 vs 106.3). WSJ items come from Investing.com/DailyDigest and NYT items from a third-party digest of Dec 19 headlines; no Dec 20–21 NYT or Tribune pages were reachable, so the Tribune bucket uses the Chicago Fed, CME and Crain's. No consensus was found for today's CFNAI. KBW valuation figures are from last week's coverage.",
+  "updates": []
+}
