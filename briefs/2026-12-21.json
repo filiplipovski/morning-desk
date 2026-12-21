@@ -11,101 +11,109 @@
     "Metals are bouncing after two losing weeks. Feb gold is +0.41% at ≈$3,690, silver is flat at ≈$42.7, March copper is +0.3% at ≈$5.49/lb and platinum is ≈$1,331. With the DXY ≈106 after eight straight weekly gains and the 10Y near 5%, the $3,700 gold level is the line to watch.",
     "Funding: the turn-of-year repo (Dec 31–Jan 2) is quoted ≈4.34%, 9bp over the top of the fed funds range. SOFR printed 4.17% on Dec 17. The NY Fed is buying $10B of Treasuries through mid-January, and the cash-Treasury clearing mandate takes effect Dec 31. The worry is a messy year-end, not a calm one."
   ],
-  "markets_asof": "≈12:10 PM CT Mon Dec 21 (midday snapshots; sources vary)",
+  "markets_asof": "Mon Dec 21 close (≈3:15 PM CT; recaps vary)",
   "markets": [
     {
       "label": "S&P 500",
-      "value": "≈7,324–7,334",
-      "change": "+0.3% to +0.45%",
+      "value": "≈7,344–7,349",
+      "change": "+0.59% to +0.65%",
       "dir": "up",
-      "note": "Opened ≈+0.9%; Fri 7,301.33"
+      "note": "4th straight gain; Fri 7,301.33"
     },
     {
       "label": "Nasdaq Comp",
-      "value": "≈24,910–24,990",
-      "change": "+0.1% to +0.4%",
+      "value": "≈24,956–25,017",
+      "change": "+0.27% to +0.52%",
       "dir": "up",
-      "note": "NDX ≈−0.3% on chip-equipment selloff"
+      "note": "Chip-equipment drag"
     },
     {
       "label": "Dow",
-      "value": "≈49,700",
-      "change": "+0.2% to +0.4%",
+      "value": "≈49,800–49,830",
+      "change": "+0.45% to +0.52%",
       "dir": "up",
       "note": "Fri 49,574.63"
     },
     {
-      "label": "Anthropic (ANT)",
-      "value": "≈$138–144",
-      "change": "≈−7% to −11%",
-      "dir": "down",
-      "note": "Nasdaq-100 debut; Fri $155.07"
-    },
-    {
-      "label": "UST 2Y",
-      "value": "≈4.82%",
-      "change": "≈+1bp",
+      "label": "Russell 2000",
+      "value": "≈2,695",
+      "change": "+0.32%",
       "dir": "up"
     },
     {
+      "label": "Anthropic (ANT)",
+      "value": "—",
+      "change": "fell >10% early",
+      "dir": "down",
+      "note": "Close not confirmed; Fri $155.07"
+    },
+    {
+      "label": "UST 2Y",
+      "value": "≈4.82% (midday)",
+      "change": "no closing print",
+      "dir": "flat"
+    },
+    {
       "label": "UST 10Y",
-      "value": "≈5.00–5.01%",
-      "change": "≈+2bp",
+      "value": "≈5.02%",
+      "change": "≈+3bp",
       "dir": "up",
-      "note": "Back above 5%"
+      "note": "CNBC 5.016%"
     },
     {
       "label": "UST 30Y",
-      "value": "≈5.375% (AM)",
-      "change": "no fresh print",
-      "dir": "flat"
+      "value": "≈5.40%",
+      "change": "≈+2bp",
+      "dir": "up"
     },
     {
       "label": "Fed funds",
       "value": "4.00–4.25%",
-      "change": "Jan hike ≈84–86%",
+      "change": "Jan hike ≈82–85%",
       "dir": "flat",
       "note": "FOMC Jan 26–27"
     },
     {
       "label": "WTI",
-      "value": "≈$81.1–82.0",
-      "change": "≈+0.5% to +1%",
-      "dir": "up"
+      "value": "≈$81.67",
+      "change": "+1.2%",
+      "dir": "up",
+      "note": "Settle per one recap"
     },
     {
       "label": "Brent",
-      "value": "≈$90.0–90.3",
-      "change": "back near $90",
+      "value": "≈$90.61",
+      "change": "+0.7%",
       "dir": "up",
-      "note": "Hormuz risk vs 2027 surplus"
+      "note": "Sources differ ($88–90.6)"
     },
     {
-      "label": "Gold (Feb)",
-      "value": "≈$3,639",
-      "change": "−1.1%",
+      "label": "Gold",
+      "value": "≈$3,628–3,639",
+      "change": "≈−1%",
       "dir": "down",
-      "note": "Spot ≈$3,620–3,645; $3,700 test failed"
+      "note": "Intraday; no settle found"
     },
     {
-      "label": "Silver (spot)",
-      "value": "≈$42.7–43.4",
-      "change": "≈flat",
-      "dir": "flat"
-    },
-    {
-      "label": "Copper",
-      "value": "≈$5.42–5.48/lb",
-      "change": "≈flat",
-      "dir": "flat",
+      "label": "Silver",
+      "value": "≈$42.1–43",
+      "change": "≈flat to −1.3%",
+      "dir": "down",
       "note": "Sources differ"
     },
     {
+      "label": "Copper",
+      "value": "≈$5.42–5.48/lb (midday)",
+      "change": "≈flat",
+      "dir": "flat",
+      "note": "No close found"
+    },
+    {
       "label": "Dollar index",
-      "value": "≈106.3–106.4",
-      "change": "≈+0.1% to +0.2%",
-      "dir": "up",
-      "note": "Reversed AM dip to 106.14"
+      "value": "≈106.25",
+      "change": "≈flat",
+      "dir": "flat",
+      "note": "Near 21-month high"
     }
   ],
   "calendar": [
@@ -399,6 +407,53 @@
   "caveats": "Most direct page fetches (CNBC, Benzinga and others) were blocked this run, so figures come from search snapshots of those outlets and are named on each story. Futures % changes vary by snapshot time (S&P +0.1% to +0.46%). Yields are CNBC's 2 AM ET levels. Gold is Feb futures; silver and platinum are spot. The DXY level differs between sources (106.0 vs 106.3). WSJ items come from Investing.com/DailyDigest and NYT items from a third-party digest of Dec 19 headlines; no Dec 20–21 NYT or Tribune pages were reachable, so the Tribune bucket uses the Chicago Fed, CME and Crain's. No consensus was found for today's CFNAI. KBW valuation figures are from last week's coverage.",
   "updates": [
     {
+      "at": "2026-12-21T21:17:07Z",
+      "label": "Close",
+      "headline": "Stocks close up a fourth straight day (S&P ≈+0.6% to ≈7,345) even though the 10Y finished at about 5.02%, its highest close of the move. Crude settled higher and gold stayed under $3,650, so nothing changed the morning's 'wait for Wednesday's PCE' thesis.",
+      "points": [
+        "Close: the S&P ended at ≈7,344–7,349 (+0.59% to +0.65%), the Dow at ≈49,800–49,830 (+0.45% to +0.52%), the Nasdaq Comp at ≈24,956–25,017 (+0.27% to +0.52%) and the Russell 2000 at ≈2,695 (+0.32%). Closing recaps disagree by a few points. It is the fourth straight up day, and nearly every S&P sector finished green. Stocks held most of the midday level rather than fading back to the open's ≈+0.9%.",
+        "Rates: the 10Y finished at ≈5.02% (CNBC had 5.016%, +3bp). The 30Y is ≈5.40% (+2bp, vs 5.375% this morning). The 10Y added ≈10bp last week. I found no closing 2Y print; it was ≈4.82% midday, so 2s10s is ≈19–20bp and edged steeper on the day. Jan-hike odds held at ≈82–85%, so no repricing on the CFNAI miss.",
+        "Commodities/FX: WTI settled at ≈$81.67 (+$0.98, +1.2%) and Brent at ≈$90.61 (+0.7%). One source had Brent dipping toward $88 intraday, so treat these as approximate. Gold has no confirmed settle; spot was ≈$3,628 in the morning and Feb ≈$3,639 at midday (−1.1%). Silver was ≈$42.1–43 depending on the source. DXY finished ≈106.25 (≈flat), giving back its midday bounce. I found no copper close.",
+        "Gaps and corrections: I found no confirmed ANT close. It traded more than 10% lower early (vs the ≈−2% pre-market cited at Post-open), so the morning's 'mean-revert' watch item played out to the downside. No new bank M&A or IPO priced after midday.",
+        "Tomorrow (Tue): 9:00 AM CT Conference Board confidence (≈101.6–101.9 vs 103.3); watch the inflation-expectations line. Wed 7:30 AM brings core PCE (≈+0.2% m/m, 3.3% y/y), GDP and durables. The 10Y going into that print at ≈5.02% means a 0.3% core reading could test the ≈5.05–5.10% area."
+      ],
+      "simple": "Stocks rose for a fourth day in a row even as the 10-year Treasury yield (the interest rate on 10-year government debt, which drives mortgage and business borrowing costs) closed around 5%. A yield that high usually weighs on stocks, so the rally shows investors are still upbeat into the holidays. The real test comes Wednesday, when the Fed's favorite inflation gauge shows whether a January rate hike is a done deal.",
+      "sources": [
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html"
+        },
+        {
+          "name": "Investrade closing recap (via search)",
+          "url": "https://investrade.com/market-review-december-21-2026/"
+        },
+        {
+          "name": "Business Upturn (via search)",
+          "url": "https://businessupturn.com/usa/money/us-markets/us-stocks-rise-to-close-out-mondays-session/"
+        },
+        {
+          "name": "Yahoo Finance live blog (via search)",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-monday-december-21-130322343.html"
+        },
+        {
+          "name": "FX Leaders",
+          "url": "https://www.fxleaders.com/news/2026/12/21/brent-and-wti-crude-oil-prices-stall-as-global-supply-and-us-pce-weigh/"
+        },
+        {
+          "name": "Trading Economics (DXY)",
+          "url": "https://tradingeconomics.com/united-states/currency"
+        },
+        {
+          "name": "FinScans (silver)",
+          "url": "https://finscans.com/news/2026/12/21/silver-slips-to-4210-as-hawkish-fed-outlook-weighs-on-metal"
+        },
+        {
+          "name": "ADVFN (gold)",
+          "url": "https://uk.advfn.com/market-news/article/27991/gold-retreats-as-dollar-holds-near-21-month-high-and-markets-anticipate-january-fed-rate-increase"
+        }
+      ]
+    },
+    {
       "at": "2026-12-21T18:16:27Z",
       "label": "Midday",
       "headline": "The 10Y has broken through 5.00% for the first time this session and the dollar has firmed, which is pulling Feb gold down ≈1% to about $3,640. Stocks have given back half of the open's gain, and ANT is down 7–11% on its Nasdaq-100 debut.",
@@ -493,5 +548,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-21T18:16:27Z"
+  "updatedAt": "2026-12-21T21:17:07Z"
 }
