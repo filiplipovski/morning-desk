@@ -11,101 +11,101 @@
     "Metals are bouncing after two losing weeks. Feb gold is +0.41% at ≈$3,690, silver is flat at ≈$42.7, March copper is +0.3% at ≈$5.49/lb and platinum is ≈$1,331. With the DXY ≈106 after eight straight weekly gains and the 10Y near 5%, the $3,700 gold level is the line to watch.",
     "Funding: the turn-of-year repo (Dec 31–Jan 2) is quoted ≈4.34%, 9bp over the top of the fed funds range. SOFR printed 4.17% on Dec 17. The NY Fed is buying $10B of Treasuries through mid-January, and the cash-Treasury clearing mandate takes effect Dec 31. The worry is a messy year-end, not a calm one."
   ],
-  "markets_asof": "≈9:00 AM CT Mon Dec 21 (early cash session; yields are pre-open quotes)",
+  "markets_asof": "≈12:10 PM CT Mon Dec 21 (midday snapshots; sources vary)",
   "markets": [
     {
       "label": "S&P 500",
-      "value": "≈7,325",
-      "change": "+0.3% to +0.8%",
+      "value": "≈7,324–7,334",
+      "change": "+0.3% to +0.45%",
       "dir": "up",
-      "note": "Fri close 7,301.33; snapshots vary"
+      "note": "Opened ≈+0.9%; Fri 7,301.33"
     },
     {
       "label": "Nasdaq Comp",
-      "value": "≈25,096",
-      "change": "≈+0.8% (+200 pts)",
+      "value": "≈24,910–24,990",
+      "change": "+0.1% to +0.4%",
       "dir": "up",
-      "note": "Fri 24,888.18"
+      "note": "NDX ≈−0.3% on chip-equipment selloff"
     },
     {
       "label": "Dow",
-      "value": "≈49,728",
-      "change": "+0.3% to +0.6%",
+      "value": "≈49,700",
+      "change": "+0.2% to +0.4%",
       "dir": "up",
       "note": "Fri 49,574.63"
     },
     {
       "label": "Anthropic (ANT)",
-      "value": "≈$152",
-      "change": "≈−2% pre-mkt",
+      "value": "≈$138–144",
+      "change": "≈−7% to −11%",
       "dir": "down",
       "note": "Nasdaq-100 debut; Fri $155.07"
     },
     {
       "label": "UST 2Y",
-      "value": "≈4.81%",
-      "change": "≈flat",
-      "dir": "flat"
+      "value": "≈4.82%",
+      "change": "≈+1bp",
+      "dir": "up"
     },
     {
       "label": "UST 10Y",
-      "value": "≈4.98–4.99%",
-      "change": "≈0 to +1bp",
-      "dir": "flat",
-      "note": "No post-CFNAI move reported"
+      "value": "≈5.00–5.01%",
+      "change": "≈+2bp",
+      "dir": "up",
+      "note": "Back above 5%"
     },
     {
       "label": "UST 30Y",
-      "value": "≈5.375%",
-      "change": "≈flat",
+      "value": "≈5.375% (AM)",
+      "change": "no fresh print",
       "dir": "flat"
     },
     {
       "label": "Fed funds",
       "value": "4.00–4.25%",
-      "change": "Jan hike ≈83–84%",
+      "change": "Jan hike ≈84–86%",
       "dir": "flat",
       "note": "FOMC Jan 26–27"
     },
     {
       "label": "WTI",
-      "value": "≈$80.7–81.6",
-      "change": "≈flat to +0.6%",
-      "dir": "flat"
+      "value": "≈$81.1–82.0",
+      "change": "≈+0.5% to +1%",
+      "dir": "up"
     },
     {
       "label": "Brent",
-      "value": "<$90",
-      "change": "off $90.84 high",
-      "dir": "down",
-      "note": "Hormuz strikes vs 2027 surplus"
+      "value": "≈$90.0–90.3",
+      "change": "back near $90",
+      "dir": "up",
+      "note": "Hormuz risk vs 2027 surplus"
     },
     {
       "label": "Gold (Feb)",
-      "value": "$3,675.80",
-      "change": "off overnight $3,690",
-      "dir": "flat",
-      "note": "Spot $3,662.08"
+      "value": "≈$3,639",
+      "change": "−1.1%",
+      "dir": "down",
+      "note": "Spot ≈$3,620–3,645; $3,700 test failed"
     },
     {
       "label": "Silver (spot)",
-      "value": "≈$42.7–43.1",
+      "value": "≈$42.7–43.4",
       "change": "≈flat",
       "dir": "flat"
     },
     {
-      "label": "Copper (COMEX)",
-      "value": "$5.486/lb",
-      "change": "+0.30%",
-      "dir": "up",
-      "note": "Early-Asia quote; no fresh print found"
+      "label": "Copper",
+      "value": "≈$5.42–5.48/lb",
+      "change": "≈flat",
+      "dir": "flat",
+      "note": "Sources differ"
     },
     {
       "label": "Dollar index",
-      "value": "≈106.14",
-      "change": "−0.28%",
-      "dir": "down",
-      "note": "Last week high 106.65"
+      "value": "≈106.3–106.4",
+      "change": "≈+0.1% to +0.2%",
+      "dir": "up",
+      "note": "Reversed AM dip to 106.14"
     }
   ],
   "calendar": [
@@ -399,6 +399,57 @@
   "caveats": "Most direct page fetches (CNBC, Benzinga and others) were blocked this run, so figures come from search snapshots of those outlets and are named on each story. Futures % changes vary by snapshot time (S&P +0.1% to +0.46%). Yields are CNBC's 2 AM ET levels. Gold is Feb futures; silver and platinum are spot. The DXY level differs between sources (106.0 vs 106.3). WSJ items come from Investing.com/DailyDigest and NYT items from a third-party digest of Dec 19 headlines; no Dec 20–21 NYT or Tribune pages were reachable, so the Tribune bucket uses the Chicago Fed, CME and Crain's. No consensus was found for today's CFNAI. KBW valuation figures are from last week's coverage.",
   "updates": [
     {
+      "at": "2026-12-21T18:16:27Z",
+      "label": "Midday",
+      "headline": "The 10Y has broken through 5.00% for the first time this session and the dollar has firmed, which is pulling Feb gold down ≈1% to about $3,640. Stocks have given back half of the open's gain, and ANT is down 7–11% on its Nasdaq-100 debut.",
+      "points": [
+        "Rates: the 10Y is ≈5.00–5.01% (vs ≈4.98–4.99% at the open) and the 2Y is ≈4.82%, so 2s10s is ≈18bp and slightly steeper. No macro catalyst came after CFNAI; this looks like supply and pre-PCE positioning. Jan-hike odds are ≈84–86% on FedWatch (vs ≈83% this morning). I found no fresh 30Y print.",
+        "Bills (10:30 AM CT): the 13-week cleared at 4.345% high (b/c 2.82, $95B) and the 26-week at 4.500% (b/c 2.69 vs ≈2.82 avg, $82B). Both are in line, but up ≈6.5bp from last week's 4.280%/4.435%, which keeps pricing in the January hike. These results come from a secondary site, not TreasuryDirect.",
+        "Equities: the S&P is ≈7,324–7,334 (+0.3–0.45%), down from ≈+0.9% at the open. The Dow is ≈49,700 (+0.2–0.4%) and the Nasdaq Comp only +0.1–0.4%. The NDX is ≈−0.3%: chip-equipment names (KLAC, AMAT, LRCX) are ≈−5% ahead of a House vote on a Senate-passed bill curbing tool sales and servicing in China.",
+        "ANT is down ≈7–11% (≈$138–144 vs Fri $155.07) on its first Nasdaq-100 day, as ≈$16B of QQQ/QQQM buying was all front-run on Friday. That is a deeper slide than the ≈−2% pre-market quoted in the Post-open update.",
+        "Commodities/FX: Feb gold is ≈$3,639 (−1.1%) and spot ≈$3,620–3,645, so the $3,700 test has failed. Silver is ≈$42.7–43.4 (flat) and copper ≈$5.42–5.48/lb. DXY is ≈106.3–106.4, reversing the morning dip to 106.14. Brent is back at ≈$90.0–90.3 and WTI ≈$81.1–82.0. Deals: Northrim (NRIM) has all approvals for PBCO and expects to close ≈Jan 1; I found no new bank M&A or IPO."
+      ],
+      "simple": "The 10-year Treasury yield (the interest the government pays to borrow for 10 years, which sets the tone for mortgages and corporate loans) crossed 5%, a level that makes bonds more attractive than gold, which pays no interest. Gold slipped as a result, and the stronger dollar added to the pressure. Short-term T-bills (government IOUs of under a year) also sold at higher rates than last week, a sign that traders still expect the Fed to raise rates in January.",
+      "sources": [
+        {
+          "name": "Benzinga (via search)",
+          "url": "https://www.benzinga.com/markets/equities/26/12/64351916/stock-market-today-anthropic-nasdaq-100-debut-chip-equipment-10-year-yield-5"
+        },
+        {
+          "name": "Motley Fool (via search)",
+          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/21/stock-market-midday-dec-21-markets-edge-higher-google-s-gemini-helium-lifts-alphabet/"
+        },
+        {
+          "name": "Runtime Wire",
+          "url": "https://runtimewire.com/article/anthropic-tumbles-8-in-nasdaq-100-debut-as-house-chip-export-vote-drags-semis"
+        },
+        {
+          "name": "Aktiencheck",
+          "url": "https://aktiencheck.de/en/artikel/us-staatsanleihen-zehnjaehrige-steigt-auf-501-prozent-wie-viel-fed-erhoehung"
+        },
+        {
+          "name": "Helious (13-wk bill)",
+          "url": "https://helious.io/news/auc-912797WL7-2026-12-21/13-week-3-month-bill-auction-in-line"
+        },
+        {
+          "name": "Helious (26-wk bill)",
+          "url": "https://helious.io/news/auc-912797XN2-2026-12-21/26-week-6-month-bill-auction-in-line"
+        },
+        {
+          "name": "TipRanks / The Fly",
+          "url": "https://www.tipranks.com/news/the-fly-commod/january-fed-hike-odds-keep-gold-under-pressure"
+        },
+        {
+          "name": "Eastern Herald",
+          "url": "https://easternherald.com/market/oil-prices-today-brent-below-90-houthi-surplus/"
+        },
+        {
+          "name": "GlobeNewswire",
+          "url": "https://www.globenewswire.com/news-release/2026/12/21/3425178/8875/en/northrim-bancorp-inc-and-pbco-financial-corporation-announce-regulatory-approvals-and-anticipated-merger-closing-date.html"
+        }
+      ]
+    },
+    {
       "at": "2026-12-21T15:16:36Z",
       "label": "Post-open",
       "headline": "Stocks extend Friday's rally at the open, led by the Nasdaq, even as the November Chicago Fed index slips to −0.15. Rates and the ≈83% January-hike price haven't moved, and ANT is lower on its Nasdaq-100 debut.",
@@ -442,5 +493,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-21T15:16:36Z"
+  "updatedAt": "2026-12-21T18:16:27Z"
 }
