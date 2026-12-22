@@ -11,63 +11,63 @@
     "Data today, all at 9:00 AM CT: Conference Board confidence (≈101.5–101.9 vs 103.3; Street range 93–105) and the Richmond Fed manufacturing index (4 vs 3). Watch confidence's 12-month inflation-expectations line. Overseas, UK Q3 GDP was revised down to 0.6% (consensus 0.7%) and the 10Y gilt is ≈5.03%.",
     "Deals: Capital One is buying Chicago-based Cars.com for $17/share cash (≈$993M; CARS +32%), its latest step from lender to owning the auto-shopping funnel. Brent is ≈$90.3 and WTI ≈$81.4, a pause after four up days as Saudi exports offset the Hormuz attacks."
   ],
-  "markets_asof": "≈12:15 PM CT (stocks midday; 20Y auction result at noon; oil/metals latest available snapshots)",
+  "markets_asof": "≈3:15 PM CT (stocks prelim close; yields/metals late-session; oil intraday)",
   "markets": [
     {
       "label": "S&P 500",
-      "value": "≈7,294",
-      "change": "−0.76%",
+      "value": "7,318.12",
+      "change": "−0.45%",
       "dir": "down",
-      "note": "Midday; Mon close 7,349.16"
+      "note": "Prelim close; −31.04 pts"
     },
     {
       "label": "Nasdaq Composite",
-      "value": "≈24,633",
-      "change": "−1.54%",
+      "value": "24,737.66",
+      "change": "−1.08%",
       "dir": "down",
-      "note": "Midday; Nasdaq-100 ≈−2.0%"
+      "note": "Prelim close; 4-day streak ends"
     },
     {
       "label": "Dow",
-      "value": "—",
-      "change": "—",
+      "value": "49,783.13",
+      "change": "−0.03%",
       "dir": "flat",
-      "note": "No confirmed midday print; Mon close 49,799.83"
+      "note": "Prelim close; −16.70 pts"
     },
     {
       "label": "Russell 2000",
       "value": "—",
-      "change": "—",
-      "dir": "flat",
-      "note": "No fresh print; Mon close 2,695.66"
+      "change": "≈−0.7%",
+      "dir": "down",
+      "note": "Midday; no verified close"
     },
     {
       "label": "Philly Semis (SOX)",
       "value": "—",
-      "change": "≈−5.8%",
+      "change": "≈−5.8 to −6.2%",
       "dir": "down",
-      "note": "Chip-export bill; Marvell ≈−9%"
+      "note": "Intraday; no verified close"
     },
     {
       "label": "Nvidia",
-      "value": "—",
-      "change": "≈−4–5%",
+      "value": "≈$135.5",
+      "change": "≈−4–4.6%",
       "dir": "down",
-      "note": "Midday"
+      "note": "Late-session; S&P cut to AA-"
     },
     {
       "label": "UST 2Y",
-      "value": "≈4.85%",
-      "change": "—",
+      "value": "≈4.84–4.85%",
+      "change": "≈flat",
       "dir": "flat",
-      "note": "No confirmed post-data print"
+      "note": "CNBC 4.841%"
     },
     {
       "label": "UST 10Y",
       "value": "≈5.00%",
       "change": "≈flat",
       "dir": "flat",
-      "note": "Sources 4.98–5.02%"
+      "note": "5.007% intraday"
     },
     {
       "label": "UST 20Y auction",
@@ -81,54 +81,54 @@
       "value": "≈5.39%",
       "change": "—",
       "dir": "flat",
-      "note": "Pre-auction level; no fresh print"
+      "note": "No fresh print"
     },
     {
       "label": "Fed funds",
       "value": "4.00–4.25%",
       "change": "—",
       "dir": "flat",
-      "note": "Jan +25bp ≈83–85% (pre-data FedWatch)"
+      "note": "Jan +25bp ≈85% (FedWatch)"
     },
     {
       "label": "WTI",
-      "value": "≈$82.7",
+      "value": "≈$81.6–82.7",
       "change": "—",
       "dir": "flat",
-      "note": "Snapshot, timing uncertain"
+      "note": "Intraday range by source; no verified settle"
     },
     {
       "label": "Brent",
-      "value": "≈$91.9",
+      "value": "≈$90.6–91.9",
       "change": "—",
       "dir": "flat",
-      "note": "Snapshot, timing uncertain; Mon settle $90.61"
+      "note": "Intraday range by source"
     },
     {
       "label": "Gold (spot)",
-      "value": "$3,598",
-      "change": "≈−0.7%",
+      "value": "$3,590",
+      "change": "≈−0.8%",
       "dir": "down",
-      "note": "10:20 AM CT (Fortune)"
+      "note": "2:23 PM CT; Mon $3,619"
     },
     {
       "label": "Silver",
-      "value": "≈$41.1–41.5",
-      "change": "≈−1.3–2%",
+      "value": "≈$41–42",
+      "change": "lower",
       "dir": "down",
-      "note": "Morning snapshots"
+      "note": "No verified close"
     },
     {
       "label": "Copper (COMEX)",
       "value": "≈$5.44/lb",
       "change": "≈−0.4%",
       "dir": "down",
-      "note": "Snapshot"
+      "note": "Midday snapshot"
     },
     {
       "label": "Dollar index",
-      "value": "≈106.2",
-      "change": "≈flat",
+      "value": "—",
+      "change": "—",
       "dir": "flat",
       "note": "No fresh print; Mon close 106.18"
     }
@@ -424,6 +424,45 @@
   "caveats": "WSJ, NYT and Tribune are paywalled or unreachable from this run. Their buckets use press-digest headlines and other outlets' coverage, and each story names the outlet actually used; Tribune items come from Chicago Business Journal, CME and Inc. Futures and metals quotes are pre-market snapshots from several sources and differ by timestamp. Gold ranges ≈$3,593–3,610 depending on feed. The 2Y is the Treasury par-curve figure for Monday, not a live quote. I found no KBW bank index level.",
   "updates": [
     {
+      "at": "2026-12-22T21:18:18Z",
+      "label": "Close",
+      "headline": "Stocks recovered from their lows into the close: the S&P 500 ended −0.45% versus −0.8% at midday, and the Dow was flat. Chips still took the hit and S&P Global cut Nvidia to AA-. Rates finished where they started, with the 10Y ≈5.00% and Jan-hike odds ≈85%, so the whole thesis now rides on Wednesday's core PCE.",
+      "points": [
+        "Preliminary close (Reuters via The Standard): S&P 500 7,318.12 (−31.04, −0.45%), Nasdaq Comp 24,737.66 (−1.08%), Dow 49,783.13 (−16.70, −0.03%). The S&P pared about half its midday loss (−0.8% at 7,288.85 around 11:10 CT). Most S&P members rose: this was a cap-weighted chip selloff, not a broad liquidation. The four-day winning streak is over.",
+        "Chips: SOX was ≈−5.8% to −6.2% intraday and Nvidia ≈−4–4.6% (≈$135.5). S&P Global Ratings cut Nvidia one notch to AA- from AA, citing export-control risk, which is a rare credit action on a mega-cap tech name. Intel was ≈−4–6% and Marvell ≈−9% at the lows. I found no verified closing SOX or Nvidia print.",
+        "Rates: a flat finish. The 2Y was ≈4.84–4.85% (CNBC 4.841%, −1bp; others 4.854%), and the 10Y ≈5.00% (5.007% intraday). The 92.2 confidence miss plus a clean 20Y (5.440%, 0.1bp tail, 2.80x) didn't push the 2Y below the 4.80% line the morning flagged. FedWatch still shows Jan +25bp at ≈85%. The morning's 'risk-off without a bond rally' call held all day.",
+        "Metals and oil: gold was $3,590 at 2:23 CT (goldprice.com), ≈−0.8% vs Monday's $3,619 close. It slipped back under $3,600, so the morning's 'broke $3,600' level did not hold. Silver ≈$41–42 (lower), copper ≈$5.44/lb (midday). Oil was mixed by source: WTI ≈$81.6–82.7 and Brent ≈$90.6–91.9. I found no verified settles.",
+        "Tomorrow (Wed, CT): 7:30 AM Nov PCE plus Q3 GDP and durables (core PCE consensus ≈+0.2% m/m, ≈3.3% y/y), then 9:00 AM new home sales (660K vs 701K). Thursday has jobless claims and an early close, and Friday is closed. Core at 3.4% y/y or above with the 10Y at 5% is the breakout setup. A soft core plus today's labor-differential drop would put the 2Y under 4.80% and give the first real pushback on the Jan hike."
+      ],
+      "simple": "Chip stocks fell hard because Congress passed tighter limits on selling advanced chips to China, but the rest of the market held up, so the big indexes dropped only modestly. Bonds barely moved: the 10-year Treasury yield (the interest the government pays to borrow for 10 years, which sets mortgage and loan rates) stayed around 5%, and traders still expect the Fed to raise rates in January. Tomorrow's inflation report decides it. A hot number means higher borrowing costs for longer, and a soft one could lower the odds of a hike.",
+      "sources": [
+        {
+          "name": "Reuters via The Standard (HK)",
+          "url": "https://www.thestandard.com.hk/finance/article/352129/SP-500-Nasdaq-end-lower-on-chip-export-curbs-Nvidia-downgrade"
+        },
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/22/us-treasury-yields-investors-key-inflation-gauge.html"
+        },
+        {
+          "name": "The Motley Fool",
+          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/22/stock-market-midday-dec-22-nvidia-drops-4-marvell-plunges-9-as-new-china-chip-restrictions-rattle-wall-street/"
+        },
+        {
+          "name": "Goldprice.com",
+          "url": "https://www.goldprice.com/gold-price-today"
+        },
+        {
+          "name": "HDFC Sky",
+          "url": "https://hdfcsky.com/news/brent-crude-oil-price-today-december-22-2026-brent-flatlines-at-90-6-wti-edges-down-0-1percent-to-81-6"
+        },
+        {
+          "name": "24/7 Wall St.",
+          "url": "https://247wallst.com/investing/2026/12/22/intel-slides-4-as-congress-sends-sweeping-china-chip-curbs-to-trump-cooling-a-rally-that-has-lifted-the-stock-54-this-year/"
+        }
+      ]
+    },
+    {
       "at": "2026-12-22T18:16:47Z",
       "label": "Midday",
       "headline": "The 20Y reopening came in solid: 5.440% with a tiny 0.1bp tail and a 2.80x bid-to-cover, so the duration test passed. The 10Y is pinned near 5% while the chip selloff deepens (SOX ≈−5.8%, Nasdaq ≈−1.5%), and the morning's 'risk-off without a bond rally' read still holds.",
@@ -494,5 +533,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-22T18:16:47Z"
+  "updatedAt": "2026-12-22T21:18:18Z"
 }
