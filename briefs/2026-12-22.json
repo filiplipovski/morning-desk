@@ -11,105 +11,112 @@
     "Data today, all at 9:00 AM CT: Conference Board confidence (≈101.5–101.9 vs 103.3; Street range 93–105) and the Richmond Fed manufacturing index (4 vs 3). Watch confidence's 12-month inflation-expectations line. Overseas, UK Q3 GDP was revised down to 0.6% (consensus 0.7%) and the 10Y gilt is ≈5.03%.",
     "Deals: Capital One is buying Chicago-based Cars.com for $17/share cash (≈$993M; CARS +32%), its latest step from lender to owning the auto-shopping funnel. Brent is ≈$90.3 and WTI ≈$81.4, a pause after four up days as Saudi exports offset the Hormuz attacks."
   ],
-  "markets_asof": "Pre-market ≈5:30–6:15 AM CT (cash/curve levels are Mon close where noted)",
+  "markets_asof": "≈9:15 AM CT (stocks at the open; yields from just before the 9:00 data; metals and oil are latest snapshots)",
   "markets": [
     {
-      "label": "S&P 500 futures",
-      "value": "≈7,389",
-      "change": "≈−0.35% to −0.4%",
+      "label": "S&P 500",
+      "value": "7,313.68",
+      "change": "−0.48%",
       "dir": "down",
-      "note": "Cash closed Mon 7,349.16 (+0.66%), 4th straight gain"
+      "note": "At open; Mon close 7,349.16"
     },
     {
-      "label": "Nasdaq-100 futures",
-      "value": "—",
-      "change": "≈−1.0% to −1.2%",
+      "label": "Nasdaq Composite",
+      "value": "24,737.41",
+      "change": "−1.12%",
       "dir": "down",
-      "note": "Chip bill; Kospi −2.2%, Taiex −2.2%"
+      "note": "At open; chip bill"
     },
     {
-      "label": "Dow futures",
+      "label": "Dow",
       "value": "—",
-      "change": "≈+0.1%",
+      "change": "slightly up",
       "dir": "up",
-      "note": "Cash closed Mon 49,799.83 (+0.45%)"
+      "note": "Edged higher at open; Mon close 49,799.83"
     },
     {
       "label": "Russell 2000",
-      "value": "2,695.66",
-      "change": "+0.32%",
-      "dir": "up",
-      "note": "Mon close"
+      "value": "—",
+      "change": "—",
+      "dir": "flat",
+      "note": "No fresh print; Mon close 2,695.66"
+    },
+    {
+      "label": "Nvidia",
+      "value": "≈$135.88",
+      "change": "−3.9%",
+      "dir": "down",
+      "note": "8:36 AM CT"
     },
     {
       "label": "UST 2Y",
-      "value": "4.86%",
-      "change": "+5bp vs Fri",
-      "dir": "up",
-      "note": "Treasury par curve, Mon"
+      "value": "≈4.85%",
+      "change": "≈flat",
+      "dir": "flat",
+      "note": "Pre-data"
     },
     {
       "label": "UST 10Y",
-      "value": "≈5.01–5.02%",
+      "value": "≈5.01%",
       "change": "≈flat",
       "dir": "flat",
-      "note": "Mon close ≈5.02%, first close >5% since early Dec"
+      "note": "Just above 5%, pre-data"
     },
     {
       "label": "UST 30Y",
-      "value": "≈5.40%",
-      "change": "≈flat",
+      "value": "≈5.39%",
+      "change": "≈−1bp",
       "dir": "flat",
-      "note": "20Y ≈5.41% sits above it"
+      "note": "Pre-data; 20Y reopening noon CT"
     },
     {
       "label": "Fed funds",
       "value": "4.00–4.25%",
       "change": "—",
       "dir": "flat",
-      "note": "Jan 27 hike odds ≈83–85%"
+      "note": "Jan +25bp ≈85% pre-data (FedWatch)"
     },
     {
       "label": "WTI",
-      "value": "≈$81.4",
-      "change": "≈−0.3%",
-      "dir": "down",
-      "note": "Mon settle ≈$81.67"
+      "value": "≈$81.5",
+      "change": "≈flat",
+      "dir": "flat",
+      "note": "Snapshots vary $81.5–82.4"
     },
     {
       "label": "Brent",
       "value": "≈$90.3",
       "change": "≈−0.3%",
       "dir": "down",
-      "note": "Mon settle ≈$90.61"
+      "note": "No fresh print since pre-market"
     },
     {
       "label": "Gold (spot)",
-      "value": "≈$3,595–3,610",
-      "change": "below $3,600",
+      "value": "≈$3,590–3,600",
+      "change": "≈−0.7%",
       "dir": "down",
-      "note": "First break since Dec 2; 3-week low"
+      "note": "3-week low; below $3,600"
     },
     {
       "label": "Silver",
       "value": "≈$41.5",
-      "change": "≈−1.3%",
+      "change": "≈−1.8%",
       "dir": "down",
-      "note": "vs $42.02 Mon (FXStreet)"
+      "note": "Futures snapshot"
     },
     {
-      "label": "Copper",
-      "value": "≈$5.41/lb",
-      "change": "≈−0.9% (LME)",
+      "label": "Copper (COMEX)",
+      "value": "≈$5.46/lb",
+      "change": "≈−0.4%",
       "dir": "down",
-      "note": "LME ≈$11,936/t vs $12,041.5"
+      "note": "Snapshots conflict (±0.7%)"
     },
     {
       "label": "Dollar index",
-      "value": "≈106.3",
+      "value": "≈106.2",
       "change": "≈flat",
       "dir": "flat",
-      "note": "Near 21-month high"
+      "note": "Mon close 106.18"
     }
   ],
   "calendar": [
@@ -401,5 +408,42 @@
     }
   ],
   "caveats": "WSJ, NYT and Tribune are paywalled or unreachable from this run. Their buckets use press-digest headlines and other outlets' coverage, and each story names the outlet actually used; Tribune items come from Chicago Business Journal, CME and Inc. Futures and metals quotes are pre-market snapshots from several sources and differ by timestamp. Gold ranges ≈$3,593–3,610 depending on feed. The 2Y is the Treasury par-curve figure for Monday, not a live quote. I found no KBW bank index level.",
-  "updates": []
+  "updates": [
+    {
+      "at": "2026-12-22T15:17:00Z",
+      "label": "Post-open",
+      "headline": "Consumer confidence fell to 92.2, against ≈101.5 expected, while the chip bill pushed the Nasdaq down ≈1.1% at the open. The 10Y is still holding just above 5%, so weak sentiment hasn't yet rallied bonds into noon's 20Y reopening.",
+      "points": [
+        "Conference Board Dec: 92.2 vs ≈101.5–101.9 consensus. That is below the 93–105 Street range. November was revised to 102.4 (from 103.3). Present Situation fell 131.3→119.9 and Expectations fell 83.0→73.8. The morning brief's 'slight dip' call was wrong.",
+        "Labor is the story. 'Jobs plentiful' fell to 26.3% from 30.1% and 'hard to get' rose to 20.4% from 17.9%, so the differential dropped 6.3pp to +5.9. That gap tracks the unemployment rate, so this is a soft-labor signal that pushes against the 83–85% Jan-hike pricing. 12-month inflation expectations fell for a third month, to 5.4%.",
+        "Open (8:30 CT): S&P 500 7,313.68 (−0.48%), Nasdaq Comp 24,737.41 (−1.12%), Dow slightly up. Nvidia was ≈$135.88 (−3.9%) at 8:36 CT, with AMD and Micron also lower, after the House passed the Export Controls Modernization Act 331–0.",
+        "Rates before the data: 2Y ≈4.85%, 10Y just above 5%, 30Y ≈5.39%. FedWatch had Jan +25bp at ≈85%. I found no confirmed post-release yield or odds print. Watch whether the 2Y falls below 4.80%: that would mean the market is starting to doubt the January hike.",
+        "The Richmond Fed survey (also 9:00 CT) has no print I could verify. Still ahead: the $13B 20Y reopening at noon CT, then core PCE Wed 7:30 AM. Gold is ≈$3,590–3,600 and silver ≈$41.5, with neither showing a confirmed bounce on the soft data."
+      ],
+      "simple": "The Conference Board asks households each month how they feel about the economy. In December their mood fell much further than forecasters expected, mostly because fewer people think jobs are easy to find. That matters because the Fed is leaning toward raising interest rates in January: if workers are getting nervous, the case for a hike gets weaker. Bond traders were still waiting for the noon Treasury sale and Wednesday's inflation report before changing their bets.",
+      "sources": [
+        {
+          "name": "Reuters via MarketScreener",
+          "url": "https://www.marketscreener.com/news/s-p-500-nasdaq-open-lower-as-chip-export-control-bill-hits-ai-trade-ce7850d3d081f723"
+        },
+        {
+          "name": "Conference Board (PR Newswire)",
+          "url": "https://www.prnewswire.com/news-releases/us-consumer-confidence-retreated-in-december-302973651.html"
+        },
+        {
+          "name": "JBizNews",
+          "url": "https://jbiznews.com/u-s-consumer-confidence-falls-in-december-as-fewer-americans-say-jobs-are-plentiful/"
+        },
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/22/us-treasury-yields-investors-key-inflation-gauge.html"
+        },
+        {
+          "name": "FX Leaders",
+          "url": "https://www.fxleaders.com/news/2026/12/22/gold-price-forecast-xauusd-treasury-yields-pce-inflation/"
+        }
+      ]
+    }
+  ],
+  "updatedAt": "2026-12-22T15:17:00Z"
 }
