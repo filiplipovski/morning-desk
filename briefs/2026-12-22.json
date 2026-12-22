@@ -11,28 +11,28 @@
     "Data today, all at 9:00 AM CT: Conference Board confidence (≈101.5–101.9 vs 103.3; Street range 93–105) and the Richmond Fed manufacturing index (4 vs 3). Watch confidence's 12-month inflation-expectations line. Overseas, UK Q3 GDP was revised down to 0.6% (consensus 0.7%) and the 10Y gilt is ≈5.03%.",
     "Deals: Capital One is buying Chicago-based Cars.com for $17/share cash (≈$993M; CARS +32%), its latest step from lender to owning the auto-shopping funnel. Brent is ≈$90.3 and WTI ≈$81.4, a pause after four up days as Saudi exports offset the Hormuz attacks."
   ],
-  "markets_asof": "≈9:15 AM CT (stocks at the open; yields from just before the 9:00 data; metals and oil are latest snapshots)",
+  "markets_asof": "≈12:15 PM CT (stocks midday; 20Y auction result at noon; oil/metals latest available snapshots)",
   "markets": [
     {
       "label": "S&P 500",
-      "value": "7,313.68",
-      "change": "−0.48%",
+      "value": "≈7,294",
+      "change": "−0.76%",
       "dir": "down",
-      "note": "At open; Mon close 7,349.16"
+      "note": "Midday; Mon close 7,349.16"
     },
     {
       "label": "Nasdaq Composite",
-      "value": "24,737.41",
-      "change": "−1.12%",
+      "value": "≈24,633",
+      "change": "−1.54%",
       "dir": "down",
-      "note": "At open; chip bill"
+      "note": "Midday; Nasdaq-100 ≈−2.0%"
     },
     {
       "label": "Dow",
       "value": "—",
-      "change": "slightly up",
-      "dir": "up",
-      "note": "Edged higher at open; Mon close 49,799.83"
+      "change": "—",
+      "dir": "flat",
+      "note": "No confirmed midday print; Mon close 49,799.83"
     },
     {
       "label": "Russell 2000",
@@ -42,81 +42,95 @@
       "note": "No fresh print; Mon close 2,695.66"
     },
     {
-      "label": "Nvidia",
-      "value": "≈$135.88",
-      "change": "−3.9%",
+      "label": "Philly Semis (SOX)",
+      "value": "—",
+      "change": "≈−5.8%",
       "dir": "down",
-      "note": "8:36 AM CT"
+      "note": "Chip-export bill; Marvell ≈−9%"
+    },
+    {
+      "label": "Nvidia",
+      "value": "—",
+      "change": "≈−4–5%",
+      "dir": "down",
+      "note": "Midday"
     },
     {
       "label": "UST 2Y",
       "value": "≈4.85%",
-      "change": "≈flat",
+      "change": "—",
       "dir": "flat",
-      "note": "Pre-data"
+      "note": "No confirmed post-data print"
     },
     {
       "label": "UST 10Y",
-      "value": "≈5.01%",
+      "value": "≈5.00%",
       "change": "≈flat",
       "dir": "flat",
-      "note": "Just above 5%, pre-data"
+      "note": "Sources 4.98–5.02%"
+    },
+    {
+      "label": "UST 20Y auction",
+      "value": "5.440%",
+      "change": "0.1bp tail",
+      "dir": "flat",
+      "note": "BTC 2.80x vs 2.64x avg"
     },
     {
       "label": "UST 30Y",
       "value": "≈5.39%",
-      "change": "≈−1bp",
+      "change": "—",
       "dir": "flat",
-      "note": "Pre-data; 20Y reopening noon CT"
+      "note": "Pre-auction level; no fresh print"
     },
     {
       "label": "Fed funds",
       "value": "4.00–4.25%",
       "change": "—",
       "dir": "flat",
-      "note": "Jan +25bp ≈85% pre-data (FedWatch)"
+      "note": "Jan +25bp ≈83–85% (pre-data FedWatch)"
     },
     {
       "label": "WTI",
-      "value": "≈$81.5",
-      "change": "≈flat",
+      "value": "≈$82.7",
+      "change": "—",
       "dir": "flat",
-      "note": "Snapshots vary $81.5–82.4"
+      "note": "Snapshot, timing uncertain"
     },
     {
       "label": "Brent",
-      "value": "≈$90.3",
-      "change": "≈−0.3%",
-      "dir": "down",
-      "note": "No fresh print since pre-market"
+      "value": "≈$91.9",
+      "change": "—",
+      "dir": "flat",
+      "note": "Snapshot, timing uncertain; Mon settle $90.61"
     },
     {
       "label": "Gold (spot)",
-      "value": "≈$3,590–3,600",
+      "value": "$3,598",
       "change": "≈−0.7%",
       "dir": "down",
-      "note": "3-week low; below $3,600"
+      "note": "10:20 AM CT (Fortune)"
     },
     {
       "label": "Silver",
-      "value": "≈$41.5",
-      "change": "≈−1.8%",
+      "value": "≈$41.1–41.5",
+      "change": "≈−1.3–2%",
       "dir": "down",
-      "note": "Futures snapshot"
+      "note": "Morning snapshots"
     },
     {
       "label": "Copper (COMEX)",
-      "value": "≈$5.46/lb",
+      "value": "≈$5.44/lb",
       "change": "≈−0.4%",
       "dir": "down",
-      "note": "Snapshots conflict (±0.7%)"
+      "note": "Snapshot"
     },
     {
       "label": "Dollar index",
       "value": "≈106.2",
       "change": "≈flat",
       "dir": "flat",
-      "note": "Mon close 106.18"
+      "note": "No fresh print; Mon close 106.18"
     }
   ],
   "calendar": [
@@ -410,6 +424,41 @@
   "caveats": "WSJ, NYT and Tribune are paywalled or unreachable from this run. Their buckets use press-digest headlines and other outlets' coverage, and each story names the outlet actually used; Tribune items come from Chicago Business Journal, CME and Inc. Futures and metals quotes are pre-market snapshots from several sources and differ by timestamp. Gold ranges ≈$3,593–3,610 depending on feed. The 2Y is the Treasury par-curve figure for Monday, not a live quote. I found no KBW bank index level.",
   "updates": [
     {
+      "at": "2026-12-22T18:16:47Z",
+      "label": "Midday",
+      "headline": "The 20Y reopening came in solid: 5.440% with a tiny 0.1bp tail and a 2.80x bid-to-cover, so the duration test passed. The 10Y is pinned near 5% while the chip selloff deepens (SOX ≈−5.8%, Nasdaq ≈−1.5%), and the morning's 'risk-off without a bond rally' read still holds.",
+      "points": [
+        "20Y auction ($13B reopening, 5.375% coupon): high yield 5.440% vs ≈5.439% when-issued, a 0.1bp tail against a 0.5bp average. Bid-to-cover was 2.80x vs a 2.64x average and November's 2.63. Dealers took about half their usual share, which means end-investors absorbed the supply. It cleared below November's 5.459%. Single source (investinglive); not yet checked against TreasuryDirect.",
+        "Midday stocks: S&P 500 ≈7,294 (−0.76%), Nasdaq Comp ≈24,633 (−1.54%), Nasdaq-100 ≈−2.0%, SOX ≈−5.8%. Nvidia is ≈−4–5% and Marvell ≈−9%. The selloff has widened from the open's −0.48%/−1.12%. AP had the S&P −0.6% at one point.",
+        "Rates: the 10Y is ≈4.98–5.02% depending on source, basically flat. Neither the 92.2 confidence miss nor a weaker Nasdaq has pulled it below 5%. I found no confirmed post-data 2Y print or updated FedWatch odds, so Jan +25bp stays at the pre-data ≈83–85%. Richmond Fed: still no verifiable December print.",
+        "Metals and oil: gold is $3,598 at 10:20 CT (Fortune), still pinned under $3,600 with no safe-haven bid from the equity drop. Silver is ≈$41.1–41.5, and COMEX copper ≈$5.44/lb. Oil snapshots show WTI ≈$82.7 and Brent ≈$91.9, but their timing is unclear, so treat them as approximate.",
+        "Next: core PCE, Q3 GDP and durables at Wed 7:30 AM CT. With supply absorbed, the 10Y's next move depends on inflation. Core above ≈3.4% y/y is the breakout trigger the morning brief flagged."
+      ],
+      "simple": "The Treasury sold $13 billion of 20-year bonds at noon, and buyers showed up in force: it got roughly 2.8 dollars of bids for every dollar sold. The interest rate it paid was almost exactly what the market expected. That means investors are still willing to lend to the government at about 5.4%, so the sale didn't push borrowing costs higher. Meanwhile chip stocks keep falling on the new China export bill, yet bond yields haven't dropped. Traders are more worried about inflation than about a slowdown.",
+      "sources": [
+        {
+          "name": "investinglive (20Y auction result)",
+          "url": "https://investinglive.com/news/the-us-treasury-auctions-of-13b-of-20-year-bonds-at-a-high-yield-of-5-440/"
+        },
+        {
+          "name": "Motley Fool (midday market)",
+          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/22/stock-market-midday-dec-22-nvidia-drops-4-marvell-plunges-9-as-new-china-chip-restrictions-rattle-wall-street/"
+        },
+        {
+          "name": "AP (via KARK)",
+          "url": "https://www.kark.com/news/business/ap-asian-shares-mostly-fall-after-us-approves-chip-exports-controls-on-china/"
+        },
+        {
+          "name": "Yahoo Finance live blog",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-22-dow-sp-500-nasdaq-chip-stocks-090406995.html"
+        },
+        {
+          "name": "Fortune (gold)",
+          "url": "https://fortune.com/article/current-price-of-gold-12-22-2026/"
+        }
+      ]
+    },
+    {
       "at": "2026-12-22T15:17:00Z",
       "label": "Post-open",
       "headline": "Consumer confidence fell to 92.2, against ≈101.5 expected, while the chip bill pushed the Nasdaq down ≈1.1% at the open. The 10Y is still holding just above 5%, so weak sentiment hasn't yet rallied bonds into noon's 20Y reopening.",
@@ -445,5 +494,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-22T15:17:00Z"
+  "updatedAt": "2026-12-22T18:16:47Z"
 }
