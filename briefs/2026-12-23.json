@@ -11,53 +11,60 @@
     "Metals are being squeezed by real yields and the dollar. Gold slipped below $3,600 in Asia, near a monthly low, with silver ≈$41.6 and COMEX copper ≈$5.42/lb. A hot PCE that lifts real yields is the main downside risk for gold. Central-bank buying (321t in Q3, +42% y/y) is a floor in theory but hasn't stopped the slide.",
     "Deals: Capital One is paying $993M cash ($17/sh, 32.5% premium) for Chicago-based Cars.com, extending its auto-finance franchise into dealer software. That's a bank buying a fintech-adjacent platform rather than another bank, a template worth knowing for commercial banking interviews."
   ],
-  "markets_asof": "≈12:15 PM CT Wed (equities as of ≈11:15 AM CT; Russell is Tue close)",
+  "markets_asof": "Wed close (equities); yields, oil and metals are late-session readings",
   "markets": [
     {
       "label": "S&P 500",
-      "value": "≈7,337",
-      "change": "≈+0.3%",
-      "dir": "up",
-      "note": "11:13 AM CT"
-    },
-    {
-      "label": "Nasdaq Composite",
-      "value": "—",
-      "change": "≈+0.5%",
-      "dir": "up",
-      "note": "Nasdaq-100 move"
-    },
-    {
-      "label": "Dow",
-      "value": "—",
-      "change": "≈+0.2%",
+      "value": "≈7,376.5",
+      "change": "≈+0.8%",
       "dir": "up"
     },
     {
+      "label": "Nasdaq Composite",
+      "value": "≈25,029",
+      "change": "+1.14%",
+      "dir": "up"
+    },
+    {
+      "label": "Dow",
+      "value": "≈50,106.5",
+      "change": "≈+0.65%",
+      "dir": "up",
+      "note": "Back above 50K"
+    },
+    {
       "label": "Russell 2000",
-      "value": "2,676.87",
+      "value": "—",
       "change": "—",
       "dir": "flat",
-      "note": "Tue close"
+      "note": "No close found"
     },
     {
       "label": "UST 2Y",
       "value": "≈4.85%",
-      "change": "≈+0.5bp",
+      "change": "≈flat",
       "dir": "flat"
     },
     {
       "label": "UST 10Y",
-      "value": "≈5.02–5.04%",
+      "value": "≈5.02–5.03%",
       "change": "≈+1–2bp",
       "dir": "up",
-      "note": "5.05–5.10% breakout not yet hit"
+      "note": "5.05–5.10% breakout not hit"
     },
     {
       "label": "UST 30Y",
       "value": "≈5.42%",
       "change": "≈+1bp",
-      "dir": "up"
+      "dir": "up",
+      "note": "Midday level"
+    },
+    {
+      "label": "5Y TIPS auction",
+      "value": "2.712%",
+      "change": "−1.3bp vs WI",
+      "dir": "flat",
+      "note": "Highest since 2008; 2.62x cover"
     },
     {
       "label": "Fed funds",
@@ -70,45 +77,31 @@
       "label": "Core PCE y/y",
       "value": "3.4%",
       "change": "+0.1pt vs est.",
-      "dir": "up",
-      "note": "m/m +0.2% in line"
-    },
-    {
-      "label": "New home sales",
-      "value": "562K",
-      "change": "−11.1% m/m",
-      "dir": "down",
-      "note": "vs ≈655K est.; Oct rev. to 632K"
+      "dir": "up"
     },
     {
       "label": "WTI",
-      "value": "≈$82.0",
-      "change": "≈−2.7%",
+      "value": "≈$81.1",
+      "change": "≈−3.8%",
       "dir": "down",
-      "note": "Feb contract; low $81.34"
+      "note": "Late session; EIA +828K bbl build"
     },
     {
       "label": "Brent",
-      "value": "≈$91.35",
-      "change": "≈−2.7%",
+      "value": "≈$90.9",
+      "change": "≈−3.2%",
       "dir": "down"
     },
     {
       "label": "Gold (spot)",
-      "value": "≈$3,580–3,605",
-      "change": "≈flat",
+      "value": "≈$3,594",
+      "change": "−0.1%",
       "dir": "flat"
     },
     {
       "label": "Silver",
-      "value": "≈$41.64",
-      "change": "−0.8%",
-      "dir": "down"
-    },
-    {
-      "label": "Copper (COMEX)",
-      "value": "≈$5.41–5.45/lb",
-      "change": "—",
+      "value": "≈$41.4",
+      "change": "≈−0.2%",
       "dir": "flat"
     }
   ],
@@ -389,6 +382,49 @@
   "caveats": "WSJ, NYT and Tribune are paywalled or unreachable from this run, and direct page fetches were blocked, so everything comes from search snippets. WSJ items rely on press-digest and newsstand headline listings, with little detail. The Tribune bucket uses Crain's newsletter mirrors, AP and CME. Futures direction conflicted across early reports. Gold, silver and copper are Tuesday or Asia-session snapshots that vary by feed. I found no verified 30Y close, dollar index or KBW bank index level. The ≈85% January hike odds are from Tuesday's FedWatch reading, and the MOVE figure comes from a single source.",
   "updates": [
     {
+      "at": "2026-12-23T21:16:50Z",
+      "label": "Close",
+      "headline": "Stocks ignored the hot 3.4% core PCE and rallied on a chip rebound, with the Dow closing above 50,000 and the S&P up ≈0.8%. The 10Y held ≈5.02–5.03%, below its 5.05–5.10% breakout, and 5Y TIPS cleared at a 2.712% real yield, the highest since 2008.",
+      "points": [
+        "Close: S&P +≈0.8% to ≈7,376.5, Dow +≈0.65% to ≈50,106.5 (back above 50K), Nasdaq +1.14% to ≈25,029. Tuesday's chip-export selloff fully reversed: Nvidia +≈3%, Broadcom +≈1.8%, Anthropic +≈10–11%.",
+        "Rates: the 10Y ended ≈5.02–5.03% (+1–2bp, 5.032% at the session high per CNBC), with the 2Y ≈4.85% and 2s10s ≈17–18bp. The 5.05–5.10% breakout trigger never fired. FedWatch has Jan +25bp at ≈85%, unchanged from midday.",
+        "Auction: the $24B 5Y TIPS reopening stopped at a 2.712% real yield, 1.3bp through the 2.725% when-issued, with a 2.62x bid-to-cover (avg 2.54x) and 72.3% indirect. That's +34.5bp vs. October and the highest real yield since Oct 2008. There is real-money demand for inflation protection at these levels.",
+        "Oil: WTI ≈$81.1 (−≈3.8%) and Brent ≈$90.9 (−≈3.2%) late session; no settlement figure was found. Drivers were Trump saying no imminent Iran strikes and a surprise EIA crude build of 828K bbl to 423.3M (vs. ≈764K draw expected). Gold ≈$3,594 (−0.1%), silver ≈$41.4.",
+        "Tomorrow: Thu jobless claims at 7:30 AM CT (prior 181K), NYSE early close at 12:00 PM CT, bond market early close. Friday closed for Christmas. Correction to the morning calendar: the 701K new-home-sales prior was revised to 632K (see Midday)."
+      ],
+      "simple": "Stock prices rose even though inflation came in a little hotter than expected, because chipmakers bounced back from Tuesday's selloff. A TIPS bond (a Treasury bond whose payout rises with inflation) was auctioned at its highest 'real' yield (the return after inflation) in 18 years. Demand was strong, so investors are happy to lock in that return, but it also means borrowing stays expensive in real terms for companies, homebuyers and banks' customers. Oil dropped because war fears eased and U.S. stockpiles grew, which helps keep gas prices and inflation in check.",
+      "sources": [
+        {
+          "name": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-23-dow-sp-500-nasdaq-090642629.html"
+        },
+        {
+          "name": "Bloomingbit",
+          "url": "https://en.bloomingbit.io/feed/news/127238"
+        },
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/23/treasury-yields-bonds-fed.html"
+        },
+        {
+          "name": "TIPSWatch",
+          "url": "https://tipswatch.com/2026/12/23/5-year-tips-reopening-gets-real-yield-of-2-712-highest-in-18-years/"
+        },
+        {
+          "name": "investingLive",
+          "url": "https://investinglive.com/news/us-treasury-sells-24-billion-of-5-year-tips-at-a-high-yield-of-2-712/"
+        },
+        {
+          "name": "FinScans",
+          "url": "https://finscans.com/news/2026/12/23/wti-and-brent-slide-as-us-crude-inventories-climb-by-800000"
+        },
+        {
+          "name": "Kitco",
+          "url": "https://www.kitco.com/news/article/2026-12-23/spot-gold-slips-below-3600oz-us-core-pce-rises-02-november-final-gdp-rises"
+        }
+      ]
+    },
+    {
       "at": "2026-12-23T18:16:45Z",
       "label": "Midday",
       "headline": "New home sales crashed to a 562K pace, the weakest since September 2022, against ≈655K expected. That gives the hike camp its first real growth crack, yet the 10Y is still pinned around 5.02–5.04% and stocks are grinding higher.",
@@ -467,5 +503,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-23T18:16:45Z"
+  "updatedAt": "2026-12-23T21:16:50Z"
 }
