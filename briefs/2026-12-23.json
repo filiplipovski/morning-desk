@@ -1,0 +1,388 @@
+{
+  "date": "2026-12-23",
+  "edition": "Morning edition",
+  "generatedAt": "2026-12-23T12:25:00Z",
+  "headline": "Everything rides on the 7:30 AM CT core PCE print. The 10Y is parked at 5.01%, a January hike is ≈85% priced and Brent has jumped back to $93.90 on Gulf tanker attacks, so a core reading at 3.4% y/y or higher is the breakout trigger, while +0.2% m/m keeps the range.",
+  "summary": [
+    "Data dump at 7:30 AM CT: November PCE (core ≈+0.2% m/m and 3.3% y/y; prior +0.3% and 3.3%), final Q3 GDP (≈4.3%) and durables (≈−0.5%, vs +0.2% prior). New home sales follow at 9:00 (660K vs 701K). This is the last major inflation print before the Jan 26–27 FOMC.",
+    "Rates are coiled. Tuesday's close had the 10Y at 5.011% and the 2Y at 4.848%, so 2s10s is ≈17bp. A clean 20Y reopening (5.440%, 0.1bp tail, 2.80x bid-to-cover) and a 1% Nasdaq drop moved neither. FedWatch prices Jan +25bp at ≈85%.",
+    "Oil just added an inflation risk. Brent settled +3.73% at $93.90 and WTI +3.3% at $84.34, their highest closes in nearly three weeks, after tankers were hit at Hormuz and Basra. Brent is >$11 above its Dec 15 four-month low of $82.61, which is bad for headline inflation expectations into January.",
+    "Equities: the chip-export bill (House 331–0) ended a four-day rally. S&P −0.42% to 7,318.07, Nasdaq −1.08%, Russell −0.70%, SOX ≈−4.6%. Trump hasn't said whether he'll sign. Futures were roughly flat early Wednesday, with reports ranging from modestly lower to modestly higher.",
+    "Metals are being squeezed by real yields and the dollar. Gold slipped below $3,600 in Asia, near a monthly low, with silver ≈$41.6 and COMEX copper ≈$5.42/lb. A hot PCE that lifts real yields is the main downside risk for gold. Central-bank buying (321t in Q3, +42% y/y) is a floor in theory but hasn't stopped the slide.",
+    "Deals: Capital One is paying $993M cash ($17/sh, 32.5% premium) for Chicago-based Cars.com, extending its auto-finance franchise into dealer software. That's a bank buying a fintech-adjacent platform rather than another bank, a template worth knowing for commercial banking interviews."
+  ],
+  "markets_asof": "Tue Dec 22 close (stocks, yields, oil settles); metals from Asia trading Wed",
+  "markets": [
+    {
+      "label": "S&P 500",
+      "value": "7,318.07",
+      "change": "−0.42%",
+      "dir": "down",
+      "note": "First loss in 5 sessions"
+    },
+    {
+      "label": "Nasdaq Composite",
+      "value": "24,745.98",
+      "change": "−1.08%",
+      "dir": "down",
+      "note": "Chip-export bill selloff"
+    },
+    {
+      "label": "Dow",
+      "value": "49,781.23",
+      "change": "≈−0.04%",
+      "dir": "flat"
+    },
+    {
+      "label": "Russell 2000",
+      "value": "2,676.87",
+      "change": "−0.70%",
+      "dir": "down"
+    },
+    {
+      "label": "UST 2Y",
+      "value": "4.848%",
+      "change": "<−1bp",
+      "dir": "flat",
+      "note": "CNBC"
+    },
+    {
+      "label": "UST 10Y",
+      "value": "5.011%",
+      "change": "<+1bp",
+      "dir": "flat",
+      "note": "2s10s ≈17bp"
+    },
+    {
+      "label": "UST 20Y auction",
+      "value": "5.440%",
+      "change": "0.1bp tail",
+      "dir": "flat",
+      "note": "BTC 2.80x"
+    },
+    {
+      "label": "Fed funds",
+      "value": "4.00–4.25%",
+      "change": "—",
+      "dir": "flat",
+      "note": "Jan +25bp ≈85% (FedWatch)"
+    },
+    {
+      "label": "WTI",
+      "value": "$84.34",
+      "change": "+3.3%",
+      "dir": "up",
+      "note": "Settle; tanker attacks"
+    },
+    {
+      "label": "Brent",
+      "value": "$93.90",
+      "change": "+3.73%",
+      "dir": "up",
+      "note": "Settle; ≈3-week high"
+    },
+    {
+      "label": "Gold (spot)",
+      "value": "≈$3,590–3,600",
+      "change": "lower",
+      "dir": "down",
+      "note": "Below $3,600 in Asia; near monthly low"
+    },
+    {
+      "label": "Silver",
+      "value": "≈$41.6",
+      "change": "≈−2%",
+      "dir": "down",
+      "note": "Tue quote"
+    },
+    {
+      "label": "Copper (COMEX)",
+      "value": "≈$5.42/lb",
+      "change": "—",
+      "dir": "flat",
+      "note": "LME cash $11,858/t"
+    },
+    {
+      "label": "VIX",
+      "value": "17.30",
+      "change": "+1.76%",
+      "dir": "up"
+    }
+  ],
+  "calendar": [
+    {
+      "time": "7:30 AM",
+      "event": "Nov personal income/spending & PCE prices",
+      "consensus": "Core +0.2% m/m, 3.3% y/y; headline 0.0% m/m (some at +0.3% core)",
+      "prior": "Core +0.3% m/m, 3.3% y/y; headline 3.8% y/y (Oct)",
+      "why": "This is the Fed's preferred inflation gauge. A core reading of 3.4% y/y or higher, with the 10Y at 5%, sets up a breakout toward 5.05–5.10% and locks in January. A +0.1% would be the first real pushback on the hike."
+    },
+    {
+      "time": "7:30 AM",
+      "event": "Q3 GDP (third estimate)",
+      "consensus": "≈4.3% annualized",
+      "prior": "4.3% (revised up 0.9pt)",
+      "why": "Growth this strong is why the Fed is hiking rather than holding. Watch the core PCE price index revision within the report."
+    },
+    {
+      "time": "7:30 AM",
+      "event": "Nov durable goods orders (advance)",
+      "consensus": "≈−0.5% (range ≈−0.65% to +0.1%)",
+      "prior": "+0.2%",
+      "why": "Core capex orders show whether a 5% long rate is starting to bite on business investment."
+    },
+    {
+      "time": "9:00 AM",
+      "event": "Nov new home sales",
+      "consensus": "≈650–660K",
+      "prior": "701K (after +14.2%)",
+      "why": "Mortgage rates priced off a 5% 10Y. A drop of 6% or more would confirm that October was a blip."
+    },
+    {
+      "time": "Thu 7:30 AM",
+      "event": "Weekly jobless claims; early close (NYSE 12:00 PM CT)",
+      "consensus": "—",
+      "prior": "181K",
+      "why": "Claims near cycle lows support the hike case. Expect thin holiday liquidity, where moves can overshoot."
+    },
+    {
+      "time": "Fri",
+      "event": "Christmas: US markets closed",
+      "consensus": "—",
+      "prior": "—",
+      "why": "2Y/5Y/7Y supply next week lands into year-end funding and balance-sheet constraints."
+    },
+    {
+      "time": "Next FOMC",
+      "event": "Jan 26–27, 2027",
+      "consensus": "+25bp to 4.25–4.50% (≈85% priced)",
+      "prior": "4.00–4.25% (hiked Dec 9)",
+      "why": "Earlier SOFR-strip analyses put Dec-2027 implied rates around 4.6–4.8%, i.e. two to three more hikes. Today's PCE either validates that or trims it."
+    }
+  ],
+  "desk": {
+    "rates": [
+      {
+        "title": "10Y pinned at 5.01% into PCE",
+        "body": "CNBC had the 10Y at 5.011% and the 2Y at 4.848% at Tuesday's close, both within 1bp of Monday, leaving 2s10s at ≈17bp. Neither a 1% Nasdaq drop nor a clean 20Y reopening (5.440%, 0.1bp tail, 2.80x bid-to-cover vs 2.64x average) moved the curve.",
+        "simple": "A yield is the interest a bond pays. The 10-year Treasury sets the tone for mortgages and corporate loans, and it has stalled just above 5%. Normally a stock selloff sends money into bonds and pushes yields down. That didn't happen, which tells you bond traders are waiting for today's inflation number before committing.",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/22/us-treasury-yields-investors-key-inflation-gauge.html"
+      },
+      {
+        "title": "Fed path: hikes are back, terminal is the debate",
+        "body": "The Fed hiked to 4.00–4.25% on Dec 9, and FedWatch prices Jan +25bp at ≈85%. Earlier December analyses of the SOFR strip had Dec-2027 implied rates at ≈4.6–4.78%, roughly two to three more hikes. Spot SOFR printed 4.18% on Dec 16.",
+        "simple": "The Fed is raising its short-term rate (what banks charge each other overnight) because inflation is stuck around 3%+ and growth is strong. SOFR futures let traders bet on where that rate will be. Those bets say more increases are coming in 2027, which keeps loan rates for businesses and households high.",
+        "source": "FactIQ",
+        "url": "https://www.factiq.com/updates/us-rates-december-2026-fed-hike-lifts-policy-range-to-4-00-4-25-as-long-yields-1967"
+      },
+      {
+        "title": "Global yields: gilts match Treasuries, Bunds ≈3.2%",
+        "body": "On Dec 22 the UK 10Y held at ≈5.03%, the German 10Y was ≈3.18–3.22% after the ECB hike, and the JGB 10Y was ≈2.74% (one source only). The SF Fed's model put the 10Y term premium at 1.31% on Nov 19, vs 1.11% a year earlier.",
+        "simple": "Term premium is the extra yield investors demand for tying money up for a long time instead of rolling short bills. It has risen about 0.2 percentage points in a year. That means part of the 5% 10Y is worry about deficits and supply, not just Fed policy. The UK faces the same problem, which is why gilts yield as much as Treasuries.",
+        "source": "Trading Economics",
+        "url": "https://tradingeconomics.com/united-kingdom/government-bond-yield"
+      }
+    ],
+    "derivatives": [
+      {
+        "title": "Eris SOFR swap futures hit records",
+        "body": "CME reported record Eris SOFR swap futures open interest of 1,014,283 contracts (≈$100B notional) on Dec 11, and single-day volume of 452,680 contracts on Dec 8. The pickup coincides with the repricing from cuts to hikes.",
+        "simple": "A swap is a contract to trade a fixed interest rate for a floating one. Eris futures package that swap into an exchange-traded contract, so hedgers avoid bilateral paperwork and the margin costs of dealing over the counter. Record open interest (contracts still outstanding) means more banks and funds are hedging rate risk on CME as the Fed turns hawkish.",
+        "source": "CME Group",
+        "url": "https://www.cmegroup.com/media-room/press-releases/2026/12/15/cme-group-reportsrecordopeninterestandsingle-dayvolumeinerissofr"
+      },
+      {
+        "title": "Vol is calm into the event",
+        "body": "The VIX closed Tuesday at 17.30 (+1.76%) despite the chip selloff. One desk note put the MOVE index (Treasury options vol) at ≈86.9, which is not stressed for a 5% 10Y. Implied vol this low into PCE means a surprise could force fast re-hedging.",
+        "simple": "Volatility indexes measure how much traders pay for options that protect against big moves. The VIX covers stocks and the MOVE covers Treasuries. Both are moderate, so markets aren't bracing for a shock. If PCE does surprise, people scrambling to buy protection all at once can make the move bigger.",
+        "source": "ad-hoc-news (VIX)",
+        "url": "https://www.ad-hoc-news.de/boerse/news/marktberichte/vix-closes-tuesday-1-76-prozent-higher-at-17-30-amid-chip-losses/70695856"
+      },
+      {
+        "title": "CME FX complex sets OI and volume records",
+        "body": "FX futures and options OI hit a record 4,620,685 contracts (≈$436B notional) on Dec 3. EUR/USD futures traded a record 1,202,849 contracts (≈$164B) on Dec 9, and FX Spot+ hit $13.6B in a day on Dec 10 (prior high $9.85B).",
+        "simple": "With the dollar near a 20-month high and the yen near multi-decade lows, companies and funds are hedging currency risk more. Doing it on CME's exchange rather than through bank phone desks is growing quickly, and that is volume revenue for a Chicago company.",
+        "source": "CME Group",
+        "url": "https://investor.cmegroup.com/news-releases/news-release-details/cme-group-sets-single-day-volume-records-fx-spot-and-eurusd"
+      }
+    ],
+    "metals": [
+      {
+        "title": "Gold slips under $3,600 as real yields bite",
+        "body": "Gold traded below $3,600 in Asia, near a monthly low, after a ≈$35 drop Tuesday (JM Bullion: $3,590). One FRED-based estimate had the 10Y real yield at ≈2.86% on Dec 17. The WGC says central banks bought 321t in Q3, +42% y/y, but that hasn't stopped December's slide.",
+        "simple": "Gold pays no interest. When inflation-adjusted Treasury yields (real yields) are near 3%, holding gold has a high opportunity cost. A strong dollar also makes gold pricier for foreign buyers. Central banks are still buying, but not enough to offset those two forces right now.",
+        "source": "FXStreet",
+        "url": "https://www.fxstreet.com/analysis/morning-briefing-the-us-treasury-yields-remain-higher-but-stable-202612230500"
+      },
+      {
+        "title": "Silver ≈$41.6, platinum ≈$1,314",
+        "body": "Trading Economics had silver ≈$41.63 and platinum ≈$1,313.80 on Dec 22. Silver is down from ≈$44.5 on Dec 11 (Sucden). Palladium was last seen ≈$898 on Dec 15.",
+        "simple": "Silver behaves partly like gold (a store of value) and partly like an industrial metal for solar and electronics, so it falls harder when both rates and risk appetite turn against it. Platinum and palladium are mostly tied to car catalytic converters and track the auto cycle.",
+        "source": "Trading Economics",
+        "url": "https://tradingeconomics.com/commodity/copper"
+      },
+      {
+        "title": "Copper: China squeeze is easing",
+        "body": "COMEX copper ≈$5.42/lb on Dec 22. LME cash settled $11,858/t (3M $11,910) with LME stocks at 349,825t. Shanghai warehouse stocks rose by more than a third to ≈40,000t in mid-December, per Sucden.",
+        "simple": "Rising Chinese warehouse inventories mean physical buyers there aren't scrambling for metal, which takes air out of the price. Copper is a read on global factory and construction demand. Easing tightness plus higher US rates is a soft backdrop heading into 2027.",
+        "source": "Sucden Financial",
+        "url": "https://www.sucdenfinancial.com/en/market-insights/metals-outlook/daily-base-metals-analysis/2026-12-15/"
+      }
+    ]
+  },
+  "banking": [
+    {
+      "title": "Capital One buys Cars.com for $993M cash",
+      "body": "$17/share, a 32.5% premium, ≈$1.37B enterprise value including net debt. Structured as a tender offer with no financing condition, a $30M break fee and Q1 2027 expected close. Cars.com keeps running its marketplace and dealer software next to Capital One Auto.",
+      "simple": "Capital One is one of the biggest US auto lenders. Buying the Chicago-based car-shopping site gives it the dealer relationships and buyer traffic that feed loans. Banks buying tech platforms instead of other banks is a growing deal type: it adds fee income and customers without the regulatory weight of a bank merger.",
+      "source": "Banking Dive",
+      "url": "https://www.bankingdive.com/news/capital-one-acquires-cars-com-993m-auto-dealer-finance/886430/"
+    },
+    {
+      "title": "Northrim–PBCO gets regulatory sign-off",
+      "body": "Northrim BanCorp said on Dec 21 that it has regulatory approvals for its PBCO deal (announced July 22). Closing is targeted for on or around Jan 1, 2027.",
+      "simple": "A five-month approval timeline shows regulators are clearing small and mid-size bank deals quickly. That supports the wave of regional bank consolidation, where smaller banks merge to spread compliance and technology costs.",
+      "source": "SEC (Northrim 8-K)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1163370/000116337026000038/nrim-20261221.htm"
+    },
+    {
+      "title": "M&F–Optus creates largest Black-owned US bank",
+      "body": "Durham-based M&F's combination with Optus Financial of Columbia, SC (announced Dec 1) creates the largest Black-owned bank in the US, per NPR member coverage.",
+      "simple": "Minority depository institutions are small and often lack scale. Merging lets them afford technology and lend more in their communities, a theme that comes up often in commercial banking and community development lending.",
+      "source": "NPR / UALR Public Radio",
+      "url": "https://www.ualrpublicradio.org/2026-12-21/merger-of-two-banks-creates-largest-black-owned-bank-in-the-u-s"
+    },
+    {
+      "title": "First Community Bankshares files Main Street merger proxy",
+      "body": "FCBC filed a preliminary joint proxy (S-4) dated Dec 22 for Main Street Bank Corp.'s bank to merge into First Community Bank.",
+      "simple": "A proxy is the document shareholders vote on. Filing it is the step between announcing a deal and closing it. It adds to a busy year-end pipeline of community bank M&A.",
+      "source": "SEC (FCBC S-4)",
+      "url": "https://www.sec.gov/Archives/edgar/data/859070/000143774926040599/fcbc20261215_s4.htm"
+    },
+    {
+      "title": "Nvidia credit: S&P moves to AA-",
+      "body": "Several Tuesday wraps report S&P cut Nvidia one notch to AA- from AA. S&P had put it on CreditWatch negative on Nov 25 over governance, and Moody's remains at Aa1. The stock fell ≈4–5% intraday Tuesday with the chip bill.",
+      "simple": "A credit rating grades how safe a company's bonds are. A one-notch cut on a cash-rich giant barely changes its borrowing cost, but it's unusual for a mega-cap tech name. It matters for investment-grade bond funds and for the AI-capex debt boom that banks are underwriting.",
+      "source": "Eurasia Business News",
+      "url": "https://eurasiabusinessnews.com/2026/12/23/stock-market-today-december-22-2026-chip-export-curbs-and-nvidia-downgrade-end-wall-streets-winning-streak/"
+    }
+  ],
+  "sources": {
+    "cnbc": [
+      {
+        "title": "10Y stays above 5% ahead of PCE",
+        "body": "The 10Y ended Tuesday at 5.011% (+<1bp) and the 2Y at 4.848% (−<1bp) as traders positioned for the Fed's preferred inflation gauge.",
+        "simple": "Long-term borrowing costs are stuck at their highest in a while. Investors are waiting on inflation data that could decide whether the Fed raises rates again next month.",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/22/us-treasury-yields-investors-key-inflation-gauge.html"
+      },
+      {
+        "title": "Nasdaq drops 1% as chip curbs end the rally",
+        "body": "Nasdaq −1.08% and S&P −0.42% after the House passed AI-chip export limits 331–0. The PHLX semis fell ≈4.6% while most S&P sectors rose.",
+        "simple": "Chipmakers like Nvidia sell a lot to China, and the bill would block the most advanced sales for at least 18 months. Because a few chip giants are huge in the index, their drop pulled the averages down even though most stocks rose.",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/21/stock-market-today-live-updates.html"
+      },
+      {
+        "title": "Yields little changed early Wednesday",
+        "body": "CNBC reported Treasury yields flat in early trade before PCE, with the 10Y ≈5.01–5.02%.",
+        "simple": "Bond markets are in wait-and-see mode. Today's numbers will likely set the direction into the holiday.",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/23/treasury-yields-bonds-fed.html"
+      }
+    ],
+    "wsj": [
+      {
+        "title": "Nvidia controversy and the White House",
+        "body": "The Reuters WSJ press digest and newsstand listings show a WSJ piece on the Trump administration's links to the Nvidia controversy, the backdrop to Congress's veto-proof chip-export votes.",
+        "simple": "Lawmakers from both parties passed limits that the White House had resisted. Whether the president signs or vetoes the bill decides how much of Nvidia's China business survives.",
+        "source": "Magzter (WSJ listing)",
+        "url": "https://www.magzter.com/stories/newspaper/31552/The-Wall-Street-Journal-Magazine"
+      },
+      {
+        "title": "Bombardier revises 2026 delivery and revenue forecasts",
+        "body": "Per the WSJ edition listing, Bombardier revised its 2026 delivery and revenue guidance. I didn't find the details.",
+        "simple": "Business-jet makers are a read on how wealthy buyers and corporations feel about spending. Guidance changes move aerospace suppliers and the banks that finance aircraft.",
+        "source": "Magzter (WSJ listing)",
+        "url": "https://www.magzter.com/stories/newspaper/31552/The-Wall-Street-Journal-Magazine"
+      },
+      {
+        "title": "SAP and an AI startup; SpaceX",
+        "body": "The Dec 23 WSJ listing includes a story on SAP and an AI startup, plus SpaceX coverage. SpaceX has traded as SPCX since its June IPO, and its main lock-up expired Dec 8.",
+        "simple": "Big software firms are buying or partnering with AI startups to defend their business. SpaceX shares became freely sellable for insiders this month, which can add selling pressure.",
+        "source": "Reuters press digest via MarketScreener",
+        "url": "https://www.marketscreener.com/news/press-digest-wall-street-journal-december-23-ce7959dada8bf626"
+      }
+    ],
+    "tribune": [
+      {
+        "title": "Capital One to buy Chicago's Cars.com",
+        "body": "The Chicago-HQ marketplace is being sold for $993M cash ($17/sh, 32.5% premium) and is expected to keep operating its platform under Capital One Auto.",
+        "simple": "A major Chicago tech company is changing hands. Local jobs and the HQ are likely to stay for now because the buyer is keeping the business running as a unit.",
+        "source": "ABC News (AP)",
+        "url": "https://abcnews.com/Business/wireStory/capital-financial-buying-cars-deal-valued-993-million-139095894"
+      },
+      {
+        "title": "Grid auction falls short as AI demand surges",
+        "body": "Crain's reports that the latest capacity auction for the Chicago-area grid came up about 16 nuclear reactors' worth of capacity short, as data-center demand climbs.",
+        "simple": "Utilities pay power plants to promise future supply. A shortfall points to higher electric bills and blackout risk for Illinois, and to more financing needs for new generation, which is a capital-markets opportunity.",
+        "source": "Crain's Chicago Business (newsletter mirror)",
+        "url": "https://www.brandsninja.com/brands/chicagobusiness/52822d1b-4a95-49a4-9d0e-88f63a720979"
+      },
+      {
+        "title": "City budget showdown",
+        "body": "Mayor Johnson criticized the City Council coalition's alternative budget but stopped short of a veto threat, as the council races a shutdown deadline.",
+        "simple": "Chicago's finances affect its bond ratings and borrowing costs. A messy budget can widen the spread (extra yield) investors demand on city debt.",
+        "source": "Crain's Chicago Business (newsletter mirror)",
+        "url": "https://www.brandsninja.com/brands/chicagobusiness/e9a1c484-7c51-4f65-8006-e9ef1b073c5a"
+      },
+      {
+        "title": "CME's rate and FX franchises set December records",
+        "body": "Records include Eris SOFR open interest (≈$100B notional) and FX futures and options OI (4.62M contracts).",
+        "simple": "Chicago's biggest exchange is benefiting as the Fed shifts to hikes and the dollar swings, because volatility drives trading volume and fees.",
+        "source": "CME Group",
+        "url": "https://www.cmegroup.com/media-room/press-releases/2026/12/15/cme-group-reportsrecordopeninterestandsingle-dayvolumeinerissofr"
+      }
+    ],
+    "nyt": [
+      {
+        "title": "Congress passes chip-export limits 331–0",
+        "body": "Per NYT reporting (via TheWrap), the Senate passed the Export Controls Modernization Act unanimously and the House voted 331–0. It caps advanced-chip sales to China, Russia, Iran and North Korea for at least 18 months, bans model distillation and raises civil penalties to $1.2M.",
+        "simple": "Both votes were large enough to override a veto, so the president may not have the last word. Chipmakers lose a big market, and that hit the tech-heavy stock indexes.",
+        "source": "TheWrap (citing NYT)",
+        "url": "https://www.thewrap.com/industry-news/tech/g-congress-ai-chip-restrictions-nvidia-scandal-trump/"
+      },
+      {
+        "title": "AI comes for the org chart",
+        "body": "NYT looks at CEOs redesigning corporate structures around AI, with middle managers the most exposed layer.",
+        "simple": "Companies expect software to handle coordination work that managers used to do. That affects white-collar hiring, including entry-level analyst pipelines.",
+        "source": "15 Minute News (NYT headline)",
+        "url": "https://www.15minutenews.com/business/2026/12/23"
+      },
+      {
+        "title": "Oil spikes on Gulf tanker attacks",
+        "body": "Tankers were hit in Hormuz and at Iraq's Basra port. Brent settled +$3.34 at $93.90 and WTI +$2.67 at $84.34. Goldman and BofA still see ≈$80 Brent next year on surplus risk.",
+        "simple": "Attacks on ships carrying Middle East crude raise the risk of supply disruptions, so prices jump. Higher fuel prices feed straight into the inflation numbers the Fed watches.",
+        "source": "DTN",
+        "url": "https://www.dtnpf.com/agriculture/web/ag/news/world-policy/article/2026/12/22/wti-brent-rally-3-basra-tanker"
+      }
+    ]
+  },
+  "talking_points": [
+    {
+      "topic": "Why didn't bonds rally on Tuesday's risk-off?",
+      "point": "The Nasdaq fell 1% and the 10Y didn't budge from 5.01%. When inflation is the dominant risk (core PCE ≈3.3%, Brent +$11 in a week), stocks and bonds sell off together, so the usual equity hedge breaks. That's the argument for term premium (1.31% in the SF Fed model, up ≈20bp y/y) driving the long end, not just the Fed."
+    },
+    {
+      "topic": "CME's rate-hedging boom",
+      "point": "Eris SOFR swap futures hit ≈$100B notional OI on Dec 11 as the market swung from cuts to hikes. It's a good example of the futurization of OTC swaps: clients get swap-like exposure with exchange margining and capital efficiency, which matters more as bank balance sheets get tighter at year-end."
+    },
+    {
+      "topic": "Bank M&A beyond banks",
+      "point": "Capital One paying a 32.5% premium for Cars.com ($993M) is a bank buying a distribution and data platform rather than deposits. With approvals moving quickly (Northrim–PBCO in ≈5 months), ask how a lender values dealer relationships vs a branch network, and what a 5% 10Y does to auto-loan demand."
+    }
+  ],
+  "caveats": "WSJ, NYT and Tribune are paywalled or unreachable from this run, and direct page fetches were blocked, so everything comes from search snippets. WSJ items rely on press-digest and newsstand headline listings, with little detail. The Tribune bucket uses Crain's newsletter mirrors, AP and CME. Futures direction conflicted across early reports. Gold, silver and copper are Tuesday or Asia-session snapshots that vary by feed. I found no verified 30Y close, dollar index or KBW bank index level. The ≈85% January hike odds are from Tuesday's FedWatch reading, and the MOVE figure comes from a single source.",
+  "updates": []
+}
