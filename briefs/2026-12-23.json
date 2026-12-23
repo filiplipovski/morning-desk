@@ -11,102 +11,100 @@
     "Metals are being squeezed by real yields and the dollar. Gold slipped below $3,600 in Asia, near a monthly low, with silver ≈$41.6 and COMEX copper ≈$5.42/lb. A hot PCE that lifts real yields is the main downside risk for gold. Central-bank buying (321t in Q3, +42% y/y) is a floor in theory but hasn't stopped the slide.",
     "Deals: Capital One is paying $993M cash ($17/sh, 32.5% premium) for Chicago-based Cars.com, extending its auto-finance franchise into dealer software. That's a bank buying a fintech-adjacent platform rather than another bank, a template worth knowing for commercial banking interviews."
   ],
-  "markets_asof": "Tue Dec 22 close (stocks, yields, oil settles); metals from Asia trading Wed",
+  "markets_asof": "≈9:15 AM CT Wed (post-PCE; some tiles still Tue close)",
   "markets": [
     {
       "label": "S&P 500",
-      "value": "7,318.07",
-      "change": "−0.42%",
-      "dir": "down",
-      "note": "First loss in 5 sessions"
+      "value": "≈7,317",
+      "change": "≈flat",
+      "dir": "flat",
+      "note": "Early Wed (TheStreet)"
     },
     {
       "label": "Nasdaq Composite",
       "value": "24,745.98",
-      "change": "−1.08%",
-      "dir": "down",
-      "note": "Chip-export bill selloff"
+      "change": "≈−0.1% early",
+      "dir": "flat",
+      "note": "Level is Tue close"
     },
     {
       "label": "Dow",
       "value": "49,781.23",
-      "change": "≈−0.04%",
-      "dir": "flat"
+      "change": "—",
+      "dir": "flat",
+      "note": "Tue close; futures mixed"
     },
     {
       "label": "Russell 2000",
       "value": "2,676.87",
-      "change": "−0.70%",
-      "dir": "down"
+      "change": "—",
+      "dir": "flat",
+      "note": "Tue close"
     },
     {
       "label": "UST 2Y",
-      "value": "4.848%",
-      "change": "<−1bp",
-      "dir": "flat",
-      "note": "CNBC"
+      "value": "≈4.85%",
+      "change": "≈flat",
+      "dir": "flat"
     },
     {
       "label": "UST 10Y",
-      "value": "5.011%",
-      "change": "<+1bp",
-      "dir": "flat",
-      "note": "2s10s ≈17bp"
+      "value": "≈5.02–5.03%",
+      "change": "≈+1bp",
+      "dir": "up",
+      "note": "Post-PCE; 2s10s ≈17–18bp"
     },
     {
-      "label": "UST 20Y auction",
-      "value": "5.440%",
-      "change": "0.1bp tail",
-      "dir": "flat",
-      "note": "BTC 2.80x"
+      "label": "UST 30Y",
+      "value": "≈5.42%",
+      "change": "—",
+      "dir": "flat"
     },
     {
       "label": "Fed funds",
       "value": "4.00–4.25%",
       "change": "—",
       "dir": "flat",
-      "note": "Jan +25bp ≈85% (FedWatch)"
+      "note": "Jan +25bp ≈85% (from ≈83%)"
+    },
+    {
+      "label": "Core PCE y/y",
+      "value": "3.4%",
+      "change": "+0.1pt vs est.",
+      "dir": "up",
+      "note": "m/m +0.2% in line"
     },
     {
       "label": "WTI",
-      "value": "$84.34",
-      "change": "+3.3%",
-      "dir": "up",
-      "note": "Settle; tanker attacks"
+      "value": "≈$81.30",
+      "change": "≈−3.6%",
+      "dir": "down",
+      "note": "Trump rules out Iran strikes"
     },
     {
       "label": "Brent",
-      "value": "$93.90",
-      "change": "+3.73%",
-      "dir": "up",
-      "note": "Settle; ≈3-week high"
+      "value": "≈$91",
+      "change": "≈−3%",
+      "dir": "down"
     },
     {
       "label": "Gold (spot)",
-      "value": "≈$3,590–3,600",
-      "change": "lower",
-      "dir": "down",
-      "note": "Below $3,600 in Asia; near monthly low"
+      "value": "≈$3,600",
+      "change": "≈flat",
+      "dir": "flat",
+      "note": "Near monthly low"
     },
     {
       "label": "Silver",
-      "value": "≈$41.6",
-      "change": "≈−2%",
-      "dir": "down",
-      "note": "Tue quote"
+      "value": "≈$41–42",
+      "change": "—",
+      "dir": "flat"
     },
     {
       "label": "Copper (COMEX)",
-      "value": "≈$5.42/lb",
+      "value": "≈$5.40/lb",
       "change": "—",
-      "dir": "flat",
-      "note": "LME cash $11,858/t"
-    },
-    {
-      "label": "VIX",
-      "value": "17.30",
-      "change": "+1.76%",
-      "dir": "up"
+      "dir": "flat"
     }
   ],
   "calendar": [
@@ -384,5 +382,42 @@
     }
   ],
   "caveats": "WSJ, NYT and Tribune are paywalled or unreachable from this run, and direct page fetches were blocked, so everything comes from search snippets. WSJ items rely on press-digest and newsstand headline listings, with little detail. The Tribune bucket uses Crain's newsletter mirrors, AP and CME. Futures direction conflicted across early reports. Gold, silver and copper are Tuesday or Asia-session snapshots that vary by feed. I found no verified 30Y close, dollar index or KBW bank index level. The ≈85% January hike odds are from Tuesday's FedWatch reading, and the MOVE figure comes from a single source.",
-  "updates": []
+  "updates": [
+    {
+      "at": "2026-12-23T15:16:41Z",
+      "label": "Post-open",
+      "headline": "Core PCE came in at 3.4% y/y, a tenth above consensus, which is this morning's breakout trigger. The 10Y only edged up to about 5.02–5.03%, though, because the +0.2% m/m pace was in line and oil gave back about 3%.",
+      "points": [
+        "November PCE: core +0.2% m/m (in line; prior +0.3%) but 3.4% y/y vs 3.3% expected, the highest since Nov 2023. Headline was 3.8% y/y vs 3.7% est. October was revised up to 3.9%. Spending +0.4% m/m.",
+        "Final Q3 GDP held at 4.3%. Durable goods were reported at −1.6% vs −0.6% est., ending five straight gains, but that comes from one source and is unconfirmed. November new home sales (9:00 AM CT; consensus ≈652–660K vs 701K) had no confirmed print at writing.",
+        "Rates: the 10Y rose ≈+1bp to ≈5.02–5.03%, the 2Y sits ≈4.85% and the 30Y ≈5.42%. The morning's 5.05–5.10% breakout hasn't happened yet. FedWatch Jan +25bp odds moved from ≈83% pre-data to ≈85%.",
+        "Oil reversed: WTI fell to ≈$81.30 (from a Tue high of $84.85) after Trump ruled out imminent strikes on Iran. Brent ≈$91. That eases the headline-inflation risk flagged in the morning brief.",
+        "Stocks: futures were mixed into the open and the S&P was little changed near 7,317. Gold is stuck near $3,600 and silver ≈$41–42 as real yields stay firm."
+      ],
+      "simple": "PCE is the Fed's favorite inflation measure. The 'core' version leaves out food and energy because they swing around. On a yearly basis it came in a bit hotter than forecast, but the monthly gain was normal, so bond yields (what the government pays to borrow) barely moved and a Fed rate hike in January still looks very likely. Oil falling on calmer Iran headlines took some of the pressure off, which matters for gas prices and for how fast banks expect rates to keep rising.",
+      "sources": [
+        {
+          "name": "Morningstar",
+          "url": "https://www.morningstar.com/economy/november-pce-report-pce-inflation-index-up-38-stronger-than-expected"
+        },
+        {
+          "name": "Fox Business",
+          "url": "https://www.foxbusiness.com/economy/november-2026-pce-inflation-report"
+        },
+        {
+          "name": "Kalkine",
+          "url": "https://kalkine.com/news/general-news/us-stock-futures-mixed-as-hotter-pce-lifts-10-year-yield-above-502-and-fed-hike-odds-to-85"
+        },
+        {
+          "name": "FXStreet",
+          "url": "https://www.fxstreet.com/news/wti-oil-dips-to-levels-near-8100-as-trump-discards-immediate-attacks-on-iran-202612231038"
+        },
+        {
+          "name": "Trading Economics",
+          "url": "https://tradingeconomics.com/united-states/government-bond-yield"
+        }
+      ]
+    }
+  ],
+  "updatedAt": "2026-12-23T15:16:41Z"
 }
