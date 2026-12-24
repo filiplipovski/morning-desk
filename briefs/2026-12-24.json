@@ -11,101 +11,107 @@
     "Commodities: WTI is ≈$80.8 and Brent ≈$90 after a >3% drop Wednesday on Trump ruling out Iran strikes, an 828K-bbl EIA build and a Russia–Ukraine Christmas ceasefire. Gold is up ≈0.8% to ≈$3,647 and silver ≈1.7% to ≈$42.70, a relief bounce off monthly lows, even though DXY is ≈106.35 (+8% YTD) and real yields are near post-2008 highs.",
     "Deals: Goldman is buying KraneShares' thematic ETF suite (≈$7B AUM, mostly KWEB), its third ETF acquisition in about a year. Haveli is taking Commerce.com (BigCommerce) private for ≈$380M EV at $4.15/sh, a 28% premium. Next week's supply starts Monday with the 2Y and 5Y, reported at $69B and $70B, landing into year-end."
   ],
-  "markets_asof": "Post-open ≈9:15 AM CT (some tiles are earlier quotes, noted)",
+  "markets_asof": "12:15 PM CT (stocks at the noon close; bonds and commodities intraday)",
   "markets": [
     {
       "label": "S&P 500",
-      "value": "≈7,424",
-      "change": "+0.38%",
+      "value": "≈7,431",
+      "change": "+0.7%",
       "dir": "up",
-      "note": "Opened 7,396 (+0.24%)"
+      "note": "Close; best 7-session run since Apr 2025"
     },
     {
       "label": "Dow",
-      "value": "≈50,374",
-      "change": "+0.34%",
+      "value": "≈50,513",
+      "change": "+0.8%",
       "dir": "up",
-      "note": "Opened 50,235"
+      "note": "+414 pts, close"
     },
     {
-      "label": "Nasdaq Comp.",
-      "value": "≈25,111",
-      "change": "+0.33%",
+      "label": "Nasdaq 100",
+      "value": "≈28,097",
+      "change": "+0.8%",
       "dir": "up",
-      "note": "At the open"
+      "note": "Close; Comp. ≈25,223 late session"
     },
     {
       "label": "Russell 2000",
-      "value": "—",
-      "change": "—",
-      "dir": "flat",
-      "note": "No fresh quote; Wed close 2,688.8"
+      "value": "≈2,705",
+      "change": "+0.6%",
+      "dir": "up",
+      "note": "Close"
     },
     {
       "label": "UST 2Y",
-      "value": "≈4.87%",
-      "change": "≈+2bp",
-      "dir": "up",
-      "note": "Finimize"
+      "value": "4.864%",
+      "change": "≈−0.5bp",
+      "dir": "down",
+      "note": "CNBC"
     },
     {
       "label": "UST 10Y",
       "value": "5.028%",
       "change": "flat",
       "dir": "flat",
-      "note": "CNBC"
+      "note": "CNBC; bonds close 1 PM CT"
     },
     {
       "label": "UST 30Y",
       "value": "5.424%",
-      "change": "flat",
-      "dir": "flat"
+      "change": "≈−0.5bp",
+      "dir": "down"
     },
     {
       "label": "Fed funds",
       "value": "4.00–4.25%",
       "change": "—",
       "dir": "flat",
-      "note": "Jan +25bp ≈84–85% (was 86%)"
+      "note": "Jan +25bp ≈84–85% (no fresh read)"
     },
     {
       "label": "WTI",
-      "value": "≈$81.0",
+      "value": "≈$81",
+      "change": "≈flat",
+      "dir": "flat"
+    },
+    {
+      "label": "Brent",
+      "value": "≈$90",
       "change": "≈−0.2%",
       "dir": "down"
     },
     {
-      "label": "Brent",
-      "value": "≈$90.3",
-      "change": "≈−0.3%",
-      "dir": "down"
-    },
-    {
       "label": "Gold (spot)",
-      "value": "≈$3,637–3,650",
-      "change": "≈+0.6–0.9%",
+      "value": "≈$3,646",
+      "change": "≈+0.8%",
       "dir": "up",
-      "note": "Fortune $3,637 at 8:25 AM CT"
+      "note": "USAGOLD"
     },
     {
       "label": "Silver",
-      "value": "≈$42.5–42.7",
-      "change": "≈+1.2–1.7%",
-      "dir": "up",
-      "note": "Gold/silver ≈85.7"
+      "value": "≈$42.7–43.1",
+      "change": "≈+1.4–1.7%",
+      "dir": "up"
+    },
+    {
+      "label": "Platinum",
+      "value": "≈$1,370",
+      "change": "≈+1.4%",
+      "dir": "up"
     },
     {
       "label": "Copper (COMEX)",
-      "value": "≈$5.41/lb",
-      "change": "—",
-      "dir": "flat",
-      "note": "Wed level; no fresh quote"
+      "value": "≈$5.50/lb",
+      "change": "≈+0.6%",
+      "dir": "up",
+      "note": "Quote time unconfirmed"
     },
     {
       "label": "Dollar index",
-      "value": "≈106.4",
-      "change": "≈+0.05%",
-      "dir": "up"
+      "value": "≈106.3",
+      "change": "≈flat",
+      "dir": "flat",
+      "note": "Sources conflict on direction"
     }
   ],
   "calendar": [
@@ -399,6 +405,45 @@
   "caveats": "WSJ, NYT and Tribune are paywalled, so those buckets rely on press digests and other outlets' coverage, named per story. Direct page fetches were blocked this run, and every figure comes from search summaries. 2Y/30Y closes are post-PCE intraday prints, futures and metals are early-Thursday quotes, and copper and the KBW level are from earlier sessions. The 2Y/5Y auction sizes come from one report. Treat '≈' figures as approximate.",
   "updates": [
     {
+      "at": "2026-12-24T18:17:11Z",
+      "label": "Midday",
+      "headline": "The Santa rally finished the half-day session strong: the S&P closed up ≈0.7% at ≈7,431 for its best seven-session run since April 2025. Treasuries didn't follow, with the 10Y pinned at ≈5.03% ahead of the 1 PM CT bond close. The chip-export bill is still unsigned.",
+      "points": [
+        "Stocks closed at noon CT. S&P ≈7,431 (+0.7%; +7.8% over seven sessions), Dow ≈50,513 (+414, +0.8%), Nasdaq 100 ≈28,097 (+0.8%), Russell 2000 ≈2,705 (+0.6%), per Benzinga. Bitcoin jumped ≈6%. Stocks extended about 0.3pp past the post-open levels.",
+        "Rates went nowhere. In CNBC's latest read, the 2Y was 4.864% (−a fraction), the 10Y 5.028% (flat) and the 30Y 5.424%, leaving 2s10s ≈16bp. The 10Y is still below the 5.05–5.10% breakout level. No fresh FedWatch read was found; the last was ≈84–85% for a January hike. Bonds close at 1 PM CT.",
+        "Metals added to the bounce. Gold is ≈$3,646 (USAGOLD), up ≈0.8% on a softer dollar in thin trade. Silver is ≈$42.7–43.1 (+1.4–1.7%), platinum ≈$1,370 (+1.4%, and up as much as 3% per USAGOLD), and copper ≈$5.50/lb (+0.6%). The equity rally hasn't dented gold's real-yield headwind; it's a position-squaring bounce.",
+        "Oil is stable: Brent ≈$90 and WTI ≈$81, after Wednesday's >3% drop. The US is holding off on new Iran strikes, but the blockade and tanker attacks keep a floor under prices. CME energy and metals futures close for Christmas Day.",
+        "There is still no word from the White House on the Export Controls Modernization Act, and no bank M&A or capital-markets headlines today. The morning thesis stands: hike-priced front end, 10Y ≈5%, metals bouncing. The next real catalyst is Monday's 2Y/5Y supply."
+      ],
+      "simple": "Stocks rose for a seventh day straight in a short holiday session, their best stretch in about 20 months, as the extended US–China trade truce lifted the mood. Bonds didn't join in: the 10-year Treasury yield (what the government pays to borrow for 10 years) held at about 5% because traders still expect the Fed to raise rates in January to fight inflation. When stocks rally while yields stay high, borrowing for homes, cars and businesses stays expensive even as investment accounts look better.",
+      "sources": [
+        {
+          "name": "Benzinga",
+          "url": "https://www.benzinga.com/markets/equities/26/12/64436387/stock-market-today-sp500-best-seven-day-run-since-april-2025-bitcoin-santa-rally"
+        },
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/24/us-treasury-yields-holiday-week.html"
+        },
+        {
+          "name": "USAGOLD",
+          "url": "https://www.usagold.com/daily-precious-metals-market-report-december-24-2026/"
+        },
+        {
+          "name": "FXStreet",
+          "url": "https://fxstreet.com/news/silver-price-today-silver-rises-according-to-fxstreet-data-202612240930"
+        },
+        {
+          "name": "EnergyNow",
+          "url": "https://energynow.com/2026/12/the-day-before-christmas-oil-prices-stabilize-in-christmas-eve-trading-after-sharp-selloff-as-middle-east-supply-risks-persist/"
+        },
+        {
+          "name": "TipRanks",
+          "url": "https://www.tipranks.com/news/brent-falls-to-90-42-and-wti-slips-to-81-09-as-u-s-pauses-iran-strikes-despite-oman-tanker-attacks"
+        }
+      ]
+    },
+    {
       "at": "2026-12-24T15:16:42Z",
       "label": "Post-open",
       "headline": "A quiet, truce-fueled open: stocks are up ≈0.25–0.4%, the 10Y is pinned at 5.03% and January hike odds have slipped about 1–2 points to ≈84–85%. The chip-export bill is still unsigned, so the morning thesis holds.",
@@ -434,5 +479,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-24T15:16:42Z"
+  "updatedAt": "2026-12-24T18:17:11Z"
 }
