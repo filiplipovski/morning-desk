@@ -11,35 +11,35 @@
     "Commodities: WTI is ≈$80.8 and Brent ≈$90 after a >3% drop Wednesday on Trump ruling out Iran strikes, an 828K-bbl EIA build and a Russia–Ukraine Christmas ceasefire. Gold is up ≈0.8% to ≈$3,647 and silver ≈1.7% to ≈$42.70, a relief bounce off monthly lows, even though DXY is ≈106.35 (+8% YTD) and real yields are near post-2008 highs.",
     "Deals: Goldman is buying KraneShares' thematic ETF suite (≈$7B AUM, mostly KWEB), its third ETF acquisition in about a year. Haveli is taking Commerce.com (BigCommerce) private for ≈$380M EV at $4.15/sh, a 28% premium. Next week's supply starts Monday with the 2Y and 5Y, reported at $69B and $70B, landing into year-end."
   ],
-  "markets_asof": "12:15 PM CT (stocks at the noon close; bonds and commodities intraday)",
+  "markets_asof": "Thu close (stocks 12 PM CT, bonds 1 PM CT; metals/oil approximate final)",
   "markets": [
     {
       "label": "S&P 500",
-      "value": "≈7,431",
+      "value": "7,430.93",
       "change": "+0.7%",
       "dir": "up",
-      "note": "Close; best 7-session run since Apr 2025"
+      "note": "Highest close since Nov 13; +1.8% wk"
     },
     {
       "label": "Dow",
-      "value": "≈50,513",
-      "change": "+0.8%",
+      "value": "50,539.15",
+      "change": "+0.9%",
       "dir": "up",
-      "note": "+414 pts, close"
+      "note": "+432.69 pts"
     },
     {
-      "label": "Nasdaq 100",
-      "value": "≈28,097",
-      "change": "+0.8%",
+      "label": "Nasdaq Comp.",
+      "value": "25,187.15",
+      "change": "+0.6%",
       "dir": "up",
-      "note": "Close; Comp. ≈25,223 late session"
+      "note": "+158.19; chip-equipment names lagged"
     },
     {
       "label": "Russell 2000",
-      "value": "≈2,705",
-      "change": "+0.6%",
+      "value": "2,701.40",
+      "change": "+0.5%",
       "dir": "up",
-      "note": "Close"
+      "note": "+12.62"
     },
     {
       "label": "UST 2Y",
@@ -50,10 +50,10 @@
     },
     {
       "label": "UST 10Y",
-      "value": "5.028%",
+      "value": "≈5.03%",
       "change": "flat",
       "dir": "flat",
-      "note": "CNBC; bonds close 1 PM CT"
+      "note": "5.024–5.028% by source"
     },
     {
       "label": "UST 30Y",
@@ -66,52 +66,55 @@
       "value": "4.00–4.25%",
       "change": "—",
       "dir": "flat",
-      "note": "Jan +25bp ≈84–85% (no fresh read)"
+      "note": "Jan +25bp ≈85%"
     },
     {
       "label": "WTI",
       "value": "≈$81",
       "change": "≈flat",
-      "dir": "flat"
+      "dir": "flat",
+      "note": "Wed settle $81.29"
     },
     {
       "label": "Brent",
-      "value": "≈$90",
-      "change": "≈−0.2%",
-      "dir": "down"
+      "value": "≈$90.5",
+      "change": "≈−0.1%",
+      "dir": "down",
+      "note": "Wed settle $90.65"
     },
     {
-      "label": "Gold (spot)",
-      "value": "≈$3,646",
-      "change": "≈+0.8%",
+      "label": "Gold",
+      "value": "≈$3,645",
+      "change": "≈+0.7%",
       "dir": "up",
-      "note": "USAGOLD"
+      "note": "Jan futures; spot similar"
     },
     {
       "label": "Silver",
-      "value": "≈$42.7–43.1",
-      "change": "≈+1.4–1.7%",
+      "value": "≈$42.5–43",
+      "change": "≈+1.3–1.7%",
       "dir": "up"
     },
     {
       "label": "Platinum",
       "value": "≈$1,370",
       "change": "≈+1.4%",
-      "dir": "up"
+      "dir": "up",
+      "note": "Midday read"
     },
     {
       "label": "Copper (COMEX)",
       "value": "≈$5.50/lb",
       "change": "≈+0.6%",
       "dir": "up",
-      "note": "Quote time unconfirmed"
+      "note": "Midday read"
     },
     {
       "label": "Dollar index",
-      "value": "≈106.3",
-      "change": "≈flat",
-      "dir": "flat",
-      "note": "Sources conflict on direction"
+      "value": "≈106.1–106.3",
+      "change": "≈−0.1%",
+      "dir": "down",
+      "note": "Still headed for a 9th weekly gain"
     }
   ],
   "calendar": [
@@ -405,6 +408,49 @@
   "caveats": "WSJ, NYT and Tribune are paywalled, so those buckets rely on press digests and other outlets' coverage, named per story. Direct page fetches were blocked this run, and every figure comes from search summaries. 2Y/30Y closes are post-PCE intraday prints, futures and metals are early-Thursday quotes, and copper and the KBW level are from earlier sessions. The 2Y/5Y auction sizes come from one report. Treat '≈' figures as approximate.",
   "updates": [
     {
+      "at": "2026-12-24T21:17:15Z",
+      "label": "Close",
+      "headline": "Trump told NBC he will sign the Export Controls Modernization Act, saying it could 'cause lots of problems'. That reverses the veto tail the morning brief flagged: chip-equipment names slipped, but the S&P still closed +0.7% at 7,430.93 and the 10Y finished flat at ≈5.03%.",
+      "points": [
+        "Final cash closes (AP): S&P 7,430.93 (+0.7%, highest close since Nov 13), Dow 50,539.15 (+432.69, +0.9%), Nasdaq Comp 25,187.15 (+158.19, +0.6%), Russell 2000 2,701.40 (+12.62, +0.5%). Week to date: S&P +1.8%, Dow +1.9%. Year to date: S&P +8.6%. These final AP prints correct the midday Dow figure (≈50,513).",
+        "Chip bill: Trump now says he 'will not veto' and will sign once it reaches him; no date set. Reaction (Investing.com): AMAT −1.5%, ASML −1.5%, LRCX −1.2%, AMD −1.3%, while NVDA closed +0.7%. Next risk: Beijing's response, possibly the rare-earth curbs it threatened, landing over the long weekend when US markets are shut.",
+        "Rates were frozen into the 1 PM CT bond close: 2Y 4.864%, 10Y ≈5.024–5.028% (flat), 30Y 5.424%, leaving 2s10s ≈16bp. Jan +25bp odds are ≈85% (FXStreet/Octa). The 10Y never tested the 5.05–5.10% breakout level.",
+        "DXY ≈106.1–106.3, slightly softer but on track for a 9th straight weekly gain, the longest run since Nov 2024. EUR/USD is ≈1.070 and USD/JPY ≈161.9, near intervention-watch levels. Gold ≈$3,645 (Jan futures +0.7%), silver ≈$42.5–43, WTI ≈$81 and Brent ≈$90.5, roughly flat after Wednesday's 3.5% drop.",
+        "Next: Friday is closed. Over the weekend, watch China's response to the bill and the Chicago City Council budget meeting (Sun 1 PM CT, Tue deadline). Monday brings the 2Y/5Y auctions ($69B/$70B reported) with a January hike priced."
+      ],
+      "simple": "Trump said he will sign a law that limits the advanced chips and chipmaking equipment US companies can sell to China. Shares of the companies that make chipmaking tools dipped, but the overall market still ended a short holiday session higher. The bigger worry is what China does next: if it restricts exports of rare earths (minerals used in electronics and defense), that could hit supply chains and prices after the long weekend, while bond yields stay near 5% because traders expect the Fed to raise rates again in January.",
+      "sources": [
+        {
+          "name": "CBS News",
+          "url": "https://www.cbsnews.com/news/trump-says-he-will-sign-export-controls-bill-into-law/"
+        },
+        {
+          "name": "Axios",
+          "url": "https://www.axios.com/2026/12/24/trump-chip-export-control-veto-nvidia"
+        },
+        {
+          "name": "Investing.com",
+          "url": "https://in.investing.com/news/stock-market-news/sp-500-chip-stocks-slip-as-trump-says-he-will-sign-chip-export-bill-5773112"
+        },
+        {
+          "name": "AP via Greenwich Time",
+          "url": "https://www.greenwichtime.com/business/article/how-major-us-stock-indexes-fared-thursday-22596909.php"
+        },
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/24/us-treasury-yields-holiday-week.html"
+        },
+        {
+          "name": "FXStreet",
+          "url": "https://www.fxstreet.com/news/us-dollar-index-pride-forecast-needs-fresh-trigger-to-extend-rally-beyond-trendline-near-10660-202612240852"
+        },
+        {
+          "name": "EnergyNow",
+          "url": "https://energynow.com/2026/12/the-day-before-christmas-oil-prices-stabilize-in-christmas-eve-trading-after-sharp-selloff-as-middle-east-supply-risks-persist/"
+        }
+      ]
+    },
+    {
       "at": "2026-12-24T18:17:11Z",
       "label": "Midday",
       "headline": "The Santa rally finished the half-day session strong: the S&P closed up ≈0.7% at ≈7,431 for its best seven-session run since April 2025. Treasuries didn't follow, with the 10Y pinned at ≈5.03% ahead of the 1 PM CT bond close. The chip-export bill is still unsigned.",
@@ -479,5 +525,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-24T18:17:11Z"
+  "updatedAt": "2026-12-24T21:17:15Z"
 }
