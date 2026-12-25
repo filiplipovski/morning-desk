@@ -11,7 +11,7 @@
     "Metals and the dollar: gold is ≈$3,645 and silver ≈$42.5–43 after a relief bounce off monthly lows, but the 5Y TIPS real yield (≈2.71%, a post-2008 high) and DXY ≈106.2, on track for a 9th straight weekly gain, cap any rally. USD/JPY ≈161.9 is in yen-intervention territory, a real risk in thin holiday FX.",
     "Chicago watch: Byline Bancorp (Chicago) is buying FNBC of La Grange for ≈$66.5M in stock, its second Chicago-area deal since October. City Council meets again Sunday on Mayor Johnson's $17.6B 2027 budget ahead of the Tue Dec 29 deadline, and a miss would be the city's first-ever shutdown."
   ],
-  "markets_asof": "Fri Dec 25, 9:15 AM CT: US markets closed for Christmas; all levels are Thu Dec 24 closes",
+  "markets_asof": "Fri Dec 25, 12:15 PM CT: US markets closed for Christmas; all levels are Thu Dec 24 closes",
   "markets": [
     {
       "label": "S&P 500",
@@ -385,6 +385,37 @@
   "caveats": "Christmas Day: no US markets traded, so all tiles are Thursday Dec 24 closes; metals/oil/copper are approximate finals or midday reads. Direct page fetches were blocked this run (Treasury, CME, CBS, ABA), so figures come from search summaries. WSJ/NYT/Tribune buckets use other outlets' coverage of the same stories, named per item. Auction sizes (5Y/7Y), the FOMC-minutes date and the claims date conflict across calendars, and consensus figures for next week weren't available. No overnight Dec 25 news on China's rare-earth response was found.",
   "updates": [
     {
+      "at": "2026-12-25T18:16:20Z",
+      "label": "Midday",
+      "headline": "Markets are still shut for Christmas. The one thing worth flagging is that I can't independently confirm this morning's 'Trump will sign' chip-bill premise: most coverage still describes him as undecided, with a Jan 1 deadline to sign or veto.",
+      "points": [
+        "No US trading since Thursday's close, so the tiles haven't changed: S&P 7,430.93, 2Y 4.864%, 10Y ≈5.03%, 30Y 5.424%, gold ≈$3,645, DXY ≈106.2. Globex energy and metals reopen Sunday evening.",
+        "Correction risk on the thesis: on a midday re-check, the widely syndicated reporting (AP, Reuters via The Standard) has Trump saying only 'We'll see' on Tuesday. His texts to the WSJ warned the bill could cause 'a large-scale trade war' and hit chip stocks. Bloomberg Government reads him as leaning toward a veto. I couldn't reach the Thursday report the morning brief cites, so treat 'signing' and 'veto' as both live.",
+        "The clock: a president has 10 days, Sundays excluded, to act, which puts the deadline at Fri Jan 1. Both chambers have adjourned. The bill passed unanimously, so an override looks feasible, but Congress would have to come back to vote. Trump's stated alternative is to restrict only Blackwell-class and newer chips and allow sales of the rest.",
+        "Still no Chinese rare-earth countermeasure and no reported yen intervention (USD/JPY ≈161.9 Thu). Beijing's suspension of its broader curbs expires Jan 10.",
+        "For Monday the asymmetry is this: a veto is bullish for semi-equipment names (AMAT, LRCX, ASML) and lowers rare-earth retaliation risk, while a signing keeps China's ban threat live, a tailwind for safe-haven gold and a risk for copper."
+      ],
+      "simple": "Nothing is trading today, so prices are exactly where they were Thursday. The open question is a bill Congress passed to tighten limits on selling advanced computer chips to China. The president has until New Year's Day to sign it into law or veto it (reject it). Reporting conflicts on which way he's leaning, and that matters: if it becomes law, China has threatened to cut off rare earths, minerals essential for electronics and weapons, which could rattle stocks and send investors toward gold.",
+      "sources": [
+        {
+          "name": "ABC News (AP): Trump noncommittal on chip bill",
+          "url": "https://abcnews.com/Politics/trump-noncommittal-signing-chip-export-control-bill-congress/story?id=139132170"
+        },
+        {
+          "name": "Bloomberg Government: Trump cornered over chip curbs",
+          "url": "https://news.bgov.com/bloomberg-government-news/trump-cornered-over-chip-curbs-that-risk-blowback-by-xi-allies"
+        },
+        {
+          "name": "Just the News: Trump warns of 'large-scale trade war'",
+          "url": "https://justthenews.com/politics-policy/all-things-trump/trump-says-chip-export-control-bill-would-cause-large-scale-trade"
+        },
+        {
+          "name": "Outlook India (Reuters): China weighs rare-earth ban",
+          "url": "https://www.outlookindia.com/international/china-weighs-rare-earth-ban-as-us-chip-bill-lands-on-trumps-desk"
+        }
+      ]
+    },
+    {
       "at": "2026-12-25T15:16:12Z",
       "label": "Post-open",
       "headline": "There's no open to react to: US cash, bond and CME markets are shut for Christmas, and the morning thesis stands with no new data, Fed speakers or China headline.",
@@ -407,5 +438,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-25T15:16:12Z"
+  "updatedAt": "2026-12-25T18:16:20Z"
 }
