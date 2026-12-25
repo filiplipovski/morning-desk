@@ -11,7 +11,7 @@
     "Metals and the dollar: gold is ≈$3,645 and silver ≈$42.5–43 after a relief bounce off monthly lows, but the 5Y TIPS real yield (≈2.71%, a post-2008 high) and DXY ≈106.2, on track for a 9th straight weekly gain, cap any rally. USD/JPY ≈161.9 is in yen-intervention territory, a real risk in thin holiday FX.",
     "Chicago watch: Byline Bancorp (Chicago) is buying FNBC of La Grange for ≈$66.5M in stock, its second Chicago-area deal since October. City Council meets again Sunday on Mayor Johnson's $17.6B 2027 budget ahead of the Tue Dec 29 deadline, and a miss would be the city's first-ever shutdown."
   ],
-  "markets_asof": "Thu Dec 24 close (stocks 12 PM CT, bonds 1 PM CT; metals/oil approximate final). US markets closed Fri Dec 25.",
+  "markets_asof": "Fri Dec 25, 9:15 AM CT: US markets closed for Christmas; all levels are Thu Dec 24 closes",
   "markets": [
     {
       "label": "S&P 500",
@@ -383,5 +383,29 @@
     }
   ],
   "caveats": "Christmas Day: no US markets traded, so all tiles are Thursday Dec 24 closes; metals/oil/copper are approximate finals or midday reads. Direct page fetches were blocked this run (Treasury, CME, CBS, ABA), so figures come from search summaries. WSJ/NYT/Tribune buckets use other outlets' coverage of the same stories, named per item. Auction sizes (5Y/7Y), the FOMC-minutes date and the claims date conflict across calendars, and consensus figures for next week weren't available. No overnight Dec 25 news on China's rare-earth response was found.",
-  "updates": []
+  "updates": [
+    {
+      "at": "2026-12-25T15:16:12Z",
+      "label": "Post-open",
+      "headline": "There's no open to react to: US cash, bond and CME markets are shut for Christmas, and the morning thesis stands with no new data, Fed speakers or China headline.",
+      "points": [
+        "Every tile is still Thursday's close: S&P 7,430.93, 2Y 4.864%, 10Y ≈5.03%, 30Y 5.424%, gold ≈$3,645, DXY ≈106.2. Nothing has traded in the US since then.",
+        "I found no Chinese rare-earth countermeasure and no signing ceremony for the Export Controls Modernization Act as of 9:15 AM CT. Reuters' Dec 22–23 reports of a possible ban are still the latest word. Beijing's suspension of its widest rare-earth controls runs out Jan 10, so that date is the next deadline.",
+        "No yen intervention has been reported. USD/JPY ≈161.9 is still the thin-liquidity risk to watch before Monday.",
+        "Monday's line-up hasn't changed: $69B 2Y and reported $70B 5Y auctions at 12 PM CT, Case-Shiller at 8 AM CT, and the Chicago budget vote Sunday at 1 PM."
+      ],
+      "simple": "Christmas is a full market holiday in the US, so stock, bond and commodity prices are frozen until trading restarts. The things that could move them, such as China answering the new US chip-export law or Japan stepping in to prop up the yen (its currency), haven't happened yet. If they happen before Monday, prices could jump at the open, which is what traders call gap risk.",
+      "sources": [
+        {
+          "name": "Reuters via Gulf Times (China weighing rare-earth curbs)",
+          "url": "https://www.gulf-times.com/article/740785/business/china-said-to-weigh-broader-rare-earth-export-curbs-in-showdown-over-us-chip-bill/amp"
+        },
+        {
+          "name": "ABC7 Chicago (AP, chip bill signing status)",
+          "url": "https://abc7chicago.com/story/see-trump-noncommittal-signing-chip-export-control-bill-congress-passed-unanimously/20189097/"
+        }
+      ]
+    }
+  ],
+  "updatedAt": "2026-12-25T15:16:12Z"
 }
