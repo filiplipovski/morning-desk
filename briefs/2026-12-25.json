@@ -11,7 +11,7 @@
     "Metals and the dollar: gold is ≈$3,645 and silver ≈$42.5–43 after a relief bounce off monthly lows, but the 5Y TIPS real yield (≈2.71%, a post-2008 high) and DXY ≈106.2, on track for a 9th straight weekly gain, cap any rally. USD/JPY ≈161.9 is in yen-intervention territory, a real risk in thin holiday FX.",
     "Chicago watch: Byline Bancorp (Chicago) is buying FNBC of La Grange for ≈$66.5M in stock, its second Chicago-area deal since October. City Council meets again Sunday on Mayor Johnson's $17.6B 2027 budget ahead of the Tue Dec 29 deadline, and a miss would be the city's first-ever shutdown."
   ],
-  "markets_asof": "Fri Dec 25, 12:15 PM CT: US markets closed for Christmas; all levels are Thu Dec 24 closes",
+  "markets_asof": "Fri Dec 25, 3:15 PM CT: US markets closed all day for Christmas; all levels are Thu Dec 24 closes",
   "markets": [
     {
       "label": "S&P 500",
@@ -385,6 +385,33 @@
   "caveats": "Christmas Day: no US markets traded, so all tiles are Thursday Dec 24 closes; metals/oil/copper are approximate finals or midday reads. Direct page fetches were blocked this run (Treasury, CME, CBS, ABA), so figures come from search summaries. WSJ/NYT/Tribune buckets use other outlets' coverage of the same stories, named per item. Auction sizes (5Y/7Y), the FOMC-minutes date and the claims date conflict across calendars, and consensus figures for next week weren't available. No overnight Dec 25 news on China's rare-earth response was found.",
   "updates": [
     {
+      "at": "2026-12-25T21:16:13Z",
+      "label": "Close",
+      "headline": "No close to report: US markets stayed shut all day for Christmas. Nothing new on the chip bill or China's rare-earth response, so every level carries into Monday unchanged from Thursday.",
+      "points": [
+        "Final levels for the week are Thursday's: S&P 7,430.93 (+1.8% wk), Dow 50,539.15, 2Y 4.864%, 10Y ≈5.03%, 30Y 5.424%, gold ≈$3,645, DXY ≈106.2. Jan 27 +25bp is still ≈85% priced.",
+        "Chip bill: as of 3:15 PM CT there's no signing, no veto and no Chinese rare-earth ban. The latest framing (Axios, Dec 23) reads Trump's trade-war warning as a hint at a veto. The deadline is Fri Jan 1 and Beijing's truce suspension ends Jan 10.",
+        "Next up: CME Globex energy and metals reopen Sunday evening CT, so that's the first chance to price any weekend headline. The Chicago City Council budget meeting is Sun 1 PM.",
+        "Monday's calendar is unchanged: Case-Shiller 8 AM CT, then $69B 2Y and reported $70B 5Y auctions at 12 PM CT. A 2Y tail into year-end balance-sheet limits is the cleanest front-end risk.",
+        "Nothing in the morning thesis has gone stale beyond the midday caveat that signing vs. veto is still a coin flip."
+      ],
+      "simple": "Christmas was a full holiday, so stocks, bonds and commodities didn't trade and prices are where they were Thursday. The big unknown is still whether the president signs or vetoes (rejects) the bill limiting chip sales to China. If news breaks over the weekend, the first place you'll see the reaction is futures (contracts betting on future prices), which restart Sunday evening, before stocks reopen Monday.",
+      "sources": [
+        {
+          "name": "Axios: Trump hints at veto of China chip curbs",
+          "url": "https://axios.com/2026/12/23/trump-china-chips-veto"
+        },
+        {
+          "name": "The Next Web: Trump's Blackwell-only alternative",
+          "url": "https://thenextweb.com/news/trump-chip-bill-blackwell-trade-war-china-rare-earths"
+        },
+        {
+          "name": "Just the News (Reuters): China weighs wider rare-earth curbs",
+          "url": "https://justthenews.com/nation/technology/china-weighs-expanding-rare-earth-export-restrictions-response-us-chip-bill/"
+        }
+      ]
+    },
+    {
       "at": "2026-12-25T18:16:20Z",
       "label": "Midday",
       "headline": "Markets are still shut for Christmas. The one thing worth flagging is that I can't independently confirm this morning's 'Trump will sign' chip-bill premise: most coverage still describes him as undecided, with a Jan 1 deadline to sign or veto.",
@@ -438,5 +465,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-25T18:16:20Z"
+  "updatedAt": "2026-12-25T21:16:13Z"
 }
