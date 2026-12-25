@@ -1,0 +1,387 @@
+{
+  "date": "2026-12-25",
+  "edition": "Morning edition · Christmas Day (US markets closed)",
+  "generatedAt": "2026-12-25T12:20:00Z",
+  "headline": "US markets are shut, so the setup for Monday is frozen at Thursday's close: S&P 7,430.93 after a 1.8% week, a 10Y stuck at ≈5.03%, January +25bp ≈85% priced and gold ≈$3,645. The gap risk over the long weekend is Beijing's answer to Trump's pledge to sign the chip-export bill, and Monday's reported $69B 2Y supply is the first test.",
+  "summary": [
+    "No US trading today: NYSE, Nasdaq, SIFMA bonds and CME energy/metals are all closed. Friday's tiles are Thursday's half-day closes: S&P 7,430.93 (+0.7%, highest since Nov 13), Dow 50,539.15 (+0.9%), Nasdaq 25,187.15, Russell 2,701.40. Week to date, the S&P is +1.8% and the Dow +1.9%.",
+    "The thesis changed late Thursday. Trump told NBC he will sign the Export Controls Modernization Act (passed 331–0 by the House and unanimously by the Senate), reversing the veto tail. Reuters has reported that Beijing is weighing broader rare-earth curbs, up to a full ban, if the bill becomes law. Any Chinese move lands while US cash markets are shut, so Monday's open carries the gap risk.",
+    "Rates haven't moved since the 3.4% core PCE print. Into the 1 PM CT Thursday close, the 2Y was 4.864%, the 10Y ≈5.03% and the 30Y 5.424%, leaving 2s10s ≈16bp. Jan 27 +25bp is ≈85% priced, and OIS implies a peak near ≈4.58% by mid-2027, about two more hikes from 4.00–4.25%. The 10Y never tested its 5.05–5.10% breakout line.",
+    "Year-end supply and data come in a four-day week. Reported sizes are a $69B 2Y on Mon Dec 28 and a $44B 7Y on Tue Dec 29, with the 5Y also Monday (reported $70B, though one calendar shows less). FOMC minutes from the Dec 8–9 hike are due around Wed Dec 30. New Year's Day (Fri Jan 1) is closed.",
+    "Metals and the dollar: gold is ≈$3,645 and silver ≈$42.5–43 after a relief bounce off monthly lows, but the 5Y TIPS real yield (≈2.71%, a post-2008 high) and DXY ≈106.2, on track for a 9th straight weekly gain, cap any rally. USD/JPY ≈161.9 is in yen-intervention territory, a real risk in thin holiday FX.",
+    "Chicago watch: Byline Bancorp (Chicago) is buying FNBC of La Grange for ≈$66.5M in stock, its second Chicago-area deal since October. City Council meets again Sunday on Mayor Johnson's $17.6B 2027 budget ahead of the Tue Dec 29 deadline, and a miss would be the city's first-ever shutdown."
+  ],
+  "markets_asof": "Thu Dec 24 close (stocks 12 PM CT, bonds 1 PM CT; metals/oil approximate final). US markets closed Fri Dec 25.",
+  "markets": [
+    {
+      "label": "S&P 500",
+      "value": "7,430.93",
+      "change": "+0.7%",
+      "dir": "up",
+      "note": "Thu close; +1.8% wk, +8.6% YTD"
+    },
+    {
+      "label": "Dow",
+      "value": "50,539.15",
+      "change": "+0.9%",
+      "dir": "up",
+      "note": "+432.69 pts"
+    },
+    {
+      "label": "Nasdaq Comp.",
+      "value": "25,187.15",
+      "change": "+0.6%",
+      "dir": "up",
+      "note": "Chip-equipment names lagged on the bill"
+    },
+    {
+      "label": "Russell 2000",
+      "value": "2,701.40",
+      "change": "+0.5%",
+      "dir": "up"
+    },
+    {
+      "label": "UST 2Y",
+      "value": "4.864%",
+      "change": "≈−0.5bp",
+      "dir": "down",
+      "note": "Thu 1 PM CT close"
+    },
+    {
+      "label": "UST 10Y",
+      "value": "≈5.03%",
+      "change": "flat",
+      "dir": "flat",
+      "note": "5.024–5.028% by source"
+    },
+    {
+      "label": "UST 30Y",
+      "value": "5.424%",
+      "change": "≈−0.5bp",
+      "dir": "down"
+    },
+    {
+      "label": "Fed funds",
+      "value": "4.00–4.25%",
+      "change": "—",
+      "dir": "flat",
+      "note": "Jan 27 +25bp ≈85%"
+    },
+    {
+      "label": "WTI",
+      "value": "≈$81",
+      "change": "≈flat",
+      "dir": "flat",
+      "note": "Wed settle $81.29"
+    },
+    {
+      "label": "Brent",
+      "value": "≈$90.5",
+      "change": "≈−0.1%",
+      "dir": "down"
+    },
+    {
+      "label": "Gold",
+      "value": "≈$3,645",
+      "change": "≈+0.7%",
+      "dir": "up",
+      "note": "Jan futures Thu"
+    },
+    {
+      "label": "Silver",
+      "value": "≈$42.5–43",
+      "change": "≈+1.3–1.7%",
+      "dir": "up"
+    },
+    {
+      "label": "Copper (COMEX)",
+      "value": "≈$5.50/lb",
+      "change": "≈+0.6%",
+      "dir": "up",
+      "note": "Thu midday read"
+    },
+    {
+      "label": "Dollar index",
+      "value": "≈106.2",
+      "change": "≈−0.1%",
+      "dir": "down",
+      "note": "9th straight weekly gain in view; USD/JPY ≈161.9"
+    }
+  ],
+  "calendar": [
+    {
+      "time": "Fri Dec 25, all day",
+      "event": "Christmas: NYSE, Nasdaq, bond market and CME energy/metals closed",
+      "consensus": "—",
+      "prior": "—",
+      "why": "Zero US liquidity. Headlines on China's rare-earth response or the yen can only be priced in futures once Globex reopens."
+    },
+    {
+      "time": "Sun Dec 27, 1:00 PM",
+      "event": "Chicago City Council special meeting on the 2027 budget (date per earlier reporting)",
+      "consensus": "—",
+      "prior": "Opposition fell 6 votes short of 34 on Wed",
+      "why": "The Tue Dec 29 deadline means a miss risks the city's first shutdown and debt-payment headaches, which would hit Chicago GO and sales-tax bond spreads."
+    },
+    {
+      "time": "Mon Dec 28, 8:00 AM",
+      "event": "S&P Case-Shiller 20-city home prices (Oct)",
+      "consensus": "—",
+      "prior": "—",
+      "why": "Housing is where 5% 10Y yields bite first. A soft print supports the 'Fed hikes into a slowing economy' bull-steepener argument."
+    },
+    {
+      "time": "Mon Dec 28, 12:00 PM",
+      "event": "2Y note auction ($69B reported) and 5Y note auction (reported $70B; one calendar shows smaller)",
+      "consensus": "—",
+      "prior": "2Y yield 4.864%",
+      "why": "Front-end supply lands into year-end balance-sheet limits with a hike ≈85% priced. A tail (stop above the 1 PM when-issued yield) could push the 2Y toward 4.90%+."
+    },
+    {
+      "time": "Tue Dec 29, 9:00 AM",
+      "event": "Conference Board consumer confidence (Dec)",
+      "consensus": "—",
+      "prior": "—",
+      "why": "The labor-differential subindex is a read on whether 181K claims-level tightness is still felt by households."
+    },
+    {
+      "time": "Tue Dec 29, 12:00 PM",
+      "event": "7Y note auction ($44B reported)",
+      "consensus": "—",
+      "prior": "—",
+      "why": "The belly is the cleanest test of term-premium demand. A weak 7Y has preceded 10Y breakouts before."
+    },
+    {
+      "time": "Wed Dec 30, 1:00 PM",
+      "event": "FOMC minutes, Dec 8–9 meeting (one calendar lists Mon Dec 28)",
+      "consensus": "—",
+      "prior": "Hiked 25bp to 4.00–4.25%",
+      "why": "Look for how many officials wanted a January move and any detail on Warsh's plan to scrap or revamp the dot plot in 2027."
+    },
+    {
+      "time": "Thu Dec 31 (date unconfirmed)",
+      "event": "Initial jobless claims (holiday-shifted)",
+      "consensus": "—",
+      "prior": "181K; 4-wk avg 184.5K",
+      "why": "Claims at 1969-era lows are the Fed's main reason not to wait. Holiday seasonals make this print noisy."
+    },
+    {
+      "time": "Fri Jan 1",
+      "event": "New Year's Day: US markets closed",
+      "consensus": "—",
+      "prior": "—",
+      "why": "Another long weekend into the first full week of 2027 and the Dec jobs report."
+    },
+    {
+      "time": "Jan 26–27",
+      "event": "FOMC decision (Jan 27)",
+      "consensus": "+25bp to 4.25–4.50% (≈85% priced)",
+      "prior": "4.00–4.25%",
+      "why": "December PCE lands Jan 28, after the decision, so November's 3.4% core is the last PCE print the Fed sees."
+    }
+  ],
+  "desk": {
+    "rates": [
+      {
+        "title": "Curve frozen at ≈5% into the holiday",
+        "body": "At the Thursday 1 PM CT bond close, the 2Y was 4.864%, the 10Y ≈5.024–5.028% and the 30Y 5.424%, all within a basis point of Wednesday's post-PCE levels. 2s10s is ≈16bp. The 10Y has spent the week pinned below the 5.05–5.10% breakout area despite a 3-year-high core PCE.",
+        "simple": "A Treasury yield is the interest the government pays to borrow, and the 10-year sets the tone for mortgage and corporate rates. It's sitting near 5% because traders already expect the Fed to raise rates again, so even bad inflation news didn't push it much higher. Next week's big bond sales are the next test of whether investors will keep lending at these rates.",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/24/us-treasury-yields-holiday-week.html"
+      },
+      {
+        "title": "Fed path: January ≈85%, and Warsh may kill the dot plot",
+        "body": "FedWatch-style pricing has Jan 27 +25bp at ≈85%. December's dots showed the median official expecting more 2027 tightening, but Warsh submitted no dot of his own, and the 2027 calendar has no designated projection meetings. On a January hike, he has said only that the Fed needs confidence inflation is heading back to target.",
+        "simple": "The 'dot plot' is a chart where each Fed official marks where they think interest rates should go. Chair Warsh skipped his own mark and may scrap the chart next year, which means markets would have fewer signals and would react more to each data release. For borrowers, a January hike would mean slightly more expensive loans tied to short-term rates, like credit cards and business credit lines.",
+        "source": "Morningstar; investingLive",
+        "url": "https://investinglive.com/central-banks/was-that-the-fed-s-last-dot-plot-3-ways-a-warsh-rethink-could-change-trading-in-2027/"
+      },
+      {
+        "title": "Year-end supply: 2Y/5Y Monday, 7Y Tuesday",
+        "body": "Treasury's tentative calendar puts the 2Y and 5Y on Mon Dec 28, both settling Dec 31. Newsquawk reports the 2Y at $69B and the 7Y at $44B on Dec 29. A 2Y FRN also prices this week. Sizes for the 5Y and 7Y differ across calendars.",
+        "simple": "When the government needs money it auctions new bonds, and how hungry buyers are shows up in the price. If demand is weak, the government has to offer a higher yield, which can push up rates across the economy. Year-end is awkward timing because big banks trim their balance sheets for regulatory snapshots.",
+        "source": "Newsquawk (via search); MNI",
+        "url": "https://www.mnimarkets.com/articles/us-treasury-auction-calendar-2666697117"
+      }
+    ],
+    "derivatives": [
+      {
+        "title": "Eris SOFR swap futures: $100B OI as the hike trade built",
+        "body": "CME's Eris SOFR swap futures hit record open interest of 1,014,283 contracts (≈$100B notional) on Dec 11, after a 452,680-contract volume record on Dec 8. Standard SOFR futures ADV rose 27% to 4.8M contracts in November.",
+        "simple": "Swap futures let a bank or fund lock in an interest rate for years using an exchange-cleared contract instead of a private swap deal. Open interest (the number of contracts still outstanding) hitting a record means more players are hedging against higher rates. That's good business for Chicago's CME and shows how nervous markets are about the Fed's path.",
+        "source": "CME Group via Finviz",
+        "url": "https://finviz.com/news/433645/cme-group-reports-record-open-interest-and-single-day-volume-in-eris-sofr-swap-futures"
+      },
+      {
+        "title": "Chip bill flips from veto risk to signing risk",
+        "body": "Trump's Thursday pledge to sign hit semi-equipment names (AMAT and ASML −1.5%, LRCX −1.2%, AMD −1.3%) while NVDA closed +0.7%. The VIX was ≈15.7 midweek. Low index vol into a three-day closure with a live China retaliation threat leaves downside skew (puts) cheap.",
+        "simple": "Options are bets or insurance on future price moves, and the VIX measures how expensive that insurance is. It's cheap right now even though China could retaliate over the long weekend when US markets can't trade. Cheap insurance before a known risk is the kind of mismatch derivatives traders look for.",
+        "source": "Investing.com; Axios",
+        "url": "https://in.investing.com/news/stock-market-news/sp-500-chip-stocks-slip-as-trump-says-he-will-sign-chip-export-bill-5773112"
+      }
+    ],
+    "metals": [
+      {
+        "title": "Gold: relief bounce, same real-yield ceiling",
+        "body": "Gold ended Thursday ≈$3,645 (Jan futures +0.7%), and spot touched ≈$3,658 in Asia, a bounce from Wednesday's ≈$3,583 post-PCE low. With the 5Y TIPS real yield at a post-2008 high near 2.71% and DXY ≈106, it remains ≈35% below January's ≈$5,600 peak.",
+        "simple": "A real yield is the interest a bond pays after inflation. When that is high, gold, which pays no interest, looks less attractive. Gold bounced this week as traders evened out positions, but until inflation-adjusted rates fall it is hard for the price to climb back toward its January highs.",
+        "source": "EconoTimes; CNBC",
+        "url": "https://econotimes.com/Asia-Roundup-Dollar-remain-firm-against-yen-Asian-shares-gains-Gold-advances-Oil-falls-Dec-24th-2026-1789491"
+      },
+      {
+        "title": "Rare earths: the signing makes China's ban threat live",
+        "body": "Reuters reported Beijing is weighing curbs on rare-earth exports to the US, possibly a full ban, plus controls on foreign chip tools containing Chinese rare earths. It already licenses 7 of 17 elements. Trump now says he'll sign, though no date is set. The truce runs to July 10, 2027.",
+        "simple": "Rare earths are a group of metals used in magnets for EVs, phones, wind turbines and missiles, and China refines about nine in ten of them. If China cuts the US off, factories could face shortages and higher costs. There's almost no futures market to hedge these metals, unlike gold or copper, so companies are exposed.",
+        "source": "Forbes; Washington Examiner",
+        "url": "https://www.forbes.com/sites/siladityaray/2026/12/23/china-reportedly-weighs-rare-earth-export-ban-as-trump-expresses-doubts-about-ai-chip-bill/"
+      },
+      {
+        "title": "Silver and copper firm into the close",
+        "body": "Silver rose ≈1.3–1.7% to ≈$42.5–43 Thursday, narrowing the gold/silver ratio to ≈85.7. COMEX copper is ≈$5.50/lb (+0.6%), and LME 3M was ≈$11,960/t midweek with a $480/t Yangshan premium signaling solid Chinese import demand.",
+        "simple": "Silver is part precious metal and part industrial input, so it often swings more than gold. Copper is used in everything from wiring to data centers, and a high import premium in China means Chinese buyers are paying up to secure it. Both tend to rise when traders expect stronger factory demand.",
+        "source": "TMGM (FXStreet data); Business Recorder",
+        "url": "https://www.brecorder.com/news/40454955/copper-little-changed-as-ai-jitters-ease-dollar-holds-firm"
+      }
+    ]
+  },
+  "banking": [
+    {
+      "title": "Byline Bancorp buys FNBC of La Grange for ≈$66.5M",
+      "body": "The all-stock deal pays $670.48 per F.N.B.C. share (≈2.0M Byline shares at $33.46). It brings in $575.3M of assets, $516.3M of deposits and $1.8B of trust AUA. Together with October's ≈$87.9M Illinois State Bancorp deal, Byline becomes ≈$11.1B in assets across 51 branches, with closing expected in Q2 2027.",
+      "simple": "A bigger Chicago bank is buying a small suburban one, paying with its own stock instead of cash. The prize is cheap, sticky deposits (money customers keep in checking and savings) and a wealth-management business, both valuable when interest rates are high. Deals like this are why the number of small community banks keeps shrinking.",
+      "source": "Banking Dive; Byline 8-K",
+      "url": "https://www.bankingdive.com/news/byline-fnbc-66-million-acquisition-10-billion-assets-paracchini-chicago-illinois-wealth/886317/"
+    },
+    {
+      "title": "Goldman keeps buying ETF fee streams: KraneShares suite",
+      "body": "Goldman Sachs Asset Management agreed to buy KraneShares' flagship thematic ETFs (≈$7B AUM, led by KWEB), after Innovator and NEOS earlier in the year. Terms weren't disclosed, and approvals from fund boards and shareholders are needed.",
+      "simple": "An ETF is a fund that trades like a stock, and its manager earns a small yearly fee on every dollar inside. By buying ready-made ETF lines, Goldman adds steady fee income that doesn't depend on interest rates or trading swings, a hedge for banks whose loan books get riskier when the Fed is hiking.",
+      "source": "KraneShares",
+      "url": "https://kraneshares.com/goldman-sachs-agrees-to-acquire-suite-of-flagship-etfs-from-kraneshares/"
+    },
+    {
+      "title": "Community-bank and credit-union consolidation accelerates",
+      "body": "Citizens Bank and Enterprise Bank (both South Carolina, both a century old) agreed to a $1.7B combination with 39 locations. Texas Heritage National is buying First Capital Bank (Dec 18). Minnesota Power Employees CU's purchase of First National Bank of Proctor is the 14th credit union–bank deal of 2026, and the sixth announced in a single month.",
+      "simple": "Smaller banks are merging to spread the costs of technology, compliance and higher deposit rates over a bigger base. Credit unions, which pay no federal income tax, are increasingly buying banks outright, a trend bank lobbyists dislike. For customers, it usually means a new name on the branch and sometimes fewer branches.",
+      "source": "Dealroom; Banking Dive",
+      "url": "https://www.bankingdive.com/news/minnesota-credit-union-to-buy-in-state-bank/877237/"
+    },
+    {
+      "title": "Bank stocks: bear market vs. record profits",
+      "body": "The KBW bank index fell more than 20% from its August peak after the Dec 9 hike, even as FDIC data show Q3 industry net income +7% y/y to $84.8B with a 3.39% NIM. Investors are pricing 2027 deposit-cost catch-up and credit losses from further hikes.",
+      "simple": "NIM (net interest margin) is the gap between what a bank earns on loans and pays on deposits. It's healthy now, but investors worry that more Fed hikes will force banks to pay depositors more and push some borrowers into default. Stock prices move on expected future profits, which is why they're falling while current earnings are strong.",
+      "source": "The Private Banker",
+      "url": "https://leprivatebanker.com/2026/12/12/kbw-bank-index-falls-more-than-20-below-its-august-peak-as-fed-hikes-and-new-capital-rules-fail-to-stem-the-slide/"
+    }
+  ],
+  "sources": {
+    "cnbc": [
+      {
+        "title": "Treasury yields flat in a holiday-thin week",
+        "body": "In CNBC's Thursday reads, the 10Y was ≈5.028% and the 30Y 5.424%, both unchanged ahead of the early bond close, with the 2Y at 4.864%. Hike expectations and holiday liquidity kept the range tight.",
+        "simple": "Bond yields barely moved on a short, quiet trading day. That flatness tells you the market has already 'priced in' (built into today's prices) a January Fed hike. Big moves are more likely once full trading and new bond sales resume next week.",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/24/us-treasury-yields-holiday-week.html"
+      },
+      {
+        "title": "Trump reportedly warns AI chip curbs risk a major trade war",
+        "body": "Before deciding to sign, Trump warned the export bill could trigger a large-scale trade war and hurt US agriculture if China cuts purchases. The bill passed the House 331–0.",
+        "simple": "The president was worried that blocking chip sales to China would provoke China to hit back, for example by buying fewer US crops. He has since said he'll sign anyway. Farmers, chipmakers and metal users are the groups most exposed if China retaliates.",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/23/trump-ai-chip-exports-china-trade-war.html"
+      },
+      {
+        "title": "Oil steadies after a >3% drop",
+        "body": "Brent held ≈$90 and WTI ≈$81 on Christmas Eve after Wednesday's slide on Trump ruling out Iran strikes and an 828K-bbl EIA build. The US blockade and tanker attacks keep a risk floor under prices.",
+        "simple": "Oil fell because fears of a new US–Iran clash faded and US stockpiles rose. It hasn't collapsed because shipping in the Gulf is still disrupted. Cheaper oil helps hold down gasoline prices and inflation, which could ease pressure on the Fed slightly.",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/24/oil-price-today-wti-brent-hormuz.html"
+      }
+    ],
+    "wsj": [
+      {
+        "title": "Trump to WSJ: chip bill could hit chip stocks 'very substantially'",
+        "body": "Per Tech Times citing the Journal, Trump floated shielding only Nvidia's Blackwell instead of blanket license bans. By Thursday he told NBC he'll sign the bill as passed anyway.",
+        "simple": "In an interview, the president worried the law would hurt chip stocks, then reversed course a day later and said he'd sign it. That flip-flop is why chip-equipment shares fell Thursday. It also shows how quickly policy headlines can move individual stocks.",
+        "source": "Tech Times (citing WSJ)",
+        "url": "https://www.techtimes.com/articles/332970/20261224/trump-says-shield-only-nvidia-blackwell-chip-export-bill-would-bar-china-licenses-add-tracking.htm"
+      },
+      {
+        "title": "WSJ digest: GM air-bag rupture probe",
+        "body": "The Dec 24 WSJ press digest flagged GM and NHTSA investigating an air-bag rupture in a recalled but unrepaired pickup. GM had recalled 1,559 2016–17 Silverado/Sierra trucks in October.",
+        "simple": "A safety part in a truck that had already been recalled but not fixed failed in a crash. Regulators and GM are investigating. Unrepaired recalls are a liability and reputation risk for automakers and a reminder that recall completion rates matter.",
+        "source": "MarketScreener (WSJ press digest)",
+        "url": "https://www.marketscreener.com/news/press-digest-wall-street-journal-december-24-ce7e59dad889f42c"
+      },
+      {
+        "title": "Core PCE at a 3-year high cements January",
+        "body": "November core PCE was 3.4% y/y (headline 3.8%), with an in-line +0.2% m/m. Futures moved to ≈85–86% for a Jan 27 hike. The WSJ's own story wasn't reachable, so this is from other coverage of the same release.",
+        "simple": "PCE is the Fed's preferred inflation gauge, and the 'core' version strips out food and energy. At 3.4% it's well above the Fed's 2% goal, so a rate hike in January looks very likely. That means borrowing costs stay high into 2027.",
+        "source": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/economy/policy/article/pce-inflation-prices-rose-38-last-month-cementing-january-rate-hike-odds-135002930.html"
+      }
+    ],
+    "tribune": [
+      {
+        "title": "Chicago's 2027 budget stalemate runs toward the Dec 29 deadline",
+        "body": "Wednesday's special meeting adjourned around 10:30 AM without a budget after opposition aldermen fell six votes short of the 34 needed to force a vote. They are pushing a $263M alternative with cuts and a council-run budget office. Johnson calls it 'undemocratic'. Talks resume Sunday.",
+        "simple": "Chicago's mayor and a bloc of aldermen can't agree on next year's city budget, and if nothing passes by Tuesday the city could partially shut down for the first time ever. That would hit city workers' paychecks and services. Investors who own Chicago bonds watch closely because budget chaos can raise the city's borrowing costs.",
+        "source": "CBS Chicago; Axios Chicago",
+        "url": "https://www.axios.com/local/chicago/2026/12/22/chicago-city-budget-remains-at-a-stalemate-a-week-before-deadline"
+      },
+      {
+        "title": "Byline adds FNBC of La Grange",
+        "body": "Chicago-based Byline agreed Dec 17 to an all-stock ≈$66.5M deal for the La Grange bank and trust company ($575M assets), lifting the pro forma franchise to ≈$11.1B.",
+        "simple": "A Chicago bank is growing by buying a local suburban bank, mainly for its deposits and trust business. It's the second such deal for Byline in three months. Local consolidation like this is a steady source of M&A advisory work for regional investment banks.",
+        "source": "Banking Dive",
+        "url": "https://www.bankingdive.com/news/byline-fnbc-66-million-acquisition-10-billion-assets-paracchini-chicago-illinois-wealth/886317/"
+      },
+      {
+        "title": "CME's Eris SOFR complex sets records",
+        "body": "The Chicago exchange reported Eris SOFR swap futures OI of 1.01M contracts (≈$100B notional) on Dec 11, and November SOFR futures ADV rose 27% to 4.8M contracts as Fed-hike hedging surged.",
+        "simple": "When the Fed's path is uncertain, more banks and funds hedge their interest-rate risk on CME, Chicago's biggest exchange. Record activity means more fee revenue for CME. It also shows how much money is riding on the next few Fed decisions.",
+        "source": "CME Group via Finviz",
+        "url": "https://finviz.com/news/433645/cme-group-reports-record-open-interest-and-single-day-volume-in-eris-sofr-swap-futures"
+      }
+    ],
+    "nyt": [
+      {
+        "title": "Trump says he will sign the chip export bill",
+        "body": "Trump said he won't veto the Export Controls Modernization Act, which would bar Blackwell sales to China and add chip tracking, though he warned it could 'cause lots of problems'. No signing date is set.",
+        "simple": "The president plans to sign a law limiting the advanced AI chips and chipmaking tools US firms can sell to China. Supporters see it as a national-security measure, while critics worry about lost sales and Chinese retaliation. Expect the next move to come from Beijing.",
+        "source": "CBS News (NYT not reachable; same story)",
+        "url": "https://www.cbsnews.com/news/trump-says-he-will-sign-export-controls-bill-into-law/"
+      },
+      {
+        "title": "US and China extend the trade truce to July 2027",
+        "body": "The six-month extension keeps tariffs capped and China's suspension of its October 2025 rare-earth rules in place. Both would otherwise have lapsed around Jan 10.",
+        "simple": "The US and China agreed to keep a ceasefire in their trade war for six more months, which kept tariffs from jumping in January. That calmed markets this week. The new chip law could strain the deal before it runs out.",
+        "source": "NBC News",
+        "url": "https://www.nbcnews.com/business/economy/us-china-extend-trade-truce-6-months-surprise-announcement-rcna616200"
+      },
+      {
+        "title": "The scramble for domestic critical minerals",
+        "body": "China holds ≈61% of mined rare-earth output and ≈91% of refining (IEA), and the US has backed ≈160 minerals deals worth ≈$40B this year, including equity stakes in miners.",
+        "simple": "Critical minerals are the metals modern tech depends on, and China controls most of the processing. Washington has been investing directly in mining companies to build a home supply. That takes years, so near-term shortages remain a risk if China restricts exports.",
+        "source": "S&P Global",
+        "url": "https://www.spglobal.com/energy/en/news-research/latest-news/metals/121626-commodities-2027-critical-minerals-export-curbs-reshape-global-supply-chains"
+      }
+    ]
+  },
+  "talking_points": [
+    {
+      "topic": "Supply vs. data at the long end",
+      "point": "A 3.4% core PCE moved the 10Y ≈1bp because January was already ≈85% priced. Next week brings ≈$180B+ of 2Y/5Y/7Y supply into year-end balance-sheet constraints. Ask a rates desk whether auction tails and term premium, not CPI and PCE prints, now drive the 5.05–5.10% breakout, and how they'd trade a tail: 5s30s steepener or outright short 7Y?"
+    },
+    {
+      "topic": "Eris SOFR and the futurization of swaps",
+      "point": "Eris SOFR swap futures crossed $100B notional OI on Dec 11, and SOFR futures ADV was +27% in November. With hikes priced and uncleared-margin costs high, buy-side hedgers are moving swap exposure onto CME. It's a good opener on how CME competes with OTC clearing and its new securities-clearing business."
+    },
+    {
+      "topic": "Chip law → rare-earth risk → metals hedging",
+      "point": "Trump will sign the export bill, and Beijing has reportedly weighed a full rare-earth ban; China refines ≈91% of supply and licenses 7 of 17 elements. Unlike copper or gold, there's almost no liquid listed hedge. That raises the question of whether exchanges should list rare-earth/NdPr contracts and how a metals desk would cross-hedge, for example with miner equities."
+    }
+  ],
+  "caveats": "Christmas Day: no US markets traded, so all tiles are Thursday Dec 24 closes; metals/oil/copper are approximate finals or midday reads. Direct page fetches were blocked this run (Treasury, CME, CBS, ABA), so figures come from search summaries. WSJ/NYT/Tribune buckets use other outlets' coverage of the same stories, named per item. Auction sizes (5Y/7Y), the FOMC-minutes date and the claims date conflict across calendars, and consensus figures for next week weren't available. No overnight Dec 25 news on China's rare-earth response was found.",
+  "updates": []
+}
