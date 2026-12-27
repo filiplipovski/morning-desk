@@ -1,0 +1,417 @@
+{
+  "date": "2026-12-27",
+  "edition": "Weekend edition",
+  "generatedAt": "2026-12-27T12:17:38Z",
+  "headline": "Globex reopens tonight with a 5%-ish 10Y, a January hike ≈80–85% priced and two deadlines that could move it before Monday's $139B 2Y/5Y auctions: Chicago's Dec 29 budget cutoff (Fitch already cut the city to BBB−) and Trump's Jan 1 call on the chip-export bill.",
+  "summary": [
+    "No change since Saturday on the tiles: US markets were shut Friday, so Thursday's closes stand. 10Y ≈5.03% (≈+6bp wk), 2Y 4.864%, 30Y 5.424%, 2s10s ≈17bp. Fed funds sits at 4.00–4.25%, with Jan 26–27 +25bp ≈80–85% priced and a follow-up March hike ≈63%. CME Globex reopens at 5 PM CT tonight and gives the first read on weekend headlines.",
+    "Week recap: the S&P 500 rose 1.8% to 7,430.93 (≈+8.6% YTD) on the US–China truce extension to July 10, 2027. Gold fell for a third week (−0.77% to a $3,631.10 Comex settle), silver ≈$42.42 (−0.75%), and copper was the outlier at +1.34% to $5.455/lb. WTI $80.93 and Brent $90.80 are on pace for +41% and +49% in 2026.",
+    "Chip bill and rare earths: Trump has until Fri Jan 1 to act on the 331–0 Export Controls Modernization Act, and Reuters notes it becomes law even without his signature. He says he will sign. Beijing has promised 'resolute countermeasures' without naming one. Its pause on its widest rare-earth controls runs to Jan 10, and MIIT just standardized 10x fines for quota violators, which puts enforcement in place before any ban.",
+    "Chicago fiscal cliff: the City Council meets today, Monday and Tuesday to pass a 2027 budget before the state-law deadline of Tue Dec 29. Johnson's plan is $17.6B. The opposition's alternative won 28–22 on Dec 23 but needed 34 votes. Fitch cut Chicago two notches to BBB−, one step above junk, and KBRA put it on Watch Downgrade. A miss risks unpaid workers and debt-service problems, which matters for muni spreads and Illinois banks holding city paper.",
+    "Rates week ahead: $69B 2Y and $70B 5Y Monday at 12 PM CT, $44B 7Y Tuesday, all settling Thu Dec 31, the day the SEC's cash Treasury clearing mandate takes effect. FOMC minutes are Wednesday at 1 PM CT. The question is how broadly officials back the 2–3 extra hikes in the 2027 dots against Chair Warsh's measured press-conference tone. Claims (est. 185K) close the year Thursday, and markets are shut Friday.",
+    "Banking: Chicago's Byline Bancorp (BY) agreed to buy FNBC Bank & Trust (La Grange, $575M assets) for ≈$66.5M in stock. That's its second Chicago-area deal in two months, taking it to ≈$11.1B in assets. November's largest bank deal was Hancock Whitney–Trustmark at $3.15B, per S&P. Northrim–PBCO closes ≈Jan 1."
+  ],
+  "markets_asof": "Thu Dec 24 close (US markets shut Fri Dec 25; Globex reopens Sun 5 PM CT)",
+  "markets": [
+    {
+      "label": "S&P 500",
+      "value": "7,430.93",
+      "change": "+0.7%",
+      "dir": "up",
+      "note": "+1.8% wk; highest close since Nov 13"
+    },
+    {
+      "label": "Dow",
+      "value": "50,539.15",
+      "change": "+0.9%",
+      "dir": "up",
+      "note": "+432.69 pts"
+    },
+    {
+      "label": "Nasdaq Comp.",
+      "value": "25,187.15",
+      "change": "+0.6%",
+      "dir": "up",
+      "note": "Chip-equipment names lagged on the export bill"
+    },
+    {
+      "label": "Russell 2000",
+      "value": "2,701.40",
+      "change": "+0.5%",
+      "dir": "up"
+    },
+    {
+      "label": "UST 2Y",
+      "value": "4.864%",
+      "change": "≈−0.5bp",
+      "dir": "down",
+      "note": "≈4.86% on the week"
+    },
+    {
+      "label": "UST 10Y",
+      "value": "≈5.03%",
+      "change": "flat",
+      "dir": "flat",
+      "note": "≈+6bp wk; 2s10s ≈17bp"
+    },
+    {
+      "label": "UST 30Y",
+      "value": "5.424%",
+      "change": "≈−0.5bp",
+      "dir": "down"
+    },
+    {
+      "label": "Fed funds",
+      "value": "4.00–4.25%",
+      "change": "—",
+      "dir": "flat",
+      "note": "Jan 27 +25bp ≈85% (Thu)"
+    },
+    {
+      "label": "WTI",
+      "value": "$80.93",
+      "change": "−0.4%",
+      "dir": "down",
+      "note": "Feb contract; ≈+41% YTD"
+    },
+    {
+      "label": "Brent",
+      "value": "$90.80",
+      "change": "+0.2%",
+      "dir": "up",
+      "note": "Brent–WTI spread $9.87; ≈+49% YTD"
+    },
+    {
+      "label": "Gold",
+      "value": "$3,631.10",
+      "change": "−0.77% wk",
+      "dir": "down",
+      "note": "Comex front-month settle; 3rd weekly loss"
+    },
+    {
+      "label": "Silver",
+      "value": "≈$42.42",
+      "change": "≈−0.75% wk",
+      "dir": "down",
+      "note": "≈63% below Jan 26 high of $115.08"
+    },
+    {
+      "label": "Copper (COMEX)",
+      "value": "$5.455/lb",
+      "change": "+0.81%",
+      "dir": "up",
+      "note": "+1.34% wk"
+    },
+    {
+      "label": "Dollar index",
+      "value": "≈106.2",
+      "change": "≈−0.1%",
+      "dir": "down",
+      "note": "≈+8% YTD; USD/JPY ≈161.9"
+    }
+  ],
+  "calendar": [
+    {
+      "time": "Sun 5:00 PM",
+      "event": "CME Globex reopens (equity, rates, energy, metals futures)",
+      "consensus": "—",
+      "prior": "—",
+      "why": "The first price on any weekend chip-bill or rare-earth headline. Watch ES, gold and ZN at the open."
+    },
+    {
+      "time": "Mon 7:30 AM",
+      "event": "Advance goods trade balance (Nov)",
+      "consensus": "—",
+      "prior": "—",
+      "why": "Feeds Q4 GDP tracking, where net exports have been the swing factor."
+    },
+    {
+      "time": "Mon 8:00 AM",
+      "event": "S&P/Case-Shiller 20-city HPI (Oct, y/y)",
+      "consensus": "+2.4%",
+      "prior": "+2.6%",
+      "why": "Slowing home-price growth at 5%+ long yields is a credit signal for mortgage and HELOC books."
+    },
+    {
+      "time": "Mon 9:30 AM",
+      "event": "Dallas Fed manufacturing index (Dec)",
+      "consensus": "—",
+      "prior": "—",
+      "why": "A regional read on whether tariffs and high rates are biting factory activity."
+    },
+    {
+      "time": "Mon 12:00 PM",
+      "event": "Treasury auctions: $69B 2Y and $70B 5Y notes",
+      "consensus": "—",
+      "prior": "—",
+      "why": "Year-end balance-sheet limits on dealers make a tail more likely. A weak 2Y would add to January-hike pricing."
+    },
+    {
+      "time": "Tue 8:00 AM",
+      "event": "FHFA house price index (Oct)",
+      "consensus": "+0.1% m/m; +2.3% y/y",
+      "prior": "—",
+      "why": "Confirms the Case-Shiller trend for conforming-loan collateral."
+    },
+    {
+      "time": "Tue 12:00 PM",
+      "event": "Treasury auction: $44B 7Y notes",
+      "consensus": "—",
+      "prior": "—",
+      "why": "The belly has been weakest. The 5Y rose ≈20bp in one week earlier this month, so watch the 7Y for a tail."
+    },
+    {
+      "time": "Wed 8:45 AM",
+      "event": "Chicago PMI (Dec)",
+      "consensus": "—",
+      "prior": "—",
+      "why": "A Midwest manufacturing gauge. Calendars disagree on the date: CNBC lists Tue 8:00 AM CT, others Wed 8:45 AM CT."
+    },
+    {
+      "time": "Wed 1:00 PM",
+      "event": "FOMC minutes (Dec 8–9 meeting)",
+      "consensus": "—",
+      "prior": "—",
+      "why": "Shows how broad support is for the 2–3 extra 2027 hikes in the dots. Any 50bp discussion would hit the front end hard."
+    },
+    {
+      "time": "Thu 7:30 AM",
+      "event": "Initial jobless claims (week to Dec 26)",
+      "consensus": "185K",
+      "prior": "181K",
+      "why": "The 4-week average is the lowest since 1969. A tight labor market is why the Fed keeps hiking."
+    },
+    {
+      "time": "Thu (all day)",
+      "event": "Last trading day of 2026; SEC Treasury cash-clearing mandate takes effect; 2Y/5Y/7Y settle",
+      "consensus": "—",
+      "prior": "—",
+      "why": "Expect thin liquidity and possible repo pressure as settlements meet year-end. SIFMA usually recommends an early bond close, so check final hours."
+    },
+    {
+      "time": "Fri (closed)",
+      "event": "New Year's Day: US markets closed; deadline for Trump to sign the chip-export bill",
+      "consensus": "—",
+      "prior": "—",
+      "why": "A signing could trigger China's rare-earth response before Monday's reopen. Next FOMC is Jan 26–27, with +25bp ≈85% priced."
+    }
+  ],
+  "desk": {
+    "rates": [
+      {
+        "title": "Into the last week of 2026 with the 10Y at ≈5%",
+        "body": "The 10Y closed Thursday ≈5.03% (≈+6bp wk), the 2Y 4.864% and the 30Y 5.424%. Core PCE at 3.4% y/y and a Dec 9 hike to 4.00–4.25% keep Jan +25bp ≈80–85% priced, and futures see a March follow-up at ≈63%. Two-sided calls for 2027: CreditSights sees a 5.5% 10Y, UBS sees 4.6–4.7% by June.",
+        "simple": "A Treasury yield is the interest the US government pays to borrow, and the 10-year sets the tone for mortgage and corporate loan rates. Yields are high because inflation is stuck well above the Fed's 2% target and the Fed is still raising its policy rate. For a borrower, that means pricier loans. For a bank, it raises funding costs and pushes down the market value of bonds it already owns.",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/24/us-treasury-yields-holiday-week.html"
+      },
+      {
+        "title": "$183B coupon supply plus the minutes in a four-day week",
+        "body": "Treasury sells $69B 2Y and $70B 5Y Monday and $44B 7Y Tuesday, all settling Dec 31. Wednesday's minutes from the Dec 8–9 meeting are the week's policy event. Traders want to square the hawkish dots (2–3 more 2027 hikes) with Warsh's softer tone at the press conference.",
+        "simple": "The government borrows by auctioning new bonds, and this week it sells a large batch just as banks pull back for year-end. If buyers are scarce, the Treasury has to offer a higher yield, called a 'tail', and other rates rise with it. The minutes are a detailed record of the Fed's last meeting and show how many officials want more hikes.",
+        "source": "Kalkine Media",
+        "url": "https://kalkine.com/news/general-news/what-does-the-week-ahead-hold-after-christmas-with-usd-183-billion-of-treasury-auctions-and-fed-minutes"
+      },
+      {
+        "title": "Bond managers pitch 5–7Y paper for 2027",
+        "body": "CNBC's 2027 bond outlook finds managers favoring 5–7 year maturities, where yields near 5% give a carry cushion if inflation eases. Goldman expects two more Fed hikes and one more from the ECB before cuts in late 2027.",
+        "simple": "Carry is the income a bond pays while you hold it. With yields this high, that income can offset a lot of price loss if rates rise further. Managers like medium maturities because they lock in high income without as much risk as 30-year bonds, which fall hardest when rates climb.",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/21/2027-bond-market-outlook.html"
+      }
+    ],
+    "derivatives": [
+      {
+        "title": "Treasury cash-clearing mandate goes live Dec 31",
+        "body": "SEC rules require eligible cash Treasury trades (interdealer-broker trades and dealer–direct participant trades) to be centrally cleared by Dec 31, 2026, with repo following by June 30, 2027. CME Securities Clearing launched Dec 7 as a second clearinghouse next to FICC, pitching margin offsets between cash Treasuries and CME Treasury futures.",
+        "simple": "A clearinghouse stands between buyer and seller and guarantees the trade if one side fails. Regulators now require much of the $29T-plus Treasury market to go through one, to prevent a repeat of the 2020 'dash for cash' seizure. Chicago's CME is competing with the incumbent, DTCC's FICC, for that business.",
+        "source": "PR Newswire (CME Group)",
+        "url": "https://www.prnewswire.com/news-releases/cme-group-launches-cme-securities-clearing-ahead-of-central-clearing-mandate-for-us-treasury-market-302959456.html"
+      },
+      {
+        "title": "CME rates volume at records into the hiking cycle",
+        "body": "CME reported a record November, with Treasury futures and options ADV (average daily volume) at an all-time monthly high of 14.2M contracts. A 5% 10Y and live hike pricing are driving hedging and basis activity.",
+        "simple": "Futures are contracts to buy or sell later at a price fixed today, and investors use Treasury futures to protect against rate moves. When rates swing as much as they have, more people hedge, and the exchange earns a fee on each contract. That's why rising rates can be good business for CME.",
+        "source": "PR Newswire (CME Group)",
+        "url": "https://www.prnewswire.com/news-releases/cme-group-launches-cme-securities-clearing-ahead-of-central-clearing-mandate-for-us-treasury-market-302959456.html"
+      },
+      {
+        "title": "SOFR options still hedge a shallower hike path",
+        "body": "Positioning built through the fall is still skewed to calls. Bloomberg reported ≈2.7M March 2027 SOFR calls open, about 1M more than puts, plus heavy 96.25/97.00 call-spread buying. That's a hedge against the Fed stopping short of the 2–3 hikes priced. These are September-era figures; current OI is unconfirmed.",
+        "simple": "SOFR is the benchmark overnight lending rate, and SOFR options pay off if rates end up lower than expected. Many traders are paying for protection in case the Fed hikes less than markets assume. That cushion can make rate markets snap lower quickly if inflation cools.",
+        "source": "BusinessWorld (Bloomberg)",
+        "url": "https://bworldonline.com/bloomberg/2026/09/25/781206/traders-load-up-on-hedges-for-shallower-fed-rate-hike-cycle/"
+      }
+    ],
+    "metals": [
+      {
+        "title": "Gold logs a third weekly loss as real yields bite",
+        "body": "Comex front-month gold settled $3,631.10 Thursday, −0.77% on the week and its third straight weekly decline, roughly a third below its January record. A ≈5% 10Y, real yields near post-2008 highs and DXY ≈106.2 outweigh continued central-bank buying.",
+        "simple": "Gold pays no interest, so when safe bonds pay well after inflation (the 'real yield'), gold looks less attractive. A strong dollar also makes gold pricier for foreign buyers. Both forces are pushing against it even though central banks keep buying.",
+        "source": "USAGOLD",
+        "url": "https://www.usagold.com/daily-precious-metals-market-report-december-23-2026/"
+      },
+      {
+        "title": "ING sees silver recovering to $54 by Q4 2027",
+        "body": "Silver is ≈$42.42, ≈63% below its Jan 26 peak of $115.08. ING forecasts a $45.50 average in 1H27 and $54 in Q4. Kitco's year-end survey found retail traders still favor gold for 2027, while Wall Street sees more upside in silver and pressure on platinum and copper.",
+        "simple": "Silver crashed this year after a speculative spike. Higher interest rates make metals that pay no interest less attractive, and a strong dollar makes them pricier for foreign buyers. ING's forecast implies roughly a 25% rebound from today. That would depend on rates peaking and industrial demand, like solar panels, picking up.",
+        "source": "Kitco",
+        "url": "https://www.kitco.com/news/article/2026-12-24/retail-traders-see-gold-top-metal-2027-wall-street-experts-see-potential"
+      },
+      {
+        "title": "China preps rare-earth enforcement ahead of any retaliation",
+        "body": "China's MIIT set nationwide penalties for rare-earth quota violators, up to shutdowns and 10x fines, tightening control of off-channel supply. Beijing's pause on its broadest rare-earth controls expires Jan 10, right after Trump's Jan 1 chip-bill deadline. Copper ended the week +1.34% at $5.455/lb on separate Chinese supply tightness.",
+        "simple": "Rare earths are minerals used in magnets for EVs, wind turbines, chips and weapons, and China dominates their supply. By cracking down on unofficial sales, Beijing makes sure that any future export limit actually bites. That's a lever against the US chip law and a supply risk for manufacturers worldwide.",
+        "source": "Tom's Hardware",
+        "url": "https://www.tomshardware.com/tech-industry/semiconductors/china-threatens-shutdowns-and-10x-fines-for-rare-earth-quota-violators-as-it-girds-for-retaliation-against-us-chip-curbs-miit-standardizes-penalties-nationwide-to-curb-off-channel-supply"
+      }
+    ]
+  },
+  "banking": [
+    {
+      "title": "Byline buys La Grange's FNBC for ≈$66.5M in stock",
+      "body": "Chicago-based Byline Bancorp (NYSE: BY) will buy F.N.B.C. of La Grange ($575.3M assets, $516.3M deposits, 3 branches) in an all-stock deal of ≈2.0M shares. It guides to mid-single-digit EPS accretion and 35% cost saves, with close in 2Q27. With the pending $87.9M Illinois State Bancorp deal, Byline reaches ≈$11.1B assets and 51 branches.",
+      "simple": "A bigger bank is buying a small suburban one with its own shares instead of cash. Byline expects to cut about a third of the smaller bank's costs and earn a bit more per share. Cheap, sticky deposits are valuable when rates are high, and that's what Byline is buying.",
+      "source": "Banking Dive",
+      "url": "https://www.bankingdive.com/news/byline-fnbc-66-million-acquisition-10-billion-assets-paracchini-chicago-illinois-wealth/886317/"
+    },
+    {
+      "title": "Hancock Whitney–Trustmark was November's defining deal",
+      "body": "S&P Global Market Intelligence says Hancock Whitney's $3.15B purchase of Trustmark was November's largest US bank deal and the year's second-largest. Credit-union buyers of banks also surged.",
+      "simple": "Regional banks are merging to spread rising tech and compliance costs over more customers. Credit unions, which pay no federal income tax, are increasingly buying small banks, which annoys bank lobbyists. For job seekers, it means steady M&A advisory and integration work at mid-size banks.",
+      "source": "S&P Global Market Intelligence",
+      "url": "https://www.spglobal.com/market-intelligence/en/news-insights/research/2026/12/november-us-bank-ma-headlined-by-2nd-largest-deal-of-the-year-cu-bank-surge"
+    },
+    {
+      "title": "Texas Heritage to buy 119-year-old First Capital Bank",
+      "body": "Texas Heritage National Bank agreed Dec 17 to buy privately held First Capital Bank, with both boards' unanimous approval and close expected in 2Q27. Terms were not disclosed.",
+      "simple": "Another small, family-style bank is joining a larger neighbor. Owners of old community banks are selling as deposit competition and regulatory costs rise.",
+      "source": "FF News",
+      "url": "https://ffnews.com/news/texas-heritage-national-bank-and-first-capital-bank-announce-agreement-for-acqui-cdfae5f8"
+    },
+    {
+      "title": "Northrim–PBCO set to close around Jan 1",
+      "body": "Northrim BanCorp said all regulatory approvals are in and it expects to close the PBCO Financial merger on or about Jan 1, 2027.",
+      "simple": "Bank deals need sign-off from regulators such as the Fed and FDIC before they can finish. This one is cleared, a sign approvals are moving faster under current regulators. That speed is encouraging more banks to try deals.",
+      "source": "SEC EDGAR (Northrim 8-K)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1163370/000116337026000038/nrim-20261221.htm"
+    },
+    {
+      "title": "December bank M&A: small, steady and mostly cash",
+      "body": "ABA Banking Journal rounded up deals across six states. Pioneer Bancorp is buying Champlain (≈$503M assets) for ≈$63M cash, Citizens is buying the $539M-asset Enterprise Bank of South Carolina, Civista is buying Kentucky's Farmers Financial, and North Easton Savings–StonehamBank is set to close in 1H27.",
+      "simple": "Small banks are merging to spread rising tech and compliance costs over a bigger customer base. Paying cash rather than stock means the buyer believes its own shares are cheap or wants a quick, clean deal. For customers it usually means a new name on the branch and, sometimes, fewer branches.",
+      "source": "ABA Banking Journal",
+      "url": "https://bankingjournal.aba.com/2026/12/bank-acquisitions-mergers-announced-in-six-states/"
+    }
+  ],
+  "sources": {
+    "cnbc": [
+      {
+        "title": "Next week's outlook: range-bound into 2027",
+        "body": "CNBC's look at Dec 28–Jan 1 notes the rebound has revived early 'Santa rally' talk, but some traders say breadth looks weaker than the index. Gabelli's strategist sees the S&P range-bound at 6,900–7,400 through 1H27, with upside only on Iran or Russia–Ukraine breakthroughs or proof that AI lifts productivity without costing jobs.",
+        "simple": "A 'Santa rally' is the tendency for stocks to rise in the last days of December. The S&P is already near the top of this strategist's expected range, so he sees limited upside for months. For investors, that means 2027 gains would need good news, not just momentum.",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/24/stock-market-next-week-outlook-for-dec-28-2026-jan-1-2027.html"
+      },
+      {
+        "title": "2027 bond outlook: managers lean into income",
+        "body": "Managers told CNBC that starting yields near 5% offer income and a cushion against price drops, with 5–7Y maturities preferred. Risks are sticky inflation and the deficit.",
+        "simple": "After a bad 2026 for bond prices, today's high yields mean investors get paid more to wait. If inflation cools, bond prices rise as well. That's why managers are cautiously upbeat.",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/21/2027-bond-market-outlook.html"
+      },
+      {
+        "title": "Truce extension lifts stocks, chips lag on export bill",
+        "body": "Stocks rallied into Christmas after Bessent and Greer extended the US–China truce six months to July 10, 2027. Chipmakers had sold off after Congress passed the AI chip export-control package.",
+        "simple": "A trade truce is a pause on new tariffs, which lowers costs and uncertainty for companies, so stocks rose. Chip companies fell because the new law would limit what they can sell to China, a big market. Two forces are pulling in opposite directions.",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/23/stock-market-today-live-updates.html"
+      }
+    ],
+    "wsj": [
+      {
+        "title": "North Korea-linked servers held files on 1,400+ victims",
+        "body": "The WSJ reported Friday that servers tied to a suspected North Korean hacking operation held data on more than 1,400 victims. The hackers used commercial AI tools to impersonate people and write malware.",
+        "simple": "State-backed hackers steal money and data, often crypto and bank credentials, to fund the regime. AI tools make fake identities and phishing more convincing. Banks treat that as a rising fraud and cyber-risk cost.",
+        "source": "The Tech Pencil (World Report, citing WSJ)",
+        "url": "https://thetechpencil.com/article/world-report-2026-12-26"
+      },
+      {
+        "title": "Trump to WSJ: chip bill could sink chip stocks 'very substantially'",
+        "body": "In a WSJ interview Trump warned the Export Controls Modernization Act could hit semiconductor shares hard, before telling NBC Thursday he will sign it. Reuters reports China is weighing rare-earth curbs up to a full ban in response.",
+        "simple": "The bill limits sales of advanced AI chips to China. The president first hinted it could hurt US chipmakers, then said he would sign it anyway. China could hit back by cutting off rare earths, minerals the US needs for electronics, cars and weapons.",
+        "source": "Forbes (citing WSJ interview)",
+        "url": "https://www.forbes.com/sites/siladityaray/2026/12/23/china-reportedly-weighs-rare-earth-export-ban-as-trump-expresses-doubts-about-ai-chip-bill/"
+      },
+      {
+        "title": "House passes chip-export package 331–0",
+        "body": "The WSJ led its Dec 22 edition with the House's unanimous vote on the Export Controls Modernization Act, which bundles the AI OVERWATCH, Chip Security and MATCH Acts. MATCH pressures the Netherlands and Japan to align chip-equipment curbs. The signing deadline is Jan 1.",
+        "simple": "A 331–0 vote means both parties agree, which leaves the president little room to veto. The 'MATCH' part pushes allies to stop selling chipmaking machines to China. That could hurt equipment makers such as ASML and Tokyo Electron.",
+        "source": "MarketScreener (PRESS DIGEST–WSJ)",
+        "url": "https://www.marketscreener.com/news/press-digest-wall-street-journal-december-22-ce7850d3dc80f225"
+      }
+    ],
+    "tribune": [
+      {
+        "title": "Chicago faces first-ever shutdown if no budget by Tue Dec 29",
+        "body": "The council meets today, Monday and Tuesday. The opposition's $263M alternative to Johnson's $17.6B plan got 28–22 on Dec 23, short of the 34 needed to suspend rules, and a mayoral veto is still possible. State law bars a stopgap budget.",
+        "simple": "Illinois law requires Chicago to pass a budget by Dec 29, and unlike Congress the city can't pass a temporary extension. Without a deal, about 30,000 workers could go unpaid and services like garbage pickup could stop. Investors are watching because unpaid bills raise doubts about the city's ability to repay its debt.",
+        "source": "Fox 32 Chicago / Cook County Chronicle",
+        "url": "https://www.fox32chicago.com/news/chicago-alternative-budget-vote-fails-sunday-meeting"
+      },
+      {
+        "title": "Fitch cuts Chicago two notches to BBB−; KBRA on watch",
+        "body": "The Bond Buyer reported Fitch downgraded Chicago two notches to BBB−, the lowest investment grade, citing expected reliance on one-time fixes for the 2027 gap. KBRA placed the city on Watch Downgrade.",
+        "simple": "A credit rating is a grade on how likely a borrower is to repay. One more notch would make Chicago 'junk', and many funds can't own junk bonds. That would raise the city's borrowing costs and ultimately taxpayers' bills.",
+        "source": "The Bond Buyer",
+        "url": "https://www.bondbuyer.com/news/chicago-budget-process-stalls-as-deadline-nears"
+      },
+      {
+        "title": "Byline makes second Chicago-area bank buy",
+        "body": "Chicago's Byline Bancorp agreed to acquire FNBC Bank & Trust of La Grange for ≈$66.5M in stock. Shares slipped as investors weighed the hit to buybacks.",
+        "simple": "Local bank consolidation continues: a Chicago bank is buying a suburban one to add deposits. Using stock instead of returning cash to shareholders made some investors uneasy.",
+        "source": "American Banker",
+        "url": "https://www.americanbanker.com/news/byline-strikes-another-chicago-area-bank-deal"
+      }
+    ],
+    "nyt": [
+      {
+        "title": "Pickleball franchiser files for bankruptcy; Qatar buys US gas",
+        "body": "NYT business headlines for Dec 26, per aggregator listings, included a large pickleball-facility franchiser's bankruptcy filing and Qatar buying US LNG despite its own huge reserves. Housing costs driving multigenerational living also made the list.",
+        "simple": "Fast-growing leisure fads can overbuild on borrowed money and then hit a wall when rates are high. Qatar buying American gas shows how global energy trade has shifted toward US exports. That supports US export terminals and the banks that finance them.",
+        "source": "MarketScreener (PRESS DIGEST–NYT)",
+        "url": "https://www.marketscreener.com/news/press-digest-new-york-times-business-news-december-26-ce7e59dade8ef322"
+      },
+      {
+        "title": "Fed minutes headline a light, holiday-shortened week",
+        "body": "AP's week-ahead notes November payrolls fell 6K with downward revisions to September and October, while AI capex and high-income spending prop up growth. The minutes of the Dec hike are the week's main release.",
+        "simple": "The jobs market is cooling but not collapsing, while inflation stays high. That mix makes the Fed's job harder: it keeps raising rates to fight prices even as hiring slows.",
+        "source": "AP (via NewsTimes)",
+        "url": "https://www.newstimes.com/business/article/federal-reserve-minutes-dominate-a-22597841.php"
+      },
+      {
+        "title": "Tim Cook buys ≈$3M of Apple stock; SpaceX insider sale",
+        "body": "The NYT's Dec 24 business pages, per the Reuters digest, led with Apple CEO Tim Cook buying about $3M of Apple shares and a SpaceX insider share sale, plus a Starlink item on drone speed limits in Ukraine.",
+        "simple": "When a CEO buys his own company's stock with personal money, investors read it as confidence. Insider sales at private firms like SpaceX show what shares are worth before any IPO (first public stock sale). Both are signals investors watch.",
+        "source": "MarketScreener (PRESS DIGEST–NYT)",
+        "url": "https://www.marketscreener.com/news/press-digest-new-york-times-business-news-december-24-ce7959dbd989f725"
+      }
+    ]
+  },
+  "talking_points": [
+    {
+      "topic": "Chicago muni stress as a credit case study",
+      "point": "Fitch's two-notch cut to BBB− leaves Chicago one notch above junk with a Dec 29 hard deadline and no option for a stopgap. Talk through how a fall to junk would force selling by IG-only funds, widen GO spreads and touch Illinois banks' muni books and public-deposit collateral. That fits naturally on a commercial-banking call in Chicago."
+    },
+    {
+      "topic": "Year-end auction tails and the clearing mandate",
+      "point": "$183B of 2Y/5Y/7Y settles Dec 31, the same day cash Treasury central clearing begins and dealer balance sheets are tightest. Ask how desks handle a likely tail and whether CME Securities Clearing's cross-margining against Treasury futures changes basis-trade economics versus FICC."
+    },
+    {
+      "topic": "Gold vs. copper divergence",
+      "point": "Gold fell for a third week (−0.77% to $3,631) while copper rose 1.34% to $5.455. Real yields near post-2008 highs and a +8% YTD dollar weigh on the non-yielding metal, while Chinese physical tightness supports the industrial one. A Chinese rare-earth ban would test whether metals trade as a supply-shock complex or on rates."
+    }
+  ],
+  "caveats": "Sunday edition: US markets were closed Friday, so all tiles are Thursday Dec 24 closes (bonds closed early at 1 PM CT). Globex reopens 5 PM CT, after this was written. Page fetching was blocked this run (ABA, CBS and others), so stories rely on search summaries. WSJ and NYT items come from secondary digests and aggregator headline lists, not the papers directly. Hike odds vary by source (≈80–85% for January). Some digests cite headline PCE ≈3.8% while the core figure used here is 3.4%. The Chicago budget status is as of Saturday reporting, and today's 1 PM council meeting may change it. The Chicago PMI date still conflicts across calendars.",
+  "updates": []
+}
