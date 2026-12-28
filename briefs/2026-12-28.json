@@ -11,27 +11,27 @@
     "Chicago: the Council's opposition bloc got only 26 votes Sunday (34 needed) to fast-track its budget, two fewer than on Dec 23. Finance Committee meets at 11 AM and the full Council at noon today. The state-law deadline is tomorrow, Dec 29, which means a first-ever city shutdown risk for 30,000+ workers and further downgrade risk from Fitch's BBB−, one notch above junk.",
     "Rest of the week: 7Y ($44B) Tuesday, FOMC minutes Wednesday at 1 PM CT (Deutsche says the December dots skewed hawkish), claims Thursday (185K est.), and markets shut Friday. China has threatened rare-earth countermeasures to the chip law, and its broadest controls stay paused only until Jan 10."
   ],
-  "markets_asof": "≈8:50 AM CT Mon (cash indices ≈8:48; 10Y 8:33; gold 7:31; Russell = Thu close; 2Y/30Y = morning reads)",
+  "markets_asof": "≈12:15 PM CT Mon (indices ≈11:10 AM CT; 10Y/2Y late-morning; gold 8:52 AM CT; Russell = Thu close; 30Y/copper = morning reads)",
   "markets": [
     {
       "label": "S&P 500",
-      "value": "7,388.53",
-      "change": "−0.57%",
+      "value": "≈7,410",
+      "change": "≈−0.3%",
       "dir": "down",
-      "note": "Cash, ≈8:48 AM CT"
+      "note": "Midday; level derived from Thu close 7,430.93. Equal-weight ≈−0.1%"
     },
     {
       "label": "Dow",
-      "value": "50,376.65",
-      "change": "−163 pts (−0.32%)",
-      "dir": "down"
+      "value": "50,504.83",
+      "change": "−34 pts (−0.07%)",
+      "dir": "flat"
     },
     {
       "label": "Nasdaq Comp.",
-      "value": "24,929.20",
-      "change": "−1.02%",
+      "value": "25,022.55",
+      "change": "−164.60 (−0.65%)",
       "dir": "down",
-      "note": "SOX ≈−1.1%; MU ≈−3.3%"
+      "note": "Pared from −1.0% at the open"
     },
     {
       "label": "Russell 2000",
@@ -42,70 +42,78 @@
     },
     {
       "label": "UST 2Y",
-      "value": "≈4.85%",
-      "change": "≈flat",
-      "dir": "flat",
-      "note": "$69B auction 10:30 AM CT"
+      "value": "≈4.845%",
+      "change": "≈−1bp",
+      "dir": "down",
+      "note": "Auction stopped at 4.864%, 0.4bp tail"
     },
     {
       "label": "UST 10Y",
-      "value": "≈5.016%",
+      "value": "≈5.02%",
       "change": "≈−1bp",
-      "dir": "down",
-      "note": "Dipped under 5% intraday, back above"
+      "dir": "down"
     },
     {
       "label": "UST 30Y",
       "value": "≈5.43%",
       "change": "≈flat",
       "dir": "flat",
-      "note": "Morning read"
+      "note": "Morning read; no fresh print"
+    },
+    {
+      "label": "5Y auction",
+      "value": "4.888%",
+      "change": "BTC 2.26",
+      "dir": "flat",
+      "note": "vs 4.719% Nov; one source"
     },
     {
       "label": "Fed funds",
       "value": "4.00–4.25%",
       "change": "—",
       "dir": "flat",
-      "note": "Jan 27 +25bp ≈85% (FedWatch)"
+      "note": "Jan 27 +25bp ≈87% (LSEG)"
     },
     {
       "label": "WTI",
-      "value": "≈$81.1",
-      "change": "≈+0.2%",
+      "value": "≈$80.97",
+      "change": "+0.1%",
       "dir": "flat",
       "note": "Feb"
     },
     {
       "label": "Brent",
-      "value": "≈$90.9–91.1",
-      "change": "≈+0.1–0.3%",
-      "dir": "flat"
+      "value": "≈$88.2–91",
+      "change": "≈+0.1%",
+      "dir": "flat",
+      "note": "Sources conflict on level"
     },
     {
       "label": "Gold (spot)",
-      "value": "$3,586.40",
-      "change": "−1.36%",
+      "value": "$3,598.70",
+      "change": "≈−1.1%",
       "dir": "down",
-      "note": "7:31 AM CT; below $3,590"
+      "note": "8:52 AM CT; off the $3,586 low"
     },
     {
       "label": "Silver (spot)",
-      "value": "≈$41.77",
-      "change": "−2.0%",
+      "value": "≈$41.6–41.9",
+      "change": "≈−1.2% to −1.9%",
       "dir": "down"
     },
     {
       "label": "Copper (COMEX)",
       "value": "≈$5.46/lb",
       "change": "≈−1%",
-      "dir": "down"
+      "dir": "down",
+      "note": "Morning read"
     },
     {
-      "label": "Dollar index",
-      "value": "≈106.42",
+      "label": "USD/JPY",
+      "value": "≈162.2",
       "change": "≈+0.2%",
       "dir": "up",
-      "note": "USD/JPY hit 162.78, highest since late July"
+      "note": "Peaked 162.78; DXY ≈106.4 morning read"
     }
   ],
   "calendar": [
@@ -420,6 +428,53 @@
   "caveats": "Page fetching was blocked this run (CNBC, TipRanks, BNN Bloomberg), so stories and numbers come from search summaries. Futures and yields are pre-market snapshots that differ by timestamp (S&P −0.4% to −0.6%; 10Y 5.01–5.02%). The NYT digest's story list was unreadable, so the NYT bucket uses AP, Al Jazeera and TipRanks coverage of the same stories. WSJ items come via Reuters and other outlets citing the Journal. The Cuba strike's details (targets, timing) are thin in available reporting. When-issued (WI) auction levels are approximations based on secondary yields. The Case-Shiller release date conflicts across calendars. The Pritzker/EDP sale status is unconfirmed. The Russell tile is Thursday's close. No reliable platinum or palladium prints were found.",
   "updates": [
     {
+      "at": "2026-12-28T18:17:03Z",
+      "label": "Midday",
+      "headline": "The $69B 2Y tailed at 4.864%, its highest auction yield since May 2024, on the weakest demand since March, and the $70B 5Y cleared at 4.888%. Stocks pared losses (Nasdaq ≈−0.65%, Dow ≈flat), the 10Y held ≈5.02%, and January hike odds edged up to ≈87%.",
+      "points": [
+        "2Y auction: high yield 4.864% vs 4.860% WI, a 0.4bp tail. Bid-to-cover was 2.474 vs 2.649 prior and a 2.63 six-auction average, the lowest since March. Indirects took 56.01% and dealers only 9.86%, the first single-digit dealer take since July. It is a 4.75% coupon maturing Dec 31, 2028. That is soft demand, but dealers weren't stuck with the paper, so it doesn't signal year-end balance-sheet stress.",
+        "5Y auction (12 PM CT, one source so far, unconfirmed by Treasury): $70B at 4.888% high. Bid-to-cover 2.26 vs a ≈2.32 average; indirects 61.4%, directs 28.8%, dealers 9.8%. That is 17bp above November's 4.719%. Next is the $44B 7Y on Tuesday.",
+        "Equities pared the open's losses. At midday the Dow was 50,504.83 (−0.07%) and the Nasdaq Comp 25,022.55 (−0.65%). The S&P was ≈−0.3% and the equal-weight S&P only ≈−0.1%, so the selling is concentrated in megacap tech and chips (MU ≈−3.3%, INTC −1.2%), with airlines and cruise lines also lower.",
+        "Rates and cross-asset: the 10Y is ≈5.02% (≈−1bp) and the 2Y ≈4.845% secondary. LSEG prices ≈87% for +25bp on Jan 27 (FedWatch ≈85% this morning). Gold was $3,598.70 at 8:52 AM CT (≈−1.1%), off its low but still below $3,600. WTI ≈$80.97 (+0.1%); USD/JPY ≈162.2.",
+        "Calendar corrections: several calendars now list Case-Shiller (Oct) for Tuesday Dec 29, not today. One outlet reports Dallas Fed manufacturing (Dec) at −1.9 vs 5.0 expected and 6.8 prior, its first negative print since April, with production at 20.2; that is not yet confirmed by a second source. Chicago: the Finance Committee convened at 11 AM with no reported deal, and the budget is due Tuesday."
+      ],
+      "simple": "The government borrowed $69 billion for two years and had to pay 4.864% interest, the most since spring 2024. Fewer buyers than usual showed up, which is what a 'tail' (a final rate slightly above what traders expected) tells you. Investors want more pay to lend because they expect the Fed to keep raising rates. That feeds into car loans, credit cards and what banks pay on deposits. Stocks recovered some of the morning's losses: most companies are roughly flat, and the decline is concentrated in big chipmakers hit by the new China export rules.",
+      "sources": [
+        {
+          "name": "Helious (2Y auction)",
+          "url": "https://helious.io/news/auc-91282CSC6-2026-12-28/2-year-note-auction-in-line"
+        },
+        {
+          "name": "ZeroHedge (2Y auction detail)",
+          "url": "https://www.zerohedge.com/markets/tailing-subpar-2y-auction-prices-highest-yield-may-2024"
+        },
+        {
+          "name": "Helious (5Y auction)",
+          "url": "https://helious.io/news/auc-91282CSD4-2026-12-28/5-year-note-auction-in-line"
+        },
+        {
+          "name": "Journalarta (midday indices)",
+          "url": "https://journalarta.com/en/2026/12/28/stock-market-today-nasdaq-and-sp-500-slip-on-china-chip-curbs-and-cuba-strike/"
+        },
+        {
+          "name": "News USA Today (Treasury yields, LSEG odds)",
+          "url": "https://news-usa.today/treasury-yields-edge-lower-traders-return-holidays/"
+        },
+        {
+          "name": "Yahoo Finance (gold)",
+          "url": "https://finance.yahoo.com/personal-finance/investing/article/gold-prices-today-monday-december-28-2026-gold-prices-down-significantly-following-airstrikes-on-cuba-145844423.html"
+        },
+        {
+          "name": "ClickOnDetroit/AP (oil, yen)",
+          "url": "https://www.clickondetroit.com/business/2026/12/28/asian-shares-and-us-futures-slip-while-oil-prices-rise-as-a-tumultuous-year-winds-down/"
+        },
+        {
+          "name": "CBS Chicago (budget)",
+          "url": "https://www.cbsnews.com/chicago/news/chicago-city-council-meet-again-passing-2027-budget/"
+        }
+      ]
+    },
+    {
       "at": "2026-12-28T15:16:40Z",
       "label": "Post-open",
       "headline": "A record $162.7B November goods deficit (vs ≈$147B expected) hit right before the open, and the morning's chip-and-Cuba selloff carried into cash: Nasdaq ≈−1%, the 10Y back above 5% at ≈5.016%, gold under $3,590.",
@@ -463,5 +518,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-28T15:16:40Z"
+  "updatedAt": "2026-12-28T18:17:03Z"
 }
