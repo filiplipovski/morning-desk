@@ -1,0 +1,423 @@
+{
+  "date": "2026-12-28",
+  "edition": "Morning edition",
+  "generatedAt": "2026-12-28T12:20:00Z",
+  "headline": "Risk-off but orderly into today's $139B 2Y/5Y supply: a US strike on Cuba and Trump letting the chip-export bill become law have Nasdaq futures ≈−1% and the dollar bid (USD/JPY ≈162.4), while the 10Y sits ≈5.01% and a January hike stays ≈85% priced.",
+  "summary": [
+    "Two weekend headlines, a contained reaction. The US struck military targets in Cuba overnight, and Trump told the WSJ he plans no further strikes unless Cuba retaliates. He also said Sunday he won't sign the 331–0 Export Controls Modernization Act but will let it become law around Jan 1–2. Pre-market: S&P futures −0.4% to −0.6% (≈7,467), Nasdaq 100 −0.8% to −1.1% (≈28,058), Dow ≈−190 pts. Nvidia ≈−2.7%, Intel −2.8%, Micron −3.4%, SanDisk −4%+.",
+    "Rates: haven buying has been modest. The 2Y is ≈4.845% (−1bp, CNBC) and the 10Y ≈5.01–5.02%, still above 5% after three straight closes. The 30Y is ≈5.43% and the 10Y real yield ≈2.87% (Saxo). CME FedWatch has a Jan 26–27 +25bp hike at ≈85%, up from ≈65% a month ago. That would take the range to 4.25–4.50%. The next big data test is Dec CPI on Jan 13.",
+    "Supply: the $69B 2Y prices at 10:30 AM CT and the $70B 5Y at 12:00 PM CT, alongside $95B of 13-week bills. November comps: 2Y 4.700%, 2.65x bid-to-cover; 5Y 4.719%, 2.37x. Both are about 15bp higher in yield now. Year-end balance-sheet limits and Dec 31 settlement, the same day the SEC cash-clearing mandate starts, raise the odds of a tail.",
+    "Cross-asset: the dollar, not gold, is the safe haven. DXY ≈106.36 and USD/JPY is ≈162.4–162.9, a five-month yen low and near the 162 level where Japan intervened earlier this year. Gold fell ≈1% to ≈$3,600 and silver −1.75% to $41.75. Oil barely moved because Cuba produces almost no crude: WTI ≈$81.19 (+0.3%), Brent ≈$90.97 (+0.2%). Bitcoin is below $48K.",
+    "Chicago: the Council's opposition bloc got only 26 votes Sunday (34 needed) to fast-track its budget, two fewer than on Dec 23. Finance Committee meets at 11 AM and the full Council at noon today. The state-law deadline is tomorrow, Dec 29, which means a first-ever city shutdown risk for 30,000+ workers and further downgrade risk from Fitch's BBB−, one notch above junk.",
+    "Rest of the week: 7Y ($44B) Tuesday, FOMC minutes Wednesday at 1 PM CT (Deutsche says the December dots skewed hawkish), claims Thursday (185K est.), and markets shut Friday. China has threatened rare-earth countermeasures to the chip law, and its broadest controls stay paused only until Jan 10."
+  ],
+  "markets_asof": "Pre-market ≈6:15 AM CT Mon (futures, FX, metals live; Russell = Thu close; yields as of early CNBC/Saxo reads)",
+  "markets": [
+    {
+      "label": "S&P 500 fut.",
+      "value": "≈7,467",
+      "change": "−0.4% to −0.6%",
+      "dir": "down",
+      "note": "Cash closed Thu at 7,430.93"
+    },
+    {
+      "label": "Dow fut.",
+      "value": "≈50,813",
+      "change": "≈−190 pts",
+      "dir": "down",
+      "note": "Cash closed Thu at 50,539.15"
+    },
+    {
+      "label": "Nasdaq 100 fut.",
+      "value": "≈28,058",
+      "change": "−0.8% to −1.1%",
+      "dir": "down",
+      "note": "Chip law + Cuba; NVDA ≈−2.7%, MU −3.4%"
+    },
+    {
+      "label": "Russell 2000",
+      "value": "2,701.40",
+      "change": "+0.5%",
+      "dir": "flat",
+      "note": "Thu close; no fresh futures read"
+    },
+    {
+      "label": "UST 2Y",
+      "value": "≈4.845%",
+      "change": "≈−1bp",
+      "dir": "down",
+      "note": "$69B auction 10:30 AM CT"
+    },
+    {
+      "label": "UST 10Y",
+      "value": "≈5.01–5.02%",
+      "change": "≈−1bp",
+      "dir": "down",
+      "note": "Real 10Y ≈2.87%; 2s10s ≈17bp"
+    },
+    {
+      "label": "UST 30Y",
+      "value": "≈5.43%",
+      "change": "≈flat",
+      "dir": "flat"
+    },
+    {
+      "label": "Fed funds",
+      "value": "4.00–4.25%",
+      "change": "—",
+      "dir": "flat",
+      "note": "Jan 27 +25bp ≈85% (FedWatch)"
+    },
+    {
+      "label": "WTI",
+      "value": "$81.19",
+      "change": "+0.3%",
+      "dir": "up",
+      "note": "Feb; spiked to $82.18 then faded"
+    },
+    {
+      "label": "Brent",
+      "value": "$90.97",
+      "change": "+0.2%",
+      "dir": "up",
+      "note": "Later ≈$90.63 (−0.2%); Middle East still the driver"
+    },
+    {
+      "label": "Gold (spot)",
+      "value": "≈$3,601",
+      "change": "≈−1%",
+      "dir": "down",
+      "note": "Strong dollar beats haven bid"
+    },
+    {
+      "label": "Silver (spot)",
+      "value": "$41.75",
+      "change": "−1.75%",
+      "dir": "down"
+    },
+    {
+      "label": "Copper (COMEX)",
+      "value": "$5.43/lb",
+      "change": "−0.4%",
+      "dir": "down"
+    },
+    {
+      "label": "Dollar index",
+      "value": "≈106.36",
+      "change": "≈+0.2%",
+      "dir": "up",
+      "note": "USD/JPY ≈162.4–162.9, 5-mo yen low"
+    }
+  ],
+  "calendar": [
+    {
+      "time": "7:30 AM",
+      "event": "Advance goods trade balance (Nov)",
+      "consensus": "−$145.8B (TE); −$148B (Longbridge)",
+      "prior": "−$149.7B",
+      "why": "Net exports are the swing factor in Q4 GDP tracking. A narrower gap gives growth a lift and backs a January hike."
+    },
+    {
+      "time": "8:00 AM",
+      "event": "S&P/Case-Shiller 20-city HPI (Oct, y/y)",
+      "consensus": "+2.4%",
+      "prior": "+2.6%",
+      "why": "Shows how home prices hold up with 5% long yields, which matters for mortgage and HELOC collateral. Calendars split between today and Tuesday."
+    },
+    {
+      "time": "9:30 AM",
+      "event": "Dallas Fed manufacturing index (Dec)",
+      "consensus": "6.5",
+      "prior": "6.8",
+      "why": "A read on whether tariffs and high rates are slowing regional factories."
+    },
+    {
+      "time": "10:30 AM",
+      "event": "Treasury auction: $69B 2Y notes",
+      "consensus": "WI ≈4.84–4.85%",
+      "prior": "4.700%, 2.65x (Nov)",
+      "why": "The most policy-sensitive tenor. Watch for a tail or weak dealer take with balance sheets shut for year-end. Correction: Saturday's brief put this at 12 PM. Bids close 11:30 AM ET."
+    },
+    {
+      "time": "11:00 AM / 12:00 PM",
+      "event": "Chicago Finance Committee, then full City Council",
+      "consensus": "—",
+      "prior": "26 votes Sun (34 needed)",
+      "why": "Last chance before tomorrow's state-law deadline. Watch Johnson's 'final compromise' on the lease tax and the Progressive Caucus plan, and muni spreads if talks fail."
+    },
+    {
+      "time": "12:00 PM",
+      "event": "Treasury auctions: $70B 5Y notes + $95B 13-week bills",
+      "consensus": "WI ≈4.87%",
+      "prior": "4.719%, 2.37x (Nov)",
+      "why": "The belly has been the weakest part of the curve. A sloppy 5Y would push 5s30s flatter and lift hike odds."
+    },
+    {
+      "time": "Tue 12:00 PM",
+      "event": "Treasury auction: $44B 7Y; FHFA HPI (Oct); Chicago budget deadline",
+      "consensus": "FHFA −0.1% m/m",
+      "prior": "—",
+      "why": "Completes the $183B coupon week. If Chicago misses the deadline, rating actions could follow fast."
+    },
+    {
+      "time": "Wed 1:00 PM",
+      "event": "FOMC minutes (Dec 8–9)",
+      "consensus": "—",
+      "prior": "Oct minutes: 'almost all' saw more hikes likely",
+      "why": "Shows how broad support is for 2–3 more hikes in 2027. Any discussion of 50bp moves would hit the front end."
+    },
+    {
+      "time": "Thu 7:30 AM",
+      "event": "Initial jobless claims; last trading day; 2Y/5Y/7Y settle; Treasury clearing mandate live",
+      "consensus": "185K",
+      "prior": "181K",
+      "why": "Thin liquidity and repo pressure are possible at year-end. Check SIFMA's early-close recommendation."
+    },
+    {
+      "time": "Fri",
+      "event": "New Year's Day: US markets closed; chip-export law takes effect ≈Jan 1–2",
+      "consensus": "—",
+      "prior": "—",
+      "why": "China's response could land before Monday's reopen. Next FOMC is Jan 26–27, with +25bp ≈85% priced."
+    }
+  ],
+  "desk": {
+    "rates": [
+      {
+        "title": "Holiday reopen: modest haven bid, 10Y holds ≈5%",
+        "body": "The 2Y slipped ≈1bp to ≈4.845% and the 10Y ≈1bp to ≈5.01–5.02% as traders came back to the Cuba strike and the chip-law headlines. The 30Y is ≈5.43%. The 10Y has closed above 5% for three straight sessions.",
+        "simple": "A Treasury yield is the interest the US government pays to borrow; when investors rush to safety they buy bonds, which pushes yields down. This morning that rush was small: yields fell only about 0.01 percentage point. Rates on mortgages and business loans key off the 10-year, so a 10Y near 5% keeps borrowing costs high.",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/28/treasury-yields-holiday-week.html"
+      },
+      {
+        "title": "$139B of 2Y/5Y supply into a year-end balance-sheet squeeze",
+        "body": "Treasury sells $69B of 2Y notes (bids close 10:30 AM CT) and $70B of 5Y notes (12 PM CT), part of $183B in coupons this week. November's 2Y cleared at 4.700% with 2.65x cover and the 5Y at 4.719% with 2.37x. Both now trade ≈15bp higher, near 4.85–4.87%.",
+        "simple": "At an auction the government sells new bonds to investors. A 'tail' means it had to pay a higher yield than the market expected, a sign of weak demand. Banks that normally absorb extra supply trim their balance sheets at year-end for regulatory snapshots, so demand this week could be thin.",
+        "source": "Kalkine Media",
+        "url": "https://kalkine.com/news/general-news/how-much-debt-will-the-treasury-sell-on-monday-with-usd-70-billion-of-5-year-notes"
+      },
+      {
+        "title": "January hike ≈85% priced; minutes Wednesday",
+        "body": "CME FedWatch has ≈85% odds of +25bp on Jan 27, up from ≈65% a month ago. That would make 4.25–4.50% the third hike of the cycle. Core PCE is ≈3.4%, and Deutsche Bank says the December dots skewed hawkish.",
+        "simple": "The Fed's policy rate sets what banks charge each other overnight and feeds into every loan. Futures markets let traders bet on the Fed's next move, and today they put the chance of another increase in January at better than 4 in 5. The minutes, a write-up of the last meeting, will show how many officials want to keep raising rates.",
+        "source": "Seoul Economic Daily",
+        "url": "https://en.sedaily.com/world/2026/12/28/fed-seen-lifting-rates-in-january-for-first-time-in-21-years"
+      },
+      {
+        "title": "BoJ at 1.50% but the yen sits at a 5-month low",
+        "body": "The BoJ hiked 25bp to 1.50% in December on a 7–2 vote. The 10Y JGB is ≈2.73%, still below September's three-decade high of 3.115%. Even so, USD/JPY trades ≈162.4–162.9 because the US–Japan rate gap is still wide, and 162 is where Tokyo intervened earlier this year.",
+        "simple": "JGBs are Japanese government bonds. Even after Japan raised rates, US yields are about 2 points higher, so money keeps flowing into dollars and the yen keeps weakening. If Japan steps in by selling dollars and US Treasuries it holds, US yields could rise further.",
+        "source": "MUFG Research",
+        "url": "https://www.mufgresearch.com/rates/japan-economic-financial-weekly-21-december-2026"
+      }
+    ],
+    "derivatives": [
+      {
+        "title": "Cash-Treasury clearing mandate goes live Thursday",
+        "body": "The SEC's central-clearing rule for cash Treasuries starts Dec 31, the same day this week's 2Y/5Y/7Y settle. CME launched CME Securities Clearing on Dec 7 to compete for that flow.",
+        "simple": "Clearing means a central firm stands between buyer and seller and guarantees the trade, so one firm's failure can't ripple through the market. Moving the $30T Treasury market onto clearinghouses is a major structural change, and exchanges like CME want the fee revenue. Expect some first-week bumps in the repo market, where Treasuries are lent overnight for cash.",
+        "source": "PR Newswire (CME Group)",
+        "url": "https://www.prnewswire.com/news-releases/cme-group-launches-cme-securities-clearing-ahead-of-central-clearing-mandate-for-us-treasury-market-302959456.html"
+      },
+      {
+        "title": "Eris SOFR swap futures hit record OI",
+        "body": "CME reported record open interest of 1,014,283 Eris SOFR swap futures ($100B notional) on Dec 15. FX Spot+ also set a single-day record at $13.6B. CME reports Q4 results Feb 3.",
+        "simple": "A swap future is an exchange-traded contract that mimics an interest-rate swap, a deal to trade fixed for floating interest payments. Open interest (contracts still outstanding) at a record means more firms are hedging rate risk on exchanges rather than privately. Higher volume and uncertainty mean more revenue for CME.",
+        "source": "Simply Wall St",
+        "url": "https://simplywall.st/stocks/us/diversified-financials/nasdaq-cme/cme-group/news/learn-why-the-bull-case-for-cme-group-cme-could-change-follo"
+      },
+      {
+        "title": "SOFR options still hedge a shallower hike path",
+        "body": "A block of ≈270K SOFR mid-curve call spreads (≈$40M premium) expiring June 2027 and referencing June 2028 futures has been built up. OI in the strikes jumped from ≈56K/39K to ≈272K/286K in ten days. Bloomberg's analysis shows $100M+ profit if the June 2028 contract rallies to 96.75, which implies a ≈3.25% policy rate.",
+        "simple": "SOFR is the benchmark overnight borrowing rate; its futures are priced as 100 minus the expected rate. A call option pays off if rates fall. These trades are cheap insurance that the Fed stops hiking and eventually cuts, even though the market expects more hikes.",
+        "source": "Investing.com",
+        "url": "https://www.investing.com/news/commodities-news/sofr-options-bets-on-fed-cuts-signal-a-hedge-not-a-rate-forecast-93CH-5061847"
+      }
+    ],
+    "metals": [
+      {
+        "title": "Gold slips ≈1% as the dollar takes the haven role",
+        "body": "Spot gold is ≈$3,600 (Yahoo $3,601 at 6 AM ET; TE $3,599, −1.1%), extending three weekly losses. The 10Y real yield is ≈2.87% and DXY is ≈106.4. Gold is still ≈36% below January's record ≈$5,608.",
+        "simple": "A real yield is the bond yield after inflation, what an investor actually earns. Gold pays nothing, so when safe bonds pay almost 3% above inflation, gold loses appeal. A rising dollar also makes gold more expensive for foreign buyers, which is why gold fell even on a military headline.",
+        "source": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/markets/commodities/articles/gold-price-today-december-28-110950626.html"
+      },
+      {
+        "title": "Silver −1.75% to $41.75",
+        "body": "Spot silver fell to $41.75 (Kitco ≈$41.88 early). It is ≈63% below the Jan 26 high of $115.08 and keeps falling more than gold as hike odds rise.",
+        "simple": "Silver trades like a more volatile version of gold, plus it is used in solar panels and electronics. When interest rates rise and growth worries build, it tends to fall faster than gold. Its collapse from January's bubble shows how fast speculative money left.",
+        "source": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/markets/commodities/articles/silver-price-today-silver-falls-110944920.html"
+      },
+      {
+        "title": "Copper eases to $5.43; tariff and China set the 2027 tone",
+        "body": "COMEX copper fell 0.4% to $5.43/lb after last week's +1.34%. A proposed US refined-copper tariff (15% in 2027, 30% in 2028) drives the COMEX–LME premium. ING sees a 2027 LME average of $12,900/t against ≈$13,471 in 2026, and LME peaked at $14,875 on Sep 10.",
+        "simple": "Copper is used in wiring, construction and electric vehicles, so its price is a gauge of global growth. A US import tariff makes copper inside the US pricier than abroad, which creates a premium that traders arbitrage. China buys about half the world's copper, so its property slump caps demand.",
+        "source": "ING Think",
+        "url": "https://think.ing.com/articles/copper-upside-building-on-tight-supply/"
+      },
+      {
+        "title": "Rare earths: China weighs a response to the chip law",
+        "body": "Reuters reports Beijing is weighing broader rare-earth export curbs, up to a possible ban. Its pause on the widest controls runs only to Jan 10, though the Busan truce runs to July 10, 2027. Rare-earth equities rallied on the chip-law news.",
+        "simple": "Rare earths are minerals needed for magnets in EVs, wind turbines and missiles, and China dominates their processing. Restricting exports is Beijing's strongest retaliation tool. Supply shocks would lift prices and push the West to fund its own mines.",
+        "source": "Business Upturn",
+        "url": "https://businessupturn.com/usa/money/us-markets/rare-earth-stocks-rise-as-new-us-export-controls-fuel-concerns-over-china-supply-restrictions/"
+      }
+    ]
+  },
+  "banking": [
+    {
+      "title": "Year-end bank M&A wave: six states in one roundup",
+      "body": "Pioneer Bancorp (Albany) is buying Champlain Bank, Circle I Bank Group is buying First National Bank of Stanton (TX), and Atlanticus is buying Axiom Bancshares (Orlando) in stock. North Easton Savings and StonehamBank (MA) are merging. Citizens expects to close Enterprise Bank of SC in 1H27.",
+      "simple": "Small banks are merging to spread rising tech and compliance costs over a bigger customer base. Faster regulatory approvals in 2026 have made deals easier to close. For the industry, fewer, larger community banks means more competition for commercial-banking talent.",
+      "source": "ABA Banking Journal",
+      "url": "https://bankingjournal.aba.com/2026/12/bank-acquisitions-mergers-announced-in-six-states/"
+    },
+    {
+      "title": "Civista buys Kentucky's Farmers Financial for cash",
+      "body": "Civista Bancshares (OH) agreed Dec 14 to acquire Farmers, a Milton, KY bank holding company, in an all-cash deal, with unanimous board approval at both companies.",
+      "simple": "Paying cash instead of stock means the buyer's shareholders aren't diluted (their ownership isn't spread thinner), but it uses up capital. Buyers do that when they think their own stock is cheap. It's a sign mid-sized regional banks have spare capital to deploy.",
+      "source": "SEC (Civista 8-K)",
+      "url": "https://www.sec.gov/Archives/edgar/data/944745/000119312526495910/civb-20261214.htm"
+    },
+    {
+      "title": "Northrim–PBCO set to close ≈Jan 1",
+      "body": "Northrim (Alaska) has every regulatory approval for its all-stock acquisition of PBCO Financial, announced July 22, 2026. Closing is expected on or around Jan 1, 2027, about five months from announcement.",
+      "simple": "Bank deals need sign-off from the Fed, FDIC or OCC. Approval in about five months is fast by historical standards, which is part of why deal volume is up.",
+      "source": "SEC (Northrim 8-K)",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001163370/000116337026000038/nrim-20261221.htm"
+    },
+    {
+      "title": "Record IPO year, concentrated in mega-deals",
+      "body": "US traditional IPOs raised ≈$203.1B through Nov 30, a record; Baird counts $262B in total ECM. Anthropic and SpaceX made up ≈77% of proceeds, and the 2026 cohort trades roughly flat since pricing. PitchBook counts 992 unicorns worth $5.7T as the 2027 pipeline. PwC puts global proceeds at $328B.",
+      "simple": "An IPO is a company's first sale of stock to the public, and investment banks earn fees underwriting it. The record was driven by two giant listings, not a broad boom. Next year's pipeline is huge, but 5% Treasury yields make investors pickier.",
+      "source": "Benzinga",
+      "url": "https://www.benzinga.com/markets/private-markets/26/12/64354902/ipo-market-heads-into-2027-with-a-big-pipeline-but-investors-remain-selective"
+    },
+    {
+      "title": "Pritzker Private Capital exploring $1B+ sale of propane distributor EDP",
+      "body": "Chicago-based Pritzker Private Capital has been exploring a sale of Energy Distribution Partners at a valuation of more than $1B including debt (Bloomberg, Oct 1). One undated report names Platinum Equity as buyer. Terms are unconfirmed.",
+      "simple": "Private equity firms buy companies, grow them, then sell, here six years after a 2020 investment. 'Including debt' means the price covers both the shares and the loans the company owes. Sales like this generate leveraged-finance and advisory fees for Chicago and Wall Street banks.",
+      "source": "Modern Distribution Management",
+      "url": "https://www.mdm.com/?p=436941"
+    }
+  ],
+  "sources": {
+    "cnbc": [
+      {
+        "title": "Dow futures fall ≈190 points on Cuba strike; chips slide",
+        "body": "Equity futures fell in thin trade after the US struck Cuban military targets. Nasdaq led the decline as chipmakers dropped on the export law.",
+        "simple": "Stock futures trade overnight and preview where the market will open. The drop is small because traders see the strike as limited, but tech stocks are weaker because the new law cuts chip sales to China.",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/27/stock-market-today-live-updates.html"
+      },
+      {
+        "title": "Trump will let the export-control bill become law unsigned",
+        "body": "Trump reversed his pledge to sign the bill, calling it unnecessary and damaging to China ties, but won't veto it. Congress sent it Dec 21 after unanimous Senate and 331–0 House votes. It bars licenses for Nvidia Blackwell sales to China and adds congressional oversight of licensing.",
+        "simple": "Unless the president vetoes a bill within 10 days (excluding Sundays) while Congress is in session, it becomes law without his signature. This lets Trump distance himself from it with Beijing. For Nvidia it shuts off a large potential market.",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html"
+      },
+      {
+        "title": "Oil stabilizes after a brief spike on the Cuba strike",
+        "body": "Brent was +17c at $90.97 and WTI +26c at $81.19 after both briefly jumped ≈$1. Cuba has almost no oil output, so tanker attacks near Oman and possible US–Iran talks remain the drivers.",
+        "simple": "Oil prices jump when war threatens supply, but Cuba produces almost no oil, so the spike faded. The Middle East still sets the 'risk premium', the extra price for supply fears.",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/28/oil-futures-stabilize-after-spike-following-us-strike-on-cuba.html"
+      },
+      {
+        "title": "Treasury yields slightly lower as traders return",
+        "body": "The 2Y fell ≈1bp to 4.8449% and the 10Y was ≈5.02% ahead of the 2Y/5Y auctions and Wednesday's minutes.",
+        "simple": "Bond yields barely moved despite a military strike. That says investors care more about the Fed raising rates than about the geopolitics.",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/28/treasury-yields-holiday-week.html"
+      }
+    ],
+    "wsj": [
+      {
+        "title": "Trump to WSJ: no further strikes unless Cuba retaliates",
+        "body": "Trump told the Journal more strikes aren't planned unless Havana hits back. On Truth Social he called the strike 'completely successful' and said offensive weapons were eliminated. The FAA has barred US airlines from Cuban airspace.",
+        "simple": "Markets care most whether a conflict grows. The president signaling a one-off strike is why the selloff stayed small. A Cuban response would change that.",
+        "source": "WKZO (Reuters, citing WSJ)",
+        "url": "https://wkzo.com/2026/12/28/us-stock-futures-fall-as-cuba-strikes-looming-chip-curbs-sap-risk-appetite/"
+      },
+      {
+        "title": "OpenAI's business product ran 42% behind its Q4 goal",
+        "body": "The WSJ reported OpenAI's business product was 42% behind its quarterly target as of November. Annualized revenue was ≈$50B, ≈20% below its internal outlook, and ads were ≈20% behind target. TipRanks ties part of today's chip selloff to the report.",
+        "simple": "OpenAI is a huge buyer of AI chips, and investors watch its sales to judge whether AI spending will keep growing. Missing targets ahead of a possible 2027 IPO raises doubts about chip demand and data-center lending.",
+        "source": "The Next Web (citing WSJ)",
+        "url": "https://thenextweb.com/news/openai-missed-its-enterprise-sales-target-by-42-wsj-reports"
+      },
+      {
+        "title": "Nasdaq futures −1% on Cuba and chips",
+        "body": "The WSJ had Nasdaq 100 futures down ≈1.0% and S&P futures ≈−0.5–0.6%. Analysts noted chips were already sliding on the export bill before the strike.",
+        "simple": "Most of the drop is about technology policy, not the military news. Losing China as a customer hurts chipmakers' expected profits.",
+        "source": "Stockcircle (citing WSJ)",
+        "url": "https://stockcircle.com/feed/the-us-bombed-military-targets-in-cuba-overnight-nasdaq-futures-dropped-1-but-570bb2c8"
+      }
+    ],
+    "tribune": [
+      {
+        "title": "Chicago budget push fails again; 2 days to shutdown",
+        "body": "The Budget Accountability Coalition's motion got 26 votes (34 needed), down from 28 on Dec 23. Johnson's $17.6B plan also lacks votes. The acting budget director says the coalition plan counts on $65.6M of revenue the city doesn't expect to collect.",
+        "simple": "Illinois law requires Chicago to pass a budget by Dec 29. A deadlock could leave 30,000+ city workers unpaid and push the city's credit rating toward 'junk', which raises what it pays to borrow and hits the value of city bonds that banks hold.",
+        "source": "WTTW",
+        "url": "https://news.wttw.com/2026/12/27/push-opposition-chicago-city-council-members-force-budget-vote-fails-again-2-days-until"
+      },
+      {
+        "title": "Council meets again Monday; Johnson's 'final compromise'",
+        "body": "Finance Committee is at 11 AM and full Council at noon. Johnson scaled back his proposed lease-tax increase Friday, and the Progressive Caucus is drafting a middle-ground plan.",
+        "simple": "A lease tax is charged on renting equipment, cloud software and the like. Shrinking it is the mayor's concession to business-friendly aldermen. Whether it's enough decides whether Chicago avoids its first-ever shutdown.",
+        "source": "CBS Chicago",
+        "url": "https://www.cbsnews.com/chicago/news/chicago-city-council-meet-again-passing-2027-budget/"
+      },
+      {
+        "title": "Goolsbee: AI capex is acting like a demand shock",
+        "body": "Chicago Fed President Goolsbee says inflation has worsened and AI data-center spending is adding to price pressure, after the Fed hiked and projected up to three 2027 increases.",
+        "simple": "A demand shock is a surge in spending that pushes prices up. When the usually dovish Chicago Fed chief says this, it signals rate hikes have wide support.",
+        "source": "Capitol Fax",
+        "url": "https://capitolfax.com/2026/12/14/isabel%E2%80%99s-morning-briefing-845/"
+      }
+    ],
+    "nyt": [
+      {
+        "title": "World shares mixed, US futures slip after strikes on Cuba",
+        "body": "AP reported Asian markets mixed in thin trade. The Nikkei opened ≈flat at ≈60,245 while the Kospi fell 1.4% on chip worries and year-end dividend selling.",
+        "simple": "With many traders on holiday, a few orders can move prices more than usual. Korea is a chip-heavy market, so it took the biggest hit from the US export law.",
+        "source": "WMUR (AP)",
+        "url": "https://www.wmur.com/article/stocks-us-cuba-strike/74801357"
+      },
+      {
+        "title": "Cuba had braced for strikes as US surveillance rose",
+        "body": "In the weeks before the strike, Havana bolstered its defenses and updated air-strike plans while US reconnaissance flights increased. The FAA had issued risk advisories for the Havana flight region.",
+        "simple": "The build-up explains why markets weren't shocked: the risk was visible. The question now is whether Cuba or its allies respond, which would add to the dollar's haven bid.",
+        "source": "Al Jazeera",
+        "url": "https://aljazeera.com/news/2026/12/18/cuba-strengthens-defences-as-us-military-pressure-mounts"
+      },
+      {
+        "title": "Chip stocks slide pre-market as the China bill nears law",
+        "body": "SanDisk −4%+, Micron −3%+, Nvidia and AMD −2%+ in pre-market. Traders cite the export law plus the OpenAI revenue miss.",
+        "simple": "Chipmakers lose some sales to China under the law, and a weaker OpenAI raises questions about how much AI hardware will be bought. Together they hit the biggest names in the index.",
+        "source": "TipRanks",
+        "url": "https://www.tipranks.com/news/chip-stocks-sandisk-micron-nvidia-and-amd-are-falling-in-premarket-on-december-28-heres-why"
+      }
+    ]
+  },
+  "talking_points": [
+    {
+      "topic": "Why the dollar, not gold, caught the haven bid",
+      "point": "On a military headline, gold fell ≈1% while DXY rose to ≈106.4. With 10Y real yields ≈2.87% and a hike ≈85% priced, holding gold costs a lot in forgone interest. The dollar pays you to hide. For a metals desk, gold now trades more on real rates than on geopolitics, and USD/JPY near 162 adds intervention risk that could flip it."
+    },
+    {
+      "topic": "Year-end auctions meet the clearing mandate",
+      "point": "$183B of 2Y/5Y/7Y settles Dec 31, the day SEC Treasury central clearing begins and the day bank balance sheets get their year-end snapshot. If dealers can't warehouse the supply, tails and repo spikes follow. That's the case for CME Securities Clearing and for netting Treasuries and futures margin in one place."
+    },
+    {
+      "topic": "Hedging a shallower hike cycle",
+      "point": "The market prices 2–3 more hikes, yet ≈270K SOFR mid-curve call spreads (≈$40M premium) pay $100M+ if June 2028 SOFR prices ≈3.25%. It's a cheap, convex hedge on a Fed U-turn. Good to discuss as asymmetric payoff design versus outright receiving swaps."
+    }
+  ],
+  "caveats": "Page fetching was blocked this run (CNBC, TipRanks, BNN Bloomberg), so stories and numbers come from search summaries. Futures and yields are pre-market snapshots that differ by timestamp (S&P −0.4% to −0.6%; 10Y 5.01–5.02%). The NYT digest's story list was unreadable, so the NYT bucket uses AP, Al Jazeera and TipRanks coverage of the same stories. WSJ items come via Reuters and other outlets citing the Journal. The Cuba strike's details (targets, timing) are thin in available reporting. When-issued (WI) auction levels are approximations based on secondary yields. The Case-Shiller release date conflicts across calendars. The Pritzker/EDP sale status is unconfirmed. The Russell tile is Thursday's close. No reliable platinum or palladium prints were found.",
+  "updates": []
+}
