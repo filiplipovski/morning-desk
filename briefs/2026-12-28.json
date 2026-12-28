@@ -11,55 +11,55 @@
     "Chicago: the Council's opposition bloc got only 26 votes Sunday (34 needed) to fast-track its budget, two fewer than on Dec 23. Finance Committee meets at 11 AM and the full Council at noon today. The state-law deadline is tomorrow, Dec 29, which means a first-ever city shutdown risk for 30,000+ workers and further downgrade risk from Fitch's BBB−, one notch above junk.",
     "Rest of the week: 7Y ($44B) Tuesday, FOMC minutes Wednesday at 1 PM CT (Deutsche says the December dots skewed hawkish), claims Thursday (185K est.), and markets shut Friday. China has threatened rare-earth countermeasures to the chip law, and its broadest controls stay paused only until Jan 10."
   ],
-  "markets_asof": "Pre-market ≈6:15 AM CT Mon (futures, FX, metals live; Russell = Thu close; yields as of early CNBC/Saxo reads)",
+  "markets_asof": "≈8:50 AM CT Mon (cash indices ≈8:48; 10Y 8:33; gold 7:31; Russell = Thu close; 2Y/30Y = morning reads)",
   "markets": [
     {
-      "label": "S&P 500 fut.",
-      "value": "≈7,467",
-      "change": "−0.4% to −0.6%",
+      "label": "S&P 500",
+      "value": "7,388.53",
+      "change": "−0.57%",
       "dir": "down",
-      "note": "Cash closed Thu at 7,430.93"
+      "note": "Cash, ≈8:48 AM CT"
     },
     {
-      "label": "Dow fut.",
-      "value": "≈50,813",
-      "change": "≈−190 pts",
-      "dir": "down",
-      "note": "Cash closed Thu at 50,539.15"
+      "label": "Dow",
+      "value": "50,376.65",
+      "change": "−163 pts (−0.32%)",
+      "dir": "down"
     },
     {
-      "label": "Nasdaq 100 fut.",
-      "value": "≈28,058",
-      "change": "−0.8% to −1.1%",
+      "label": "Nasdaq Comp.",
+      "value": "24,929.20",
+      "change": "−1.02%",
       "dir": "down",
-      "note": "Chip law + Cuba; NVDA ≈−2.7%, MU −3.4%"
+      "note": "SOX ≈−1.1%; MU ≈−3.3%"
     },
     {
       "label": "Russell 2000",
       "value": "2,701.40",
-      "change": "+0.5%",
+      "change": "—",
       "dir": "flat",
-      "note": "Thu close; no fresh futures read"
+      "note": "Thu close; no fresh print found"
     },
     {
       "label": "UST 2Y",
-      "value": "≈4.845%",
-      "change": "≈−1bp",
-      "dir": "down",
+      "value": "≈4.85%",
+      "change": "≈flat",
+      "dir": "flat",
       "note": "$69B auction 10:30 AM CT"
     },
     {
       "label": "UST 10Y",
-      "value": "≈5.01–5.02%",
+      "value": "≈5.016%",
       "change": "≈−1bp",
       "dir": "down",
-      "note": "Real 10Y ≈2.87%; 2s10s ≈17bp"
+      "note": "Dipped under 5% intraday, back above"
     },
     {
       "label": "UST 30Y",
       "value": "≈5.43%",
       "change": "≈flat",
-      "dir": "flat"
+      "dir": "flat",
+      "note": "Morning read"
     },
     {
       "label": "Fed funds",
@@ -70,43 +70,42 @@
     },
     {
       "label": "WTI",
-      "value": "$81.19",
-      "change": "+0.3%",
-      "dir": "up",
-      "note": "Feb; spiked to $82.18 then faded"
+      "value": "≈$81.1",
+      "change": "≈+0.2%",
+      "dir": "flat",
+      "note": "Feb"
     },
     {
       "label": "Brent",
-      "value": "$90.97",
-      "change": "+0.2%",
-      "dir": "up",
-      "note": "Later ≈$90.63 (−0.2%); Middle East still the driver"
+      "value": "≈$90.9–91.1",
+      "change": "≈+0.1–0.3%",
+      "dir": "flat"
     },
     {
       "label": "Gold (spot)",
-      "value": "≈$3,601",
-      "change": "≈−1%",
+      "value": "$3,586.40",
+      "change": "−1.36%",
       "dir": "down",
-      "note": "Strong dollar beats haven bid"
+      "note": "7:31 AM CT; below $3,590"
     },
     {
       "label": "Silver (spot)",
-      "value": "$41.75",
-      "change": "−1.75%",
+      "value": "≈$41.77",
+      "change": "−2.0%",
       "dir": "down"
     },
     {
       "label": "Copper (COMEX)",
-      "value": "$5.43/lb",
-      "change": "−0.4%",
+      "value": "≈$5.46/lb",
+      "change": "≈−1%",
       "dir": "down"
     },
     {
       "label": "Dollar index",
-      "value": "≈106.36",
+      "value": "≈106.42",
       "change": "≈+0.2%",
       "dir": "up",
-      "note": "USD/JPY ≈162.4–162.9, 5-mo yen low"
+      "note": "USD/JPY hit 162.78, highest since late July"
     }
   ],
   "calendar": [
@@ -419,5 +418,50 @@
     }
   ],
   "caveats": "Page fetching was blocked this run (CNBC, TipRanks, BNN Bloomberg), so stories and numbers come from search summaries. Futures and yields are pre-market snapshots that differ by timestamp (S&P −0.4% to −0.6%; 10Y 5.01–5.02%). The NYT digest's story list was unreadable, so the NYT bucket uses AP, Al Jazeera and TipRanks coverage of the same stories. WSJ items come via Reuters and other outlets citing the Journal. The Cuba strike's details (targets, timing) are thin in available reporting. When-issued (WI) auction levels are approximations based on secondary yields. The Case-Shiller release date conflicts across calendars. The Pritzker/EDP sale status is unconfirmed. The Russell tile is Thursday's close. No reliable platinum or palladium prints were found.",
-  "updates": []
+  "updates": [
+    {
+      "at": "2026-12-28T15:16:40Z",
+      "label": "Post-open",
+      "headline": "A record $162.7B November goods deficit (vs ≈$147B expected) hit right before the open, and the morning's chip-and-Cuba selloff carried into cash: Nasdaq ≈−1%, the 10Y back above 5% at ≈5.016%, gold under $3,590.",
+      "points": [
+        "Advance goods trade gap (Nov): −$162.7B vs −$145.6B to −$147.2B consensus and −$149.7B prior. It is the widest since 1989 records began. Exports −3.0% to $210.9B, imports +1.8% to $373.6B, led by capital goods (AI hardware). That is a drag on Q4 GDP tracking from net exports, which cuts slightly against the morning's 'stronger growth backs a hike' read.",
+        "Cash open (≈8:48 AM CT): S&P 500 7,388.53 (−0.57%), Dow 50,376.65 (−163 pts, −0.32%), Nasdaq Comp 24,929.20 (−1.02%). The SOX was ≈−1.1%. MU ≈−3.3%, NVDA −2.4% to −3%, and cruise lines (RCL, CCL) ≈−3%.",
+        "Rates: the 10Y is ≈5.016% at 8:33 AM CT after briefly dipping below 5%, so the haven bid has faded and the yield is still above 5%. There is no clean 2Y/30Y print since the morning (≈4.85% / ≈5.43%). FedWatch still prices Jan 27 at ≈85% for +25bp. The $69B 2Y prices at 10:30 AM CT.",
+        "Cross-asset: spot gold was $3,586.40 at 7:31 AM CT (−1.36%) and silver ≈$41.77 (−2.0%). DXY ≈106.42 and USD/JPY peaked at 162.78, its highest since late July, with intervention risk live. WTI ≈$81.1 and Brent ≈$90.9–91.1 are little changed. COMEX copper ≈$5.46 (≈−1%).",
+        "Chicago: no budget deal yet ahead of the Finance Committee at 11 AM and Council at noon. Sunday's coalition vote failed 26–22, short of the 34 needed, with the Dec 29 deadline tomorrow. Case-Shiller (8 AM) and Dallas Fed (9:30 AM) prints were not confirmed at writing."
+      ],
+      "simple": "The US bought far more goods from abroad than it sold in November. The gap of $162.7 billion is the largest on record, driven by imports of computer equipment for AI. A bigger trade gap trims measured economic growth, but it didn't change bets that the Fed raises rates in January. Stocks opened lower, led by chipmakers hurt by the new export curbs on China. The 10-year Treasury yield (the interest rate on a 10-year government loan) stayed around 5%, and gold kept falling because investors bought dollars instead.",
+      "sources": [
+        {
+          "name": "investingLive (advance goods trade)",
+          "url": "https://investinglive.com/news/us-advanced-good-trade-balance-162-7b-vs-147-2b-estimate/"
+        },
+        {
+          "name": "StockAnalysis (trade detail)",
+          "url": "https://stockanalysis.com/news/us-goods-trade-deficit-november-2026/"
+        },
+        {
+          "name": "MLQ.ai (open levels, 10Y)",
+          "url": "https://mlq.ai/news/nasdaq-drops-1-at-the-open-as-chipmakers-and-cruise-lines-slide/"
+        },
+        {
+          "name": "CBS News (chip movers)",
+          "url": "https://www.cbsnews.com/news/stock-market-today-cuba-strikes-chip-stocks/"
+        },
+        {
+          "name": "Kitco (gold/silver)",
+          "url": "https://www.kitco.com/news/article/2026-12-28/gold-falls-below-3590-silver-sheds-over-2-us-dollar-strengthens-following"
+        },
+        {
+          "name": "ActionForex (DXY, USD/JPY)",
+          "url": "https://www.actionforex.com/action-insight/market-overview/665259-chip-curbs-and-cuba-strikes-sour-risk-sentiment-but-dollar-falls-short-of-a-breakout/"
+        },
+        {
+          "name": "Seoul Economic Daily (FedWatch)",
+          "url": "https://en.sedaily.com/world/2026/12/28/fed-seen-lifting-rates-in-january-for-first-time-in-21-years"
+        }
+      ]
+    }
+  ],
+  "updatedAt": "2026-12-28T15:16:40Z"
 }
