@@ -11,109 +11,109 @@
     "Chicago: the Council's opposition bloc got only 26 votes Sunday (34 needed) to fast-track its budget, two fewer than on Dec 23. Finance Committee meets at 11 AM and the full Council at noon today. The state-law deadline is tomorrow, Dec 29, which means a first-ever city shutdown risk for 30,000+ workers and further downgrade risk from Fitch's BBB−, one notch above junk.",
     "Rest of the week: 7Y ($44B) Tuesday, FOMC minutes Wednesday at 1 PM CT (Deutsche says the December dots skewed hawkish), claims Thursday (185K est.), and markets shut Friday. China has threatened rare-earth countermeasures to the chip law, and its broadest controls stay paused only until Jan 10."
   ],
-  "markets_asof": "≈12:15 PM CT Mon (indices ≈11:10 AM CT; 10Y/2Y late-morning; gold 8:52 AM CT; Russell = Thu close; 30Y/copper = morning reads)",
+  "markets_asof": "≈3:15 PM CT Mon (Nasdaq/SOX = close; Dow/S&P/Russell approximate; yields, metals, oil = late-session reads)",
   "markets": [
     {
       "label": "S&P 500",
-      "value": "≈7,410",
-      "change": "≈−0.3%",
+      "value": "≈7,415",
+      "change": "≈−0.2%",
       "dir": "down",
-      "note": "Midday; level derived from Thu close 7,430.93. Equal-weight ≈−0.1%"
+      "note": "Close; one source −0.2%, Yahoo quote −0.35%; level derived from Thu 7,430.93"
     },
     {
       "label": "Dow",
-      "value": "50,504.83",
-      "change": "−34 pts (−0.07%)",
-      "dir": "flat"
+      "value": "≈50,470",
+      "change": "≈−0.1%",
+      "dir": "flat",
+      "note": "Last intraday quote; no confirmed close found"
     },
     {
       "label": "Nasdaq Comp.",
-      "value": "25,022.55",
-      "change": "−164.60 (−0.65%)",
+      "value": "25,090.63",
+      "change": "−96.52 (−0.38%)",
       "dir": "down",
-      "note": "Pared from −1.0% at the open"
+      "note": "Close; off −1.0% open low"
+    },
+    {
+      "label": "PHLX Semis (SOX)",
+      "value": "—",
+      "change": "+0.84%",
+      "dir": "up",
+      "note": "Reversed from −0.71% midday"
     },
     {
       "label": "Russell 2000",
-      "value": "2,701.40",
-      "change": "—",
-      "dir": "flat",
-      "note": "Thu close; no fresh print found"
+      "value": "—",
+      "change": "≈−0.4%",
+      "dir": "down",
+      "note": "Midday read; no close found"
     },
     {
       "label": "UST 2Y",
-      "value": "≈4.845%",
-      "change": "≈−1bp",
-      "dir": "down",
-      "note": "Auction stopped at 4.864%, 0.4bp tail"
+      "value": "≈4.85%",
+      "change": "≈flat",
+      "dir": "flat",
+      "note": "Auction 4.864%, highest since May 2024"
+    },
+    {
+      "label": "UST 5Y",
+      "value": "≈4.884%",
+      "change": "—",
+      "dir": "up",
+      "note": "Post-auction; auction 4.888%, 0.8bp tail"
     },
     {
       "label": "UST 10Y",
-      "value": "≈5.02%",
-      "change": "≈−1bp",
-      "dir": "down"
-    },
-    {
-      "label": "UST 30Y",
-      "value": "≈5.43%",
+      "value": "≈5.02–5.03%",
       "change": "≈flat",
-      "dir": "flat",
-      "note": "Morning read; no fresh print"
-    },
-    {
-      "label": "5Y auction",
-      "value": "4.888%",
-      "change": "BTC 2.26",
-      "dir": "flat",
-      "note": "vs 4.719% Nov; one source"
+      "dir": "up",
+      "note": "Rose in afternoon on weak auctions; no clean close"
     },
     {
       "label": "Fed funds",
       "value": "4.00–4.25%",
       "change": "—",
       "dir": "flat",
-      "note": "Jan 27 +25bp ≈87% (LSEG)"
+      "note": "Jan 27 +25bp ≈85–87%"
     },
     {
       "label": "WTI",
-      "value": "≈$80.97",
-      "change": "+0.1%",
+      "value": "≈$79.4–81",
+      "change": "≈−1.6% to +0.2%",
       "dir": "flat",
-      "note": "Feb"
+      "note": "Sources conflict (FXStreet low end)"
     },
     {
       "label": "Brent",
-      "value": "≈$88.2–91",
-      "change": "≈+0.1%",
-      "dir": "flat",
-      "note": "Sources conflict on level"
+      "value": "≈$90.7",
+      "change": "≈flat",
+      "dir": "flat"
     },
     {
       "label": "Gold (spot)",
-      "value": "$3,598.70",
-      "change": "≈−1.1%",
+      "value": "≈$3,586–3,599",
+      "change": "≈−1.1% to −1.4%",
       "dir": "down",
-      "note": "8:52 AM CT; off the $3,586 low"
+      "note": "Low $3,581.74 (Bloomberg)"
     },
     {
       "label": "Silver (spot)",
-      "value": "≈$41.6–41.9",
-      "change": "≈−1.2% to −1.9%",
+      "value": "≈$41.5",
+      "change": "≈−2%",
       "dir": "down"
     },
     {
       "label": "Copper (COMEX)",
-      "value": "≈$5.46/lb",
-      "change": "≈−1%",
-      "dir": "down",
-      "note": "Morning read"
+      "value": "≈$5.43/lb",
+      "change": "≈−0.4%",
+      "dir": "down"
     },
     {
       "label": "USD/JPY",
       "value": "≈162.2",
       "change": "≈+0.2%",
       "dir": "up",
-      "note": "Peaked 162.78; DXY ≈106.4 morning read"
+      "note": "Peaked 162.78; dollar near 2-yr high per some reports"
     }
   ],
   "calendar": [
@@ -428,6 +428,53 @@
   "caveats": "Page fetching was blocked this run (CNBC, TipRanks, BNN Bloomberg), so stories and numbers come from search summaries. Futures and yields are pre-market snapshots that differ by timestamp (S&P −0.4% to −0.6%; 10Y 5.01–5.02%). The NYT digest's story list was unreadable, so the NYT bucket uses AP, Al Jazeera and TipRanks coverage of the same stories. WSJ items come via Reuters and other outlets citing the Journal. The Cuba strike's details (targets, timing) are thin in available reporting. When-issued (WI) auction levels are approximations based on secondary yields. The Case-Shiller release date conflicts across calendars. The Pritzker/EDP sale status is unconfirmed. The Russell tile is Thursday's close. No reliable platinum or palladium prints were found.",
   "updates": [
     {
+      "at": "2026-12-28T21:16:59Z",
+      "label": "Close",
+      "headline": "Stocks finished only modestly lower. The Nasdaq closed at 25,090.63 (−0.38%) and chips reversed to finish up (SOX +0.84%). Back-to-back tailing auctions (the 5Y tailed 0.8bp, its 14th straight) pushed yields up into the close, and Chicago's Council again failed to pass a budget a day before its deadline.",
+      "points": [
+        "Equities: Nasdaq Comp 25,090.63 (−96.52, −0.38%) and S&P ≈−0.2% to −0.35% (sources differ); the Dow was ≈−0.1% on the last intraday quote, with no confirmed close found. The PHLX semiconductor index went from −0.71% at 12:35 PM ET to +0.84% at the close, which undercuts the morning's 'chip law = tech selloff' thesis. Selling eased through the afternoon, off the open's −1.0% Nasdaq low.",
+        "Auctions: the $70B 5Y stopped at 4.888% vs 4.880% WI, a 0.8bp tail and the 14th consecutive tail. Bid-to-cover was 2.26 vs 2.365 prior, the weakest since September. Mischler's di Galoma blamed Canada and UK holidays and worry about heavy early-2027 issuance. The 5Y last traded ≈4.884% after the auction. Along with the 2Y (4.864%, highest since May 2024), that leaves Tuesday's $44B 7Y as the test of whether demand is just thin at year-end or structurally weak.",
+        "Rates: Reuters-based coverage says yields rose in the afternoon after both sales. The 10Y is ≈5.02–5.03% (no clean close found) and the 2Y ≈4.85%. A January hike is still ≈85–87% priced, and there was no Fed speaker to shift it. The curve is ≈+17bp 2s10s.",
+        "Commodities and FX: gold never got back above $3,600, with spot ≈$3,586–3,599 (−1.1% to −1.4%) and a $3,581.74 low (Bloomberg). Haven demand went to the dollar, which some reports put at a near-two-year high. Silver ≈$41.5 (≈−2%), COMEX copper ≈$5.43 (≈−0.4%). Oil is muddled: Brent ≈$90.7, and WTI is quoted from ≈$79.40 (−1.6%, FXStreet, on surplus fears) to ≈$81.",
+        "Chicago and tomorrow: Council convened Monday but passed no 2027 budget, so the Dec 29 deadline now risks the city's first shutdown, unpaid wages for 30K+ workers and possible rating action. Tuesday: $44B 7Y at 12 PM CT, Case-Shiller (Oct) and FHFA HPI (calendars moved Case-Shiller to Tue), then FOMC minutes Wed 1 PM CT."
+      ],
+      "simple": "Stock prices ended a little lower but well above their morning lows. Chipmaker shares even finished higher once investors decided the new China export rules were already priced in. The government's two big bond sales today drew weaker demand than usual. That pushed up yields (the interest rate the government must pay to borrow), which feeds into mortgage and loan rates. Chicago's City Council again failed to pass a budget, and with one day left, a city shutdown and a credit-rating downgrade, which would make the city's borrowing more expensive, are now real risks.",
+      "sources": [
+        {
+          "name": "The Company Chronicle (close, SOX)",
+          "url": "https://thecompanychronicle.com/story/stocks-close-chip-index-rises-cuba-china-curbs-december-28-2026"
+        },
+        {
+          "name": "ZeroHedge (5Y auction)",
+          "url": "https://www.zerohedge.com/markets/lackluster-5y-auction-tails-14th-consecutive-month"
+        },
+        {
+          "name": "GlobalEye24 (5Y auction, di Galoma)",
+          "url": "https://globaleye24.com/news/weak-5-year-treasury-auction-tails-for-the-14th-month-in-a-row-7414"
+        },
+        {
+          "name": "SquawkNews (5Y post-auction yield)",
+          "url": "https://squawknews.com/news/1166421-us-treasury-five-year-yield-rises-after-auction-last-at-4-8841"
+        },
+        {
+          "name": "Finimize (yields after auctions)",
+          "url": "https://finimize.com/content/us-treasury-yields-rise-after-weak-auction-demand"
+        },
+        {
+          "name": "Bloomberg (gold)",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-28/gold-edges-lower-as-investors-assess-rising-mideast-tensions"
+        },
+        {
+          "name": "FXStreet (WTI)",
+          "url": "https://fxstreet.com/news/wti-oil-retreats-below-80-as-global-surplus-fears-overshadow-geopolitical-tensions-202612281652"
+        },
+        {
+          "name": "Chicago Sun-Times (budget)",
+          "url": "https://chicago.suntimes.com/city-hall/2026/12/28/city-council-budget-vote-mayor-johnson-government-shutdown"
+        }
+      ]
+    },
+    {
       "at": "2026-12-28T18:17:03Z",
       "label": "Midday",
       "headline": "The $69B 2Y tailed at 4.864%, its highest auction yield since May 2024, on the weakest demand since March, and the $70B 5Y cleared at 4.888%. Stocks pared losses (Nasdaq ≈−0.65%, Dow ≈flat), the 10Y held ≈5.02%, and January hike odds edged up to ≈87%.",
@@ -518,5 +565,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-28T18:17:03Z"
+  "updatedAt": "2026-12-28T21:16:59Z"
 }
