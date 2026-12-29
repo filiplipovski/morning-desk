@@ -11,28 +11,28 @@
     "Chicago is down to its last day. A special Council meeting at 9:45 AM CT has until 11:59 PM to pass a 2027 budget (≈$882M gap). The Progressive Caucus says it won't block a vote, and aldermen expect a rules suspension to fast-track whatever deal has 26+ votes. A miss means the city's first shutdown and likely rating pressure, with Fitch already at BBB−.",
     "Banks head into 2027 weak despite regulatory help. KBW's bank index entered a bear market in December, ≈24% below its Aug 14 record, and regional banks hit a record-low ratio to the S&P. That came even after the Fed's Dec 10 capital overhaul cut requirements ≈4.1% for GS/MS/C. A steeper curve with 5% long rates helps NIM (net interest margin) but hurts CRE and securities books."
   ],
-  "markets_asof": "Post-open ≈9:15 AM CT. Yields, FX and commodities are search snapshots from 7:30–9:00 AM CT. Silver and copper are the 6 AM snapshot, since no reliable fresh print was found.",
+  "markets_asof": "Midday ≈12:20 PM CT. Stocks are ≈10 AM CT reads. Yields, FX and metals are late-morning search snapshots. The 2Y, WTI and copper aren't fresh.",
   "markets": [
     {
       "label": "S&P 500",
-      "value": "≈7,414",
-      "change": "≈−0.06%",
-      "dir": "flat",
-      "note": "Open; Mon close 7,418.97"
+      "value": "≈7,396",
+      "change": "≈−0.3%",
+      "dir": "down",
+      "note": "Mon close 7,418.97; semis −1.4%"
     },
     {
       "label": "Nasdaq Comp",
-      "value": "≈25,077",
-      "change": "≈−0.05%",
-      "dir": "flat",
+      "value": "≈25,030",
+      "change": "≈−0.24%",
+      "dir": "down",
       "note": "Chips lag on export curbs"
     },
     {
       "label": "Dow",
-      "value": "≈50,483",
-      "change": "≈flat",
+      "value": "—",
+      "change": "—",
       "dir": "flat",
-      "note": "Mon close 50,481.92"
+      "note": "No reliable midday print; Mon close 50,481.92"
     },
     {
       "label": "Russell 2000",
@@ -50,16 +50,23 @@
     },
     {
       "label": "UST 10Y",
-      "value": "≈5.085–5.10%",
-      "change": "≈+4–6bp",
+      "value": "≈5.06–5.10%",
+      "change": "≈+3–7bp",
       "dir": "up",
-      "note": "≈4-week high"
+      "note": "Intraday high 5.10%"
     },
     {
       "label": "UST 30Y",
       "value": "≈5.50%",
       "change": "≈+6bp",
       "dir": "up"
+    },
+    {
+      "label": "7Y auction",
+      "value": "4.985%",
+      "change": "≈1.5bp tail",
+      "dir": "up",
+      "note": "BTC 2.30; single source"
     },
     {
       "label": "Fed funds",
@@ -70,44 +77,45 @@
     },
     {
       "label": "WTI",
-      "value": "≈$80.8–81.1",
-      "change": "≈+1.2%",
-      "dir": "up",
-      "note": "Morning snapshot; Mon settle $79.89"
+      "value": "≈$80–81",
+      "change": "—",
+      "dir": "flat",
+      "note": "No fresh print; gains faded with Brent"
     },
     {
       "label": "Brent",
-      "value": "≈$90.4–91.1",
-      "change": "≈+0.3% to +1%",
-      "dir": "up",
-      "note": "Fortune $90.42 at 7:30 AM CT"
+      "value": "≈$89.9",
+      "change": "≈−0.3%",
+      "dir": "down",
+      "note": "Settled $90.15 Mon; >+1% earlier"
     },
     {
       "label": "Gold (spot)",
-      "value": "≈$3,602–3,610",
-      "change": "≈+0.2%",
-      "dir": "up"
+      "value": "≈$3,587",
+      "change": "≈−0.4%",
+      "dir": "down",
+      "note": "Erased early gain"
     },
     {
       "label": "Silver (spot)",
-      "value": "≈$42.4–42.8",
-      "change": "≈+0.7% to +2%",
+      "value": "≈$42.8",
+      "change": "≈+2.2%",
       "dir": "up",
-      "note": "6 AM snapshot"
+      "note": "FXStreet"
     },
     {
       "label": "Copper",
-      "value": "≈$5.42–5.50/lb",
-      "change": "≈+0.4%",
-      "dir": "up",
-      "note": "6 AM snapshot"
+      "value": "≈$5.49/lb",
+      "change": "—",
+      "dir": "flat",
+      "note": "Mon level; no fresh print"
     },
     {
       "label": "Dollar index",
-      "value": "≈106.1–106.4",
-      "change": "≈flat",
-      "dir": "flat",
-      "note": "USD/JPY ≈162.7"
+      "value": "≈106.7",
+      "change": "≈+0.3%",
+      "dir": "up",
+      "note": "New high for the move"
     }
   ],
   "calendar": [
@@ -387,6 +395,49 @@
   "caveats": "WebFetch was blocked this run (investinglive, Investing.com, IC), so all numbers come from search summaries and snapshots taken at different times. Futures moves rest on one early source (Premarketdaily); one outlet's 10Y of 5.08–5.10% conflicts with another's 5.03%, and CNBC's 5.096% is used. Gold, silver and copper ranges reflect conflicting trackers. No WI level was found for the 7Y. The FHFA consensus is from a single newsletter. Tribune is paywalled: the Chicago bucket uses the Sun-Times, CBS Chicago, Block Club and Crain's. WSJ and NYT items come via Reuters press digests, and the NYT digest was only partly readable.",
   "updates": [
     {
+      "at": "2026-12-29T18:16:39Z",
+      "label": "Midday",
+      "headline": "The 7Y auction tailed: $44B stopped at 4.985%, ≈1.5bp through the when-issued, on a 2.30 bid-to-cover. That makes it three weak coupon sales in a row this week, with the 10Y holding ≈5.06–5.10% and the S&P −0.3% as chips sell off.",
+      "points": [
+        "7Y auction (one source, not yet checked against Treasury): high yield 4.985% vs 4.708% in November, a ≈1.5bp tail, bid-to-cover 2.30 vs a ≈2.47 average and 2.43 last month. Indirects took 50.5% (58.2% in Nov) and directs 34.0%. That's a third straight tail after Monday's 2Y and 5Y, so the morning's buyers'-strike scenario has come true.",
+        "Rates: the 10Y has traded ≈5.06–5.10% (AP: an intraday high of 5.10%, the highest in nearly four weeks, vs 5.03% Monday late). The 30Y is ≈5.50%. Jan 27 hike odds are still ≈83% (Invezz 82.7%), so the selloff is about term premium, not a repricing of the Fed.",
+        "Stocks are drifting lower: the S&P is −0.3% (≈−0.31% at 10:03 AM CT), the Nasdaq Comp −0.24%, and semiconductors −1.4% on Jan 1 export-curb worries. Travel stocks are weaker after the Havana strike: NCLH −2%, AAL −0.8%, CCL −0.6%.",
+        "Cross-asset: DXY is up +0.3% to ≈106.7, a new high for the move. Gold gave back its early gain and sits at ≈$3,587. Silver is still up ≈+2% at ≈$42.8. Brent slipped back to ≈$89.9 after rising more than 1% earlier. The morning tiles had gold and oil higher; both have since reversed.",
+        "Chicago budget: there's no reported vote yet from the special council session. The 11:59 PM CT deadline still stands."
+      ],
+      "simple": "The government sold $44B of 7-year bonds and buyers made it charge about 0.015 percentage points more than the market expected. A 'tail' like that means demand was soft. It's the third weak sale this week, which tells you investors want more pay to lend to Washington for long periods even though they don't expect a Fed surprise. That extra pay feeds straight into mortgage and corporate loan rates, and it's one reason stocks and gold are slipping while the dollar firms.",
+      "sources": [
+        {
+          "name": "Helious (7Y auction result)",
+          "url": "https://helious.io/news/auc-91282CSE2-2026-12-29/7-year-note-auction-weak"
+        },
+        {
+          "name": "AP via Local10",
+          "url": "https://www.local10.com/business/2026/12/29/wall-street-is-off-to-a-mixed-start-as-travel-stocks-weigh-on-market/"
+        },
+        {
+          "name": "Yahoo Finance live",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-29-dow-sp-500-nasdaq-123917494.html"
+        },
+        {
+          "name": "Barchart",
+          "url": "https://www.barchart.com/story/news/36828967/stocks-slip-as-bond-yields-rise"
+        },
+        {
+          "name": "Profile News (gold/oil)",
+          "url": "https://www.profilenews.com/en/gold-and-oil-prices-december-29-2026/"
+        },
+        {
+          "name": "FXStreet (silver)",
+          "url": "https://fxstreet.com/news/silver-price-today-silver-rises-according-to-fxstreet-data-202612290933"
+        },
+        {
+          "name": "Invezz",
+          "url": "https://invezz.com/news/2026/12/29/dow-futures-plunge-101-points-5-things-to-know-before-wall-street-opens"
+        }
+      ]
+    },
+    {
       "at": "2026-12-29T15:20:00Z",
       "label": "Post-open",
       "headline": "Housing came in softer than expected, with FHFA −0.6% m/m against ≈−0.1% expected, but bonds didn't rally: the 10Y is still ≈5.09–5.10%, stocks opened flat, and the 12 PM CT 7Y remains the day's test.",
@@ -426,5 +477,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-29T15:20:00Z"
+  "updatedAt": "2026-12-29T18:16:39Z"
 }
