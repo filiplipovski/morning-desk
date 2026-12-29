@@ -11,49 +11,49 @@
     "Chicago is down to its last day. A special Council meeting at 9:45 AM CT has until 11:59 PM to pass a 2027 budget (≈$882M gap). The Progressive Caucus says it won't block a vote, and aldermen expect a rules suspension to fast-track whatever deal has 26+ votes. A miss means the city's first shutdown and likely rating pressure, with Fitch already at BBB−.",
     "Banks head into 2027 weak despite regulatory help. KBW's bank index entered a bear market in December, ≈24% below its Aug 14 record, and regional banks hit a record-low ratio to the S&P. That came even after the Fed's Dec 10 capital overhaul cut requirements ≈4.1% for GS/MS/C. A steeper curve with 5% long rates helps NIM (net interest margin) but hurts CRE and securities books."
   ],
-  "markets_asof": "Pre-market ≈6:15 AM CT. Futures, yields and commodities are early European-session snapshots; equity cash levels are Monday's close.",
+  "markets_asof": "Post-open ≈9:15 AM CT. Yields, FX and commodities are search snapshots from 7:30–9:00 AM CT. Silver and copper are the 6 AM snapshot, since no reliable fresh print was found.",
   "markets": [
     {
-      "label": "S&P 500 fut",
-      "value": "—",
-      "change": "≈0.0%",
+      "label": "S&P 500",
+      "value": "≈7,414",
+      "change": "≈−0.06%",
       "dir": "flat",
-      "note": "Single early source; cash closed Mon ≈−0.16% to −0.2%"
+      "note": "Open; Mon close 7,418.97"
     },
     {
-      "label": "Nasdaq-100 fut",
-      "value": "—",
-      "change": "≈+0.2%",
-      "dir": "up",
-      "note": "Comp closed Mon 25,090.63 (−0.38%); SOX +0.84%"
+      "label": "Nasdaq Comp",
+      "value": "≈25,077",
+      "change": "≈−0.05%",
+      "dir": "flat",
+      "note": "Chips lag on export curbs"
     },
     {
       "label": "Dow",
-      "value": "50,481.92",
-      "change": "−57.23 (−0.1%)",
-      "dir": "down",
-      "note": "Mon close (AP); futures ≈−0.1%"
+      "value": "≈50,483",
+      "change": "≈flat",
+      "dir": "flat",
+      "note": "Mon close 50,481.92"
     },
     {
       "label": "Russell 2000",
-      "value": "2,692.19",
-      "change": "−9.20 (−0.3%)",
-      "dir": "down",
-      "note": "Mon close (AP)"
+      "value": "—",
+      "change": "—",
+      "dir": "flat",
+      "note": "Mon close 2,692.19"
     },
     {
       "label": "UST 2Y",
-      "value": "≈4.893%",
+      "value": "≈4.89%",
       "change": "≈+3bp",
       "dir": "up",
-      "note": "Mon auction 4.864%"
+      "note": "No fresh print; morning level"
     },
     {
       "label": "UST 10Y",
-      "value": "≈5.09–5.10%",
-      "change": "≈+5–6bp",
+      "value": "≈5.085–5.10%",
+      "change": "≈+4–6bp",
       "dir": "up",
-      "note": "CNBC 5.096%; Treasury curve had Mon at 5.04%"
+      "note": "≈4-week high"
     },
     {
       "label": "UST 30Y",
@@ -66,49 +66,48 @@
       "value": "4.00–4.25%",
       "change": "—",
       "dir": "flat",
-      "note": "Jan 27 +25bp ≈83% (FedWatch)"
+      "note": "Jan 27 +25bp ≈83%"
     },
     {
       "label": "WTI",
       "value": "≈$80.8–81.1",
-      "change": "≈+1.2% to +1.5%",
+      "change": "≈+1.2%",
       "dir": "up",
-      "note": "Mon settle $79.89"
+      "note": "Morning snapshot; Mon settle $79.89"
     },
     {
       "label": "Brent",
-      "value": "≈$90.9–91.2",
-      "change": "≈+0.9%",
+      "value": "≈$90.4–91.1",
+      "change": "≈+0.3% to +1%",
       "dir": "up",
-      "note": "Mon settle $90.15; ≈+50% YTD"
+      "note": "Fortune $90.42 at 7:30 AM CT"
     },
     {
       "label": "Gold (spot)",
-      "value": "≈$3,600–3,633",
-      "change": "≈+0.3% to +1%",
-      "dir": "up",
-      "note": "≈−16% YTD; worst year since 2013"
+      "value": "≈$3,602–3,610",
+      "change": "≈+0.2%",
+      "dir": "up"
     },
     {
       "label": "Silver (spot)",
       "value": "≈$42.4–42.8",
       "change": "≈+0.7% to +2%",
       "dir": "up",
-      "note": "Mon close ≈$42.07"
+      "note": "6 AM snapshot"
     },
     {
       "label": "Copper",
       "value": "≈$5.42–5.50/lb",
       "change": "≈+0.4%",
       "dir": "up",
-      "note": "COMEX Mar −0.57% Mon (SMM)"
+      "note": "6 AM snapshot"
     },
     {
       "label": "Dollar index",
-      "value": "≈106.4",
-      "change": "≈flat/up",
-      "dir": "up",
-      "note": "Near 2-yr high; USD/JPY ≈162.6 (Mon high 162.91)"
+      "value": "≈106.1–106.4",
+      "change": "≈flat",
+      "dir": "flat",
+      "note": "USD/JPY ≈162.7"
     }
   ],
   "calendar": [
@@ -386,5 +385,46 @@
     }
   ],
   "caveats": "WebFetch was blocked this run (investinglive, Investing.com, IC), so all numbers come from search summaries and snapshots taken at different times. Futures moves rest on one early source (Premarketdaily); one outlet's 10Y of 5.08–5.10% conflicts with another's 5.03%, and CNBC's 5.096% is used. Gold, silver and copper ranges reflect conflicting trackers. No WI level was found for the 7Y. The FHFA consensus is from a single newsletter. Tribune is paywalled: the Chicago bucket uses the Sun-Times, CBS Chicago, Block Club and Crain's. WSJ and NYT items come via Reuters press digests, and the NYT digest was only partly readable.",
-  "updates": []
+  "updates": [
+    {
+      "at": "2026-12-29T15:20:00Z",
+      "label": "Post-open",
+      "headline": "Housing came in softer than expected, with FHFA −0.6% m/m against ≈−0.1% expected, but bonds didn't rally: the 10Y is still ≈5.09–5.10%, stocks opened flat, and the 12 PM CT 7Y remains the day's test.",
+      "points": [
+        "Data: the Case-Shiller 20-city index rose +2.4% y/y, in line with consensus and below the +2.6% prior. The national index slowed to +1.9% from +2.1%, below 3.7% inflation, and Chicago led the cities at +6.5%. FHFA fell −0.6% m/m (+1.5% y/y), a clear miss against the thinly sourced ≈−0.1% consensus.",
+        "Rates: the 10Y holds ≈5.085–5.10%, the highest in about four weeks, and the 30Y is ≈5.50%. The soft housing data drew no bid, so the morning bear-steepener thesis still stands. FedWatch Jan 27 hike odds are unchanged at ≈83%.",
+        "Stocks open flat: the S&P is ≈7,414 (−0.06%), the Nasdaq Comp ≈25,077 (−0.05%) and the Dow ≈50,483 (flat). Chips lag on export curbs. Some outlets flag a looming S&P 50/200-day 'death cross'.",
+        "Cross-asset: Brent is ≈$90.4–91.1 (Fortune had $90.42 at 7:30 AM CT), gold ≈$3,602–3,610 (+0.2%), USD/JPY ≈162.7 and DXY ≈106.1–106.4. There is no reliable fresh print for silver or copper.",
+        "Chicago: going into the 9:45 AM special meeting, opposition alders offered a last-minute compromise to meet Johnson and the Progressive Caucus halfway. Their coalition has 26 votes, short of the 34 needed to skip committee, so a deal still needs the mayor's bloc."
+      ],
+      "simple": "Two home-price reports came out. One showed prices slipping in October as 5% mortgage-type rates bite, but national prices are still about 2% higher than a year ago, slower than inflation. Normally weak data would pull bond yields (the interest the government pays to borrow) down, but they barely moved. That suggests investors care more about heavy government borrowing and the Fed, which makes this afternoon's $44B 7-year bond sale the real event.",
+      "sources": [
+        {
+          "name": "Business Upturn",
+          "url": "https://businessupturn.com/usa/money/us-markets/us-indices-drift-sideways-at-tuesday-open-as-year-end-calm-prevails/"
+        },
+        {
+          "name": "Forex Factory (FHFA release)",
+          "url": "https://www.forexfactory.com/news/1448011-us-fhfa-house-price-index-down-06-percent"
+        },
+        {
+          "name": "Trend and Ticker (Case-Shiller)",
+          "url": "https://trendandticker.com/news/markets/real-estate/2026-12-29/case-shiller-home-prices-october-1-9-percent-seattle"
+        },
+        {
+          "name": "ZeroHedge",
+          "url": "https://www.zerohedge.com/markets/futures-slip-global-bond-rout-sends-10y-yield-510-ahead-years-final-coupon-auction"
+        },
+        {
+          "name": "Fortune",
+          "url": "https://fortune.com/article/price-of-oil-12-29-2026"
+        },
+        {
+          "name": "Chicago Sun-Times",
+          "url": "https://chicago.suntimes.com/city-hall/2026/12/29/chicago-city-council-budget-mayor-brandon-johnson"
+        }
+      ]
+    }
+  ],
+  "updatedAt": "2026-12-29T15:20:00Z"
 }
