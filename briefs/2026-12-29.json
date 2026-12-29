@@ -11,62 +11,63 @@
     "Chicago is down to its last day. A special Council meeting at 9:45 AM CT has until 11:59 PM to pass a 2027 budget (≈$882M gap). The Progressive Caucus says it won't block a vote, and aldermen expect a rules suspension to fast-track whatever deal has 26+ votes. A miss means the city's first shutdown and likely rating pressure, with Fitch already at BBB−.",
     "Banks head into 2027 weak despite regulatory help. KBW's bank index entered a bear market in December, ≈24% below its Aug 14 record, and regional banks hit a record-low ratio to the S&P. That came even after the Fed's Dec 10 capital overhaul cut requirements ≈4.1% for GS/MS/C. A steeper curve with 5% long rates helps NIM (net interest margin) but hurts CRE and securities books."
   ],
-  "markets_asof": "Midday ≈12:20 PM CT. Stocks are ≈10 AM CT reads. Yields, FX and metals are late-morning search snapshots. The 2Y, WTI and copper aren't fresh.",
+  "markets_asof": "Close wrap 3:15 PM CT. Stocks and the 10Y/30Y are CNBC reads from ≈2:03 PM CT; official closes aren't confirmed. Gold is from 12:05 PM CT. The 2Y and DXY are earlier reads.",
   "markets": [
     {
       "label": "S&P 500",
-      "value": "≈7,396",
-      "change": "≈−0.3%",
+      "value": "≈7,390",
+      "change": "≈−0.39%",
       "dir": "down",
-      "note": "Mon close 7,418.97; semis −1.4%"
+      "note": "2:04 PM CT; Mon close 7,418.97"
     },
     {
       "label": "Nasdaq Comp",
-      "value": "≈25,030",
-      "change": "≈−0.24%",
+      "value": "≈24,910",
+      "change": "≈−0.72%",
       "dir": "down",
-      "note": "Chips lag on export curbs"
+      "note": "2:04 PM CT; chips sold off further"
     },
     {
       "label": "Dow",
-      "value": "—",
-      "change": "—",
+      "value": "≈50,460",
+      "change": "≈−0.04%",
       "dir": "flat",
-      "note": "No reliable midday print; Mon close 50,481.92"
+      "note": "2:04 PM CT; Mon close 50,481.92"
     },
     {
       "label": "Russell 2000",
       "value": "—",
       "change": "—",
       "dir": "flat",
-      "note": "Mon close 2,692.19"
+      "note": "Conflicting reads; Mon close 2,692.19"
     },
     {
       "label": "UST 2Y",
       "value": "≈4.89%",
-      "change": "≈+3bp",
-      "dir": "up",
+      "change": "—",
+      "dir": "flat",
       "note": "No fresh print; morning level"
     },
     {
       "label": "UST 10Y",
-      "value": "≈5.06–5.10%",
-      "change": "≈+3–7bp",
+      "value": "5.06%",
+      "change": "≈+2–3bp",
       "dir": "up",
-      "note": "Intraday high 5.10%"
+      "note": "2:03 PM CT; session high 5.10%"
     },
     {
       "label": "UST 30Y",
-      "value": "≈5.50%",
-      "change": "≈+6bp",
-      "dir": "up"
+      "value": "≈5.46%",
+      "change": "≈+2bp",
+      "dir": "up",
+      "note": "Off the ≈5.50% midday level"
     },
     {
       "label": "7Y auction",
       "value": "4.985%",
-      "change": "≈1.5bp tail",
+      "change": "1.5bp tail",
       "dir": "up",
-      "note": "BTC 2.30; single source"
+      "note": "BTC 2.30; indirects 50.5%"
     },
     {
       "label": "Fed funds",
@@ -77,45 +78,45 @@
     },
     {
       "label": "WTI",
-      "value": "≈$80–81",
+      "value": "—",
       "change": "—",
       "dir": "flat",
-      "note": "No fresh print; gains faded with Brent"
+      "note": "No reliable print"
     },
     {
       "label": "Brent",
       "value": "≈$89.9",
       "change": "≈−0.3%",
       "dir": "down",
-      "note": "Settled $90.15 Mon; >+1% earlier"
+      "note": "Mon settle $90.15"
     },
     {
-      "label": "Gold (spot)",
-      "value": "≈$3,587",
-      "change": "≈−0.4%",
+      "label": "Gold (COMEX fut)",
+      "value": "$3,563.5",
+      "change": "−39.6 (≈−1.1%)",
       "dir": "down",
-      "note": "Erased early gain"
+      "note": "12:05 PM CT, CME"
     },
     {
       "label": "Silver (spot)",
-      "value": "≈$42.8",
-      "change": "≈+2.2%",
+      "value": "≈$42.2–42.8",
+      "change": "≈+0.7–2.2%",
       "dir": "up",
-      "note": "FXStreet"
+      "note": "Sources conflict"
     },
     {
       "label": "Copper",
-      "value": "≈$5.49/lb",
+      "value": "—",
       "change": "—",
       "dir": "flat",
-      "note": "Mon level; no fresh print"
+      "note": "No fresh print (Dec 24 settle 5.455)"
     },
     {
       "label": "Dollar index",
       "value": "≈106.7",
       "change": "≈+0.3%",
       "dir": "up",
-      "note": "New high for the move"
+      "note": "Midday read; no fresh close"
     }
   ],
   "calendar": [
@@ -395,6 +396,49 @@
   "caveats": "WebFetch was blocked this run (investinglive, Investing.com, IC), so all numbers come from search summaries and snapshots taken at different times. Futures moves rest on one early source (Premarketdaily); one outlet's 10Y of 5.08–5.10% conflicts with another's 5.03%, and CNBC's 5.096% is used. Gold, silver and copper ranges reflect conflicting trackers. No WI level was found for the 7Y. The FHFA consensus is from a single newsletter. Tribune is paywalled: the Chicago bucket uses the Sun-Times, CBS Chicago, Block Club and Crain's. WSJ and NYT items come via Reuters press digests, and the NYT digest was only partly readable.",
   "updates": [
     {
+      "at": "2026-12-29T21:16:46Z",
+      "label": "Close",
+      "headline": "Chicago got a budget hours before its midnight deadline, after the opposition bloc pushed it through over Mayor Johnson. In markets, the 7Y's ugly demand stats left the 10Y stuck near ≈5.06% (session high 5.10%), and chips dragged the Nasdaq ≈−0.7% while the Dow held flat.",
+      "points": [
+        "7Y wrap-up: at 4.985% and a 1.5bp tail, it was the biggest 7Y tail since Dec 2023. Bid-to-cover was 2.30 (TokenPost: 2.296, the lowest for the tenor since Dec 2021) and indirects took 50.5%, the least since Feb 2021. That's three tails out of three coupon sales this week, so the morning's term-premium thesis held all day.",
+        "Rates into the close (CNBC data, 2:03 PM CT): the 10Y was 5.06%, unchanged from late morning and ≈+2–3bp on the day after topping out at 5.10%. The 30Y eased to ≈5.46% from ≈5.50%. Jan 27 hike odds stayed ≈83%, so the Fed path didn't change. Wednesday's 1 PM CT FOMC minutes are the next catalyst.",
+        "Stocks, final hour (2:04 PM CT, not the official close): Nasdaq Comp −0.72% (−0.24% at 10 AM CT), S&P −0.39%, Dow −0.04%. Chips sold off further on the Jan 1 China export curbs, and the Russell 2000 was mixed. Reports of S&P 7,406.85 (−0.16%) are from earlier in the session.",
+        "Commodities: front-month COMEX gold was 3,563.5 (−39.6) at 12:05 PM CT, more than the ≈−0.4% midday read. Brent was ≈$89.9 (Mon settle $90.15). Silver readings conflict at ≈$42.2–42.8. There was no fresh print for copper or DXY; the midday DXY of ≈106.7 was a new high for the move.",
+        "Chicago: a third attempt to suspend the rules passed 49–1, and the council then narrowly passed the opposition's 2027 budget Tuesday afternoon, taking control from Johnson for the second year in a row. That averts the city's first shutdown, which would have left 30,000+ workers unpaid. The final tally and any veto aren't confirmed yet. The morning's 'shutdown risk' framing is now out of date, though veto and ratings risk remain."
+      ],
+      "simple": "Two things settled today. Chicago's city council passed a spending plan just before a midnight cutoff, so city workers keep getting paid and bond investors avoid a shock, although the mayor opposed the plan. In markets, the government's weak bond sale kept long-term borrowing costs near 5%, the highest in about a month. Chip stocks fell on new limits on sales to China. Gold slipped as the dollar strengthened, because a stronger dollar makes gold pricier for buyers who use other currencies.",
+      "sources": [
+        {
+          "name": "TokenPost (7Y bid-to-cover)",
+          "url": "https://www.tokenpost.com/news/investing/83718"
+        },
+        {
+          "name": "Tilt (7Y indirects)",
+          "url": "https://tilt.now/news/story/2026-12-29-us-7-year-note-indirect-bidders-drop-to-50-5-lowest-since-cxyop7oda97fx2h84dd0vs8w2"
+        },
+        {
+          "name": "Seeking Alpha",
+          "url": "https://seekingalpha.com/news/4687340-u-s-7-year-notes-draw-weakest-demand-in-years-at-final-2026-coupon-auction"
+        },
+        {
+          "name": "StockTitan live (CNBC data)",
+          "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-29-2026"
+        },
+        {
+          "name": "CME Group (gold)",
+          "url": "https://www.cmegroup.com/markets/metals/precious/gold/settlements"
+        },
+        {
+          "name": "Daily Herald (Chicago budget)",
+          "url": "https://www.dailyherald.com/2026/12/29/chicago-city-council-budget-shutdown/"
+        },
+        {
+          "name": "Profile News (gold/oil)",
+          "url": "https://www.profilenews.com/en/gold-and-oil-prices-december-29-2026/"
+        }
+      ]
+    },
+    {
       "at": "2026-12-29T18:16:39Z",
       "label": "Midday",
       "headline": "The 7Y auction tailed: $44B stopped at 4.985%, a ≈1.5bp tail over the when-issued yield, on a 2.30 bid-to-cover. That makes it three weak coupon sales in a row this week, with the 10Y holding ≈5.06–5.10% and the S&P −0.3% as chips sell off.",
@@ -477,5 +521,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-29T18:16:39Z"
+  "updatedAt": "2026-12-29T21:16:46Z"
 }
