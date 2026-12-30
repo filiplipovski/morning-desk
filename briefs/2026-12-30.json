@@ -11,54 +11,54 @@
     "Equities are fragile but not breaking. The S&P closed at 7,393.40 (−0.34%) and the Nasdaq at 24,936.33 (−0.6%), and the S&P and Dow flashed their first death crosses (50-day average below the 200-day) since April 2025. Futures are small green (S&P +0.1%, NDX +0.4%) as tech steadies after Alphabet's 'material' Gemini code theft and the $15.7B Broadcom-to-Oracle chip loan revived worries about circular AI financing.",
     "Chicago dodged a shutdown. The council passed a ≈$17.6B 2027 budget 27–23 over Mayor Johnson, without his head tax. The margin isn't veto-proof and Johnson hasn't committed either way, so veto and ratings risk lingers. Thursday's Treasury cash-clearing mandate is the plumbing story to watch at the turn."
   ],
-  "markets_asof": "≈12:15 PM CT. Index moves from AP 11:15 AM CT, with levels derived from Tue closes. 2Y/30Y are early-session reads.",
+  "markets_asof": "≈3:15 PM CT, after the cash close. Index closes from Business Upturn. Yields are the last confirmed reads (no closing print found). Commodities are late-session reads, not official settles.",
   "markets": [
     {
       "label": "S&P 500",
-      "value": "≈7,349",
-      "change": "−0.6%",
+      "value": "7,333.97",
+      "change": "−0.80%",
       "dir": "down",
-      "note": "AP 11:15 AM CT; level derived from Tue close 7,393.40"
+      "note": "Close; 3rd straight loss"
     },
     {
       "label": "Dow",
-      "value": "≈50,105",
-      "change": "−351 (−0.7%)",
+      "value": "50,000.68",
+      "change": "−0.90%",
       "dir": "down",
-      "note": "AP 11:15 AM CT"
+      "note": "Close"
     },
     {
       "label": "Nasdaq Comp",
-      "value": "≈24,787",
-      "change": "−0.6%",
+      "value": "24,739.44",
+      "change": "≈−0.8%",
       "dir": "down",
-      "note": "AP midday; level derived from Tue close"
+      "note": "Close"
     },
     {
       "label": "Russell 2000",
       "value": "2,686.33",
       "change": "—",
       "dir": "flat",
-      "note": "Tue close; intraday not available"
+      "note": "Tue close; Wed close not available"
     },
     {
       "label": "UST 2Y",
       "value": "≈4.87%",
       "change": "≈0bp",
       "dir": "flat",
-      "note": "Early-session read; no confirmed midday print"
+      "note": "Last confirmed read; edged lower after the minutes"
     },
     {
       "label": "UST 10Y",
-      "value": "5.05%",
-      "change": "−2bp",
+      "value": "≈5.05%",
+      "change": "≈−2bp",
       "dir": "down",
-      "note": "AP midday; was ≈5.08% early"
+      "note": "Last confirmed (AP); muted post-minutes dip"
     },
     {
       "label": "UST 30Y",
       "value": "≈5.47%",
-      "change": "≈+1bp",
+      "change": "≈0bp",
       "dir": "flat",
       "note": "Early-session read"
     },
@@ -67,56 +67,49 @@
       "value": "4.00–4.25%",
       "change": "—",
       "dir": "flat",
-      "note": "Jan 27 +25bp ≈85% (FedWatch)"
+      "note": "Jan 27 +25bp ≈85% pre-minutes (FedWatch)"
     },
     {
       "label": "WTI",
-      "value": "≈$77.1",
-      "change": "≈−2.3%",
+      "value": "≈$76.9",
+      "change": "−$2.04 (≈−2.6%)",
       "dir": "down",
-      "note": "TipRanks post-EIA; Tue settle $78.93"
+      "note": "Late read; Tue settle $78.93"
     },
     {
-      "label": "Brent",
-      "value": "$84.91",
-      "change": "−2.6%",
+      "label": "Brent (Mar)",
+      "value": "≈$87.3",
+      "change": "−$2.30 (≈−2.6%)",
       "dir": "down",
-      "note": "AP; Feb contract expires today (Mar ≈$86.8)"
+      "note": "Feb expired today"
     },
     {
       "label": "Gold (spot)",
-      "value": "≈$3,528",
-      "change": "−0.4%",
+      "value": "≈$3,530",
+      "change": "≈−0.3%",
       "dir": "down",
-      "note": "Kitco AM; near 5-week low"
+      "note": "Kitco; 5-week low; ≈−17% YTD"
     },
     {
       "label": "Silver (spot)",
-      "value": "≈$40.6",
-      "change": "−1.3%",
+      "value": "≈$40.9",
+      "change": "≈−0.7%",
       "dir": "down",
-      "note": "Kitco; USAGOLD shows $41.90"
+      "note": "Kitco; sources range to $42"
     },
     {
       "label": "Copper (COMEX)",
-      "value": "≈$5.44/lb",
-      "change": "+1.1%",
+      "value": "≈$5.47–5.50/lb",
+      "change": "≈+1.2%",
       "dir": "up",
-      "note": "Morning read; no fresh print"
+      "note": "Afternoon reads vary"
     },
     {
       "label": "Dollar index",
       "value": "≈106.9",
-      "change": "≈+0.1",
-      "dir": "up",
-      "note": "FinScans; multi-year high"
-    },
-    {
-      "label": "EIA crude",
-      "value": "+4.96M bbl",
-      "change": "vs −0.5M exp",
-      "dir": "up",
-      "note": "Wk to Dec 25; SPR −3.7M"
+      "change": "≈flat",
+      "dir": "flat",
+      "note": "Near 22-month high; slightly softer post-minutes"
     }
   ],
   "calendar": [
@@ -410,6 +403,53 @@
   "caveats": "WebFetch was blocked again (Yahoo, Invezz), so every figure comes from search summaries taken at different times. Futures levels conflict across sources (S&P from flat to +0.1%, NDX +0.2% to +0.4%). Gold's Tue level conflicts (Reuters/Jiji $3,540.74 vs Rio Times $3,606). Oil's −2.3% is an early Reuters read during the February Brent expiry. TIPS is a Dec 23 reading, and the MOVE level comes from a Substack. No consensus was found for EIA, claims or pending home sales, and the 17-week bill size is unconfirmed. No WSJ or NYT press digest for Dec 30 was indexed, so WSJ and NYT items come via secondary outlets and the Dec 29 NYT digest. The Tribune is paywalled, so the Chicago bucket uses WBEZ/WTTW, CME, the Chicago Fed and Zacks.",
   "updates": [
     {
+      "at": "2026-12-30T21:16:50Z",
+      "label": "Close",
+      "headline": "The FOMC minutes came in hawkish: 'almost all' officials see more hikes and a couple floated 50bp. But Treasuries barely reacted and yields drifted lower, while stocks closed out a third straight loss (S&P ≈−0.8% to ≈7,334, Dow ≈50,001).",
+      "points": [
+        "Minutes (Dec 8–9): 'almost all' participants see further hikes as likely appropriate, and most said progress to 2% has stalled (core PCE 3.3%). A couple said moves bigger than 25bp could be warranted, and per secondary reports some saw merit in 50bp in December. That's more hawkish than the morning setup, but the market had already priced it.",
+        "Rates: post-release coverage describes a muted reaction with yields edging lower and the dollar slightly softer. That's the opposite of the hawkish knee-jerk the morning note warned about. The last confirmed 10Y is ≈5.05% (vs ≈5.08% at the open), and no confirmed closing print for the 2Y or 30Y turned up, so treat those tiles as approximate. FedWatch was ≈85% for +25bp on Jan 27 before the release; we didn't find a post-minutes update.",
+        "Stocks (Business Upturn close): S&P 500 −0.80% to 7,333.97, Dow −0.90% to 50,000.68 (only just above 50k), Nasdaq Comp 24,739.44 (≈−0.8%). It's a third straight loss, and 24/7 Wall St. flagged 'death crosses' (the 50-day average falling below the 200-day) on both the S&P and the Dow. The S&P is still ≈+7% YTD with one session left.",
+        "Commodities: oil settled down ≈2% after EIA's +4.96M-bbl build, the largest since August; commercial stocks are 428.3M bbl, 1% above the 5-yr average. Late reads have WTI ≈$76.9 (−$2.04) and Brent ≈$87.3 (−$2.30). Brent is now the Mar contract, since Feb expired today. Gold is ≈$3,530 (Kitco), near a 5-week low and on track for a ≈17% annual loss (FXStreet). Silver ≈$40.9, copper ≈$5.47–5.50, DXY ≈106.9.",
+        "Tomorrow (Thu Dec 31): jobless claims 7:30 AM CT; SIFMA early bond close (≈1 PM CT); the Treasury cash-clearing mandate starts. Markets are closed Fri Jan 1. No new bank M&A or capital-markets headlines today."
+      ],
+      "simple": "The Fed's minutes are its detailed notes from the last meeting, and they showed nearly every policymaker expects to raise interest rates again, with a couple open to a bigger jump. Normally that would push bond yields (the interest rate a bond pays) up. Instead, traders had already bet on a January hike, so yields slipped slightly. Stocks fell anyway. For borrowers and banks, the message is that rates around 5% aren't coming down soon.",
+      "sources": [
+        {
+          "name": "Business Upturn",
+          "url": "https://businessupturn.com/usa/money/us-markets/us-stocks-fall-across-the-board-as-2026-draws-to-a-close/"
+        },
+        {
+          "name": "Nasdaq.com",
+          "url": "https://www.nasdaq.com/articles/fed-minutes-reveal-almost-all-participants-favor-further-rate-hikes"
+        },
+        {
+          "name": "Quartz",
+          "url": "https://qz.com/fed-minutes-december-quarter-point-hike-half-point-123026"
+        },
+        {
+          "name": "InvestingLive",
+          "url": "https://investinglive.com/central-banks/fed-minutes-almost-all-participants-see-further-rate-hikes-as-appropriate/"
+        },
+        {
+          "name": "MarketScreener",
+          "url": "https://www.marketscreener.com/news/us-treasury-late-day-levels-ce7959d8d08ff123"
+        },
+        {
+          "name": "EnergyNow",
+          "url": "https://energynow.com/2026/12/oil-prices-fall-more-than-2-as-surging-u-s-crude-inventories-outweigh-middle-eastern-supply-risks/"
+        },
+        {
+          "name": "Kitco",
+          "url": "https://www.kitco.com/news/article/2026-12-30/gold-falls-five-week-low-silver-approaches-40-investors-await-fed-minutes"
+        },
+        {
+          "name": "24/7 Wall St.",
+          "url": "https://247wallst.com/investing/2026/12/30/the-sp-500-and-the-dow-just-flashed-death-crosses-on-the-same-day/"
+        }
+      ]
+    },
+    {
       "at": "2026-12-30T18:16:48Z",
       "label": "Midday",
       "headline": "Stocks are on track for a third straight loss (S&P −0.6%, Dow −351) and EIA confirmed a surprise 5M-barrel crude build, but the 10Y has slipped back to 5.05% and January-hike odds are still ≈85% heading into the 1 PM CT minutes.",
@@ -491,5 +531,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-30T18:16:48Z"
+  "updatedAt": "2026-12-30T21:16:50Z"
 }
