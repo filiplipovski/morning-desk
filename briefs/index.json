@@ -1,6 +1,12 @@
 {
   "briefs": [
     {
+      "date": "2026-12-30",
+      "edition": "Morning edition",
+      "generatedAt": "2026-12-30T12:19:47Z",
+      "headline": "The 10Y is holding ≈5.08% after three tailing coupon sales, so today's 1 PM CT FOMC minutes decide whether the market builds on an 85%-priced January hike. Oil is cracking (Brent ≈$87, −2%), gold sits ≈$3,540 into its worst year since 2013, and the dollar is near a 22-month high."
+    },
+    {
       "date": "2026-12-29",
       "edition": "Morning edition",
       "generatedAt": "2026-12-29T12:17:38Z",
@@ -596,12 +602,6 @@
       "generatedAt": "2026-10-02T11:25:00Z",
       "headline": "Payrolls at 7:30 AM CT (+84–90K est.) decide whether October hike odds (~28–36%) come back, while a possible diesel and crude stock release has knocked Brent back under $100 and the 10Y sits near 5.24%.",
       "updatedAt": "2026-10-02T20:17:50Z"
-    },
-    {
-      "date": "2026-10-01",
-      "edition": "Evening edition · prep for Fri Oct 2",
-      "generatedAt": "2026-10-02T01:41:00Z",
-      "headline": "Soft August PCE cut October hike odds to about 35–38% and the 10-year faded from 5.34% to 5.24%, but December is priced near-certain; Friday's 7:30 AM CT payrolls (+90K est.) decides if October comes back."
     }
   ]
 }
