@@ -11,56 +11,56 @@
     "Equities are fragile but not breaking. The S&P closed at 7,393.40 (−0.34%) and the Nasdaq at 24,936.33 (−0.6%), and the S&P and Dow flashed their first death crosses (50-day average below the 200-day) since April 2025. Futures are small green (S&P +0.1%, NDX +0.4%) as tech steadies after Alphabet's 'material' Gemini code theft and the $15.7B Broadcom-to-Oracle chip loan revived worries about circular AI financing.",
     "Chicago dodged a shutdown. The council passed a ≈$17.6B 2027 budget 27–23 over Mayor Johnson, without his head tax. The margin isn't veto-proof and Johnson hasn't committed either way, so veto and ratings risk lingers. Thursday's Treasury cash-clearing mandate is the plumbing story to watch at the turn."
   ],
-  "markets_asof": "Pre-market ≈6:15 AM CT. Index closes are Tue final. Futures, yields, FX and oil are early-Wed reads. Gold and silver are overnight spot. Copper is the LME Tue close.",
+  "markets_asof": "≈9:15 AM CT. Index values are Tue closes with open direction in notes. Yields, metals, oil and FX are morning reads from the sources listed.",
   "markets": [
     {
       "label": "S&P 500",
       "value": "7,393.40",
-      "change": "−0.34%",
-      "dir": "down",
-      "note": "Tue close; futures ≈7,463.5 (+0.1%)"
+      "change": "≈flat",
+      "dir": "flat",
+      "note": "Tue close; fractionally lower at the open (Yahoo)"
     },
     {
       "label": "Dow",
       "value": "50,455.94",
-      "change": "≈−0.05%",
+      "change": "≈flat",
       "dir": "down",
-      "note": "Tue close; futures ≈flat"
+      "note": "Tue close; fractionally lower at the open"
     },
     {
       "label": "Nasdaq Comp",
       "value": "24,936.33",
-      "change": "−0.6%",
-      "dir": "down",
-      "note": "Tue close; NDX futures ≈28,127 (+0.4%)"
+      "change": "+0.2%",
+      "dir": "up",
+      "note": "Tue close; +0.2% shortly after the open"
     },
     {
       "label": "Russell 2000",
       "value": "2,686.33",
-      "change": "−0.2%",
-      "dir": "down",
-      "note": "Tue close"
+      "change": "—",
+      "dir": "flat",
+      "note": "Tue close; open not available"
     },
     {
       "label": "UST 2Y",
-      "value": "4.870%",
-      "change": "0bp",
+      "value": "≈4.87%",
+      "change": "≈0bp",
       "dir": "flat",
-      "note": "CNBC, early Wed"
+      "note": "Unmoved by the PMI miss"
     },
     {
       "label": "UST 10Y",
-      "value": "5.078%",
-      "change": "+1bp",
+      "value": "≈5.08%",
+      "change": "≈+1bp",
       "dir": "up",
-      "note": "CNBC, early Wed"
+      "note": "IG/Trading Economics; ≈4-week high"
     },
     {
       "label": "UST 30Y",
-      "value": "5.474%",
-      "change": "+1bp",
-      "dir": "up",
-      "note": "CNBC, early Wed"
+      "value": "≈5.46–5.50%",
+      "change": "—",
+      "dir": "flat",
+      "note": "Sources differ"
     },
     {
       "label": "Fed funds",
@@ -71,45 +71,52 @@
     },
     {
       "label": "WTI",
-      "value": "≈$77.1",
-      "change": "≈−2.3%",
+      "value": "≈$77.9",
+      "change": "≈−1.3%",
       "dir": "down",
-      "note": "Tue settle $78.93"
+      "note": "Invezz; Tue settle $78.93"
     },
     {
       "label": "Brent",
-      "value": "≈$87.4",
-      "change": "≈−2.3%",
+      "value": "≈$87.6",
+      "change": "≈−2%",
       "dir": "down",
-      "note": "Tue settle $89.37; Feb expiry today"
+      "note": "Fortune 8 AM ET; Feb expiry today"
     },
     {
       "label": "Gold (spot)",
-      "value": "≈$3,540",
-      "change": "−1.5% Tue",
+      "value": "≈$3,544",
+      "change": "−$45 d/d",
       "dir": "down",
-      "note": "Worst year since 2013, ≈−17% YTD"
+      "note": "Fortune 9:05 AM ET"
     },
     {
       "label": "Silver (spot)",
-      "value": "≈$41.25",
+      "value": "≈$40.8–41.1",
       "change": "—",
-      "dir": "flat",
-      "note": "Gold/silver ratio 86.2"
+      "dir": "down",
+      "note": "Fortune/Trading Economics"
     },
     {
-      "label": "Copper (LME)",
-      "value": "$11,875/t",
-      "change": "−1.08%",
-      "dir": "down",
-      "note": "Tue close; COMEX ≈$5.40/lb"
+      "label": "Copper (COMEX)",
+      "value": "≈$5.44/lb",
+      "change": "+1.1%",
+      "dir": "up",
+      "note": "Trading Economics"
     },
     {
       "label": "Dollar index",
       "value": "≈106.8",
       "change": "—",
-      "dir": "up",
-      "note": "Highest since Mar 2025; USD/JPY ≈162.4"
+      "dir": "flat",
+      "note": "Near 22-month high; Tue end 106.79"
+    },
+    {
+      "label": "Chicago PMI",
+      "value": "53.9",
+      "change": "−3.5 pts",
+      "dir": "down",
+      "note": "vs ≈56 consensus; 57.4 prior"
     }
   ],
   "calendar": [
@@ -401,5 +408,49 @@
     }
   ],
   "caveats": "WebFetch was blocked again (Yahoo, Invezz), so every figure comes from search summaries taken at different times. Futures levels conflict across sources (S&P from flat to +0.1%, NDX +0.2% to +0.4%). Gold's Tue level conflicts (Reuters/Jiji $3,540.74 vs Rio Times $3,606). Oil's −2.3% is an early Reuters read during the February Brent expiry. TIPS is a Dec 23 reading, and the MOVE level comes from a Substack. No consensus was found for EIA, claims or pending home sales, and the 17-week bill size is unconfirmed. No WSJ or NYT press digest for Dec 30 was indexed, so WSJ and NYT items come via secondary outlets and the Dec 29 NYT digest. The Tribune is paywalled, so the Chicago bucket uses WBEZ/WTTW, CME, the Chicago Fed and Zacks.",
-  "updates": []
+  "updates": [
+    {
+      "at": "2026-12-30T15:16:37Z",
+      "label": "Post-open",
+      "headline": "The Chicago PMI missed badly (53.9 vs ≈56 expected, from 57.4), but the bond market shrugged it off: the 10Y is still ≈5.08% and January-hike odds are still ≈85%, so the 1 PM CT minutes remain the only real catalyst.",
+      "points": [
+        "Chicago PMI (Dec): 53.9 vs a 56.0–56.6 consensus (sources differ) and 57.4 prior. That's a 3.5-point drop but still in expansion. The morning note's 'second strong print would back the hawks' setup didn't happen.",
+        "Rates barely moved: 10Y ≈5.08–5.09% (IG, Trading Economics), 2Y ≈4.87%, 30Y ≈5.46–5.50%. One wire had the 10Y briefly near 5.105% earlier in the session, but we couldn't confirm that. FedWatch is still ≈85% for a Jan 27 hike, so a regional miss didn't dent hike pricing.",
+        "Stocks opened quiet. Per Yahoo Finance's live blog, the Dow and S&P were fractionally lower and the Nasdaq Comp was +0.2% shortly after the bell. Exact opening levels weren't available, so the index tiles still show Tuesday's closes.",
+        "Commodities: Brent ≈$87.6 at 8 AM ET (Fortune; Trading Economics later showed ≈$86.5) and WTI ≈$77.9, both still sliding on API's 8.5M-bbl crude build, which would be the biggest since August. EIA confirms or refutes it at 9:30 AM CT. Gold ≈$3,544 (−$45 d/d, Fortune 9:05 ET), silver ≈$40.8–41.1, COMEX copper ≈$5.44 (+1.1%), DXY ≈106.8."
+      ],
+      "simple": "The Chicago PMI is a monthly survey of Midwest purchasing managers. Readings above 50 mean business is growing, and this one showed growth slowing more than economists expected. Normally weaker data would pull bond yields (the interest rate the government pays to borrow) down. They didn't move, because traders are focused on this afternoon's Fed meeting notes and still expect a rate hike in January, which keeps borrowing costs for mortgages and business loans high.",
+      "sources": [
+        {
+          "name": "Newsquawk",
+          "url": "https://www.newsquawk.com/headlines/us-chicago-pmi-dec-539-vs-exp-566-prev-574"
+        },
+        {
+          "name": "SquawkNews",
+          "url": "https://squawknews.com/news/1174030-us-chicago-pmi-actual-53-9-forecast-56-previous-57-4"
+        },
+        {
+          "name": "IG",
+          "url": "https://www.ig.com/uk/news/bond-yields-treasury-5-percent-fed-minutes-261230"
+        },
+        {
+          "name": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html"
+        },
+        {
+          "name": "Fortune (gold)",
+          "url": "https://fortune.com/article/current-price-of-gold-12-30-2026"
+        },
+        {
+          "name": "Fortune (oil)",
+          "url": "https://fortune.com/article/price-of-oil-12-30-2026/"
+        },
+        {
+          "name": "Invezz",
+          "url": "https://invezz.com/news/2026/12/30/oil-price-today-brent-wti-fall-api-crude-stock-build/"
+        }
+      ]
+    }
+  ],
+  "updatedAt": "2026-12-30T15:16:37Z"
 }
