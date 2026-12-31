@@ -1,6 +1,12 @@
 {
   "briefs": [
     {
+      "date": "2026-12-31",
+      "edition": "Morning edition",
+      "generatedAt": "2026-12-31T12:19:18Z",
+      "headline": "An NYT report that Trump is weighing new Iran strikes has oil up ≈5% and the 10Y at ≈5.14% (+8bp), on course for its first year-end above 5.1% since 2000. A surprise 15% tariff on refined copper, effective tomorrow, is repricing copper and miners into a thin, early-close final session."
+    },
+    {
       "date": "2026-12-30",
       "edition": "Morning edition",
       "generatedAt": "2026-12-30T12:19:47Z",
@@ -596,13 +602,6 @@
       "edition": "Weekend edition",
       "generatedAt": "2026-10-03T11:21:37Z",
       "headline": "A +29K payrolls miss pushed the Fed's next hike from October to December, but the 10Y still ended the week near 5.28%. That leaves next week's $119B of 3Y/10Y/30Y supply and Wednesday's FOMC minutes as the test of whether the long end can hold below Thursday's 5.344% high."
-    },
-    {
-      "date": "2026-10-02",
-      "edition": "Morning edition",
-      "generatedAt": "2026-10-02T11:25:00Z",
-      "headline": "Payrolls at 7:30 AM CT (+84–90K est.) decide whether October hike odds (~28–36%) come back, while a possible diesel and crude stock release has knocked Brent back under $100 and the 10Y sits near 5.24%.",
-      "updatedAt": "2026-10-02T20:17:50Z"
     }
   ]
 }
