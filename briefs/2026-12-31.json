@@ -11,105 +11,112 @@
     "Plumbing: SEC-mandated central clearing of eligible Treasury cash trades starts today (repo follows June 30, 2027). Bonds close early at 1 PM CT, CME equity futures at 4 PM CT, and everything is shut Jan 1. Expect choppy liquidity and outsized moves on small flows.",
     "Equities: futures are ≈−0.4% (Dow ≈−241) after a third straight loss (S&P 7,333.97, −0.8%; Russell −1.5%). The S&P is still ≈+7% YTD, and the Russell 2000 (+6.6% YTD through Wed) is the year's relative winner."
   ],
-  "markets_asof": "Pre-market ≈6:30 AM CT (Wed closes for indices)",
+  "markets_asof": "≈9:15 AM CT (index levels derived from Wed close × opening % change)",
   "markets": [
     {
       "label": "S&P 500",
-      "value": "7,333.97",
-      "change": "−0.80%",
+      "value": "≈7,316",
+      "change": "−0.24%",
       "dir": "down",
-      "note": "Wed close; futures ≈−0.4% pre-market"
+      "note": "Opening print 9:32 ET; ≈+7.1% YTD"
     },
     {
       "label": "Dow",
-      "value": "50,000.68",
-      "change": "−0.90%",
+      "value": "≈49,800",
+      "change": "−0.40%",
       "dir": "down",
-      "note": "Wed close; futures ≈−241 pts (−0.5%)"
+      "note": "Opening print 9:32 ET"
     },
     {
       "label": "Nasdaq Comp",
-      "value": "24,729.82",
-      "change": "−206.51 (−0.8%)",
+      "value": "≈24,673",
+      "change": "−0.23%",
       "dir": "down",
-      "note": "Wed close; NDX futures ≈−0.4%"
+      "note": "Opening print 9:32 ET"
     },
     {
       "label": "Russell 2000",
       "value": "2,645.17",
-      "change": "−41.16 (−1.5%)",
+      "change": "−1.5%",
       "dir": "down",
-      "note": "Wed close; +6.6% YTD"
+      "note": "Wed close; no post-open read found"
     },
     {
       "label": "UST 2Y",
-      "value": "≈4.81%",
-      "change": "≈+5bp",
+      "value": "≈4.95% (high)",
+      "change": "≈+11bp",
       "dir": "up",
-      "note": "CNBC early Thu; sources disagree on Wed close (4.84–4.87%)"
+      "note": "Investing.com intraday high vs ≈4.84% Wed close; sources vary"
     },
     {
       "label": "UST 10Y",
-      "value": "≈5.14%",
-      "change": "≈+8bp",
+      "value": "5.14%",
+      "change": "+8.4bp",
       "dir": "up",
-      "note": "CNBC early Thu (5.139%); 2025 year-end 4.18%"
+      "note": "CNBC 8:46 ET, from 5.056%"
     },
     {
       "label": "UST 30Y",
       "value": "≈5.56%",
       "change": "≈+8bp",
       "dir": "up",
-      "note": "CNBC early Thu (5.555%)"
+      "note": "11-week high (Investing.com)"
     },
     {
       "label": "Fed funds",
       "value": "4.00–4.25%",
       "change": "—",
       "dir": "flat",
-      "note": "Jan 27 +25bp ≈85% (FedWatch, post-minutes)"
+      "note": "Jan 27 +25bp ≈85% (no fresh FedWatch read)"
     },
     {
       "label": "WTI",
-      "value": "≈$79.9–80.7",
-      "change": "≈+4.5% to +5.7%",
+      "value": "≈$80–81",
+      "change": "≈+5–6%",
       "dir": "up",
-      "note": "Iran-strike report; prints vary by time"
+      "note": "Iran-strike report"
     },
     {
       "label": "Brent",
-      "value": "≈$87.9–89.0",
-      "change": "≈+4.2% to +5.6%",
+      "value": "$88.92",
+      "change": "≈+5–6%",
       "dir": "up",
-      "note": "≈+40% in 2026"
+      "note": "ICE Mar, 9:02 ET"
     },
     {
       "label": "Gold (spot)",
-      "value": "≈$3,568",
+      "value": "≈$3,559–3,590",
       "change": "≈+1%",
       "dir": "up",
-      "note": "Kitco 00:59 ET; ≈−17% YTD"
+      "note": "Trading Economics / Goldprice.com 9:24 ET"
     },
     {
       "label": "Silver (spot)",
-      "value": "≈$41.9–42.3",
-      "change": "≈+3.7%",
+      "value": "≈$41.9–43.0",
+      "change": "≈+3.5%",
       "dir": "up",
-      "note": "USA Today/Yahoo 6 AM ET; FXStreet later"
+      "note": "Sources vary"
+    },
+    {
+      "label": "Copper (COMEX)",
+      "value": "≈$6.28/lb",
+      "change": "≈+14.5%",
+      "dir": "up",
+      "note": "Pricing 15% tariff from Jan 1"
     },
     {
       "label": "Copper (LME)",
       "value": "$12,321/t",
       "change": "+2.6%",
       "dir": "up",
-      "note": "1000 GMT; spiked as much as +9% on US tariff"
+      "note": "1000 GMT; no later read"
     },
     {
       "label": "Dollar index",
       "value": "≈106.9",
       "change": "—",
       "dir": "flat",
-      "note": "Wed level; near 22-month high; no Thu read found"
+      "note": "Wed level; no Thu read found"
     }
   ],
   "calendar": [
@@ -387,5 +394,50 @@
     }
   ],
   "caveats": "WSJ, NYT and Tribune content comes from secondary coverage and press digests. WebFetch was blocked, so figures come from search-indexed reports rather than primary pages. Yield and oil levels are early-Thursday snapshots from thin holiday trading, and sources differ by several bp or ≈$1. The 2Y's Wednesday close is inconsistent across sources. No Thursday DXY, COMEX copper or PGM quote was found. The SpaceX–Tesla report dates from late Nov, and no deal has been announced. The SOFR options position is from early-to-mid December reporting.",
-  "updates": []
+  "updates": [
+    {
+      "at": "2026-12-31T15:16:36Z",
+      "label": "Post-open",
+      "headline": "Claims came in a touch soft of consensus at 188K and didn't dent the oil-driven selloff: stocks opened lower for a fourth straight day, the 10Y held ≈5.14%, and COMEX copper repriced ≈14% higher to bake in tomorrow's tariff.",
+      "points": [
+        "Jobless claims: 188K vs ≈190K expected (the morning calendar said 185K) and a revised 182K prior. The 4-week average is 186,250, and continuing claims of 1.637M are the lowest since 2023. Cyberattacks on several state UI systems make the print noisy: Mississippi reported zero, and CT and MD sent estimates.",
+        "Rates: the 10Y was 5.14% at 8:46 AM ET (+8.4bp from 5.056%, CNBC) and the 30Y ≈5.555–5.558%, an 11-week high. Investing.com has the 2Y touching ≈4.95%, which suggests the morning's 4.81% (+5bp) tile understated the front end. The curve is still bear-steepening, but the front end is rising too. No updated FedWatch read was found, so January odds stand at ≈85%.",
+        "Equities: at 9:32 AM ET the Dow was −0.40%, the S&P −0.24% and the Nasdaq −0.23%, a fourth straight loss with the S&P still ≈+7.1% YTD. Energy is the only sector meaningfully higher.",
+        "Commodities: Brent was $88.92 at 9:02 AM ET, and both benchmarks are ≈+5–6% on the day. COMEX copper is ≈$6.27–6.28/lb, ≈+14.5%, so the US contract is now trading at a tariff premium to LME (last $12,321/t, +2.6%). Gold is ≈$3,559–3,590, ≈+1%, and silver ≈$41.9–43.0, ≈+3.5%.",
+        "Still ahead: the 1 PM CT bond early close sets the year-end 10Y mark, and Investing.com frames it as the first year-end above 5% since 2001."
+      ],
+      "simple": "Weekly jobless claims count how many people newly filed for unemployment benefits. At 188,000 the number is still very low, so the job market looks tight and nothing stops the Fed from raising rates in January. The bigger story is copper. A US tax on imported copper starts tomorrow, so US copper futures jumped to price in that cost while the global price barely moved. That gap, called a spread, is exactly what metals traders arbitrage and hedge.",
+      "sources": [
+        {
+          "name": "Quartz",
+          "url": "https://qz.com/us-jobless-claims-188000-christmas-week-cyberattacks-123126"
+        },
+        {
+          "name": "investingLive",
+          "url": "https://investinglive.com/news/us-initial-jobless-claims-188k-vs-190k-estimate/"
+        },
+        {
+          "name": "Investing.com",
+          "url": "https://investing.com/news/forex-news/us-10year-yield-heads-for-1st-yearend-above-5-since-2001-on-fed-pivots-5108771"
+        },
+        {
+          "name": "mlq.ai (citing CNBC)",
+          "url": "https://mlq.ai/news/10-year-treasury-yield-holds-above-51-as-us-futures-slip-on-last-day/"
+        },
+        {
+          "name": "TokenPost",
+          "url": "https://www.tokenpost.com/news/investing/84770"
+        },
+        {
+          "name": "Trading Economics (copper)",
+          "url": "https://tradingeconomics.com/commodity/copper"
+        },
+        {
+          "name": "Goldprice.com",
+          "url": "https://www.goldprice.com/gold-price-today"
+        }
+      ]
+    }
+  ],
+  "updatedAt": "2026-12-31T15:16:36Z"
 }
