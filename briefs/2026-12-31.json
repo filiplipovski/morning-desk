@@ -11,112 +11,105 @@
     "Plumbing: SEC-mandated central clearing of eligible Treasury cash trades starts today (repo follows June 30, 2027). Bonds close early at 1 PM CT, CME equity futures at 4 PM CT, and everything is shut Jan 1. Expect choppy liquidity and outsized moves on small flows.",
     "Equities: futures are ≈−0.4% (Dow ≈−241) after a third straight loss (S&P 7,333.97, −0.8%; Russell −1.5%). The S&P is still ≈+7% YTD, and the Russell 2000 (+6.6% YTD through Wed) is the year's relative winner."
   ],
-  "markets_asof": "≈12:15 PM CT (equities as of 10:31 AM CT; some tiles carry earlier reads)",
+  "markets_asof": "Thu close, 3:00 PM CT (Treasuries: last reads before 1 PM CT early close)",
   "markets": [
     {
       "label": "S&P 500",
-      "value": "≈7,246",
-      "change": "−1.17%",
+      "value": "7,258.97",
+      "change": "−0.99%",
       "dir": "down",
-      "note": "11:31 AM ET; YTD ≈+5.75–6.7%"
+      "note": "Close; 2026 gain <6%"
     },
     {
       "label": "Dow",
-      "value": "≈49,362",
-      "change": "≈−1.2%",
+      "value": "49,489.55",
+      "change": "−0.95%",
       "dir": "down",
-      "note": "11:31 AM ET"
+      "note": "Close"
     },
     {
       "label": "Nasdaq Comp",
-      "value": "≈24,380",
-      "change": "−1.41%",
+      "value": "24,464.46",
+      "change": "−1.07%",
       "dir": "down",
-      "note": "11:31 AM ET"
+      "note": "Close"
     },
     {
       "label": "Russell 2000",
-      "value": "2,645.17",
-      "change": "−1.5%",
+      "value": "—",
+      "change": "—",
       "dir": "down",
-      "note": "Wed close; no midday read found"
+      "note": "No close found; −1.5% Wed to 2,645.17"
     },
     {
       "label": "UST 2Y",
-      "value": "4.969%",
-      "change": "+13bp",
+      "value": "≈4.96–4.97%",
+      "change": "≈+11–13bp",
       "dir": "up",
-      "note": "CNBC; front end leading"
+      "note": "Highest since May 2024; late read before 1 PM CT bond close"
     },
     {
       "label": "UST 10Y",
-      "value": "≈5.185%",
-      "change": "≈+12bp",
+      "value": "≈5.18–5.21%",
+      "change": "≈+12–14bp",
       "dir": "up",
-      "note": "CNBC/Fortune late morning"
+      "note": "Highest year-end since 1999"
     },
     {
       "label": "UST 30Y",
-      "value": "≈5.57%",
-      "change": "≈+9bp",
+      "value": "≈5.56–5.58%",
+      "change": "≈+9–11bp",
       "dir": "up",
-      "note": "CNBC"
+      "note": "Late intraday"
     },
     {
       "label": "Fed funds",
       "value": "4.00–4.25%",
       "change": "—",
       "dir": "flat",
-      "note": "Jan 27 +25bp ≈85% as of Dec 30; no fresh read"
+      "note": "Jan 27 hike ≈85%+ (no fresh FedWatch read)"
     },
     {
       "label": "WTI",
-      "value": "≈$80–81",
-      "change": "≈+5–6%",
+      "value": "$80.87",
+      "change": "+5.9%",
       "dir": "up",
-      "note": "Iran-strike report; no midday read found"
+      "note": "Settle; best year in 5"
     },
     {
       "label": "Brent",
-      "value": "$88.92",
-      "change": "≈+5–6%",
+      "value": "$90.33",
+      "change": "+7%",
       "dir": "up",
-      "note": "ICE Mar, 9:02 ET; no midday read found"
+      "note": "Settle"
     },
     {
-      "label": "Gold (spot)",
-      "value": "≈$3,560–3,570",
+      "label": "Gold (COMEX)",
+      "value": "$3,584.70",
       "change": "≈+1%",
       "dir": "up",
-      "note": "Worst year since 2013"
+      "note": "Settle; ≈−17% in 2026"
     },
     {
-      "label": "Silver (spot)",
-      "value": "≈$41.9–43.0",
-      "change": "≈+3.5%",
+      "label": "Silver (COMEX)",
+      "value": "$42.442",
+      "change": "—",
       "dir": "up",
-      "note": "Morning read; no midday read found"
+      "note": "Settle; ≈−39% in 2026, worst since 1981"
     },
     {
       "label": "Copper (COMEX)",
-      "value": "≈$6.23/lb",
-      "change": "≈+14%",
+      "value": "≈$6.03–6.28/lb",
+      "change": "≈+10–15%",
       "dir": "up",
-      "note": "Up as much as 19% intraday, a record"
-    },
-    {
-      "label": "Copper (LME)",
-      "value": "$12,321/t",
-      "change": "+2.6%",
-      "dir": "up",
-      "note": "1000 GMT; Bloomberg wrap cites up to $12,930 (+8%)"
+      "note": "Off +19% record intraday high; tariff Jan 1"
     },
     {
       "label": "Dollar index",
-      "value": "≈106.9",
+      "value": "≈107.06",
       "change": "—",
       "dir": "flat",
-      "note": "Wed level; no Thu read found"
+      "note": "≈+9% YTD"
     }
   ],
   "calendar": [
@@ -396,6 +389,57 @@
   "caveats": "WSJ, NYT and Tribune content comes from secondary coverage and press digests. WebFetch was blocked, so figures come from search-indexed reports rather than primary pages. Yield and oil levels are early-Thursday snapshots from thin holiday trading, and sources differ by several bp or ≈$1. The 2Y's Wednesday close is inconsistent across sources. No Thursday DXY, COMEX copper or PGM quote was found. The SpaceX–Tesla report dates from late Nov, and no deal has been announced. The SOFR options position is from early-to-mid December reporting.",
   "updates": [
     {
+      "at": "2026-12-31T21:16:45Z",
+      "label": "Close",
+      "headline": "2026 ended on a risk-off close. The S&P fell ≈1% for a fourth straight loss, the 10Y finished near 5.18–5.20% (its highest year-end since 1999), and crude settled +6–7% on the Iran-strike report, so the market goes into a three-day weekend pricing more Fed hikes.",
+      "points": [
+        "Equities (Business Upturn closing figures): the S&P closed at 7,258.97 (−0.99%), the Dow at 49,489.55 (−0.95%) and the Nasdaq at 24,464.46 (−1.07%). That trimmed the S&P's 2026 gain to under 6%, below the ≈7.1% in this morning's brief. The S&P had 4 straight down days and, by the morning-cited stat, posted the first Sep–Dec run of monthly losses since 1941. The selloff eased from the ≈−1.2% midday low.",
+        "Rates: the last intraday reads before the 1 PM CT bond close had the 10Y ≈5.18–5.21% (+11–14bp, FXEmpire 5.208%; Seeking Alpha calls it the third-largest Dec 31 move on record), the 2Y ≈4.96–4.97% (highest since May 2024) and the 30Y ≈5.56–5.58%. The midday bear-flattening read holds: 2s10s ≈21–24bp. No published FedWatch probability was found; the 2Y move implies January hike odds at or above the ≈85% cited this morning.",
+        "Oil settled sharply higher (CNBC): WTI $80.87 (+5.9%) and Brent $90.33 (+7%), giving crude its biggest annual gain in 5 years. The Iran decision is still pending, and nothing trades from today's close until CME Globex reopens Sunday evening, so expect gap risk.",
+        "Metals: COMEX gold settled at $3,584.70, ≈−17% for 2026 (the worst year since 2013 and a record annual dollar drop). Silver settled at $42.442, ≈−39% (the worst year since 1981). COMEX copper finished ≈+10–15% (March ≈$6.03/lb at 1:05 PM ET per StockTitan; Trading Economics shows ≈$6.28), giving back part of the record +19% intraday spike before the 15% tariff starts tomorrow. The DXY is ≈107.06, ≈+9% YTD on the ICE index.",
+        "Next: US markets are closed Fri Jan 1, and the next cash session is Mon Jan 4. Key dates are Dec payrolls (Jan 8), Dec CPI (Jan 13) and the FOMC (Jan 26–27). No bank M&A, IPO or capital-markets deal crossed today."
+      ],
+      "simple": "The year ended with investors bracing for higher interest rates. A possible new US strike on Iran pushed oil up about 6–7% in a single day, and expensive oil feeds into inflation (rising prices), so traders now expect the Fed to keep hiking. That sent the 10-year Treasury yield (the interest rate the government pays to borrow for 10 years, which drives mortgage rates) to its highest year-end level in 27 years, and it pushed stocks down. Gold and silver had their worst years in decades because high rates and a strong dollar make holding a metal that pays no interest less attractive.",
+      "sources": [
+        {
+          "name": "Business Upturn",
+          "url": "https://businessupturn.com/usa/money/us-markets/us-stocks-fall-on-final-session-of-2026-as-all-three-major-indices-close-lower/"
+        },
+        {
+          "name": "Dimsum Daily (AP)",
+          "url": "https://dimsumdaily.hk/sp-500-slides-for-fourth-day-on-wall-street-as-final-2026-session-cuts-annual-gain-to-less-than-6"
+        },
+        {
+          "name": "CNBC (oil)",
+          "url": "https://cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html"
+        },
+        {
+          "name": "Seeking Alpha",
+          "url": "https://seekingalpha.com/news/4687852-u-s-10-year-yield-is-on-pace-for-third-largest-dec-31-move-ever"
+        },
+        {
+          "name": "FXEmpire",
+          "url": "https://fxempire.com/forecasts/article/gold-news-gold-rally-defies-stronger-dollar-as-10-year-yield-tops-5-2-1657135"
+        },
+        {
+          "name": "Tilt (2Y)",
+          "url": "https://tilt.now/news/story/2026-12-31-us-2-year-treasury-yield-hits-4-96-highest-since-may-2024-dk19jwxlx36jgs4yptp5z2h3x"
+        },
+        {
+          "name": "Bloomingbit (gold/silver settles)",
+          "url": "https://en.bloomingbit.io/feed/news/127788"
+        },
+        {
+          "name": "FinanceFeeds (DXY)",
+          "url": "https://financefeeds.com/gold-price-today-2026-last-session-down-18/"
+        },
+        {
+          "name": "Trading Economics (copper)",
+          "url": "https://tradingeconomics.com/commodity/copper"
+        }
+      ]
+    },
+    {
       "at": "2026-12-31T18:16:57Z",
       "label": "Midday",
       "headline": "The selloff deepened into midday: the S&P is ≈−1.2% and the 2Y has jumped ≈13bp to ≈4.97%, so the front end is now leading. That turns this morning's 'bear steepening' into a bear flattening, as the market reads the Iran oil shock as more Fed hikes.",
@@ -478,5 +522,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-31T18:16:57Z"
+  "updatedAt": "2026-12-31T21:16:45Z"
 }
