@@ -11,105 +11,105 @@
     "Plumbing: SEC-mandated central clearing of eligible Treasury cash trades starts today (repo follows June 30, 2027). Bonds close early at 1 PM CT, CME equity futures at 4 PM CT, and everything is shut Jan 1. Expect choppy liquidity and outsized moves on small flows.",
     "Equities: futures are ≈−0.4% (Dow ≈−241) after a third straight loss (S&P 7,333.97, −0.8%; Russell −1.5%). The S&P is still ≈+7% YTD, and the Russell 2000 (+6.6% YTD through Wed) is the year's relative winner."
   ],
-  "markets_asof": "≈9:15 AM CT (index levels derived from Wed close × opening % change)",
+  "markets_asof": "≈12:15 PM CT (equities as of 10:31 AM CT; some tiles carry earlier reads)",
   "markets": [
     {
       "label": "S&P 500",
-      "value": "≈7,316",
-      "change": "−0.24%",
+      "value": "≈7,246",
+      "change": "−1.17%",
       "dir": "down",
-      "note": "Opening print 9:32 ET; ≈+7.1% YTD"
+      "note": "11:31 AM ET; YTD ≈+5.75–6.7%"
     },
     {
       "label": "Dow",
-      "value": "≈49,800",
-      "change": "−0.40%",
+      "value": "≈49,362",
+      "change": "≈−1.2%",
       "dir": "down",
-      "note": "Opening print 9:32 ET"
+      "note": "11:31 AM ET"
     },
     {
       "label": "Nasdaq Comp",
-      "value": "≈24,673",
-      "change": "−0.23%",
+      "value": "≈24,380",
+      "change": "−1.41%",
       "dir": "down",
-      "note": "Opening print 9:32 ET"
+      "note": "11:31 AM ET"
     },
     {
       "label": "Russell 2000",
       "value": "2,645.17",
       "change": "−1.5%",
       "dir": "down",
-      "note": "Wed close; no post-open read found"
+      "note": "Wed close; no midday read found"
     },
     {
       "label": "UST 2Y",
-      "value": "≈4.95% (high)",
-      "change": "≈+11bp",
+      "value": "4.969%",
+      "change": "+13bp",
       "dir": "up",
-      "note": "Investing.com intraday high vs ≈4.84% Wed close; sources vary"
+      "note": "CNBC; front end leading"
     },
     {
       "label": "UST 10Y",
-      "value": "5.14%",
-      "change": "+8.4bp",
+      "value": "≈5.185%",
+      "change": "≈+12bp",
       "dir": "up",
-      "note": "CNBC 8:46 ET, from 5.056%"
+      "note": "CNBC/Fortune late morning"
     },
     {
       "label": "UST 30Y",
-      "value": "≈5.56%",
-      "change": "≈+8bp",
+      "value": "≈5.57%",
+      "change": "≈+9bp",
       "dir": "up",
-      "note": "11-week high (Investing.com)"
+      "note": "CNBC"
     },
     {
       "label": "Fed funds",
       "value": "4.00–4.25%",
       "change": "—",
       "dir": "flat",
-      "note": "Jan 27 +25bp ≈85% (no fresh FedWatch read)"
+      "note": "Jan 27 +25bp ≈85% as of Dec 30; no fresh read"
     },
     {
       "label": "WTI",
       "value": "≈$80–81",
       "change": "≈+5–6%",
       "dir": "up",
-      "note": "Iran-strike report"
+      "note": "Iran-strike report; no midday read found"
     },
     {
       "label": "Brent",
       "value": "$88.92",
       "change": "≈+5–6%",
       "dir": "up",
-      "note": "ICE Mar, 9:02 ET"
+      "note": "ICE Mar, 9:02 ET; no midday read found"
     },
     {
       "label": "Gold (spot)",
-      "value": "≈$3,559–3,590",
+      "value": "≈$3,560–3,570",
       "change": "≈+1%",
       "dir": "up",
-      "note": "Trading Economics / Goldprice.com 9:24 ET"
+      "note": "Worst year since 2013"
     },
     {
       "label": "Silver (spot)",
       "value": "≈$41.9–43.0",
       "change": "≈+3.5%",
       "dir": "up",
-      "note": "Sources vary"
+      "note": "Morning read; no midday read found"
     },
     {
       "label": "Copper (COMEX)",
-      "value": "≈$6.28/lb",
-      "change": "≈+14.5%",
+      "value": "≈$6.23/lb",
+      "change": "≈+14%",
       "dir": "up",
-      "note": "Pricing 15% tariff from Jan 1"
+      "note": "Up as much as 19% intraday, a record"
     },
     {
       "label": "Copper (LME)",
       "value": "$12,321/t",
       "change": "+2.6%",
       "dir": "up",
-      "note": "1000 GMT; no later read"
+      "note": "1000 GMT; Bloomberg wrap cites up to $12,930 (+8%)"
     },
     {
       "label": "Dollar index",
@@ -396,6 +396,45 @@
   "caveats": "WSJ, NYT and Tribune content comes from secondary coverage and press digests. WebFetch was blocked, so figures come from search-indexed reports rather than primary pages. Yield and oil levels are early-Thursday snapshots from thin holiday trading, and sources differ by several bp or ≈$1. The 2Y's Wednesday close is inconsistent across sources. No Thursday DXY, COMEX copper or PGM quote was found. The SpaceX–Tesla report dates from late Nov, and no deal has been announced. The SOFR options position is from early-to-mid December reporting.",
   "updates": [
     {
+      "at": "2026-12-31T18:16:57Z",
+      "label": "Midday",
+      "headline": "The selloff deepened into midday: the S&P is ≈−1.2% and the 2Y has jumped ≈13bp to ≈4.97%, so the front end is now leading. That turns this morning's 'bear steepening' into a bear flattening, as the market reads the Iran oil shock as more Fed hikes.",
+      "points": [
+        "Rates (CNBC): the 2Y is 4.969% (+13bp), the 10Y ≈5.185% (+12bp+) and the 30Y ≈5.57% (+9bp+). The morning's bear-steepening call is now wrong: 2s rose more than 30s and 2s10s has narrowed to ≈21bp. Fortune frames a 10Y finish near 5.19% as the highest year-end since 1999, ahead of the 2000/2001 comparisons in the morning brief. The 1 PM CT bond early close sets the mark.",
+        "Equities (Motley Fool, 11:31 AM ET): the S&P is 7,246 (−1.17%), the Dow ≈49,362 (−1.2%) and the Nasdaq 24,380 (−1.41%), with ≈90% of S&P names lower early (CP24). The S&P's 2026 gain has shrunk to ≈5.75–6.7% from the ≈7.1% cited this morning. It's on track for a fourth straight daily loss and the longest monthly losing streak since 2011.",
+        "Copper: COMEX futures spiked as much as 19% intraday, the largest one-day percentage gain on record, and sit ≈+14% near $6.23/lb. LME is up only ≈2.6–8% depending on the print, so the US–London spread now prices most of tomorrow's 15% tariff. Freeport is +12.85% at $56.46 (10 AM ET), since its US sales are priced off COMEX monthly averages.",
+        "Gold is ≈$3,560–3,570 (≈+1%), still on course for its worst year since 2013. No fresh midday reads were found for WTI/Brent, silver, the DXY or the Russell 2000, so those tiles carry earlier levels. No fresh FedWatch read either; January hike odds were ≈85% as of Dec 30, and the 13bp 2Y jump suggests they have risen.",
+        "No bank M&A, IPO or capital-markets deal was announced today, as expected in year-end dead time."
+      ],
+      "simple": "Short-term Treasury yields (the interest the government pays on 2-year IOUs) jumped faster than long-term ones today. When that happens, called 'bear flattening', investors are betting the Fed will raise rates more because higher oil prices feed inflation. That makes borrowing more expensive and is why stocks are falling. For banks, rising short-term rates push up deposit costs, while a narrower gap to long-term rates squeezes what they earn on lending.",
+      "sources": [
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/31/treasury-yields-iran-war.html"
+        },
+        {
+          "name": "Fortune",
+          "url": "https://fortune.com/article/10-year-treasury-yield-highest-since-1999-mortgage-national-debt-interest"
+        },
+        {
+          "name": "Motley Fool (via Yahoo Finance)",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-midday-dec-31-173925812.html"
+        },
+        {
+          "name": "CP24",
+          "url": "https://www.cp24.com/news/money/2026/12/31/markets-dip-oil-prices-soar-and-us-treasury-yields-rise-to-close-out-a-turbulent-2026/"
+        },
+        {
+          "name": "Yahoo Finance (copper)",
+          "url": "https://finance.yahoo.com/markets/commodities/article/copper-prices-jump-after-trump-imposes-new-tariff-163444170.html"
+        },
+        {
+          "name": "Swissinfo / Bloomberg markets wrap",
+          "url": "https://www.swissinfo.ch/eng/oil-jumps-on-iran-report,-copper-surges-on-tariffs:-markets-wrap/92616744"
+        }
+      ]
+    },
+    {
       "at": "2026-12-31T15:16:36Z",
       "label": "Post-open",
       "headline": "Claims came in a touch soft of consensus at 188K and didn't dent the oil-driven selloff: stocks opened lower for a fourth straight day, the 10Y held ≈5.14%, and COMEX copper repriced ≈14% higher to bake in tomorrow's tariff.",
@@ -439,5 +478,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-31T15:16:36Z"
+  "updatedAt": "2026-12-31T18:16:57Z"
 }
