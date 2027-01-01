@@ -1,0 +1,384 @@
+{
+  "date": "2027-01-01",
+  "edition": "Morning edition",
+  "generatedAt": "2027-01-01T12:18:53Z",
+  "headline": "US markets are shut for New Year's Day, and 2027 opens with the 10Y at 5.21% (its first year-end above 5% since 2001), a January hike ≈85% priced and Brent above $90. Today the 15% refined-copper tariff takes effect, and Trump's overnight line that Iran strikes are 'not imminent' sets up a Sunday-night oil gap before a payrolls week.",
+  "summary": [
+    "Closed today: NYSE, Nasdaq and the bond market are shut, and CME Globex reopens Sunday evening CT. The first cash session is Mon Jan 4. Nothing in today's tiles will move until then.",
+    "Rates ended 2026 on a violent bear shift: the 2Y closed ≈4.98% (+15bp) and the 10Y 5.21% (+15bp; CNBC has 5.20%), with the 30Y ≈5.58–5.59%. 2s10s is ≈+23bp. The 10Y traded 3.92% to 5.36% during 2026 and finished ≈100bp higher than it started. January hike odds are ≈85–89%, and March ≈70%.",
+    "Iran: after Thursday's report that the White House is weighing new strikes (WTI settled $80.87, +5.9%; Brent $90.33, +7%), Trump told Axios no decision had been made and later said strikes are not imminent, while keeping the option open. If that holds through the weekend, crude could give back part of Thursday's spike when Globex opens, pulling the long end down with it. The IRGC claim of up to 7 ships set ablaze in Hormuz (Dec 30–31) is the upside risk.",
+    "Metals: the Section 232 15% tariff on refined copper is live today (30% in 2028). COMEX priced it in Thursday with a record +19% intraday spike and finished ≈+10–15%. Precious metals had a brutal 2026: gold −17% (worst since 2013), silver ≈−39–40% (worst on record per several outlets), platinum −29.5% and palladium −41%.",
+    "Equities: the S&P closed at 7,265.61 (−0.90%), up 6.1% for 2026, its weakest year since 2022, with four straight monthly losses. The Dow finished +3.0%, the Nasdaq ≈+5.4% and the Russell 2000 +5.6%. The CNBC strategist survey's average 2027 target is 8,423 (≈+16% from here).",
+    "Week ahead: ISM manufacturing and JOLTS (Tue), ADP plus Daly and Barkin (Wed), ISM services (Thu), then the December payrolls report Fri Jan 8, the last jobs print before the Jan 26–27 FOMC. Consensus is unusually split (+70K vs −6K)."
+  ],
+  "markets_asof": "Thu Dec 31 close (final 2026 session; US markets closed Jan 1). Treasuries: 1 PM CT early-close marks.",
+  "markets": [
+    {
+      "label": "S&P 500",
+      "value": "7,265.61",
+      "change": "−0.90%",
+      "dir": "down",
+      "note": "2026: +6.1%, weakest since 2022"
+    },
+    {
+      "label": "Dow",
+      "value": "49,520.78",
+      "change": "−0.88%",
+      "dir": "down",
+      "note": "2026: +3.0%"
+    },
+    {
+      "label": "Nasdaq Comp",
+      "value": "24,493.17",
+      "change": "−0.96%",
+      "dir": "down",
+      "note": "2026: ≈+5.4%"
+    },
+    {
+      "label": "Russell 2000",
+      "value": "2,621.44",
+      "change": "−0.9%",
+      "dir": "down",
+      "note": "2026: +5.6%"
+    },
+    {
+      "label": "UST 2Y",
+      "value": "4.98%",
+      "change": "+15bp",
+      "dir": "up",
+      "note": "Highest since mid-2024"
+    },
+    {
+      "label": "UST 10Y",
+      "value": "5.21%",
+      "change": "+15bp",
+      "dir": "up",
+      "note": "CNBC 5.20%; first year-end >5% since 2001"
+    },
+    {
+      "label": "UST 30Y",
+      "value": "≈5.58–5.59%",
+      "change": "≈+10bp",
+      "dir": "up",
+      "note": "Treasury 5.59%, CNBC 5.581%"
+    },
+    {
+      "label": "Fed funds",
+      "value": "4.00–4.25%",
+      "change": "—",
+      "dir": "flat",
+      "note": "Jan 27 hike ≈85–89%; Mar ≈70%"
+    },
+    {
+      "label": "WTI",
+      "value": "$80.87",
+      "change": "+5.9%",
+      "dir": "up",
+      "note": "Settle; Iran strike report"
+    },
+    {
+      "label": "Brent",
+      "value": "$90.33",
+      "change": "+7%",
+      "dir": "up",
+      "note": "Settle"
+    },
+    {
+      "label": "Gold (COMEX)",
+      "value": "$3,584.70",
+      "change": "≈+1%",
+      "dir": "up",
+      "note": "Settle; 2026 −17%"
+    },
+    {
+      "label": "Silver (COMEX)",
+      "value": "$42.44",
+      "change": "≈+4%",
+      "dir": "up",
+      "note": "Settle; 2026 ≈−39%"
+    },
+    {
+      "label": "Copper (COMEX)",
+      "value": "≈$6.03–6.28/lb",
+      "change": "≈+10–15%",
+      "dir": "up",
+      "note": "Record +19% intraday; tariff live Jan 1"
+    },
+    {
+      "label": "Dollar index",
+      "value": "≈107.06",
+      "change": "—",
+      "dir": "flat",
+      "note": "2026 ≈+9%, best since 2015"
+    }
+  ],
+  "calendar": [
+    {
+      "time": "All day (Fri)",
+      "event": "US stock and bond markets closed (New Year's Day)",
+      "consensus": "—",
+      "prior": "—",
+      "why": "No price discovery until CME Globex reopens Sunday evening. Any Iran or Hormuz headline lands as a gap in oil, Treasury futures and gold."
+    },
+    {
+      "time": "12:01 AM (Fri)",
+      "event": "15% Section 232 tariff on refined copper imports takes effect",
+      "consensus": "—",
+      "prior": "Untaxed",
+      "why": "The COMEX premium over LME should now settle near the tariff cost. How quickly it converges is the metals-desk trade to watch Monday."
+    },
+    {
+      "time": "Sun evening",
+      "event": "CME Globex reopens (equity, rates, energy, metals futures)",
+      "consensus": "—",
+      "prior": "—",
+      "why": "The first chance to trade Trump's 'strikes not imminent' comments against Thursday's +6–7% crude move and the +15bp Treasury selloff."
+    },
+    {
+      "time": "Mon 9:00 AM",
+      "event": "S&P Global US manufacturing PMI (final Dec); construction spending",
+      "consensus": "—",
+      "prior": "—",
+      "why": "A light start, so Monday trades on positioning and oil."
+    },
+    {
+      "time": "Tue 9:00 AM",
+      "event": "ISM manufacturing (Dec); JOLTS job openings (Nov)",
+      "consensus": "ISM 55.1; JOLTS 7.75M",
+      "prior": "ISM 55.4; JOLTS 7.739M",
+      "why": "ISM in the mid-50s is hot for a Fed that's hiking. Watch the prices-paid index after the oil spike."
+    },
+    {
+      "time": "Wed",
+      "event": "ADP employment; S&P services PMI; Fed's Daly and Barkin speak",
+      "consensus": "—",
+      "prior": "—",
+      "why": "Daly is a 2027 FOMC voter. Any pushback on a January hike would dent the ≈85% pricing."
+    },
+    {
+      "time": "Thu 7:30 / 9:00 AM",
+      "event": "Jobless claims, trade balance; ISM services, factory orders",
+      "consensus": "ISM services 55.8",
+      "prior": "ISM services 55.3; claims 188K",
+      "why": "The services prices index is the inflation read the Fed watches most before payrolls."
+    },
+    {
+      "time": "Fri Jan 8 7:30 AM",
+      "event": "December nonfarm payrolls and unemployment rate",
+      "consensus": "+70K / −6K (sources differ); UR 4.0–4.1%",
+      "prior": "November payrolls fell; UR 4.0%",
+      "why": "The last jobs report before the Jan 26–27 FOMC. A second negative print would challenge the ≈85% hike pricing, and a firm one locks it in."
+    },
+    {
+      "time": "Jan 13 / Jan 26–27",
+      "event": "December CPI / FOMC decision (Jan 27)",
+      "consensus": "—",
+      "prior": "Fed funds 4.00–4.25%",
+      "why": "The two events that settle whether the Fed hikes a second time in a row. Markets price ≈85–89% for January and ≈70% for March."
+    }
+  ],
+  "desk": {
+    "rates": [
+      {
+        "title": "10Y closes 2026 at 5.21%, first year-end above 5% since 2001",
+        "body": "The 10Y jumped ≈15bp on the final session to 5.21% (CNBC: 5.20%), after trading between 3.92% (early 2026) and 5.36% (October, a 24-year high). It finished ≈100bp higher on the year as oil and a hiking Fed pushed up both inflation compensation and term premium.",
+        "simple": "The 10-year Treasury yield is what the US government pays to borrow for 10 years, and it sets the floor for mortgage and corporate loan rates. It rose about a full percentage point in 2026 because investors want more compensation for inflation risk (expensive oil) and for the Fed raising rates. For banks, it means older low-rate bonds on their books are worth less, though new loans earn more.",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/31/treasury-yields-iran-war.html"
+      },
+      {
+        "title": "Front end leads: 2Y +15bp to 4.98%, 2s10s ≈+23bp",
+        "body": "The 2Y closed ≈4.98% (+15bp), roughly matching the 10Y move, so the Dec 31 selloff was a parallel shift rather than the steepening flagged Thursday morning. 2s10s is ≈+23bp and 2s30s ≈+61bp. A 2Y at ≈75bp above the 4.00–4.25% funds range prices roughly three more hikes.",
+        "simple": "The 2-year yield tracks where traders think the Fed's policy rate is heading over the next two years. When it jumps, the market expects more rate hikes. Short and long yields rose about equally, which says the oil shock was read as both a Fed story and an inflation story.",
+        "source": "Advisor Perspectives",
+        "url": "https://www.advisorperspectives.com/dshort/updates/2026/12/31/treasury-yields-snapshot-december-31-2026"
+      },
+      {
+        "title": "Fed path: January hike ≈85–89% priced, March ≈70%",
+        "body": "The Fed took rates to 4.00–4.25% on Dec 9 and signaled two more hikes in 2027. Fed-funds futures price a Jan 27 hike at ≈85% (CNBC, Dec 29), and a later note has ≈89%, with March at ≈70%. J.P. Morgan's outlook calls for hikes in January and March.",
+        "simple": "Fed-funds futures are contracts on CME that let traders bet on the Fed's future interest rate, and their prices convert into odds. The market sees a January rate increase as very likely. Higher Fed rates mean higher credit-card, auto-loan and business-loan rates, and for banks they push up what depositors demand.",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/29/treasury-yields-holiday-week.html"
+      }
+    ],
+    "derivatives": [
+      {
+        "title": "Treasury cash clearing mandate is live; CME Securities Clearing is in the game",
+        "body": "The SEC's central-clearing requirement for eligible cash Treasury trades took effect Dec 31 (repo follows June 30, 2027). CME launched CME Securities Clearing on Dec 7 to compete with DTCC's FICC, with the first trade between Buckler Securities and ASL Capital Markets.",
+        "simple": "Central clearing means a clearinghouse steps between buyer and seller and guarantees the trade, collecting margin (collateral) from both sides. It lowers the risk that one failing dealer knocks over others, but it adds costs. CME wants this business so clients can offset Treasury bond positions against Treasury futures and post less collateral in total.",
+        "source": "CME Group (investor relations)",
+        "url": "https://cmegroupinc.gcs-web.com/press-releases2"
+      },
+      {
+        "title": "Record Eris SOFR swap futures open interest",
+        "body": "Eris SOFR swap futures hit record open interest of 1,014,283 contracts (≈$100B notional) on Dec 11, up from a 707K record in March. Options on the 2Y, 5Y and 10Y contracts listed on CBOT in June.",
+        "simple": "A swap is a contract to exchange a fixed interest rate for a floating one. Swap futures put that trade on an exchange, so a clearinghouse guarantees it instead of two banks dealing privately. Open interest (contracts still outstanding) at a record shows more hedgers moving rate risk onto CME, which is exactly the rates-derivatives business CME Fellows learn about.",
+        "source": "CME Group (investor relations)",
+        "url": "https://investor.cmegroup.com/news-releases/news-release-details/cme-group-reports-record-open-interest-and-single-day-volume"
+      },
+      {
+        "title": "CME volume running at records; rates complex leads",
+        "body": "CME posted a record November ADV of 39.5M contracts (+19% YoY). October ADV was 30M, with interest-rate ADV up to 14.8M from 11.6M a year earlier and SOFR futures and options +5% to 4.9M. December and full-year 2026 volume is usually published in the first days of January.",
+        "simple": "ADV (average daily volume) is how many contracts trade per day. Volatile rates, oil and metals in 2026 sent hedgers and speculators to futures, which lifts CME's fee revenue. Watch the full-year release next week: rates volume is the core of CME's earnings.",
+        "source": "Trading & Investment News",
+        "url": "https://www.tradingandinvestmentnews.co.uk/cme-group-volume-october/"
+      },
+      {
+        "title": "COMEX copper's record day is a lesson in tariff pricing",
+        "body": "COMEX copper futures rose as much as 19% intraday Thursday, a record one-day gain, and closed ≈+10–15%. LME rose only ≈2.6–5%, so the US–London spread absorbed most of the 15% tariff. Before the proclamation, the spread had narrowed to ≈$310/t from >$3,000/t in July 2025.",
+        "simple": "COMEX (owned by CME) and the London Metal Exchange trade the same metal, but US copper now pays a 15% import tax, so the US price has to sit higher. Traders who hold metal in the right place, or hedge one exchange against the other, profit from the gap. The record move shows how fast futures reprice a policy shock.",
+        "source": "Crux Investor",
+        "url": "https://www.cruxinvestor.com/posts/tariff-arbitrage-collapse-strands-us-copper-lifting-ex-us-pricing"
+      }
+    ],
+    "metals": [
+      {
+        "title": "Refined-copper tariff takes effect today",
+        "body": "The 15% Section 232 tariff on refined copper runs through Dec 31, 2027 and then doubles to 30% in 2028. Ores, concentrates and scrap are exempt. Only two US smelters exist (Freeport's and Rio Tinto's Kennecott), so domestic refiners gain pricing power while US fabricators pay more.",
+        "simple": "A tariff is a tax on imports. Making imported refined copper 15% pricier lets US producers charge more, but anyone building wiring, housing or data centers in the US pays that cost. Leaving raw ore untaxed pushes companies to do the refining in the US.",
+        "source": "Quartz",
+        "url": "https://qz.com/copper-jumps-us-tariff-refined-copper-imports-123126"
+      },
+      {
+        "title": "Gold's worst year since 2013",
+        "body": "Gold fell ≈17% in 2026, its largest annual drop since 2013, closing near $3,578 spot and $3,584.70 COMEX. A 10Y near 5.2%, a Fed that hiked and a DXY up ≈9% (best since 2015) all raised the cost of holding a metal with no yield.",
+        "simple": "Gold pays no interest, so when safe bonds pay 5%, holding gold costs you that forgone income. A stronger dollar also makes gold more expensive for foreign buyers. Both pressures peaked in 2026, which is why gold fell even through a Middle East war.",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/31/gold-heads-for-worst-year-since-2013-as-rate-hikes-dim-its-shine.html"
+      },
+      {
+        "title": "Silver, platinum and palladium: historic annual losses",
+        "body": "Silver closed ≈$42.28 spot (+4.4% on the day) but ≈−39–40% for 2026, roughly two-thirds below its record high. Platinum fell 29.5% to $1,452.45 and palladium 41% to $954.77, the worst years for both since 2008.",
+        "simple": "These metals are part investment and part industrial (solar panels, catalytic converters). Higher rates hit the investment side, and a strong dollar plus slowing industry hit demand. Thursday's bounce was a thin year-end short-covering move and doesn't change the trend.",
+        "source": "Longbridge",
+        "url": "https://longbridge.com/en/news/310219609"
+      }
+    ]
+  },
+  "banking": [
+    {
+      "title": "Northrim closes PBCO acquisition on or about Jan 1",
+      "body": "Alaska's Northrim BanCorp got final regulatory approvals Dec 21 and expects to close its merger with PBCO on or about Jan 1, 2027, one of several small-bank deals timed to the calendar turn.",
+      "simple": "Banks often close mergers on Jan 1 so the combined books start cleanly with the new fiscal year. Small-bank consolidation is steady because compliance and technology costs favor scale. Commercial-banking recruits should know that most deals are this size, not megamergers.",
+      "source": "SEC filing (Northrim 8-K)",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001163370/000116337026000038/nrim-20261221.htm"
+    },
+    {
+      "title": "Citizens Bank and Enterprise Bank (SC) in $1.7B community-bank combination",
+      "body": "Two century-old South Carolina banks agreed in December to a $1.7B community-bank combination, creating a 39-location bank, with closing expected in the first half of 2027.",
+      "simple": "Two similar-sized local lenders are merging to spread fixed costs and lend more per customer. Bigger balance sheets let them make larger commercial loans. Shareholders usually get stock in the combined bank rather than cash.",
+      "source": "Dealroom",
+      "url": "https://app.dealroom.co/news/note/two-century-old-sc-banks-to-merge-in-1-7b-community-bank-deal"
+    },
+    {
+      "title": "M&F–Optus merger creates largest Black-owned US bank",
+      "body": "The M&F (NC) and Optus (SC) combination, announced Dec 1, creates the largest Black-owned bank in the country at ≈$1.3B in assets.",
+      "simple": "Minority depository institutions focus on lending in underserved communities. Scale helps them absorb compliance costs and compete for deposits when rates are high. The deal is a reminder that mission-driven banks face the same margin pressure as everyone else.",
+      "source": "NPR",
+      "url": "https://www.npr.org/2026/12/21/nx-s1-6065224/merger-of-two-banks-creates-largest-black-owned-bank-in-the-u-s"
+    },
+    {
+      "title": "Pioneer Bancorp to acquire Champlain Bank",
+      "body": "Pioneer Bancorp (NY) signed a definitive agreement Dec 9 to buy Champlain Bank Corp, folding Champlain National Bank into Pioneer Bank, N.A.",
+      "simple": "An upstate New York lender is buying a smaller neighbor to add branches and deposits. With deposit costs climbing as the Fed hikes, cheap local deposits are a key prize in bank M&A.",
+      "source": "SEC filing (Pioneer 8-K)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1769663/000110465926136118/pbfs-20261209x8k.htm"
+    }
+  ],
+  "sources": {
+    "cnbc": [
+      {
+        "title": "10Y jumps to 5.2% to end 2026 on Iran oil report",
+        "body": "The 10Y rose >14bp on Dec 31 to 5.20%, its first annual close above 5% since 2001, as crude rallied on the report of possible US strikes on Iran.",
+        "simple": "Treasury yields (the government's borrowing rates) jumped on the last day of the year because an oil spike raises inflation risk. The year-end close above 5% is the highest in a generation and feeds directly into mortgage rates.",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/31/treasury-yields-iran-war.html"
+      },
+      {
+        "title": "Stocks end 2026 on a 4-day losing streak; S&P up 6%",
+        "body": "The S&P finished 2026 +6.1% at 7,265.61 after four straight daily losses and four straight monthly losses (Sep–Dec). The Dow was +3% and the Nasdaq ≈+5.4%.",
+        "simple": "Stocks still rose in 2026, but less than in the past three years, because higher interest rates make future company profits worth less today. The late-year slide came as the Fed restarted rate hikes.",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/30/stock-market-today-live-updates.html"
+      },
+      {
+        "title": "Strategists see an AI-led rebound in 2027",
+        "body": "CNBC's 13-strategist survey has an average 2027 S&P target of 8,423 and a median of 8,550. Deutsche Bank's Binky Chadha is highest at 9,000.",
+        "simple": "Wall Street strategists expect stocks to rise about 16% next year, mostly on AI-related earnings. Their forecasts were far too high for 2026, so read these as sentiment rather than a prediction.",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/15/sp-500-2027-wall-street-strategist-survey-ai-outlook.html"
+      },
+      {
+        "title": "Energy outlook 2027: Hormuz and Russian refining",
+        "body": "CNBC flags Strait of Hormuz shipping risk (higher tanker rates) and Russian refinery disruptions (tight diesel) as the top 2027 energy themes. EIA data show Hormuz flows fell from 21.6M b/d in Q4 2025 to 5.1M b/d in Q2 2026.",
+        "simple": "Much of the world's oil normally passes through the narrow Strait of Hormuz, and the war has choked those flows. That keeps fuel prices high and is a big part of why inflation, and therefore interest rates, stayed elevated.",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/31/energy-investing-outlook-for-2027-four-themes-to-watch.html"
+      }
+    ],
+    "wsj": [
+      {
+        "title": "Bitcoin in 'crisis mode' after losing about half its value",
+        "body": "WSJ covers Bitcoin's 2026 collapse. Other trackers put the loss at ≈43–45%, its first back-to-back annual declines, as the dollar rallied ≈9%.",
+        "simple": "Bitcoin behaves like a high-risk asset that does badly when interest rates rise and the dollar strengthens. Its slump shows how tight money drained speculative markets in 2026.",
+        "source": "WSJ (via The Big Picture New Year's Day reads)",
+        "url": "https://ritholtz.com/2027/01/10-new-years-day-reads-8"
+      }
+    ],
+    "tribune": [
+      {
+        "title": "Chicago Business Barometer slides to 53.9",
+        "body": "The Chicago PMI fell to 53.9 in December from 57.4, missing the 56.0 consensus but staying in expansion for a fourth month.",
+        "simple": "This survey asks Chicago-area purchasing managers whether business is improving. Above 50 means growth, so the region is still expanding but losing momentum as rates rise.",
+        "source": "e8 Markets",
+        "url": "https://blog.e8markets.com/article/chicago-business-activity-cools-as-traders-reassess-us-growth"
+      },
+      {
+        "title": "CME Group: record November volume, new securities clearinghouse",
+        "body": "Chicago-based CME posted record November ADV of 39.5M contracts (+19% YoY) and opened CME Securities Clearing on Dec 7 ahead of the Treasury clearing mandate.",
+        "simple": "Chicago's biggest financial company is having a record year because volatile markets drive hedging. Its new clearing business puts it in direct competition with Wall Street's incumbent, DTCC.",
+        "source": "CME Group (investor relations)",
+        "url": "https://cmegroupinc.gcs-web.com/press-releases2"
+      },
+      {
+        "title": "New Illinois laws hit employers Jan 1",
+        "body": "Of 200+ new Illinois laws, business-relevant ones from today include all-in price advertising (HB 228), paid jury duty at employers with >25 staff, a non-compete pay floor of $80K ($47.5K for non-solicits) and 72-hour incident reporting for AI companies (SB 315).",
+        "simple": "Illinois businesses must now show the full price, including mandatory fees, in ads, and pay workers on jury duty. Non-competes can't be used for anyone earning under $80K. These raise compliance costs for Chicago employers, including banks.",
+        "source": "WGN-TV",
+        "url": "https://wgntv.com/news/illinois/10-new-illinois-laws-to-know-that-take-effect-on-jan-1-2027/"
+      }
+    ],
+    "nyt": [
+      {
+        "title": "Trump weighing renewed strikes on Iran; no decision yet",
+        "body": "NYT reported the White House is seriously weighing major new strikes, driven by continued Hormuz shipping attacks and Iran's silence on talks, with advisers split. Trump later told Axios no decision had been made and said strikes are not imminent.",
+        "simple": "A report that the US might bomb Iran again sent oil up about 6–7% in one day because traders feared more supply disruption. Trump's later comments cooled that, so oil could fall back when markets reopen, unless something happens over the weekend.",
+        "source": "The Week (reporting on NYT and Axios)",
+        "url": "https://www.theweek.in/news/middle-east/2027/01/01/trump-says-fresh-strikes-on-iran-are-not-imminent-but-keeps-military-option-open.html"
+      },
+      {
+        "title": "Oil jumps as Trump says no decision on Iran",
+        "body": "Brent rose as much as 7% to >$90 on Dec 31 after the NYT report. The IRGC claimed up to 7 vessels were set ablaze in Hormuz Dec 30–31, and the House had voted 213–208 on Dec 10 to direct withdrawal from hostilities.",
+        "simple": "Oil prices react to any hint that shipping through the Persian Gulf could get worse. Congress is split on the war, which adds policy uncertainty on top of the military risk.",
+        "source": "Forbes (following NYT report)",
+        "url": "https://www.forbes.com/sites/zacharyfolk/2026/12/31/oil-prices-jump-as-trump-says-he-hasnt-made-decision-on-further-strikes-in-iran/"
+      }
+    ]
+  },
+  "talking_points": [
+    {
+      "topic": "Copper tariff day one: COMEX vs LME",
+      "point": "From today COMEX copper carries a 15% tariff premium (30% in 2028). Thursday's record +19% intraday COMEX spike against a ≈3–5% LME move shows the spread doing the repricing. Ask a metals trader how they'd trade convergence: will the COMEX–LME spread settle near 15%, or overshoot while US inventories built before the tariff get drawn down? Only two US smelters exist, which is why ores and concentrates are exempt."
+    },
+    {
+      "topic": "5.21% 10Y with 2s10s at +23bp",
+      "point": "The Dec 31 selloff was parallel (2Y and 10Y both +15bp), so the market is pricing both more Fed hikes (≈85–89% for January, ≈70% March) and a higher long-end premium. Good question for a rates desk: if Iran de-escalates and crude fades from $80, does the long end rally more than the front end (bull flattening), or does a hot ISM or payrolls keep the 2Y pinned near 5%?"
+    },
+    {
+      "topic": "Treasury clearing and CME's bid for FICC's turf",
+      "point": "The cash Treasury clearing mandate is live (repo June 30, 2027), and CME Securities Clearing opened Dec 7. CME's pitch is cross-margining cash Treasuries against its Treasury and SOFR futures, where rates ADV hit 14.8M in October and Eris SOFR swap futures OI reached a record ≈$100B. Ask how margin offsets change basis-trade economics for hedge funds and dealer balance sheets."
+    }
+  ],
+  "caveats": "Markets are closed Jan 1, so all tiles are Dec 31 closes. This brief uses AP and Reuters-based closes (S&P 7,265.61, Dow 49,520.78, Nasdaq 24,493.17); yesterday's Close update used a Business Upturn print of 7,258.97, so treat those earlier index levels as superseded. The 30Y, copper and DXY year-end levels differ across sources by a few bp or cents. WSJ, NYT and Tribune were not directly accessible (WebFetch blocked), so those buckets rely on secondary coverage named in each story. Payrolls consensus is split across calendars. The CME Eris OI record date is inferred as Dec 2026. No Sunday futures yet.",
+  "updates": []
+}
