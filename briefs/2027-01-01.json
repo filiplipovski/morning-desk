@@ -11,7 +11,7 @@
     "Equities: the S&P closed at 7,265.61 (−0.90%), up 6.1% for 2026, its weakest year since 2022, with four straight monthly losses. The Dow finished +3.0%, the Nasdaq ≈+5.4% and the Russell 2000 +5.6%. The CNBC strategist survey's average 2027 target is 8,423 (≈+16% from here).",
     "Week ahead: ISM manufacturing and JOLTS (Tue), ADP plus Daly and Barkin (Wed), ISM services (Thu), then the December payrolls report Fri Jan 8, the last jobs print before the Jan 26–27 FOMC. Consensus is unusually split (+70K vs −6K)."
   ],
-  "markets_asof": "Thu Dec 31 close (markets closed Jan 1; no trading until Globex reopens Sun evening). Checked 9:15 AM CT.",
+  "markets_asof": "Thu Dec 31 close (markets closed Jan 1; Globex reopens Sun evening). Checked 12:15 PM CT.",
   "markets": [
     {
       "label": "S&P 500",
@@ -382,6 +382,33 @@
   "caveats": "Markets are closed Jan 1, so all tiles are Dec 31 closes. This brief uses AP and Reuters-based closes (S&P 7,265.61, Dow 49,520.78, Nasdaq 24,493.17); yesterday's Close update used a Business Upturn print of 7,258.97, so treat those earlier index levels as superseded. The 30Y, copper and DXY year-end levels differ across sources by a few bp or cents. WSJ, NYT and Tribune were not directly accessible (WebFetch blocked), so those buckets rely on secondary coverage named in each story. Payrolls consensus is split across calendars. The CME Eris OI record date is inferred as Dec 2026. No Sunday futures yet.",
   "updates": [
     {
+      "at": "2027-01-01T18:16:26Z",
+      "label": "Midday",
+      "headline": "Still a dead tape: markets are shut for the holiday, prices are unchanged from Thursday's close, and the only new headlines are Iran rhetoric cutting both ways ahead of Sunday's Globex reopen.",
+      "points": [
+        "No trading: cash and futures are closed all day, so the tiles stay at Thu Dec 31 closes (10Y 5.21%, 2Y 4.98%, Brent $90.33, gold $3,584.70, S&P 7,265.61).",
+        "Iran: Trump's 'no imminent strikes' line stands, but FM Araghchi answered that Iran is 'ready for war' (per The National's live coverage). That puts neither side backing down, which keeps some war premium in Brent into Sunday night.",
+        "Reports say Iran's oil exports have effectively stopped and the rial has passed 3 million per dollar. These are unconfirmed: a single listing, not verified against a wire. If they hold, they point to supply risk staying priced even without new US strikes.",
+        "Copper: there's no new COMEX print since the 15% refined-copper tariff took effect at 12:01 AM ET. The COMEX–LME spread reprices when Globex opens Sunday evening.",
+        "No changes to the morning brief. The near-≈85% January-hike pricing still hinges on ISM/JOLTS (Tue 9:00 AM CT) and payrolls (Fri Jan 8, 7:30 AM CT)."
+      ],
+      "simple": "Nothing traded today because US markets are closed for New Year's Day, so prices haven't moved. The news is political. The US president says no attack on Iran is coming right away, while Iran's foreign minister says the country is prepared for war. That tension keeps oil traders nervous, and oil prices (and the bond yields that move with inflation fears) could jump or drop when trading resumes Sunday night.",
+      "sources": [
+        {
+          "name": "The National (live blog, via search)",
+          "url": "https://thenationalnews.com/news/mena/2027/01/01/live-iran-war-trump-us-strikes-araghchi"
+        },
+        {
+          "name": "OilPrice.com",
+          "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Jump-45-as-Trump-Weighs-New-Iran-Strikes.html"
+        },
+        {
+          "name": "NY Fed holiday schedule",
+          "url": "https://www.newyorkfed.org/aboutthefed/holiday_schedule"
+        }
+      ]
+    },
+    {
       "at": "2027-01-01T15:16:19Z",
       "label": "Post-open",
       "headline": "No open today: US cash and futures markets are shut for New Year's Day, the morning thesis stands, and the next real price check is CME Globex's Sunday-evening reopen.",
@@ -409,5 +436,5 @@
       ]
     }
   ],
-  "updatedAt": "2027-01-01T15:16:19Z"
+  "updatedAt": "2027-01-01T18:16:26Z"
 }
