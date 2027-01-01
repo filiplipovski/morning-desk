@@ -11,7 +11,7 @@
     "Equities: the S&P closed at 7,265.61 (−0.90%), up 6.1% for 2026, its weakest year since 2022, with four straight monthly losses. The Dow finished +3.0%, the Nasdaq ≈+5.4% and the Russell 2000 +5.6%. The CNBC strategist survey's average 2027 target is 8,423 (≈+16% from here).",
     "Week ahead: ISM manufacturing and JOLTS (Tue), ADP plus Daly and Barkin (Wed), ISM services (Thu), then the December payrolls report Fri Jan 8, the last jobs print before the Jan 26–27 FOMC. Consensus is unusually split (+70K vs −6K)."
   ],
-  "markets_asof": "Thu Dec 31 close (final 2026 session; US markets closed Jan 1). Treasuries: 1 PM CT early-close marks.",
+  "markets_asof": "Thu Dec 31 close (markets closed Jan 1; no trading until Globex reopens Sun evening). Checked 9:15 AM CT.",
   "markets": [
     {
       "label": "S&P 500",
@@ -380,5 +380,34 @@
     }
   ],
   "caveats": "Markets are closed Jan 1, so all tiles are Dec 31 closes. This brief uses AP and Reuters-based closes (S&P 7,265.61, Dow 49,520.78, Nasdaq 24,493.17); yesterday's Close update used a Business Upturn print of 7,258.97, so treat those earlier index levels as superseded. The 30Y, copper and DXY year-end levels differ across sources by a few bp or cents. WSJ, NYT and Tribune were not directly accessible (WebFetch blocked), so those buckets rely on secondary coverage named in each story. Payrolls consensus is split across calendars. The CME Eris OI record date is inferred as Dec 2026. No Sunday futures yet.",
-  "updates": []
+  "updates": [
+    {
+      "at": "2027-01-01T15:16:19Z",
+      "label": "Post-open",
+      "headline": "No open today: US cash and futures markets are shut for New Year's Day, the morning thesis stands, and the next real price check is CME Globex's Sunday-evening reopen.",
+      "points": [
+        "No session: NYSE, Nasdaq and the Treasury cash market are closed. The tiles are still Thu Dec 31 closes (S&P 7,265.61, 10Y 5.21%, WTI $80.87, Brent $90.33).",
+        "Copper tariff confirmed: the proclamation was signed Dec 30, and the 15% Section 232 duty on refined copper and alloys took effect 12:01 AM ET today (30% from Jan 1, 2028). There is no in-transit exception, and sources disagree on whether trade-agreement partners are exempt.",
+        "Shanghai's most-traded copper contract jumped ≈9% on the news (per Reuters). It's the first non-US read, and it says the tariff is pushing up global prices as well as the COMEX–LME spread.",
+        "Iran: nothing new found since Trump said strikes are not imminent, so the morning brief's Sunday-night oil-gap setup still holds.",
+        "Nothing in the morning brief needs correcting. Next data: ISM manufacturing and JOLTS Tue 9:00 AM CT, payrolls Fri Jan 8."
+      ],
+      "simple": "It's a market holiday, so no stocks, bonds or futures traded in the US and prices haven't moved since Thursday. The one thing confirmed today is that a new 15% import tax on refined copper (the pure metal used in wiring and power equipment) is now in force. Chinese copper prices rose sharply in response, a sign that the tax may lift copper costs worldwide and not just in the US.",
+      "sources": [
+        {
+          "name": "Reuters via Investing.com",
+          "url": "https://ca.investing.com/news/forex-news/trump-signs-proclamation-imposing-15-import-duty-on-refined-copper-from-january-1-5032879"
+        },
+        {
+          "name": "White House fact sheet",
+          "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-addresses-national-security-risks-by-protecting-the-american-copper-refining-industry/"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/economy/2027/1/1/trump-announces-15-percent-tariff-on-copper-imports-to-us"
+        }
+      ]
+    }
+  ],
+  "updatedAt": "2027-01-01T15:16:19Z"
 }
