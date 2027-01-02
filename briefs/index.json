@@ -1,6 +1,12 @@
 {
   "briefs": [
     {
+      "date": "2027-01-02",
+      "edition": "Weekend edition",
+      "generatedAt": "2027-01-02T12:17:20Z",
+      "headline": "The US and Israel restarted large-scale strikes on Iran on New Year's Day, when every market was closed, so Sunday's 5 PM CT Globex reopen will be the first real price. Weekend quotes have WTI ≈+8% and analysts see Brent at $95–100, on top of a 5.21% 10Y and a January Fed hike priced at ≈87% going into Friday's payrolls."
+    },
+    {
       "date": "2027-01-01",
       "edition": "Morning edition",
       "generatedAt": "2027-01-01T12:18:53Z",
@@ -598,12 +604,6 @@
       "generatedAt": "2026-10-05T11:24:50Z",
       "headline": "OPEC+ held November output steady and the G7's 100M-barrel stock release has WTI under $90. That takes some pressure off the long end, with the 10Y ≈3 bp lower at ≈5.25%. But France's debt troubles pushed the euro to a 17-month low, and ISM services at 9:00 AM CT is the day's first test before $119B of 3Y/10Y/30Y supply.",
       "updatedAt": "2026-10-05T20:18:16Z"
-    },
-    {
-      "date": "2026-10-04",
-      "edition": "Weekend edition",
-      "generatedAt": "2026-10-04T11:21:08Z",
-      "headline": "The market is leaning bearish into $119B of 3Y/10Y/30Y supply and Wednesday's FOMC minutes. A +29K payrolls print moved the hike to December, but the 10Y still finished the week at 5.28%, the 2s10s curve steepened ≈20 bp, and Wall Street's gold survey turned net bearish for the first time in months."
     }
   ]
 }

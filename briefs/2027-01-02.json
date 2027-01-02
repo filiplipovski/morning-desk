@@ -1,0 +1,398 @@
+{
+  "date": "2027-01-02",
+  "edition": "Weekend edition",
+  "generatedAt": "2027-01-02T12:17:20Z",
+  "headline": "The US and Israel restarted large-scale strikes on Iran on New Year's Day, when every market was closed, so Sunday's 5 PM CT Globex reopen will be the first real price. Weekend quotes have WTI ≈+8% and analysts see Brent at $95–100, on top of a 5.21% 10Y and a January Fed hike priced at ≈87% going into Friday's payrolls.",
+  "summary": [
+    "Iran war resumes. US and Israeli strikes hit Tehran, Qom, Isfahan and Karaj from Friday. Reports say the target list included Supreme Leader Mojtaba Khamenei and Fordow. Iran fired missiles and drones at Saudi Arabia, Qatar, the UAE and Oman. None of this is in prices yet: Thursday closed with Brent at $90.33 (+7%) on the strike report alone.",
+    "Oil open: IG's weekend market has WTI ≈+8%. Kpler sees Brent opening near $98 Monday, and Eurasia Group and Lipow see $100+ if Gulf energy infrastructure is hit. The swing factor is whether Iran goes after offshore loading platforms that have been carrying the Hormuz bypass volumes.",
+    "Rates week in review: 2026 ended with the 10Y at 5.21% and the 2Y at 4.98% (both +15bp on Dec 31 alone), the 30Y ≈5.58% and the 30-year mortgage at 7.25%. The Dec 30 minutes said 'almost all' officials expect more hikes, and two considered 50bp in December. An oil gap higher argues for more bear flattening.",
+    "Metals week in review: the 15% refined-copper tariff took effect Jan 1 (30% in 2028) after COMEX copper hit a record +19% intraday on Dec 31. Platinum jumped ≈7% to $1,471.89 on the spillover. Gold ($3,584.70, −17% in 2026) and silver ($42.44, ≈−39%) head into Sunday with an open question: will they trade as havens, or as victims of higher real yields and a dollar up ≈9% on the year?",
+    "Banking: the KBW Bank Index entered a bear market on Dec 10 (−21% from its August peak), and bank M&A kept closing. Several deals were scheduled to close Jan 1, including First Hawaiian–TriCo and Northrim–PBCO. Illinois' HBT–Tri-County deal ($204.6M) is still pending for early Q1.",
+    "The week ahead builds to Friday's December payrolls (cons. +70K vs −6K, unemployment 4.1% vs 4.0%). It is the last jobs report before the Jan 26–27 FOMC. ISM manufacturing (Tue, cons. ≈55.0–55.1) and ISM services (Thu, prior 55.8) tell us whether the oil shock is showing up in prices-paid."
+  ],
+  "markets_asof": "Thu Dec 31 close: markets were shut Fri Jan 1 and are shut for the weekend. Globex reopens Sun 5 PM CT. WTI weekend quote from IG is indicative only.",
+  "markets": [
+    {
+      "label": "S&P 500",
+      "value": "7,265.61",
+      "change": "−0.90%",
+      "dir": "down",
+      "note": "Thu close; 4 straight losses; 2026 +6.1%"
+    },
+    {
+      "label": "Dow",
+      "value": "49,520.78",
+      "change": "−0.88%",
+      "dir": "down",
+      "note": "≈−2% on the week"
+    },
+    {
+      "label": "Nasdaq Comp",
+      "value": "24,493.17",
+      "change": "−0.96%",
+      "dir": "down",
+      "note": "2026 ≈+5.4%"
+    },
+    {
+      "label": "Russell 2000",
+      "value": "2,621.44",
+      "change": "−0.9%",
+      "dir": "down",
+      "note": "2026 +5.6%"
+    },
+    {
+      "label": "UST 2Y",
+      "value": "4.98%",
+      "change": "+15bp",
+      "dir": "up",
+      "note": "Dec 31; highest since mid-2024"
+    },
+    {
+      "label": "UST 10Y",
+      "value": "5.21%",
+      "change": "+15bp",
+      "dir": "up",
+      "note": "CNBC 5.20%; highest year-end in 25+ yrs"
+    },
+    {
+      "label": "UST 30Y",
+      "value": "≈5.58–5.59%",
+      "change": "≈+10bp",
+      "dir": "up",
+      "note": "Treasury 5.59%"
+    },
+    {
+      "label": "Fed funds",
+      "value": "4.00–4.25%",
+      "change": "—",
+      "dir": "flat",
+      "note": "Jan 27 hike 87.3% (FedWatch Dec 31); Mar ≈67%"
+    },
+    {
+      "label": "WTI",
+      "value": "$80.87",
+      "change": "+5.9%",
+      "dir": "up",
+      "note": "Thu settle; IG weekend quote ≈+8%"
+    },
+    {
+      "label": "Brent",
+      "value": "$90.33",
+      "change": "+7.1%",
+      "dir": "up",
+      "note": "Thu settle; Kpler sees ≈$98 Monday open"
+    },
+    {
+      "label": "Gold (COMEX)",
+      "value": "$3,584.70",
+      "change": "≈+1%",
+      "dir": "up",
+      "note": "2026 −17%"
+    },
+    {
+      "label": "Silver (COMEX)",
+      "value": "$42.44",
+      "change": "≈+4%",
+      "dir": "up",
+      "note": "2026 ≈−39%"
+    },
+    {
+      "label": "Copper (COMEX)",
+      "value": "≈$6.03–6.28/lb",
+      "change": "≈+10–15%",
+      "dir": "up",
+      "note": "15% tariff live Jan 1"
+    },
+    {
+      "label": "Dollar index",
+      "value": "≈107.06",
+      "change": "—",
+      "dir": "flat",
+      "note": "2026 ≈+9%"
+    }
+  ],
+  "calendar": [
+    {
+      "time": "Sun 5:00 PM",
+      "event": "CME Globex reopens: first trade since the Iran strikes",
+      "consensus": "Brent ≈$95–100 (analysts)",
+      "prior": "Brent $90.33 / WTI $80.87",
+      "why": "Watch the gap in CL, ZN/UB, GC and SOFR futures. If oil jumps and Treasuries sell off together, the market is treating the strikes as an inflation shock, not a flight to safety."
+    },
+    {
+      "time": "Mon (time —)",
+      "event": "Fed Vice Chair for Supervision Barr remarks",
+      "consensus": "—",
+      "prior": "—",
+      "why": "First Fed voice after the strikes. He's more of a regulation voice, but any comment on the oil-inflation pass-through matters with a hike ≈87% priced."
+    },
+    {
+      "time": "Mon 10:30 AM",
+      "event": "6-month T-bill auction",
+      "consensus": "—",
+      "prior": "4.510%",
+      "why": "Front-end demand check. Bills yielding above fed funds show the market pricing in hikes."
+    },
+    {
+      "time": "Tue 9:00 AM",
+      "event": "ISM Manufacturing (Dec)",
+      "consensus": "55.0–55.1",
+      "prior": "55.4",
+      "why": "Prices-paid will be read as the first sign of Iran/oil inflation pass-through."
+    },
+    {
+      "time": "Tue 9:00 AM",
+      "event": "JOLTS job openings (Nov)",
+      "consensus": "—",
+      "prior": "—",
+      "why": "Labor-demand check ahead of payrolls after November's −6K print."
+    },
+    {
+      "time": "Wed 7:15 AM",
+      "event": "ADP private payrolls (Dec)",
+      "consensus": "—",
+      "prior": "—",
+      "why": "Payrolls preview. A weak ADP plus high oil is the stagflation setup."
+    },
+    {
+      "time": "Thu 7:30 AM",
+      "event": "Initial jobless claims",
+      "consensus": "—",
+      "prior": "188K",
+      "why": "Claims are still very low, which gives the Fed room to keep hiking."
+    },
+    {
+      "time": "Thu 9:00 AM",
+      "event": "ISM Services (Dec)",
+      "consensus": "—",
+      "prior": "55.8",
+      "why": "Services prices drive core inflation. Goolsbee flagged services as the worrying area."
+    },
+    {
+      "time": "Thu 11:00 AM",
+      "event": "Freddie Mac 30-yr mortgage rate",
+      "consensus": "—",
+      "prior": "7.25%",
+      "why": "Has been above 7% for 15 straight weeks. It moves with the 10Y."
+    },
+    {
+      "time": "Fri 7:30 AM",
+      "event": "December nonfarm payrolls / unemployment",
+      "consensus": "+70K / 4.1%",
+      "prior": "−6K / 4.0%",
+      "why": "Last jobs report before the Jan 26–27 FOMC. A solid print locks in the hike. A second negative print would set up a clash between weak jobs and an oil-driven inflation shock."
+    },
+    {
+      "time": "Next",
+      "event": "CPI (Jan 13); FOMC (Jan 26–27)",
+      "consensus": "Jan hike ≈85–87%",
+      "prior": "4.00–4.25%",
+      "why": "The December CPI is the last inflation read before the Fed's decision."
+    }
+  ],
+  "desk": {
+    "rates": [
+      {
+        "title": "2026 ends with the 10Y at a 25-year year-end high",
+        "body": "The 10Y closed Dec 31 at ≈5.20–5.21% (+14–15bp on the day), up from ≈4.15% at the start of 2026. The 2Y jumped to 4.98% and the 30Y ≈5.58%. Treasuries sold off alongside oil instead of rallying as a safe haven.",
+        "simple": "A yield is the interest a bond pays, and it rises when prices fall. Usually war news sends investors into Treasuries, but with inflation already high, traders read more expensive oil as a reason for the Fed to raise rates, so bonds fell. That pushes up rates on mortgages, car loans and corporate borrowing.",
+        "source": "CNBC via Quartz",
+        "url": "https://qz.com/treasury-yield-oil-jumps-trump-iran-strikes-123126"
+      },
+      {
+        "title": "December minutes: nearly the whole FOMC expects more hikes",
+        "body": "The Dec 8–9 minutes said 'almost all' participants expect further increases. Two considered 50bp before backing 25bp to 4.00–4.25%. Dots: 9 of 18 see two more hikes in 2027 and 8 see three. FedWatch had a Jan 27 hike at 87.3% on Dec 31 (vs ≈76% on Dec 10) and March at ≈67%.",
+        "simple": "The FOMC is the Fed committee that sets short-term interest rates. Minutes are its meeting notes, and they show officials are worried inflation is getting stuck, so they plan to keep raising borrowing costs. A new oil shock makes that more likely, not less.",
+        "source": "AP via Jamaica Gleaner",
+        "url": "https://jamaica-gleaner.com/article/business/20270101/fed-december-meeting-minutes-show-strong-lean-more-rate-hikes-heightened"
+      },
+      {
+        "title": "Mortgage rates end 2026 at 7.25%",
+        "body": "Freddie Mac's 30-year fixed average rose to 7.25% from 7.21%, a six-week high and 15 straight weeks above 7%, against a 2026 peak of 7.40% in October and 6.15% a year earlier. The 15-year rate rose to 6.63%.",
+        "simple": "Mortgage rates follow the 10-year Treasury yield plus a spread for risk. As the 10Y climbed, home loans got about a percentage point more expensive over the year. That cuts housing demand and refinancing fees for banks.",
+        "source": "AP via ABC News",
+        "url": "https://abcnews.com/Business/wireStory/average-us-30-year-mortgage-rate-rises-725-139283810"
+      }
+    ],
+    "derivatives": [
+      {
+        "title": "Oil futures indicated ≈8% higher before the official reopen",
+        "body": "IG's weekend market showed WTI up nearly 8% after the strikes. Kpler expects Brent to open near $98 Monday, and Eurasia Group sees $100 or higher. Beacon Global warns that strikes on Gulf loading platforms could undo the Hormuz-bypass gains.",
+        "simple": "Futures are contracts to buy or sell oil later at a price set today. CME's main markets close for holidays, but some brokers quote 'weekend' prices that hint where trading will restart. A big gap Sunday night forces margin calls (cash traders must post when prices move against them) and drives options volatility higher.",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/2027/01/02/oil-prices-could-top-100-analysts-say-amid-new-us-strikes-on-iran.html"
+      },
+      {
+        "title": "CME Eris SOFR swap futures top $100B open interest",
+        "body": "Eris SOFR open interest hit a record 1,014,283 contracts (≈$100B notional) on Dec 11, after a Dec 8 single-day volume record of 452,680 contracts ($45B). That beat the Sept 10 record of 374,901. OI rose 11% in November.",
+        "simple": "A swap is a contract trading a fixed interest rate for a floating one. SOFR is the benchmark overnight rate that replaced LIBOR. Eris futures package a swap into a standardized exchange contract, which needs less capital than a private (over-the-counter) swap. Record usage means funds and banks are hedging heavily as the Fed hikes.",
+        "source": "CME Group",
+        "url": "https://www.cmegroup.com/media-room/press-releases/2026/12/15/cme-group-reportsrecordopeninterestandsingle-dayvolumeinerissofr"
+      }
+    ],
+    "metals": [
+      {
+        "title": "15% refined-copper tariff now in force; 30% in 2028",
+        "body": "The Section 232 proclamation taxes refined copper and alloys entered from 12:01 AM ET Jan 1, rising to 30% on Jan 1, 2028. COMEX copper spiked a record +19% intraday Dec 31. ING expects the COMEX–LME gap to widen, and sources disagree on whether cathodes are covered.",
+        "simple": "A tariff is a tax on imports. US copper prices (COMEX) now have to price in the extra cost versus London prices (LME), so the gap between the two markets widens. US manufacturers and builders pay more for wire and pipe.",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html"
+      },
+      {
+        "title": "Platinum spikes ≈7% on the copper spillover",
+        "body": "Spot platinum rose nearly 7% to $1,471.89 on Dec 31 as the tariff rattled metals, a move SMM put down to thin year-end liquidity rather than demand. For 2027, the WPIC sees a 279,000 oz deficit while Heraeus sees a marginal surplus.",
+        "simple": "Platinum group metals (PGMs) are used in car exhaust catalysts and industry. Thin holiday trading can exaggerate moves. Forecasters disagree on whether 2027 supply falls short of demand, which is why prices swing.",
+        "source": "Roic.ai",
+        "url": "https://www.roic.ai/news/platinum-surges-nearly-7-as-copper-tariff-riles-metals-markets-12-31-2026"
+      },
+      {
+        "title": "Gold's haven test Sunday after a −17% year",
+        "body": "Gold ended 2026 near $3,580 spot ($3,584.70 COMEX settle), down ≈17%, and silver fell ≈39%. One analysis sets the range at $3,515 (contained strikes, firm dollar) to $3,802 (Gulf energy hit). JPMorgan sees gold back at $4,500 in H2 2027.",
+        "simple": "Gold usually rises in a crisis, but it pays no interest. With Treasuries yielding over 5% and a strong dollar, holding gold costs more, which drove 2026's crash. Sunday will show which force wins.",
+        "source": "JPMorgan via BigGo Finance",
+        "url": "https://finance.biggo.com/news/e81353dd-0da9-4850-8d48-6fa370bf15dc"
+      }
+    ]
+  },
+  "banking": [
+    {
+      "title": "KBW Bank Index in a bear market into 2027",
+      "body": "The KBW Nasdaq Bank Index entered a bear market on Dec 10, down more than 21% from its August peak. Oppenheimer calls the selloff indiscriminate and picks Citi and Wells Fargo (upgraded to outperform, $105 target) to lead a rebound.",
+      "simple": "A bear market is a 20%+ drop from a peak. Bank shares fell as rising rates raised worries about bond losses and borrowers' ability to repay, and as dealmaking slowed. Cheaper bank stocks can mean buying opportunities if credit holds up.",
+      "source": "Zacks via Nasdaq",
+      "url": "https://www.nasdaq.com/articles/bank-stocks-enter-bear-market-5-stocks-bet-2027"
+    },
+    {
+      "title": "Investment-banking fees soft; 2027 bank EPS growth slows",
+      "body": "BofA's CEO guided Q4 IB fees down about 10%. LSEG data cited in outlooks show S&P 500 financials' earnings growth slowing to 7.5% in 2027 from 17.7% in 2026. Global M&A volume fell 41% quarter-on-quarter in Q3.",
+      "simple": "Investment-banking fees come from advising on mergers and underwriting stock and bond sales. When markets are volatile, companies delay deals, so those fees fall. That matters for hiring in capital markets.",
+      "source": "Seeking Alpha (citing LSEG)",
+      "url": "https://seekingalpha.com/article/4977052-bank-stock-outlook-for-2027-interest-rates-and-asset-quality-are-in-focus"
+    },
+    {
+      "title": "Regional bank deals slated to close Jan 1",
+      "body": "Several bank mergers were scheduled to close on New Year's Day, including First Hawaiian–TriCo (all-stock, approved Dec 11), Northrim–PBCO and Peoples Bank into First Financial Bank, which will run as a division until the brands combine later in 2027. UMB–El Dorado Savings targets ≈Jan 31.",
+      "simple": "Small and mid-size banks are merging to spread technology and compliance costs over more customers. A year-start close is common because it simplifies accounting. Customers usually see branch and app changes months later.",
+      "source": "Peoples Bank / SEC filings",
+      "url": "https://www.ibankpeoples.com/first-financial-merger"
+    },
+    {
+      "title": "Illinois: HBT–Tri-County ($204.6M) still pending",
+      "body": "HBT Financial's purchase of Tri-County (First State Bank, $1.6B assets) gives holders 2.4589 HBT shares or $71.01 cash per share. It creates an ≈$8.3B-asset bank, with Tri-County holders owning ≈9%. The companies target early Q1 2027, and no closing has been announced.",
+      "simple": "This is a community-bank merger in central Illinois. The buyer pays with a mix of its own stock and cash. Bigger size lets a bank make larger commercial loans and spread costs.",
+      "source": "Banking Dive",
+      "url": "https://www.bankingdive.com/news/hbt-tri-county-first-state-bank-illinois-204-million-acquisition/827540/"
+    }
+  ],
+  "sources": {
+    "cnbc": [
+      {
+        "title": "Oil could top $100 again after new strikes",
+        "body": "Analysts see Brent ≈$95–98 at the open and $100+ if Gulf infrastructure is damaged. Thursday's settles were $90.33 Brent and $80.87 WTI.",
+        "simple": "Oil prices include a risk premium, an extra cost for the chance supply is disrupted. War in a major producing region raises it, and that feeds into gasoline and airfares within weeks.",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/2027/01/02/oil-prices-could-top-100-analysts-say-amid-new-us-strikes-on-iran.html"
+      },
+      {
+        "title": "Copper jumps on Trump's 15% refined-copper tariff",
+        "body": "The tariff covers refined copper from Jan 1 and doubles to 30% in 2028. ING expects the US–London price gap to widen.",
+        "simple": "Taxing imports makes the domestic price rise relative to world prices. Traders who can ship metal into the US before a deadline profit, and end users pay more.",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html"
+      },
+      {
+        "title": "US lifts Canadian auto tariffs to 35%",
+        "body": "A Dec 31 proclamation raised tariffs on Canadian passenger vehicles to 35% from 25% and extended 35% to core parts, including USMCA-qualifying ones that had been exempt. The effective date was not specified.",
+        "simple": "USMCA is the US–Mexico–Canada trade deal. Parts cross the border many times during assembly, so a tariff on them raises costs for Detroit automakers too, which can feed into car prices.",
+        "source": "CNBC (Latest) / BNN Bloomberg",
+        "url": "https://www.bnnbloomberg.ca/tariffs/2026/12/31/us-raises-tariff-on-canadian-passenger-vehicles-to-35-from-25/"
+      }
+    ],
+    "wsj": [
+      {
+        "title": "US and Israel launch major new strikes on Iran",
+        "body": "Strikes resumed Jan 1 across multiple Iranian cities, and one report counts targets in 27 of 31 provinces. Iran retaliated with missiles and drones toward Gulf states and Israel.",
+        "simple": "Direct US involvement raises the odds that Iran attacks oil infrastructure or shipping. Markets price that risk into oil and, through inflation, into interest rates.",
+        "source": "Axios (WSJ not accessible)",
+        "url": "https://www.axios.com/2027/01/01/us-strikes-iran-major-combat"
+      },
+      {
+        "title": "Xi's New Year address projects resilience",
+        "body": "Xi's nearly 11-minute address highlighted China's progress in space, green tech and AI, which the Journal framed as part of his bid to extend his rule.",
+        "simple": "China is the world's largest buyer of copper and a big buyer of gold. How Beijing views its economy shapes stimulus, and stimulus moves metals demand.",
+        "source": "WSJ (via Magzter)",
+        "url": "https://www.magzter.com/stories/newspaper/The-Wall-Street-Journal/XIS-SPEECH-PROJECTS-IMAGE-OF-A-RESILIENT-NATION"
+      },
+      {
+        "title": "Trade: Canada auto tariff hike with no effective date",
+        "body": "The White House raised Canadian auto and parts tariffs to 35% but did not say when they start. The 50% rate threatened in August does not appear in the proclamation.",
+        "simple": "Uncertain start dates make it hard for companies to plan shipments and hedges. Uncertainty itself tends to delay investment.",
+        "source": "Axios",
+        "url": "https://www.axios.com/2026/12/31/trump-trade-canada-autos"
+      }
+    ],
+    "tribune": [
+      {
+        "title": "Chicago Fed's Goolsbee: inflation worsening in 'borderline disturbing' areas",
+        "body": "At a Dec 11 Chicago Fed event, Goolsbee said inflation progress has 'at best' stalled and is worsening on several measures. He rotates into an FOMC voting seat in 2027.",
+        "simple": "Regional Fed presidents take turns voting on rates. A Chicago president who normally leans dovish (favoring lower rates) now sounding worried about inflation tells you how broad the Fed's hawkish shift is.",
+        "source": "Bloomberg Government / InsuranceNewsNet",
+        "url": "https://insurancenewsnet.com/oarticle/chicago-fed-president-inflation-worsening-in-disturbing-ways-and-central-bank-is-falling-behind"
+      },
+      {
+        "title": "CME Group CEO handoff set for March 2027",
+        "body": "Terry Duffy is due to step down as CEO in March, with CFO Lynne Fitzpatrick to succeed him. CME reports Q4 earnings Feb 3, after a year of record rates and Eris SOFR volumes.",
+        "simple": "CME is the Chicago exchange where most US interest-rate, metals and oil futures trade. Volatility like this week's is good for its revenue because more contracts change hands.",
+        "source": "Chicago Business Journal",
+        "url": "https://www.bizjournals.com/chicago/news/banking-and-financial-services"
+      },
+      {
+        "title": "MLB lockout squeezes ballpark-area businesses",
+        "body": "Family-owned bars and restaurants near stadiums are losing revenue as the lockout drags on. An economist notes that fan spending partly shifts to other venues rather than vanishing.",
+        "simple": "A lockout is when owners stop play during a labor dispute. It hits neighborhood businesses around Wrigley and Rate Field hardest, though the citywide economic loss is smaller than it looks.",
+        "source": "Chicago Tribune via Yahoo Sports",
+        "url": "https://sports.yahoo.com/sports-business/articles/mlb-lockout-drags-sports-bars-110000574.html"
+      }
+    ],
+    "nyt": [
+      {
+        "title": "Strikes reportedly targeted Supreme Leader Mojtaba Khamenei",
+        "body": "Renewed US–Israeli strikes reportedly included an attack aimed at Iran's supreme leader, and Fordow was reported hit. Iran's health ministry put the toll near 100. The NYT's Dec 31 report that Trump was weighing strikes set off Thursday's oil spike.",
+        "simple": "Going after leadership signals a longer campaign, not a one-off strike. Longer wars keep oil's risk premium in place, which keeps inflation and rates higher.",
+        "source": "CBS News (NYT not accessible)",
+        "url": "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/"
+      },
+      {
+        "title": "US economy enters 2027 on solid footing, with new risks",
+        "body": "Consumer spending stayed resilient at the end of 2026, with low unemployment and few layoffs. The risk is an Iran-driven energy shock still working through prices, which could bring more Fed hikes.",
+        "simple": "The economy is growing, but inflation from fuel costs is spreading into other prices. That forces the Fed to choose between cooling inflation and protecting jobs.",
+        "source": "Japan Times",
+        "url": "https://japantimes.co.jp/business/2027/01/01/economy/us-economy-2027-solid-footing-new-risks"
+      },
+      {
+        "title": "New York's AI safety law takes effect",
+        "body": "New York's RAISE Act took effect Jan 1 and covers frontier AI developers including OpenAI, Anthropic, Google and Meta.",
+        "simple": "It is a state law requiring the largest AI developers to publish safety plans and report serious incidents. It adds compliance costs and is a template other states may copy.",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/business/"
+      }
+    ]
+  },
+  "talking_points": [
+    {
+      "topic": "Oil shock = bear flattener, not a haven bid",
+      "point": "On Dec 31 Treasuries sold off with oil: the 2Y rose 15bp to 4.98% and the 10Y 15bp to 5.21%, with a hike ≈87% priced. If Sunday opens with Brent near $98, ask a rates trader whether the front end keeps leading, pricing a March hike too (≈67% now), or whether growth fears eventually bull-flatten the curve. It shows you understand that supply shocks hit an inflation-fighting Fed differently than a demand slowdown."
+    },
+    {
+      "topic": "Eris SOFR at $100B OI: futures eating OTC swaps",
+      "point": "CME's Eris SOFR swap futures hit 1.01M contracts (≈$100B notional) on Dec 11 and a 452,680-contract volume day on Dec 8. The pitch is swap exposure with exchange margining and capital savings versus uncleared OTC swaps. Good question for a derivatives desk or CME contact: is growth coming from asset managers hedging duration into a hiking cycle, or from dealers optimizing balance sheets under capital rules?"
+    },
+    {
+      "topic": "Copper: trading the tariff curve",
+      "point": "The 15% tariff is live now and steps to 30% on Jan 1, 2028, so the COMEX–LME spread should embed 15% near-term and more in 2028 contracts. That's a calendar-spread story. Ask a metals trader how they'd position: is the COMEX premium overshooting while pre-tariff US inventories are drawn down, and how does uncertainty over cathode coverage change that?"
+    }
+  ],
+  "caveats": "Weekend edition: all tiles are Thursday Dec 31 closes (markets shut Fri Jan 1). The WTI ≈+8% is an IG weekend quote, not a CME price. Strike details and casualty counts are preliminary and vary by outlet. WSJ, NYT and Tribune weren't directly accessible, and no WSJ/NYT press digest was found for Jan 2, so those buckets use the outlets named in each story. Several sites (financefeeds, Schaeffer's) were blocked from fetching. ISM services, ADP, JOLTS and claims consensus weren't found ('—'). No major earnings or coupon auctions were confirmed for Jan 4–8. First Hawaiian–TriCo and Northrim–PBCO closings were scheduled for Jan 1 but not yet confirmed.",
+  "updates": []
+}
